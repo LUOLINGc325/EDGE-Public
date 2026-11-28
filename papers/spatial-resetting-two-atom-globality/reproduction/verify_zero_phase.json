@@ -1,0 +1,35 @@
+{
+  "kind": "exact_zero_phase_algebra_and_root_isolation",
+  "all_assertions_passed": true,
+  "universal_optimality_proved_by_finite_check": false,
+  "switching_factorization_verified": true,
+  "ratio_derivative_verified": true,
+  "denominator_positive_decomposition_verified": true,
+  "numerator_positive_decomposition_verified": true,
+  "descartes_positive_sign_changes": 1,
+  "W_endpoint_signs": [
+    -1,
+    1
+  ],
+  "critical_position_rational_interval": [
+    "1361910878676632387/2000000000000000000",
+    "425597149586447621/625000000000000000"
+  ],
+  "critical_position_interval_decimals": [
+    "0.680955439338316193500000",
+    "0.680955439338316193600000"
+  ],
+  "critical_alpha_rational_interval": [
+    "41156254373847/5000000000000",
+    "16462501749539/2000000000000"
+  ],
+  "critical_alpha_interval_decimals": [
+    "8.23125087476940000000000",
+    "8.23125087476950000000000"
+  ],
+  "reference_gradient_zero_verified": true,
+  "reference_first_moment_verified": true,
+  "dependencies": {
+    "sympy": "1.14.0"
+  }
+}

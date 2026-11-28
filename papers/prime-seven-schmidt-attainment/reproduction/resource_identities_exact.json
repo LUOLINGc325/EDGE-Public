@@ -1,0 +1,12 @@
+{
+  "purpose": "Exact algebraic consequences of the proved one-smaller-outlier optimum",
+  "derivative_factorization_passed": true,
+  "endpoint_factorization_passed": true,
+  "endpoint_fourth_moments": {
+    "d5": "1/2",
+    "d7": "31/54"
+  },
+  "entropy_asymptotic": "4/d + 2/d^2 - 32/(3*d^3) + O(d^-4)",
+  "uses_floating_point": false,
+  "sympy_version": "1.14.0"
+}

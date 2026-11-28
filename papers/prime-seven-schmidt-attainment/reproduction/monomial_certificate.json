@@ -1,0 +1,471 @@
+{
+  "scope": "Monomial local unitaries only; not arbitrary SU(7) local unitaries.",
+  "exact_all_permutations": 5040,
+  "independent_cube_count_histogram": {
+    "205": 588,
+    "241": 588,
+    "261": 1764,
+    "337": 882,
+    "385": 882,
+    "433": 294,
+    "2401": 42
+  },
+  "correlation_bin_representatives": 120,
+  "normalized_histogram": {
+    "205": 14,
+    "241": 14,
+    "261": 42,
+    "337": 21,
+    "385": 21,
+    "433": 7,
+    "2401": 1
+  },
+  "all_affine_equalizers": 42,
+  "best_nonaffine_numerator": 433,
+  "best_nonaffine_value": "433/2401",
+  "best_nonaffine_count": 294,
+  "inverse_affine_orbit_exactly_equals_maximizers": true,
+  "inverse_canonical": [
+    0,
+    1,
+    4,
+    5,
+    2,
+    3,
+    6
+  ],
+  "sharp_minimum_amplitude_gap_constant": 1968,
+  "weighted_gaussian_integer_phase_checks": 1200,
+  "reciprocal_formula_diagnostics": [
+    {
+      "p": 5,
+      "chi_minus_three": -1,
+      "exact_numerator": 113,
+      "normalized_value": "113/625"
+    },
+    {
+      "p": 7,
+      "chi_minus_three": 1,
+      "exact_numerator": 433,
+      "normalized_value": "433/2401"
+    },
+    {
+      "p": 11,
+      "chi_minus_three": -1,
+      "exact_numerator": 641,
+      "normalized_value": "641/14641"
+    },
+    {
+      "p": 13,
+      "chi_minus_three": 1,
+      "exact_numerator": 1297,
+      "normalized_value": "1297/28561"
+    },
+    {
+      "p": 17,
+      "chi_minus_three": -1,
+      "exact_numerator": 1601,
+      "normalized_value": "1601/83521"
+    },
+    {
+      "p": 19,
+      "chi_minus_three": 1,
+      "exact_numerator": 2593,
+      "normalized_value": "2593/130321"
+    },
+    {
+      "p": 23,
+      "chi_minus_three": -1,
+      "exact_numerator": 2993,
+      "normalized_value": "2993/279841"
+    },
+    {
+      "p": 29,
+      "chi_minus_three": -1,
+      "exact_numerator": 4817,
+      "normalized_value": "4817/707281"
+    },
+    {
+      "p": 31,
+      "chi_minus_three": 1,
+      "exact_numerator": 6481,
+      "normalized_value": "6481/923521"
+    }
+  ],
+  "original_weyl_fft_diagnostics": [
+    {
+      "permutation": [
+        1,
+        6,
+        3,
+        5,
+        2,
+        4,
+        0
+      ],
+      "weights": [
+        2,
+        2,
+        1,
+        3,
+        4,
+        4,
+        6
+      ],
+      "phase_quarters": [
+        1,
+        3,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "exact": "1029337/6837602",
+      "fft_error": 2.7755575615628914e-17
+    },
+    {
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        0,
+        1,
+        6
+      ],
+      "weights": [
+        4,
+        2,
+        1,
+        3,
+        6,
+        2,
+        1
+      ],
+      "phase_quarters": [
+        0,
+        0,
+        3,
+        1,
+        0,
+        3,
+        0
+      ],
+      "exact": "5949377/25411681",
+      "fft_error": 5.551115123125783e-17
+    },
+    {
+      "permutation": [
+        0,
+        4,
+        3,
+        5,
+        2,
+        6,
+        1
+      ],
+      "weights": [
+        6,
+        5,
+        5,
+        3,
+        5,
+        6,
+        5
+      ],
+      "phase_quarters": [
+        1,
+        1,
+        3,
+        3,
+        1,
+        1,
+        0
+      ],
+      "exact": "140252269/1073283121",
+      "fft_error": 5.551115123125783e-17
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        6,
+        5,
+        1,
+        4,
+        3
+      ],
+      "weights": [
+        2,
+        7,
+        1,
+        5,
+        3,
+        6,
+        4
+      ],
+      "phase_quarters": [
+        3,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "exact": "9373489/48020000",
+      "fft_error": 5.551115123125783e-17
+    },
+    {
+      "permutation": [
+        0,
+        4,
+        5,
+        6,
+        2,
+        1,
+        3
+      ],
+      "weights": [
+        2,
+        6,
+        5,
+        5,
+        1,
+        1,
+        2
+      ],
+      "phase_quarters": [
+        0,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2
+      ],
+      "exact": "921397/3538944",
+      "fft_error": 1.1102230246251565e-16
+    },
+    {
+      "permutation": [
+        5,
+        4,
+        6,
+        0,
+        2,
+        3,
+        1
+      ],
+      "weights": [
+        2,
+        3,
+        4,
+        6,
+        2,
+        2,
+        1
+      ],
+      "phase_quarters": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "exact": "792631/3748322",
+      "fft_error": 1.942890293094024e-16
+    },
+    {
+      "permutation": [
+        0,
+        4,
+        1,
+        6,
+        5,
+        3,
+        2
+      ],
+      "weights": [
+        7,
+        1,
+        5,
+        1,
+        5,
+        4,
+        1
+      ],
+      "phase_quarters": [
+        2,
+        0,
+        3,
+        0,
+        2,
+        0,
+        2
+      ],
+      "exact": "11377015/48469444",
+      "fft_error": 1.942890293094024e-16
+    },
+    {
+      "permutation": [
+        6,
+        1,
+        3,
+        0,
+        2,
+        5,
+        4
+      ],
+      "weights": [
+        7,
+        6,
+        1,
+        7,
+        3,
+        3,
+        5
+      ],
+      "phase_quarters": [
+        0,
+        2,
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "exact": "22219553/125484482",
+      "fft_error": 8.326672684688674e-17
+    },
+    {
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        2
+      ],
+      "weights": [
+        4,
+        6,
+        5,
+        5,
+        2,
+        4,
+        4
+      ],
+      "phase_quarters": [
+        2,
+        3,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "exact": "1693549/15111414",
+      "fft_error": 4.163336342344337e-17
+    },
+    {
+      "permutation": [
+        4,
+        2,
+        3,
+        6,
+        0,
+        1,
+        5
+      ],
+      "weights": [
+        4,
+        2,
+        1,
+        5,
+        4,
+        5,
+        5
+      ],
+      "phase_quarters": [
+        3,
+        1,
+        0,
+        2,
+        3,
+        0,
+        2
+      ],
+      "exact": "603355/5619712",
+      "fft_error": 6.938893903907228e-17
+    },
+    {
+      "permutation": [
+        4,
+        2,
+        5,
+        0,
+        3,
+        6,
+        1
+      ],
+      "weights": [
+        7,
+        2,
+        3,
+        6,
+        4,
+        5,
+        3
+      ],
+      "phase_quarters": [
+        2,
+        1,
+        3,
+        1,
+        2,
+        1,
+        0
+      ],
+      "exact": "10102277/59973152",
+      "fft_error": 0.0
+    },
+    {
+      "permutation": [
+        5,
+        3,
+        4,
+        0,
+        6,
+        1,
+        2
+      ],
+      "weights": [
+        2,
+        5,
+        3,
+        2,
+        2,
+        7,
+        3
+      ],
+      "phase_quarters": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "exact": "1440581/7311616",
+      "fft_error": 5.551115123125783e-17
+    }
+  ],
+  "finite_numerics_are_universal_proof": false,
+  "general_theorem_evidence": "Written correlation-bin and elementary finite-field proofs in MONOMIAL_THEOREMS.md."
+}

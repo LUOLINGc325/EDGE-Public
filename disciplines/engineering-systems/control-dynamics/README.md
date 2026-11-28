@@ -9,6 +9,7 @@
 - [Exact headway and gain limits for positive actuation kernels with bounded mean](../../../papers/mean-bounded-lag-headway/) · 交叉 / Cross-listed ([交通工程 / Transportation engineering](../transportation-engineering/))
 - [Exact phase realization and strong stability for matrix-valued distributed delays](../../../papers/distributed-delay-phase-boundary/)
 - [Exact power thresholds for noncyclic Gaussian sources and their discontinuity at pole coalescence](../../../papers/noncyclic-mimo-power-elimination/)
+- [Exact robust tuning and constant-initialization witnesses for delayed gradients](../../../papers/delayed-gradient-switching-frontier/)
 - [Exact tail phases of intermittent Kalman filtering: Jordan corrections and scalar shape classification](../../../papers/intermittent-kalman-tail-phase/)
 - [Finite-resource response of reversible covalent switches](../../../papers/covalent-switch-finite-resource-response/)
 - [Global and Stable Recovery of Compositional Lotka–Volterra Dynamics](../../../papers/compositional-glv-convex-recovery/)

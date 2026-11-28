@@ -5,3 +5,5 @@
 [上级学科 / Parent](../)
 
 - [Exact Simes calibration under finite-order independence](../../../../papers/pairwise-simes-sharp-calibration/)
+- [Range-free relative certificates for e-value discovery matrices and interval geometry of symmetric means](../../../../papers/cubic-evalue-chord/)
+- [Rare categorical boundary crossings and certified compound-p calibration](../../../../papers/compound-p-global-null-extremes/)

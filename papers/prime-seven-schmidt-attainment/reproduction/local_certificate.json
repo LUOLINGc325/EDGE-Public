@@ -1,0 +1,155 @@
+{
+  "status": "PASS_FINITE_EXACT_CHECKS",
+  "arithmetic": "Python unbounded integers on Gaussian-integer Taylor coefficients",
+  "original_objective": "Full complex autocorrelation identity on Z_p^2, all shifts and base points",
+  "scope": "Finite independent algebra checks; universal conclusions rely on LOCAL_MAXIMUM.md",
+  "fixture_count": 5,
+  "fixtures": [
+    {
+      "fixture": "p7_distinct_full_support",
+      "integer_spectrum": [
+        9,
+        7,
+        4,
+        2,
+        1,
+        3,
+        6
+      ],
+      "normalizing_s": 196,
+      "original_cube_objective_t0": 775814384,
+      "original_cube_objective_t1": 0,
+      "original_cube_objective_second_derivative": -1376503598656,
+      "predicted_off_diagonal": -1254290044480,
+      "predicted_phase": -122213554176,
+      "exact_hessian_residual": 0
+    },
+    {
+      "fixture": "p7_repeated_full_support",
+      "integer_spectrum": [
+        5,
+        5,
+        3,
+        1,
+        1,
+        1,
+        3
+      ],
+      "normalizing_s": 71,
+      "original_cube_objective_t0": 13125953,
+      "original_cube_objective_t1": 0,
+      "original_cube_objective_second_derivative": -23116389632,
+      "predicted_off_diagonal": -22905162112,
+      "predicted_phase": -211227520,
+      "exact_hessian_residual": 0
+    },
+    {
+      "fixture": "p7_flat_full_support",
+      "integer_spectrum": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalizing_s": 7,
+      "original_cube_objective_t0": 2401,
+      "original_cube_objective_t1": 0,
+      "original_cube_objective_second_derivative": -4631872,
+      "predicted_off_diagonal": -3995264,
+      "predicted_phase": -636608,
+      "exact_hessian_residual": 0
+    },
+    {
+      "fixture": "p7_flat_stabilizer_gauge",
+      "integer_spectrum": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalizing_s": 7,
+      "original_cube_objective_t0": 2401,
+      "original_cube_objective_t1": 0,
+      "original_cube_objective_second_derivative": 0,
+      "predicted_off_diagonal": 0,
+      "predicted_phase": 0,
+      "exact_hessian_residual": 0
+    },
+    {
+      "fixture": "p7_rank_two_relative_phase",
+      "integer_spectrum": [
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "normalizing_s": 13,
+      "original_cube_objective_t0": 14593,
+      "original_cube_objective_t1": 0,
+      "original_cube_objective_second_derivative": 0,
+      "predicted_off_diagonal": 0,
+      "predicted_phase": 0,
+      "exact_hessian_residual": 0
+    }
+  ],
+  "permutation_and_strict_exchange_checks": [
+    {
+      "fixture": "p7_distinct_full_support",
+      "affine_representatives": 120,
+      "best_permutation_labels": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        4,
+        2
+      ],
+      "maximum_integer_objective": 775814384,
+      "unequal_pair_checks": 21,
+      "minimum_strict_convexity_slack": 2680480
+    },
+    {
+      "fixture": "p7_repeated_full_support",
+      "affine_representatives": 120,
+      "best_permutation_labels": [
+        0,
+        1,
+        3,
+        6,
+        5,
+        4,
+        2
+      ],
+      "maximum_integer_objective": 13125953,
+      "unequal_pair_checks": 16,
+      "minimum_strict_convexity_slack": 1950208
+    },
+    {
+      "fixture": "p7_flat_full_support",
+      "affine_representatives": 120,
+      "best_permutation_labels": [
+        0,
+        1,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "maximum_integer_objective": 2401,
+      "unequal_pair_checks": 0,
+      "minimum_strict_convexity_slack": null
+    }
+  ],
+  "kernel_verification": false
+}

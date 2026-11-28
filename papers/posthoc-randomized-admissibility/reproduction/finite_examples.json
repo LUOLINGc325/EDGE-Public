@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "description": "Exact finite-state examples for the randomized C-admissibility normal form. Probability atoms here also represent constant-density cells in the continuous-space examples.",
+  "examples": [
+    {
+      "name": "fractional_likelihood_atom",
+      "description": "An admissible fractional allocation inside the loss gap: continuous data can still have a likelihood-ratio atom.",
+      "input": {"p": ["1/2", "1/2"], "q": ["1/4", "3/4"], "E": ["0", "2"], "L": ["4"]},
+      "expected": {"decision": "accepted", "reason": "finite_JOG_normal_form", "risk": "1"}
+    },
+    {
+      "name": "ancillary_variation_same_power",
+      "description": "Admissible variation within a likelihood atom need not be a function of the likelihood ratio.",
+      "input": {"p": ["1/4", "1/4", "1/4", "1/4"], "q": ["1/8", "1/8", "3/8", "3/8"], "E": ["0", "0", "4", "0"], "L": ["4"]},
+      "expected": {"decision": "accepted", "reason": "finite_JOG_normal_form", "risk": "1"}
+    },
+    {
+      "name": "conditional_kink_crossing",
+      "description": "Adding loss 2 exposes a Jensen-strict crossing within the high-likelihood atom.",
+      "input": {"p": ["1/4", "1/4", "1/4", "1/4"], "q": ["1/8", "1/8", "3/8", "3/8"], "E": ["0", "0", "4", "0"], "L": ["2", "4"]},
+      "expected": {"decision": "strictly_dominated", "reason": "J_conditional_mean", "risk": "1", "F": ["0", "0", "2", "2"], "gains": ["3/8", "0"]}
+    },
+    {
+      "name": "inverse_likelihood_order",
+      "description": "An inverse-order allocation is improved by an equal-P-budget transfer.",
+      "input": {"p": ["1/2", "1/2"], "q": ["1/4", "3/4"], "E": ["2", "0"], "L": ["2", "4"]},
+      "expected": {"decision": "strictly_dominated", "reason": "O_inverse_order_transfer", "risk": "1", "F": ["3/2", "1/2"], "gains": ["1/8", "1/16"]}
+    },
+    {
+      "name": "distinct_likelihoods_in_one_gap",
+      "description": "Monotonicity alone is insufficient when two different likelihood levels allocate inside the same menu gap.",
+      "input": {"p": ["1/2", "1/2"], "q": ["1/4", "3/4"], "E": ["1/2", "3/2"], "L": ["2", "4"]},
+      "expected": {"decision": "strictly_dominated", "reason": "G_loss_gap_transfer", "risk": "1", "F": ["1/4", "7/4"], "gains": ["1/16", "1/32"]}
+    },
+    {
+      "name": "monotone_menu_staircase",
+      "description": "A sharp monotone staircase on menu values satisfies the complete finite normal form.",
+      "input": {"p": ["1/2", "1/3", "1/6"], "q": ["1/4", "1/3", "5/12"], "E": ["0", "1", "4"], "L": ["1", "2", "4"]},
+      "expected": {"decision": "accepted", "reason": "finite_JOG_normal_form", "risk": "1"}
+    },
+    {
+      "name": "unused_null_budget",
+      "description": "Unused risk budget is filled without exceeding the largest loss.",
+      "input": {"p": ["1/2", "1/2"], "q": ["1/4", "3/4"], "E": ["0", "1"], "L": ["2", "4"]},
+      "expected": {"decision": "strictly_dominated", "reason": "budget_slack", "risk": "1/2", "F": ["4/7", "10/7"], "gains": ["13/56", "13/112"]}
+    },
+    {
+      "name": "trivial_menu_all_reject",
+      "description": "For max(L)<1 an all-reject family is admissible with risk strictly below one.",
+      "input": {"p": ["1/2", "1/2"], "q": ["1/4", "3/4"], "E": ["1/2", "1/2"], "L": ["1/4", "1/2"]},
+      "expected": {"decision": "accepted", "reason": "all_reject_trivial_menu", "risk": "1/2"}
+    },
+    {
+      "name": "trivial_menu_improvement",
+      "description": "The all-reject rule strictly improves a deficient family in the trivial menu regime.",
+      "input": {"p": ["1/2", "1/2"], "q": ["1/4", "3/4"], "E": ["0", "1/2"], "L": ["1/4", "1/2"]},
+      "expected": {"decision": "strictly_dominated", "reason": "trivial_menu_all_reject", "risk": "1/4", "F": ["1/2", "1/2"], "gains": ["1/4", "1/4"]}
+    },
+    {
+      "name": "unsafe_input",
+      "description": "A canonical envelope with risk greater than one is reported as unsafe, not as an admissibility counterexample.",
+      "input": {"p": ["1/2", "1/2"], "q": ["1/4", "3/4"], "E": ["2", "2"], "L": ["4"]},
+      "expected": {"decision": "unsafe", "reason": "risk_exceeds_one", "risk": "2"}
+    },
+    {
+      "name": "identical_measures_single_gap",
+      "description": "The formulas remain correct for P=Q: within a single affine cap interval many sharp envelopes have equal power.",
+      "input": {"p": ["1/2", "1/2"], "q": ["1/2", "1/2"], "E": ["0", "2"], "L": ["2"]},
+      "expected": {"decision": "accepted", "reason": "finite_JOG_normal_form", "risk": "1"}
+    },
+    {
+      "name": "identical_measures_kink_crossing",
+      "description": "Even with P=Q, a lower loss detects a mean-preserving spread crossing its kink.",
+      "input": {"p": ["1/2", "1/2"], "q": ["1/2", "1/2"], "E": ["0", "2"], "L": ["1", "2"]},
+      "expected": {"decision": "strictly_dominated", "reason": "J_conditional_mean", "risk": "1", "F": ["1", "1"], "gains": ["1/2", "0"]}
+    }
+  ]
+}

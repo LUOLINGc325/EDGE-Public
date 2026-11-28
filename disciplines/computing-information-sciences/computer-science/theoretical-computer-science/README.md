@@ -5,10 +5,12 @@
 [上级学科 / Parent](../)
 
 - [Assignment bounds and constant-factor algorithms for bounded-hop independent-set reconfiguration](../../../../papers/bounded-hop-independent-set-approximation/)
+- [Collision acquisition under prescribed marginals: spectral laws and adaptive reuse](../../../../papers/conditional-functional-sampling-frontier/)
 - [Helly 圆弧图的最大极小团横截与锐利比例界](../../../../papers/upper-clique-transversal-helly-circular-arc/)
 - [Hitting and cover-time robustness separate on bounded-degree graphs](../../../../papers/bounded-degree-cover-hitting-separation/)
 - [Optimal half guarantees for dynamic matching with NBUE lifetimes](../../../../papers/nbue-dynamic-matching-half/)
 - [Proper hat-guessing saturation of windmills and cone bouquets](../../../../papers/all-clique-saturation/)
+- [Robust certification hardness for complete four-XOR with near-quadratic equal-weight candidates](../../../../papers/pure-four-xor-spectral-certification/)
 - [Upper Clique Transversal on simultaneous interval representations](../../../../papers/upper-clique-transversal-simultaneous-xp/)
 - [两参与者的主观 SD-EF1 与共同市场 EF1](../../../../papers/two-agent-sd-ef1-market/)
 - [两类拟阵零度家务的最坏近似 EFX 因子](../../../../papers/efx-binary-partition-nullity/)

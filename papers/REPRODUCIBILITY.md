@@ -607,3 +607,20 @@ The project pages link to the available scientific code, data, or figures.
 - [The statistical price of robust LQR depends on its comparator](robust-lqr-regret-efficiency/README.md)
 - [Truthful reports break the optimal report-independent envy-ratio barrier](envy-ratio-truthful-report-separation/README.md)
 - [Wideband Capacity of Dead-Time Detector Channels](dead-time-poisson-wideband-capacity/README.md)
+
+## Additional material accompanying the manuscripts
+
+- [Sharp Universal Moment Costs for Common-Population Order Constraints](arbitrary-rank-order-envelope/README.md)
+- [Sharp Conditional Fidelity Laws for Entanglement Swapping in Qubit Chains](certified-entanglement-swapping-frontiers/README.md)
+- [Replication instability of quantum states over time](coherent-erasure-temporal-amplification/README.md)
+- [Quantitative Time Inconsistency: Certified Tree Discrepancies, Optimal-Decision Loss, and Conditional Risk Structure](coherent-risk-binary-tower-rigidity/README.md)
+- [Exact Response and Sharp Flux Frontiers in Conserved Reversible Covalent Switches](covalent-switch-finite-resource-response/README.md)
+- [Spectral Counts and Learning in Heterogeneously Discounted Scalar Linear–Quadratic Models](heterogeneous-discount-lq-spectral-count/README.md)
+- [Finite-feedback stabilizability and optimal allocation in a discrete growth–fragmentation network](molecule-blind-fragmentation-reentrance/README.md)
+- [Post-hoc power admissibility under stopping, repetition and nondomination](posthoc-randomized-admissibility/README.md)
+- [Spectral control and exact attainment of nonlocal stabilizer entropy in odd Weyl systems](prime-seven-schmidt-attainment/README.md)
+- [Clock-scale crossover for high-fidelity quantum repeater chains](quantum-repeater-clock-crossover/README.md)
+- [Coherence ordering in quantum repeater chains with stored endpoints](repeater-retained-endpoint-laplace/README.md)
+- [Global Optimality of Two-Atom Spatial Resetting for Brownian Search in a Finite Interval](spatial-resetting-two-atom-globality/README.md)
+- [Finite representations and complete quadratic implication rules for transitive composition lifts](transitive-composition-lift-complexity/README.md)
+- [Global allocation in sparse two-sided matching](two-sided-flexibility-optimal-allocation/README.md)

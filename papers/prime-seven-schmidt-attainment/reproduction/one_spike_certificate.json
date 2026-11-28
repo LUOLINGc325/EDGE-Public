@@ -1,0 +1,455 @@
+{
+  "schema": "one-spike-finite-verification-v1",
+  "scope": "Finite integer coefficient checks, exact symbolic identities, and floating complex-Weyl crosschecks. Universal theorem rests on the written proof.",
+  "exact_polynomial_cases": [
+    {
+      "dimension": 3,
+      "integer_vector": [
+        1,
+        0,
+        0
+      ],
+      "norm_squared": 1,
+      "coefficient_numerators": [
+        1,
+        8,
+        28,
+        56,
+        94,
+        168,
+        252,
+        216,
+        81
+      ],
+      "denominator": 1,
+      "stabilizer_attainment": true,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 3,
+      "integer_vector": [
+        1,
+        1,
+        1
+      ],
+      "norm_squared": 3,
+      "coefficient_numerators": [
+        6561,
+        52488,
+        183708,
+        367416,
+        616734,
+        1102248,
+        1653372,
+        1417176,
+        531441
+      ],
+      "denominator": 6561,
+      "stabilizer_attainment": true,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 3,
+      "integer_vector": [
+        1,
+        2,
+        3
+      ],
+      "norm_squared": 14,
+      "coefficient_numerators": [
+        594969664,
+        4931451392,
+        19738172160,
+        51386295296,
+        119329315840,
+        247932561408,
+        371898842112,
+        318770436096,
+        119538913536
+      ],
+      "denominator": 1475789056,
+      "stabilizer_attainment": false,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 5,
+      "integer_vector": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "norm_squared": 1,
+      "coefficient_numerators": [
+        1,
+        8,
+        28,
+        56,
+        118,
+        280,
+        700,
+        1000,
+        625
+      ],
+      "denominator": 1,
+      "stabilizer_attainment": true,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 5,
+      "integer_vector": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "norm_squared": 5,
+      "coefficient_numerators": [
+        390625,
+        3125000,
+        10937500,
+        21875000,
+        46093750,
+        109375000,
+        273437500,
+        390625000,
+        244140625
+      ],
+      "denominator": 390625,
+      "stabilizer_attainment": true,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 5,
+      "integer_vector": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "norm_squared": 55,
+      "coefficient_numerators": [
+        23898654390625,
+        204069847025000,
+        854743883537500,
+        2432626274375000,
+        7540606846093750,
+        23445502609375000,
+        58613756523437500,
+        83733937890625000,
+        52333711181640625
+      ],
+      "denominator": 83733937890625,
+      "stabilizer_attainment": false,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 7,
+      "integer_vector": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "norm_squared": 1,
+      "coefficient_numerators": [
+        1,
+        8,
+        28,
+        56,
+        142,
+        392,
+        1372,
+        2744,
+        2401
+      ],
+      "denominator": 1,
+      "stabilizer_attainment": true,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 7,
+      "integer_vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "norm_squared": 7,
+      "coefficient_numerators": [
+        5764801,
+        46118408,
+        161414428,
+        322828856,
+        818601742,
+        2259801992,
+        7909306972,
+        15818613944,
+        13841287201
+      ],
+      "denominator": 5764801,
+      "stabilizer_attainment": true,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 7,
+      "integer_vector": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "norm_squared": 140,
+      "coefficient_numerators": [
+        35794109305529344,
+        310677534791214080,
+        1328776192304243200,
+        3937944918548480000,
+        14664738754785280000,
+        57850930995200000000,
+        202478258483200000000,
+        404956516966400000000,
+        354336952345600000000
+      ],
+      "denominator": 147578905600000000,
+      "stabilizer_attainment": false,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 9,
+      "integer_vector": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "norm_squared": 1,
+      "coefficient_numerators": [
+        1,
+        8,
+        28,
+        56,
+        166,
+        504,
+        2268,
+        5832,
+        6561
+      ],
+      "denominator": 1,
+      "stabilizer_attainment": true,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 9,
+      "integer_vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "norm_squared": 9,
+      "coefficient_numerators": [
+        43046721,
+        344373768,
+        1205308188,
+        2410616376,
+        7145755686,
+        21695547384,
+        97629963228,
+        251048476872,
+        282429536481
+      ],
+      "denominator": 43046721,
+      "stabilizer_attainment": true,
+      "finite_checks_passed": true
+    },
+    {
+      "dimension": 9,
+      "integer_vector": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "norm_squared": 285,
+      "coefficient_numerators": [
+        9635140513516466529,
+        84393286267474559880,
+        365178966742914471900,
+        1107126306883618875000,
+        4736297416422991083750,
+        21937615306425196875000,
+        98719268878913385937500,
+        253849548545777278125000,
+        285580742113999437890625
+      ],
+      "denominator": 43527014496875390625,
+      "stabilizer_attainment": false,
+      "finite_checks_passed": true
+    }
+  ],
+  "symbolic": {
+    "exact_identities_checked": 4,
+    "passed": true
+  },
+  "numerical": [
+    {
+      "dimension": 3,
+      "delta": 0.0,
+      "b": 1.0,
+      "formula": 1.0,
+      "direct_diagonal": 1.0000000000000004,
+      "largest_sampled_gap": -0.5655398871865605
+    },
+    {
+      "dimension": 3,
+      "delta": 1.0,
+      "b": 0.0,
+      "formula": 1.0,
+      "direct_diagonal": 1.0,
+      "largest_sampled_gap": -0.6033953710479534
+    },
+    {
+      "dimension": 3,
+      "delta": 1.0,
+      "b": 1.0,
+      "formula": 0.6975308641975309,
+      "direct_diagonal": 0.6975308641975314,
+      "largest_sampled_gap": -0.3616289589096594
+    },
+    {
+      "dimension": 3,
+      "delta": 1.7320508075688772,
+      "b": 1.0,
+      "formula": 0.6250000000000002,
+      "direct_diagonal": 0.6249999999999999,
+      "largest_sampled_gap": -0.35142829418475263
+    },
+    {
+      "dimension": 5,
+      "delta": 0.0,
+      "b": 1.0,
+      "formula": 1.0,
+      "direct_diagonal": 0.9999999999999994,
+      "largest_sampled_gap": -0.8730241795398679
+    },
+    {
+      "dimension": 5,
+      "delta": 1.0,
+      "b": 0.0,
+      "formula": 1.0,
+      "direct_diagonal": 1.0,
+      "largest_sampled_gap": -0.7838115578265591
+    },
+    {
+      "dimension": 5,
+      "delta": 1.0,
+      "b": 1.0,
+      "formula": 0.6875,
+      "direct_diagonal": 0.6874999999999993,
+      "largest_sampled_gap": -0.5632656792388033
+    },
+    {
+      "dimension": 5,
+      "delta": 2.23606797749979,
+      "b": 1.0,
+      "formula": 0.5000000000000001,
+      "direct_diagonal": 0.5000000000000001,
+      "largest_sampled_gap": -0.3801222382156006
+    },
+    {
+      "dimension": 7,
+      "delta": 0.0,
+      "b": 1.0,
+      "formula": 1.0,
+      "direct_diagonal": 0.9999999999999991,
+      "largest_sampled_gap": -0.9365759420227506
+    },
+    {
+      "dimension": 7,
+      "delta": 1.0,
+      "b": 0.0,
+      "formula": 1.0,
+      "direct_diagonal": 1.0,
+      "largest_sampled_gap": -0.8614446532147464
+    },
+    {
+      "dimension": 7,
+      "delta": 1.0,
+      "b": 1.0,
+      "formula": 0.7144,
+      "direct_diagonal": 0.7143999999999999,
+      "largest_sampled_gap": -0.6529685065812574
+    },
+    {
+      "dimension": 7,
+      "delta": 2.6457513110645907,
+      "b": 1.0,
+      "formula": 0.43325465390860374,
+      "direct_diagonal": 0.4332546539086036,
+      "largest_sampled_gap": -0.3707943038523339
+    },
+    {
+      "dimension": 9,
+      "delta": 0.0,
+      "b": 1.0,
+      "formula": 1.0,
+      "direct_diagonal": 0.9999999999999993,
+      "largest_sampled_gap": -0.9629141672321531
+    },
+    {
+      "dimension": 9,
+      "delta": 1.0,
+      "b": 0.0,
+      "formula": 1.0,
+      "direct_diagonal": 1.0,
+      "largest_sampled_gap": -0.9142398840873659
+    },
+    {
+      "dimension": 9,
+      "delta": 1.0,
+      "b": 1.0,
+      "formula": 0.7438271604938271,
+      "direct_diagonal": 0.7438271604938277,
+      "largest_sampled_gap": -0.7072486236175035
+    },
+    {
+      "dimension": 9,
+      "delta": 3.0,
+      "b": 1.0,
+      "formula": 0.390625,
+      "direct_diagonal": 0.3906250000000003,
+      "largest_sampled_gap": -0.3488318164431621
+    }
+  ],
+  "general_proof_by_finite_tests": false,
+  "lean_executed": false,
+  "code_sha256": "db3df86003938793b370f68bbe701da36935bf15d4d8b7238814239538747280"
+}

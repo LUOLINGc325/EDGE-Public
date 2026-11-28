@@ -6,4 +6,7 @@
 
 - [Gaussian mixing recovery under response-dependent repeat measurements](../../../../papers/gaussian-mixture-finite-design-minimax/)
 - [Gaussian scale calibration with finite affine-sign and offset budgets](../../../../papers/gaussian-affine-sign-identifiability/)
+- [Identifiability and Information Recovery for Random-Clock Ornstein–Uhlenbeck Dynamics](../../../../papers/random-clock-ou-identifiability/)
 - [Pointwise minimax rates for sampled birth–death trees under vanishing intervention contrast](../../../../papers/controlled-birth-death-inverse-design/)
+- [Spectral Counts and Learning in Heterogeneously Discounted Scalar Linear–Quadratic Models](../../../../papers/heterogeneous-discount-lq-spectral-count/)
+- [Third-Order Identification and Sharp Statistical Scales for Noisy Hawkes DAGs](../../../../papers/dag-hawkes-noise-calibration/)

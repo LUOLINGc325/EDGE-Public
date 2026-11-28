@@ -4,4 +4,5 @@
 
 [上级学科 / Parent](../)
 
+- [Exact Rational Equilibria in Capacitated Catcher–Evader Games](../../../../papers/bayesian-security-exact-equilibrium-complexity/)
 - [Sharp finite-size inefficiency on common-slope exponential parallel links](../../../../papers/log-convex-routing-efficiency/)

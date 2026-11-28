@@ -1,0 +1,111 @@
+{
+  "status": "PASS_EXACT_BRANCH_CERTIFICATES",
+  "arithmetic": "exact rational centered Taylor and Bernstein bounds",
+  "box": {
+    "x": [
+      "17/25",
+      "69/100"
+    ],
+    "u": [
+      "1",
+      "63/50"
+    ],
+    "alpha": [
+      "823/100",
+      "9017/1000"
+    ]
+  },
+  "records": [
+    {
+      "name": "a_positive",
+      "lower_exact": "52278727253718566951/1200000000000000000000",
+      "upper_exact": "2657457384081872983331/38400000000000000000000",
+      "lower_float_diagnostic": 0.043565606044765476,
+      "upper_float_diagnostic": 0.06920461937713211
+    },
+    {
+      "name": "F1_alpha_negative",
+      "lower_exact": "-40447574141459190311/800000000000000000000",
+      "upper_exact": "-1992785323356863418203/64000000000000000000000",
+      "lower_float_diagnostic": -0.05055946767682399,
+      "upper_float_diagnostic": -0.03113727067745099
+    },
+    {
+      "name": "stationary_jacobian_over_u_negative",
+      "lower_exact": "-94501923752238537122974246362255635690213/460800000000000000000000000000000000000000",
+      "upper_exact": "-33826602459259906030921748366342572287863/230400000000000000000000000000000000000000",
+      "lower_float_diagnostic": -0.20508229980954543,
+      "upper_float_diagnostic": -0.1468168509516489
+    },
+    {
+      "name": "upper_intensity_F1_positive",
+      "lower_exact": "1040497498587667157663/6000000000000000000000000",
+      "upper_exact": "3908281351081052715176989/96000000000000000000000000",
+      "lower_float_diagnostic": 0.0001734162497646112,
+      "upper_float_diagnostic": 0.04071126407376097
+    },
+    {
+      "name": "left_boundary_F2_numerator",
+      "lower_exact": "-8619554001892594174/15625",
+      "upper_exact": "-25834581907084",
+      "lower_float_diagnostic": -551651456121126.0,
+      "upper_float_diagnostic": -25834581907084.0
+    },
+    {
+      "name": "left_boundary_F2_denominator",
+      "lower_exact": "21384186396484375",
+      "upper_exact": "33223929445140625",
+      "lower_float_diagnostic": 2.1384186396484376e+16,
+      "upper_float_diagnostic": 3.3223929445140624e+16
+    },
+    {
+      "name": "right_boundary_F2_numerator",
+      "lower_exact": "23592609072938903709310047/15625",
+      "upper_exact": "348003812423597769964078/75",
+      "lower_float_diagnostic": 1.50992698066809e+21,
+      "upper_float_diagnostic": 4.6400508323146367e+21
+    },
+    {
+      "name": "right_boundary_F2_denominator",
+      "lower_exact": "361431840977520000000000",
+      "upper_exact": "562667783383779904000000",
+      "lower_float_diagnostic": 3.6143184097752e+23,
+      "upper_float_diagnostic": 5.626677833837799e+23
+    },
+    {
+      "name": "threshold_denominator_positive",
+      "lower_exact": "12",
+      "upper_exact": "46",
+      "lower_float_diagnostic": 12.0,
+      "upper_float_diagnostic": 46.0
+    },
+    {
+      "name": "critical_alpha_lower",
+      "lower_exact": "99695559345068923640391146758723320630858117313673/40000000000000000000000000000000000000000000000000000000000",
+      "upper_exact": "1993987654229018155540599907988234637313846664921/800000000000000000000000000000000000000000000000000000000",
+      "lower_float_diagnostic": 2.4923889836267233e-09,
+      "upper_float_diagnostic": 2.4924845677862727e-09
+    },
+    {
+      "name": "critical_alpha_upper",
+      "lower_exact": "-187527822454294538755732907853197376164388580884609/40000000000000000000000000000000000000000000000000000000000",
+      "upper_exact": "-3750479937994533227302530913684533179922015194193/800000000000000000000000000000000000000000000000000000000",
+      "lower_float_diagnostic": -4.688195561357363e-09,
+      "upper_float_diagnostic": -4.688099922493167e-09
+    }
+  ],
+  "F1": "-alpha*u**2*x**8/15 - alpha*u**2*x**7/15 + 2*alpha*u**2*x**6/15 + 2*alpha*u**2*x**5/15 - alpha*u**2*x**4/30 - alpha*u**2*x**3/30 - alpha*u**2*x**2/30 - alpha*u**2*x/30 + alpha*x**8/30 - alpha*x**6/10 + alpha*x**4/12 - alpha*x/60 + 3*u**2*x**8/40 + 3*u**2*x**7/40 - 23*u**2*x**6/120 - 23*u**2*x**5/120 - 23*u**2*x**4/120 - 23*u**2*x**3/120 - 23*u**2*x**2/120 + 97*u**2*x/120 - 3*x**8/80 + 2*x**6/15 - 23*x/240",
+  "F2": "-8*alpha*u*x**7/15 - 7*alpha*u*x**6/15 + 4*alpha*u*x**5/5 + 2*alpha*u*x**4/3 - 2*alpha*u*x**3/15 - alpha*u*x**2/10 - alpha*u*x/15 - alpha*u/30 + 4*alpha*x**7/15 - 3*alpha*x**5/5 + alpha*x**3/3 - alpha/60 + 3*u*x**7/5 + 21*u*x**6/40 - 23*u*x**5/20 - 23*u*x**4/24 - 23*u*x**3/30 - 23*u*x**2/40 - 23*u*x/60 + 97*u/120 - 3*x**7/10 + 4*x**5/5 - 23/240",
+  "critical_derivative_numerator": "5*(4*x**9 + 24*x**8 + 112*x**7 + 392*x**6 + 960*x**5 + 1189*x**4 + 382*x**3 - 447*x**2 - 384*x - 96)",
+  "critical_position_interval": [
+    "68095543/100000000",
+    "8511943/12500000"
+  ],
+  "critical_parameter_interval": [
+    "82312508747/10000000000",
+    "82312508749/10000000000"
+  ],
+  "descartes_sign_changes": 1,
+  "jacobian_identity": "det(d(F1,F2)/d(x,u)) = u*J + a_prime*F2",
+  "notes": "The accompanying proof uses IFT and an open/closed continuation argument; no sampled sign is used."
+}
