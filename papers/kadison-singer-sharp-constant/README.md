@@ -7,3 +7,4 @@ The paper also gives a determinant comparison for overlapping two-dimensional su
 - [Paper](paper.md)
 - [HTML reading copy with numbered equations](paper.html)
 - [Manuscript checksum](verification.json)
+- [Complete Lean formalization](formalization/)

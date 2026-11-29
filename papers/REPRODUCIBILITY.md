@@ -45,6 +45,8 @@ These files document finite exact-arithmetic checks and numerical examples. The 
 
 ## Complete formal proof packages
 
+- [Matrix discrepancy on two-dimensional subspaces and sharp variance-profile bounds](kadison-singer-sharp-constant/formalization/) — Complete Lean coverage of the manuscript, with a pinned build and full declaration axiom checks.
+
 - [clique-dually-conformal-induced-extension](clique-dually-conformal-induced-extension/formalization/) — The archived release records full coverage of the induced CDC extension theorem, maximal cliques, minimal transversals, dual clique characterization, and exact vertex count. Its 127 module declarations were reported to depend only on propext, Classical.choice and Quot.sound.
 - [deletion-intersection-counterexample](deletion-intersection-counterexample/formalization/) — The archived release records formal verification of both fixed-length deletion-ball counterexamples (length 13 and 15), including the deletion-ball definition, exact finite witnesses, and the contradiction to the proposed formula. This does not automatically cover later generalizations.
 - [ququart-swapping-fixed-resource-range](ququart-swapping-fixed-resource-range/formalization/) — The archived release records coverage of the explicit four-level Bell swapping protocol, normalized complex inputs, attainable interval, both endpoints, and all intermediate values for real resource parameters in [0,3].
@@ -80,7 +82,7 @@ These files document finite exact-arithmetic checks and numerical examples. The 
 
 - [efx-binary-partition-nullity](efx-binary-partition-nullity/formalization/) — Worst approximate EFX factor for two-class partition-matroid nullity chores, including the rank/nullity cost model, matching and allocation criteria, exact factor and capacity algorithms, finite and asymptotic probability bounds, and the 18-agent 53-chore instance. The archived release records complete coverage of the original mathematical manuscript.
 
-These packages preserve the original Lean sources and dependencies; migration is not a fresh compilation or independent review.
+The entries described as archived preserve their original Lean sources and dependencies. Their verification records refer to the original releases.
 
 ## Auxiliary Lean source
 

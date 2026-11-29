@@ -1,0 +1,649 @@
+name = "matrix_discrepancy"
+version = "0.1.0"
+defaultTargets = [
+  "MatrixDiscrepancyHermitianSpacesAndLoewnerOrder",
+  "MatrixDiscrepancyExactPolynomialDirections",
+  "MatrixDiscrepancyPairedDeterminantAndCovariance",
+  "MatrixDiscrepancyCovarianceSquareAndCompression",
+  "MatrixDiscrepancyRankOneAffineDeterminant",
+  "MatrixDiscrepancyAdjugateDeterminantDerivative",
+  "MatrixDiscrepancyIndependentRowBlockDeterminant",
+  "MatrixDiscrepancyAuxiliaryCoordinateDeterminantLift",
+  "MatrixDiscrepancyCongruenceOfPairedPolynomials",
+  "MatrixDiscrepancyCovarianceUnderAPositiveProbe",
+  "MatrixDiscrepancyHyperbolicityAndPolarizationInterface",
+  "MatrixDiscrepancyDeterminantIsHyperbolic",
+  "MatrixDiscrepancyContinuityOfLargestRealRoot",
+  "MatrixDiscrepancyPositivePseudoinverseAndRange",
+  "MatrixDiscrepancyBigradedExteriorFormInterface",
+  "MatrixDiscrepancyPerfectExteriorCoefficientPairing",
+  "MatrixDiscrepancyWedgePowerAndDeterminant",
+  "MatrixDiscrepancyAnnihilatorExteriorQuotient",
+  "MatrixDiscrepancyFirstWedgeDerivativeIdentity",
+  "MatrixDiscrepancySecondWedgeDerivativeIdentity",
+  "MatrixDiscrepancyThirdWedgeDerivativeIdentity",
+  "MatrixDiscrepancyRankOfMultiplicationByASemipositiveOneFormOnPureDegreeOne",
+  "MatrixDiscrepancySequentialWedgePrefixDefinitions",
+  "MatrixDiscrepancyStronglyPositiveFormCone",
+  "MatrixDiscrepancyFixedIndexAffineRadicalTest",
+  "MatrixDiscrepancyDetectionOnGenericHyperplanes",
+  "MatrixDiscrepancyInertiaAfterDualAnnihilatorRestriction",
+  "MatrixDiscrepancyUnitLineSplitAndProjectedPairs",
+  "MatrixDiscrepancySchurDerivativeOperatorInterface",
+  "MatrixDiscrepancySharpCovarianceBudgetInTheSplit",
+  "MatrixDiscrepancyLiftedDerivativeAndBlockTransport",
+  "MatrixDiscrepancyFiniteOriginalSupportLawInterface",
+  "MatrixDiscrepancyHermitianAffinePlaneSupport",
+  "MatrixDiscrepancyPlaneVarianceAndIndependentCopyFormula",
+  "MatrixDiscrepancyBasisFreePlaneCovariance",
+  "MatrixDiscrepancyExpectedDeterminantForPointsAndLines",
+  "MatrixDiscrepancyQuadraticDeterminantTermOfAPlaneLaw",
+  "MatrixDiscrepancyProductLawExpectedCharacteristicPolynomial",
+  "MatrixDiscrepancyMSSLargestRootDescentAtOneNode",
+  "MatrixDiscrepancyPauliTetrahedronDeterminantTest",
+  "MatrixDiscrepancyPauliExampleHasAffineDimensionThree",
+  "MatrixDiscrepancyRectangularRankOneVarianceInterface",
+  "MatrixDiscrepancyStrictRectangularBlockSchurTest",
+  "MatrixDiscrepancyRectangularLawsSatisfyPlaneHypotheses",
+  "MatrixDiscrepancyDilationCovarianceBlockIdentity",
+  "MatrixDiscrepancyTypedLocallyFiniteWordTree",
+  "MatrixDiscrepancyRayleighCharacterizationOfTheUpperSpectralEdge",
+  "MatrixDiscrepancyHilbertDilationEdgeEqualsRectangularNorm",
+  "MatrixDiscrepancyASingleEdgeSPositiveMetricInequality",
+  "MatrixDiscrepancyWordFockAndLeftCreation",
+  "MatrixDiscrepancyZeroPSDSumImpliesEveryWeightedVectorZero",
+  "MatrixDiscrepancyZeroMarginalVarianceRigidity",
+  "MatrixDiscrepancyConvexityOfMatrixInversion",
+  "MatrixDiscrepancyGaugeInvarianceForEveryTreeSigning",
+  "MatrixDiscrepancyThreeProjectorCovarianceCalculation",
+  "MatrixDiscrepancyScalarDilationPhaseAndEigenvectorSplit",
+  "MatrixDiscrepancyBipartiteStructureUnderBlockLineCompression",
+  "MatrixDiscrepancyFourthRootScalarCovariance",
+  "MatrixDiscrepancyFockSemicircularRealization",
+  "MatrixDiscrepancyFiniteGroupedRootedTreeForPSDWitnesses",
+  "MatrixDiscrepancyIncidenceMatricesAndTheirThreeCovarianceParts",
+  "MatrixDiscrepancyNormOfTheGroupedTreeChildShift",
+  "MatrixDiscrepancyVarianceBoundForThePSDIncidenceCoefficients",
+  "MatrixDiscrepancyParityExtractsTheSignedParentChildTree",
+  "MatrixDiscrepancyARadialTestForEveryGroupedTreeSigning",
+  "MatrixDiscrepancyExplicitFiniteFamilyApproachingTheLowerEndpoint",
+  "MatrixDiscrepancyExistingSharpLowerBoundInThePSDSupportClass",
+  "MatrixDiscrepancyClosureOfRealRootednessWhenDegreeDrops",
+  "MatrixDiscrepancyCommonTruncatedSchurRowAndColumnTranslation",
+  "MatrixDiscrepancySchurGradientColumnIdentities",
+  "MatrixDiscrepancySchurPairedDeterminantExpansion",
+  "MatrixDiscrepancyMaximumGradientDirectionInASchurSplit",
+  "MatrixDiscrepancyDependentTreeHilbertDirectSumAndFiniteSections",
+  "MatrixDiscrepancyBoundedSelfAdjointTreeAdjacency",
+  "MatrixDiscrepancyUpperSpectralEdgeAndFiniteBalls",
+  "MatrixDiscrepancyTreeRayleighBoundFromFiniteProbes",
+  "MatrixDiscrepancyDeletingARootIdentifiesChildTrees",
+  "MatrixDiscrepancyPositiveResolventAboveSpectralEdge",
+  "MatrixDiscrepancyHilbertBlockInverseSchurLemma",
+  "MatrixDiscrepancyFiniteTypeTreeVariationalTheorem",
+  "MatrixDiscrepancyCircularDilationAsWordTreeAdjacency",
+  "MatrixDiscrepancyBlockDiagonalRootProbesForCircularDilation",
+  "MatrixDiscrepancyRawDirectedVarianceCapsAndThePrunedScalarObjective",
+  "MatrixDiscrepancyDirectedProfileAndFeasibleInstances",
+  "MatrixDiscrepancyPruningOneWayZeroCaps",
+  "MatrixDiscrepancyZeroAndEmptyProfiles",
+  "MatrixDiscrepancyFloorDegreesAndParentSubtraction",
+  "MatrixDiscrepancySignedMatrixUnitsObeyDirectedCaps",
+  "MatrixDiscrepancySymmetryReductionForTheConnectedProfile",
+  "MatrixDiscrepancyScalarObjectiveRemovesIsolatedTypes",
+  "MatrixDiscrepancyIdealWeightedScalarTreeAndItsHistories",
+  "MatrixDiscrepancyWeightedScalarTreeRealizesProfileValue",
+  "MatrixDiscrepancyOrthonormalTypeHistoryVectors",
+  "MatrixDiscrepancyCompressedAdjacencyCoefficientByHistory",
+  "MatrixDiscrepancyFiniteHistorySpectralLimit",
+  "MatrixDiscrepancyFiniteFairSignTreesApproachProfileValue",
+  "MatrixDiscrepancyRealRootedDerivativePerturbationAndMultiplicities",
+  "MatrixDiscrepancyStrictHyperbolicApproximation",
+  "MatrixDiscrepancyHyperbolicDirectionsAreTransverseToSmoothRealZeros",
+  "MatrixDiscrepancyHyperbolicDirectionsOfAStrictPolynomial",
+  "MatrixDiscrepancyGardingConeGeometry",
+  "MatrixDiscrepancyClassicalLefschetzStringsForAPositiveHermitianForm",
+  "MatrixDiscrepancyClassicalHermitianLefschetzSign",
+  "MatrixDiscrepancyInteriorDirectionDerivativePreservesHyperbolicity",
+  "MatrixDiscrepancyClosedConeDirectionalDifferentiation",
+  "MatrixDiscrepancyNonnegativeMixedPolarizations",
+  "MatrixDiscrepancyGradientRangeUnderContractions",
+  "MatrixDiscrepancyAdmissiblePrefixesForLiSTheorem",
+  "MatrixDiscrepancyConePreservingHyperplaneRestriction",
+  "MatrixDiscrepancyRankDecreasingAdmissibleDeformation",
+  "MatrixDiscrepancyInteriorDeformationBlockReduction",
+  "MatrixDiscrepancyRankOnePrefixRestrictionToItsHyperplane",
+  "MatrixDiscrepancyStrongPositivityOfAdmissibleProducts",
+  "MatrixDiscrepancyEndpointRadicalsAndSchurInertia",
+  "MatrixDiscrepancyLastBoundaryFactorBecomesStrictUnderPerturbation",
+  "MatrixDiscrepancyPseudoinversePrimitiveProjection",
+  "MatrixDiscrepancyLiftedCompressionEntersTheCone",
+  "MatrixDiscrepancyPhysicalLiftDirectionIsInterior",
+  "MatrixDiscrepancyRealRootednessAtEveryBackground",
+  "MatrixDiscrepancyRealRootedConvexNodeMixtures",
+  "MatrixDiscrepancyLargestRootAtAnOriginalSupportLeaf",
+  "MatrixDiscrepancyFullSupportReweightingCriterion",
+  "MatrixDiscrepancyStrictPrefixDominationByTheSignAverage",
+  "MatrixDiscrepancyStrongPositivitySurvivesClosedPrefixContinuation",
+  "MatrixDiscrepancyPureTypePairingAndRadical",
+  "MatrixDiscrepancyPureLowerPullbackAndPrimitiveComplement",
+  "MatrixDiscrepancyStrictContinuationIsInjectiveOnThePureLowerQuotient",
+  "MatrixDiscrepancyLowDegreeQuotientIndexCountsInTheRankDeformation",
+  "MatrixDiscrepancyJointInverseNegativeIndexEstimateInTotalDegree3",
+  "MatrixDiscrepancyRelativeStrictPrefixIndexInTotalDegree3",
+  "MatrixDiscrepancyRelativeStrictPrefixRadicalAndPrimitiveSign",
+  "MatrixDiscrepancyBoundaryOneLayerFiltrationAndPureRankDrop",
+  "MatrixDiscrepancyPositivityOfTheOneBoundaryLayer",
+  "MatrixDiscrepancyOneRescaledBoundaryNegativeGramBlock",
+  "MatrixDiscrepancyRelativeAndBoundaryLowDegreeExactInertia",
+  "MatrixDiscrepancyLiMixedPrimitiveQuotientSignInTheExactLowDegreeRange",
+  "MatrixDiscrepancyPrimitiveWeakSignAtBidegree21",
+  "MatrixDiscrepancySharpFormContractionBound",
+  "MatrixDiscrepancyEqualityInTheContractionFactor",
+  "MatrixDiscrepancyResidualBoundForTheIdentityProbe",
+  "MatrixDiscrepancyClosedIdentityProbeInduction",
+  "MatrixDiscrepancyClosedMatrixComparison",
+  "MatrixDiscrepancyClosedProbeForcesNegativeLargestRoot",
+  "MatrixDiscrepancyOriginalSupportPlaneSelection",
+  "MatrixDiscrepancyOptimizedHermitianBackgroundBound",
+  "MatrixDiscrepancyStrictTwoProbeRectangularSelection",
+  "MatrixDiscrepancyRectangularVariationalSupportBound",
+  "MatrixDiscrepancyCircularNormEqualsTheTwoProbeInfimum",
+  "MatrixDiscrepancyStrictMarginalVarianceBound",
+  "MatrixDiscrepancyCommonProbesForHermitianCoefficients",
+  "MatrixDiscrepancyBlockProbeUpperBoundForEveryProfile",
+  "MatrixDiscrepancyExactDirectedProfileDiscrepancyValue",
+  "MatrixDiscrepancyOnePairExactProfileConstant",
+  "MatrixDiscrepancyConnectedProfileOptimum",
+  "MatrixDiscrepancyStrictlyBetterSameInstanceProbe",
+  "MatrixDiscrepancyDirectScalarEndpointAtX2",
+  "MatrixDiscrepancyDirectStrictPSDDiscrepancyBound",
+  "MatrixDiscrepancyCovarianceMatchedFourPhaseFreeModel",
+  "MatrixDiscrepancyUniversalPSDConstantEqualsTwo",
+  "Result"
+]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyHermitianSpacesAndLoewnerOrder"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyExactPolynomialDirections"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPairedDeterminantAndCovariance"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyCovarianceSquareAndCompression"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRankOneAffineDeterminant"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyAdjugateDeterminantDerivative"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyIndependentRowBlockDeterminant"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyAuxiliaryCoordinateDeterminantLift"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyCongruenceOfPairedPolynomials"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyCovarianceUnderAPositiveProbe"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyHyperbolicityAndPolarizationInterface"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyDeterminantIsHyperbolic"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyContinuityOfLargestRealRoot"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPositivePseudoinverseAndRange"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyBigradedExteriorFormInterface"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPerfectExteriorCoefficientPairing"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyWedgePowerAndDeterminant"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyAnnihilatorExteriorQuotient"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFirstWedgeDerivativeIdentity"
+
+[[lean_lib]]
+name = "MatrixDiscrepancySecondWedgeDerivativeIdentity"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyThirdWedgeDerivativeIdentity"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRankOfMultiplicationByASemipositiveOneFormOnPureDegreeOne"
+
+[[lean_lib]]
+name = "MatrixDiscrepancySequentialWedgePrefixDefinitions"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStronglyPositiveFormCone"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFixedIndexAffineRadicalTest"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyDetectionOnGenericHyperplanes"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyInertiaAfterDualAnnihilatorRestriction"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyUnitLineSplitAndProjectedPairs"
+
+[[lean_lib]]
+name = "MatrixDiscrepancySchurDerivativeOperatorInterface"
+
+[[lean_lib]]
+name = "MatrixDiscrepancySharpCovarianceBudgetInTheSplit"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyLiftedDerivativeAndBlockTransport"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFiniteOriginalSupportLawInterface"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyHermitianAffinePlaneSupport"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPlaneVarianceAndIndependentCopyFormula"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyBasisFreePlaneCovariance"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyExpectedDeterminantForPointsAndLines"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyQuadraticDeterminantTermOfAPlaneLaw"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyProductLawExpectedCharacteristicPolynomial"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyMSSLargestRootDescentAtOneNode"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPauliTetrahedronDeterminantTest"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPauliExampleHasAffineDimensionThree"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRectangularRankOneVarianceInterface"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStrictRectangularBlockSchurTest"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRectangularLawsSatisfyPlaneHypotheses"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyDilationCovarianceBlockIdentity"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyTypedLocallyFiniteWordTree"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRayleighCharacterizationOfTheUpperSpectralEdge"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyHilbertDilationEdgeEqualsRectangularNorm"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyASingleEdgeSPositiveMetricInequality"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyWordFockAndLeftCreation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyZeroPSDSumImpliesEveryWeightedVectorZero"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyZeroMarginalVarianceRigidity"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyConvexityOfMatrixInversion"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyGaugeInvarianceForEveryTreeSigning"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyThreeProjectorCovarianceCalculation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyScalarDilationPhaseAndEigenvectorSplit"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyBipartiteStructureUnderBlockLineCompression"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFourthRootScalarCovariance"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFockSemicircularRealization"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFiniteGroupedRootedTreeForPSDWitnesses"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyIncidenceMatricesAndTheirThreeCovarianceParts"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyNormOfTheGroupedTreeChildShift"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyVarianceBoundForThePSDIncidenceCoefficients"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyParityExtractsTheSignedParentChildTree"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyARadialTestForEveryGroupedTreeSigning"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyExplicitFiniteFamilyApproachingTheLowerEndpoint"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyExistingSharpLowerBoundInThePSDSupportClass"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyClosureOfRealRootednessWhenDegreeDrops"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyCommonTruncatedSchurRowAndColumnTranslation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancySchurGradientColumnIdentities"
+
+[[lean_lib]]
+name = "MatrixDiscrepancySchurPairedDeterminantExpansion"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyMaximumGradientDirectionInASchurSplit"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyDependentTreeHilbertDirectSumAndFiniteSections"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyBoundedSelfAdjointTreeAdjacency"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyUpperSpectralEdgeAndFiniteBalls"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyTreeRayleighBoundFromFiniteProbes"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyDeletingARootIdentifiesChildTrees"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPositiveResolventAboveSpectralEdge"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyHilbertBlockInverseSchurLemma"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFiniteTypeTreeVariationalTheorem"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyCircularDilationAsWordTreeAdjacency"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyBlockDiagonalRootProbesForCircularDilation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRawDirectedVarianceCapsAndThePrunedScalarObjective"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyDirectedProfileAndFeasibleInstances"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPruningOneWayZeroCaps"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyZeroAndEmptyProfiles"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFloorDegreesAndParentSubtraction"
+
+[[lean_lib]]
+name = "MatrixDiscrepancySignedMatrixUnitsObeyDirectedCaps"
+
+[[lean_lib]]
+name = "MatrixDiscrepancySymmetryReductionForTheConnectedProfile"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyScalarObjectiveRemovesIsolatedTypes"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyIdealWeightedScalarTreeAndItsHistories"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyWeightedScalarTreeRealizesProfileValue"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyOrthonormalTypeHistoryVectors"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyCompressedAdjacencyCoefficientByHistory"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFiniteHistorySpectralLimit"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFiniteFairSignTreesApproachProfileValue"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRealRootedDerivativePerturbationAndMultiplicities"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStrictHyperbolicApproximation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyHyperbolicDirectionsAreTransverseToSmoothRealZeros"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyHyperbolicDirectionsOfAStrictPolynomial"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyGardingConeGeometry"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyClassicalLefschetzStringsForAPositiveHermitianForm"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyClassicalHermitianLefschetzSign"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyInteriorDirectionDerivativePreservesHyperbolicity"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyClosedConeDirectionalDifferentiation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyNonnegativeMixedPolarizations"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyGradientRangeUnderContractions"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyAdmissiblePrefixesForLiSTheorem"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyConePreservingHyperplaneRestriction"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRankDecreasingAdmissibleDeformation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyInteriorDeformationBlockReduction"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRankOnePrefixRestrictionToItsHyperplane"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStrongPositivityOfAdmissibleProducts"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyEndpointRadicalsAndSchurInertia"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyLastBoundaryFactorBecomesStrictUnderPerturbation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPseudoinversePrimitiveProjection"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyLiftedCompressionEntersTheCone"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPhysicalLiftDirectionIsInterior"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRealRootednessAtEveryBackground"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRealRootedConvexNodeMixtures"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyLargestRootAtAnOriginalSupportLeaf"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyFullSupportReweightingCriterion"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStrictPrefixDominationByTheSignAverage"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStrongPositivitySurvivesClosedPrefixContinuation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPureTypePairingAndRadical"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPureLowerPullbackAndPrimitiveComplement"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStrictContinuationIsInjectiveOnThePureLowerQuotient"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyLowDegreeQuotientIndexCountsInTheRankDeformation"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyJointInverseNegativeIndexEstimateInTotalDegree3"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRelativeStrictPrefixIndexInTotalDegree3"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRelativeStrictPrefixRadicalAndPrimitiveSign"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyBoundaryOneLayerFiltrationAndPureRankDrop"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPositivityOfTheOneBoundaryLayer"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyOneRescaledBoundaryNegativeGramBlock"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRelativeAndBoundaryLowDegreeExactInertia"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyLiMixedPrimitiveQuotientSignInTheExactLowDegreeRange"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyPrimitiveWeakSignAtBidegree21"
+
+[[lean_lib]]
+name = "MatrixDiscrepancySharpFormContractionBound"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyEqualityInTheContractionFactor"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyResidualBoundForTheIdentityProbe"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyClosedIdentityProbeInduction"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyClosedMatrixComparison"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyClosedProbeForcesNegativeLargestRoot"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyOriginalSupportPlaneSelection"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyOptimizedHermitianBackgroundBound"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStrictTwoProbeRectangularSelection"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyRectangularVariationalSupportBound"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyCircularNormEqualsTheTwoProbeInfimum"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStrictMarginalVarianceBound"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyCommonProbesForHermitianCoefficients"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyBlockProbeUpperBoundForEveryProfile"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyExactDirectedProfileDiscrepancyValue"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyOnePairExactProfileConstant"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyConnectedProfileOptimum"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyStrictlyBetterSameInstanceProbe"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyDirectScalarEndpointAtX2"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyDirectStrictPSDDiscrepancyBound"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyCovarianceMatchedFourPhaseFreeModel"
+
+[[lean_lib]]
+name = "MatrixDiscrepancyUniversalPSDConstantEqualsTwo"
+
+[[lean_lib]]
+name = "Result"
