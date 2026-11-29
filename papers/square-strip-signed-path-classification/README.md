@@ -12,3 +12,7 @@ Written mathematical manuscript.
 - [author-coordinate-results.json](reproduction/results/author-coordinate-results.json)
 - [exact-full-secondary.json](reproduction/results/exact-full-secondary.json)
 - [exact-strip-initial.json](reproduction/results/exact-strip-initial.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

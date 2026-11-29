@@ -17,3 +17,7 @@
 
 - [resource_frontier.png](figures/resource_frontier.png)
 - [throughput_frontier.png](figures/throughput_frontier.png)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.en.md)

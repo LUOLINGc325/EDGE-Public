@@ -17,3 +17,7 @@ Written mathematical manuscript.
 - [general_exact_verification.json](reproduction/results/general_exact_verification.json)
 - [numeric_verification.json](reproduction/results/numeric_verification.json)
 - [sampling_diagnostics.json](reproduction/results/sampling_diagnostics.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

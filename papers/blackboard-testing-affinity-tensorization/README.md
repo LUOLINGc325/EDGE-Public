@@ -12,3 +12,8 @@
 **Exact Information Frontiers and Strong Converses for Fully Interactive Testing under Joint Privacy and Bit Constraints**
 
 [Manuscript / 正文](supplement.research-extension.md) · [PDF](supplement.research-extension.pdf)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.en.md)
+- [续研中文导读](guide.research-extension.zh.md) · [对应论文](supplement.research-extension.md)

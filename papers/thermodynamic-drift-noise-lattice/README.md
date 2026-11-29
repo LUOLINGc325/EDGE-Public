@@ -15,3 +15,7 @@ Written mathematical manuscript.
 - [inherited_m5_rerun.json](reproduction/results/inherited_m5_rerun.json)
 - [power_lift_certificate.json](reproduction/results/power_lift_certificate.json)
 - [retention_frontier.json](reproduction/results/retention_frontier.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

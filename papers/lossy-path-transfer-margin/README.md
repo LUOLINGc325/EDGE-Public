@@ -18,3 +18,7 @@ Written mathematical manuscript.
 - [independent_three_node_exact_check.json](reproduction/results/independent_three_node_exact_check.json)
 - [independent_tree_embedding_check.json](reproduction/results/independent_tree_embedding_check.json)
 - [independent_weak_chord_check.json](reproduction/results/independent_weak_chord_check.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

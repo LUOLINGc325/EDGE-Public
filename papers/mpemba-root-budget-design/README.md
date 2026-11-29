@@ -14,3 +14,7 @@ Written mathematical manuscript.
 - [resource_law_exact.json](reproduction/results/resource_law_exact.json)
 - [sensitivity_checks.json](reproduction/results/sensitivity_checks.json)
 - [verify_baseline.py](reproduction/code/verify_baseline.py)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

@@ -18,3 +18,7 @@
 - [actual_risk_exact.json](reproduction/graph-guarantees/results/actual_risk_exact.json)
 - [exact.json](reproduction/graph-guarantees/results/exact.json)
 - [exact_graph_certificates.json](reproduction/graph-guarantees/results/exact_graph_certificates.json)
+
+## 中文导读
+
+- [续研中文导读](guide.graph-guarantees.zh.md) · [对应论文](supplement.graph-guarantees.md)

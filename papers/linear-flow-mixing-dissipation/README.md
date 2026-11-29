@@ -18,3 +18,7 @@ Written mathematical manuscript.
 - [random_covariance.json](reproduction/results/random_covariance.json)
 - [random_covariance_samples.csv](reproduction/results/random_covariance_samples.csv)
 - [rotating_spectrum.csv](reproduction/results/rotating_spectrum.csv)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

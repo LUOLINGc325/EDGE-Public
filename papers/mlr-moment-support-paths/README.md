@@ -21,3 +21,7 @@ cp reproduce.txt reproduce.sh
 cp SHA256SUMS.txt SHA256SUMS
 sh reproduce.sh
 ```
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

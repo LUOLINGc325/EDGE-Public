@@ -10,3 +10,7 @@ Written mathematical manuscript.
 - [pooled_candidate_enumeration_check.py](reproduction/code/pooled_candidate_enumeration_check.py)
 - [independent_check.json](reproduction/results/independent_check.json)
 - [pooled_candidate_enumeration_check.json](reproduction/results/pooled_candidate_enumeration_check.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

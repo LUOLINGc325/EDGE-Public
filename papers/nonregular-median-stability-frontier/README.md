@@ -6,3 +6,7 @@
 ## Supplementary files
 
 - [code/check_identities.py](code/check_identities.py)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.en.md)

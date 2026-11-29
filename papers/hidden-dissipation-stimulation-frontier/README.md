@@ -12,3 +12,7 @@ Written mathematical manuscript.
 - [check_measurement_frontiers.py](reproduction/code/check_measurement_frontiers.py)
 - [plot_measurement_frontiers.py](reproduction/code/plot_measurement_frontiers.py)
 - [measurement_checks.json](reproduction/results/measurement_checks.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

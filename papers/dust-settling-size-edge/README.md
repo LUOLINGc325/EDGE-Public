@@ -17,3 +17,7 @@ Written mathematical manuscript.
 - [high_precision_full_roots_refined.json](reproduction/results/high_precision_full_roots_refined.json)
 - [endpoint_verify.py](reproduction/code/endpoint_verify.py)
 - [full_roots_rerun.json](reproduction/results/full_roots_rerun.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

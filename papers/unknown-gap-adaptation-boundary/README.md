@@ -12,3 +12,7 @@
 - [make_figures.py](reproduction/diagnostic-costs/code/make_figures.py)
 - [exact_frontiers.png](reproduction/diagnostic-costs/figures/exact_frontiers.png)
 - [exact_checks.json](reproduction/diagnostic-costs/results/exact_checks.json)
+
+## 中文导读
+
+- [续研中文导读](guide.diagnostic-costs.zh.md) · [对应论文](supplement.diagnostic-costs.md)

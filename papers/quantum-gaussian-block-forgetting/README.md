@@ -12,3 +12,7 @@ Written mathematical manuscript.
 - [verify_secondary.py](reproduction/code/secondary/verify_secondary.py)
 - [check_upper.py](reproduction/code/upper/check_upper.py)
 - [FINITE_RESULTS.json](reproduction/results/FINITE_RESULTS.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

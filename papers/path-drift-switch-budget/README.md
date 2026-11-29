@@ -10,3 +10,7 @@
 
 - [verify_interval.py](reproduction/expected-switching/code/verify_interval.py)
 - [interval_exact.json](reproduction/expected-switching/results/interval_exact.json)
+
+## 中文导读
+
+- [续研中文导读](guide.expected-switching.zh.md) · [对应论文](supplement.expected-switching.md)

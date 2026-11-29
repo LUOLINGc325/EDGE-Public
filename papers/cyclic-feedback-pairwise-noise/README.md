@@ -15,3 +15,7 @@ Written mathematical manuscript.
 - [frontier_diagnostics.json](reproduction/results/frontier_diagnostics.json)
 - [high_precision.json](reproduction/results/high_precision.json)
 - [random_diagnostics.json](reproduction/results/random_diagnostics.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

@@ -10,3 +10,7 @@ Written mathematical manuscript.
 - [structure_certificate.py](reproduction/code/structure_certificate.py)
 - [lifetime_verification.json](reproduction/results/lifetime_verification.json)
 - [structure_certificate.json](reproduction/results/structure_certificate.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

@@ -9,3 +9,7 @@ Written mathematical manuscript.
 - [verify_exact.py](reproduction/code/verify_exact.py)
 - [joint_obstruction.png](reproduction/figures/joint_obstruction.png)
 - [exact_recovery.json](reproduction/results/exact_recovery.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

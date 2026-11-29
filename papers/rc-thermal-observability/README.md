@@ -15,3 +15,7 @@ Written mathematical manuscript.
 - [independent_exact_v2.json](reproduction/results/independent_exact_v2.json)
 - [numerical_recovery_summary.json](reproduction/results/numerical_recovery_summary.json)
 - [supplement_s1_independent_exact.json](reproduction/results/supplement_s1_independent_exact.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

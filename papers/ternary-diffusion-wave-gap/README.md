@@ -15,3 +15,7 @@ Written mathematical manuscript.
 - [robust_witnesses.json](reproduction/results/robust_witnesses.json)
 - [thresholds.csv](reproduction/results/thresholds.csv)
 - [verify_exact.py](reproduction/code/verify_exact.py)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

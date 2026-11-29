@@ -12,3 +12,7 @@ Written mathematical manuscript.
 - [phase_complexity_diagnostic.py](reproduction/code/phase_complexity_diagnostic.py)
 - [plot_frontier.py](reproduction/code/plot_frontier.py)
 - [calibration_frontier.png](reproduction/figures/calibration_frontier.png)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

@@ -1,5 +1,8 @@
 # Research manuscripts / 研究论文
 
+[中文导读](GUIDES.zh.md)
+
+
 Research drafts from a collaborative multi-model research system. Read the assumptions, proofs, scope and references in each manuscript. Inclusion does not establish external peer review, publication, originality priority, or end-to-end formal verification.
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。

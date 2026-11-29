@@ -11,3 +11,7 @@ Written mathematical manuscript.
 - [explore.py](reproduction/code/explore.py)
 - [exploration.json](reproduction/results/exploration.json)
 - [structure_checks.json](reproduction/results/structure_checks.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

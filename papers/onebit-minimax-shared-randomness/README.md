@@ -6,3 +6,7 @@
 
 - [code/reproduce.py](code/reproduce.py)
 - [results/diagnostics.json](results/diagnostics.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.en.md)

@@ -12,3 +12,7 @@ Written mathematical manuscript.
 - [reconstructed_exact_comb.json](reproduction/results/reconstructed_exact_comb.json)
 - [reconstructed_exact_paths.json](reproduction/results/reconstructed_exact_paths.json)
 - [reconstructed_numeric.json](reproduction/results/reconstructed_numeric.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

@@ -14,3 +14,7 @@
 - [lower_checks.json](reproduction/confidence-saturation/results/lower_checks.json)
 - [warmstart_checks.json](reproduction/confidence-saturation/results/warmstart_checks.json)
 - [plot_scales.py](reproduction/confidence-saturation/code/plot_scales.py)
+
+## 中文导读
+
+- [续研中文导读](guide.confidence-saturation.zh.md) · [对应论文](supplement.confidence-saturation.md)

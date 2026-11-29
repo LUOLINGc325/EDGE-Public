@@ -17,3 +17,7 @@ Written mathematical manuscript.
 - [exact_physical_certificate.json](reproduction/results/exact_physical_certificate.json)
 - [stellar_candidate_quadrature.json](reproduction/results/stellar_candidate_quadrature.json)
 - [model_certificates.json](reproduction/results/model_certificates.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

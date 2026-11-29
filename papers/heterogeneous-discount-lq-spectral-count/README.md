@@ -10,3 +10,7 @@ Written mathematical manuscript.
 - [heterogeneous_n4_spectrum.png](figures/heterogeneous_n4_spectrum.png)
 - [verify_switching_cone.py](reproduction/verify_switching_cone.py)
 - [switching_cone_checks.json](reproduction/switching_cone_checks.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

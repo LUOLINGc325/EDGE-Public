@@ -15,3 +15,7 @@ Written mathematical manuscript.
 - [frequency_compression_results.json](reproduction/results/frequency_compression_results.json)
 - [resource_tradeoff_data.json](reproduction/results/resource_tradeoff_data.json)
 - [static_frontier_results.json](reproduction/results/static_frontier_results.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

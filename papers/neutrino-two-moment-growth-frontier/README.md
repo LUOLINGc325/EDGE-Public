@@ -18,3 +18,7 @@ Written mathematical manuscript.
 - [num_optimal_chords.csv](reproduction/results/num_optimal_chords.csv)
 - [num_physical_tuning.csv](reproduction/results/num_physical_tuning.csv)
 - [num_random_upper_bounds.csv](reproduction/results/num_random_upper_bounds.csv)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

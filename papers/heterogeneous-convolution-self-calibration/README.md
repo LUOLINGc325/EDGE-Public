@@ -5,3 +5,7 @@ Minimax rates for deconvolution with heterogeneous convolution times and unknown
 - [Manuscript](paper.md)
 - [Reading copy](paper.html)
 - [Reproduction](REPRODUCTION.md)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

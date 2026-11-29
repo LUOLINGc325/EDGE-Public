@@ -10,3 +10,7 @@ Written mathematical manuscript.
 - [verify_normalized_inverse.py](reproduction/code/verify_normalized_inverse.py)
 - [normalized_inverse_results.json](reproduction/results/normalized_inverse_results.json)
 - [three_state_checks.json](reproduction/results/three_state_checks.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

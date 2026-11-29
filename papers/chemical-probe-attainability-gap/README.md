@@ -14,3 +14,7 @@ Written mathematical manuscript.
 - [inherited_attainability_geometry.png](reproduction/results/inherited_attainability_geometry.png)
 - [universal_convexity_checks.json](reproduction/results/universal_convexity_checks.json)
 - [volume_fraction_table.json](reproduction/results/volume_fraction_table.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

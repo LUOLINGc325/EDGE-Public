@@ -12,3 +12,7 @@ Written mathematical manuscript.
 - [information_cost_frontiers.png](reproduction/figures/information_cost_frontiers.png)
 - [numerical_results.json](reproduction/results/numerical_results.json)
 - [symbolic_results.json](reproduction/results/symbolic_results.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

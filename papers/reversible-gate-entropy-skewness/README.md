@@ -10,3 +10,7 @@ Written mathematical manuscript.
 - [frontiers.png](reproduction/figures/frontiers.png)
 - [frontier_samples.csv](reproduction/results/frontier_samples.csv)
 - [science_checks.json](reproduction/results/science_checks.json)
+
+## 中文导读
+
+- [中文导读](guide.zh.md) · [对应论文](paper.md)

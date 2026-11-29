@@ -10,3 +10,7 @@ The manuscript includes the exact first capacity transition and an extension on 
 **Sharp High-Power Capacity for Symmetric Stable Noise and the Complete Cauchy Three-Point Phase**
 
 [Manuscript / 正文](supplement.research-extension.md) · [PDF](supplement.research-extension.pdf)
+
+## 中文导读
+
+- [续研中文导读](guide.research-extension.zh.md) · [对应论文](supplement.research-extension.md)
