@@ -1,0 +1,205 @@
+{
+  "status": "passed",
+  "exact_checks": 15,
+  "checks": [
+    {
+      "name": "source_positivity_and_ratio",
+      "passed": true,
+      "evidence": "Vmax=23/11 < 2 Vmin=19/5"
+    },
+    {
+      "name": "common_voltage_all_conductances",
+      "passed": true,
+      "evidence": "A_g 1=1 by affine coefficients; P_g(1)=p for every g"
+    },
+    {
+      "name": "positive_distinguished_eigenpair",
+      "passed": true,
+      "evidence": "C lambda=B_1 lambda, z=1"
+    },
+    {
+      "name": "simple_jacobian_kernel",
+      "passed": true,
+      "evidence": "rank J_1=2 and its displayed positive kernel"
+    },
+    {
+      "name": "negative_semidefinite_jacobian",
+      "passed": true,
+      "evidence": [
+        "10/11",
+        "21/10",
+        "10/11",
+        "1",
+        "10/11",
+        "11/10",
+        "0"
+      ]
+    },
+    {
+      "name": "support_quadratic_matrix",
+      "passed": true,
+      "evidence": [
+        [
+          "11/5",
+          "-21/20",
+          "0"
+        ],
+        [
+          "-21/20",
+          "3",
+          "-1"
+        ],
+        [
+          "0",
+          "-1",
+          "2"
+        ]
+      ]
+    },
+    {
+      "name": "strict_positive_definiteness",
+      "passed": true,
+      "evidence": [
+        "11/5",
+        "2199/400",
+        "1759/200"
+      ]
+    },
+    {
+      "name": "global_support_stationarity",
+      "passed": true,
+      "evidence": "2Q1=diag(lambda)c; hence exact square completion for all real voltages"
+    },
+    {
+      "name": "left_endpoint_inverse_vector",
+      "passed": true,
+      "evidence": [
+        "352",
+        "290",
+        "289"
+      ]
+    },
+    {
+      "name": "right_endpoint_inverse_vector",
+      "passed": true,
+      "evidence": [
+        "-1012",
+        "-950",
+        "-951"
+      ]
+    },
+    {
+      "name": "exact_quadratic_remainders",
+      "passed": true,
+      "evidence": [
+        [
+          "134816",
+          "75400",
+          "83232"
+        ],
+        [
+          "1118260",
+          "813200",
+          "905352"
+        ]
+      ]
+    },
+    {
+      "name": "strict_positive_endpoint_voltages",
+      "passed": true,
+      "evidence": [
+        [
+          "312511/312500",
+          "1000029/1000000",
+          "10000289/10000000"
+        ],
+        [
+          "2499747/2500000",
+          "199981/200000",
+          "9999049/10000000"
+        ]
+      ]
+    },
+    {
+      "name": "strict_endpoint_supersolutions",
+      "passed": true,
+      "evidence": [
+        [
+          "152037/3125000000000",
+          "24623/500000000000",
+          "153649/3125000000000"
+        ],
+        [
+          "194087/5000000000000",
+          "10467/250000000000",
+          "511831/12500000000000"
+        ]
+      ]
+    },
+    {
+      "name": "interior_global_support_violation",
+      "passed": true,
+      "evidence": "31/200000000"
+    },
+    {
+      "name": "inverse_residue_coefficient_identity",
+      "passed": true,
+      "evidence": "For d=g-1 !=0, x=w-res/d; constant, d and 1/d coefficients give (J_s-d bb^T)x=1 exactly."
+    }
+  ],
+  "witness": {
+    "sources": [
+      "23/11",
+      "19/10",
+      "2"
+    ],
+    "base_demand": [
+      "12/11",
+      "9/10",
+      "1"
+    ],
+    "increment": "1/20000000",
+    "target": [
+      "240000011/220000000",
+      "18000001/20000000",
+      "20000001/20000000"
+    ],
+    "endpoint_conductances": [
+      "1/2",
+      "3/2"
+    ],
+    "endpoint_voltages": [
+      [
+        "312511/312500",
+        "1000029/1000000",
+        "10000289/10000000"
+      ],
+      [
+        "2499747/2500000",
+        "199981/200000",
+        "9999049/10000000"
+      ]
+    ],
+    "endpoint_slacks": [
+      [
+        "152037/3125000000000",
+        "24623/500000000000",
+        "153649/3125000000000"
+      ],
+      [
+        "194087/5000000000000",
+        "10467/250000000000",
+        "511831/12500000000000"
+      ]
+    ],
+    "interior_conductance": "1",
+    "support_normal": [
+      "11/10",
+      "1",
+      "1"
+    ],
+    "support_violation": "31/200000000"
+  },
+  "scope": "Fifteen exact BigInt rational/algebraic coefficient checks for the three-load example and inverse residue. These fresh post-outage checks are independent verification, not a recreation of the unavailable earlier SymPy output. Universal existence and interval theorems remain the manuscript's written proofs.",
+  "execution_runtime": "isolated V8 JavaScript, exact BigInt rational arithmetic"
+}

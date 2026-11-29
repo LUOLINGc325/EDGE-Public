@@ -1,0 +1,221 @@
+{
+  "scope": "Exact algebraic verification and illustrative numerical diagnostics; not a numerical proof of minimax optimality.",
+  "exact_checks": {
+    "row_sums_zero": true,
+    "stationary_pi": true,
+    "detailed_balance": true,
+    "gap_function_mean_zero": true,
+    "gap_function_eigenvalue_one": true,
+    "gap_function_strictly_increasing": true,
+    "gap_function_variance": true,
+    "double_strong_root_factorization": true,
+    "characteristic_factorization": true,
+    "strong_state_mean_zero": true,
+    "strong_state_slow_orthogonality": true,
+    "reduced_resolvent_equation": true,
+    "resolvent_mean_zero": true,
+    "resolvent_slow_orthogonality": true,
+    "common_scaling_sensitivity_zero": true,
+    "gap_derivatives_sum_to_gap": true,
+    "third_edge_maximizes_ratio": true,
+    "minimum_directed_rate": true,
+    "maximum_directed_rate": true,
+    "normalized_minimum_rate": true
+  },
+  "exact_data": {
+    "energies": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "pi": [
+      "2/15",
+      "8/15",
+      "4/15",
+      "1/15"
+    ],
+    "f_unnormalized": [
+      "-17/10",
+      "-9/50",
+      "24/25",
+      "1"
+    ],
+    "conductances": [
+      "17/114",
+      "242/855",
+      "5/3"
+    ],
+    "generator": [
+      [
+        "-85/76",
+        "85/76",
+        "0",
+        "0"
+      ],
+      [
+        "85/304",
+        "-739/912",
+        "121/228",
+        "0"
+      ],
+      [
+        "0",
+        "121/114",
+        "-1667/228",
+        "25/4"
+      ],
+      [
+        "0",
+        "0",
+        "25",
+        "-25"
+      ]
+    ],
+    "strong_state": [
+      "45/272",
+      "125/272",
+      "75/272",
+      "27/272"
+    ],
+    "variance_f": "4469/6250",
+    "overlap_numerator": "(2*z - 1)*(5*z - 3)**2/50",
+    "characteristic_polynomial": "x*(x - 1)*(23104*x**2 - 767980*x + 1285625)/23104",
+    "u_reduced_resolvent_in_function_coordinates": [
+      "1048287/3342812",
+      "-1217501/6685624",
+      "2146373/13371248",
+      "627057/3342812"
+    ],
+    "D_relative_conductance_derivatives": [
+      "3314075*sqrt(44690)/5272597704",
+      "-3359675*sqrt(44690)/5432373392",
+      "-1809275*sqrt(44690)/179268321936"
+    ],
+    "k_gap_derivatives": [
+      "6460/13407",
+      "2299/4469",
+      "50/13407"
+    ],
+    "abs_D_over_k": [
+      "34885*sqrt(44690)/26742496",
+      "16075*sqrt(44690)/13371248",
+      "72371*sqrt(44690)/26742496"
+    ],
+    "R": "72371*sqrt(44690)/26742496"
+  },
+  "numeric_diagnostics": {
+    "nominal_eigenvalues": [
+      1.6862424671857632e-16,
+      1.0,
+      1.76808072143002,
+      31.472050857517363
+    ],
+    "strong_state_norm": 0.1848912008817478,
+    "absolute_alpha3": 0.1536254529324344,
+    "kappa": 0.26574975291757275,
+    "theorem_FT2_lower_bound_kappa": 0.00021573570467649055,
+    "R": 0.5720945511903273,
+    "finite_difference_step": 1e-05,
+    "sensitivity_comparison": [
+      {
+        "edge_one_based": 1,
+        "exact_derivative_float": 0.13287487645878637,
+        "central_finite_difference": 0.13287487644723928,
+        "absolute_discrepancy": 1.1547096612218866e-11
+      },
+      {
+        "edge_one_based": 2,
+        "exact_derivative_float": -0.13074130984735083,
+        "central_finite_difference": -0.1307413098349669,
+        "absolute_discrepancy": 1.2383927217030077e-11
+      },
+      {
+        "edge_one_based": 3,
+        "exact_derivative_float": -0.002133566611435546,
+        "central_finite_difference": -0.0021335666143540433,
+        "absolute_discrepancy": 2.9184974749407733e-12
+      }
+    ],
+    "fixed_zeta": 0.2,
+    "prefactor_note": "Each row is one admissible constant generator. The theorem proves the global supremum has the same limit; these rows alone supply only a lower-bound diagnostic.",
+    "fixed_zeta_prefactor_sequence": [
+      {
+        "time": 1000,
+        "kinetic_errors": [
+          -0.2,
+          -0.2,
+          0.06813999999999998
+        ],
+        "corner_offset_on_third_edge": 0.26814,
+        "scaled_norm_t_exp_mu_t": 0.2528636180965542,
+        "proved_global_supremum_limit": 0.2630772797364059,
+        "ratio_to_proved_limit": 0.9611761925998118
+      },
+      {
+        "time": 5000,
+        "kinetic_errors": [
+          -0.2,
+          -0.2,
+          -0.146372
+        ],
+        "corner_offset_on_third_edge": 0.053628,
+        "scaled_norm_t_exp_mu_t": 0.2625382860264291,
+        "proved_global_supremum_limit": 0.2630772797364059,
+        "ratio_to_proved_limit": 0.9979511962776989
+      },
+      {
+        "time": 10000,
+        "kinetic_errors": [
+          -0.2,
+          -0.2,
+          -0.173186
+        ],
+        "corner_offset_on_third_edge": 0.026814,
+        "scaled_norm_t_exp_mu_t": 0.2629460320574158,
+        "proved_global_supremum_limit": 0.2630772797364059,
+        "ratio_to_proved_limit": 0.9995011059901425
+      },
+      {
+        "time": 50000,
+        "kinetic_errors": [
+          -0.2,
+          -0.2,
+          -0.1946372
+        ],
+        "corner_offset_on_third_edge": 0.0053628,
+        "scaled_norm_t_exp_mu_t": 0.2630750485043351,
+        "proved_global_supremum_limit": 0.2630772797364059,
+        "ratio_to_proved_limit": 0.9999915187200011
+      },
+      {
+        "time": 100000,
+        "kinetic_errors": [
+          -0.2,
+          -0.2,
+          -0.1973186
+        ],
+        "corner_offset_on_third_edge": 0.0026814,
+        "scaled_norm_t_exp_mu_t": 0.2630777282981897,
+        "proved_global_supremum_limit": 0.2630772797364059,
+        "ratio_to_proved_limit": 1.0000017050571006
+      },
+      {
+        "time": 1000000,
+        "kinetic_errors": [
+          -0.2,
+          -0.2,
+          -0.19973186
+        ],
+        "corner_offset_on_third_edge": 0.00026814,
+        "scaled_norm_t_exp_mu_t": 0.26307746677865457,
+        "proved_global_supremum_limit": 0.2630772797364059,
+        "ratio_to_proved_limit": 1.000000710978344
+      }
+    ]
+  },
+  "runtime_versions": {
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  }
+}

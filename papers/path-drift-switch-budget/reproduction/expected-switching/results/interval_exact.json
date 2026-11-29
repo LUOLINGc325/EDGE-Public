@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction; no floating point",
+  "domain": "continuous [0,1], not a finite-action discretization",
+  "losses": [
+    "up",
+    "down",
+    "left_quadratic",
+    "right_quadratic",
+    "central_quadratic"
+  ],
+  "all_losses_C2_convex_normalized": true,
+  "horizon": 4,
+  "radii": [
+    "1/2",
+    "1/1",
+    "2/1",
+    "5/1"
+  ],
+  "sequence_radius_cases": 2500,
+  "one_step_transitions": 10000,
+  "comparator_grid": [
+    "0/1",
+    "1/2",
+    "1/1"
+  ],
+  "comparator_path_checks": 202500,
+  "checks": [
+    "exact law normalization",
+    "cap law invariance",
+    "one-step TV bound",
+    "causal maximal-coupling switch sum",
+    "path regret upper expression"
+  ],
+  "sharp_step_witnesses": [
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "radius": "1/2",
+      "prefix": [
+        0,
+        0,
+        2,
+        1
+      ]
+    }
+  ],
+  "limitations": "Finite one-dimensional rational diagnostics only; no numerical proof of the general-dimensional theorem and no Lean verification.",
+  "source_sha256": "1b7777f7b09ea0a5cb3d5d17728ebb61a7f2d2d34b7206a6350cd4d85af5a4b5"
+}

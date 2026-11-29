@@ -1,0 +1,159 @@
+{
+  "arithmetic": "exact rational; no floating-point assertions",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "sympy_version": "1.14.0",
+  "general_chain_counterexample": {
+    "states": "0,1,2,3,4,5; 0 and 5 absorbing",
+    "birth_base": [
+      24,
+      20,
+      1,
+      3
+    ],
+    "death_base": [
+      21,
+      28,
+      10,
+      12
+    ],
+    "birth_added": [
+      24,
+      21,
+      1,
+      3
+    ],
+    "death_added": [
+      21,
+      29,
+      10,
+      12
+    ],
+    "shared_drift": [
+      3,
+      -8,
+      -9,
+      -9
+    ],
+    "mean_base": [
+      "218/1287",
+      "947/3432",
+      "1931/5148",
+      "472/1287"
+    ],
+    "mean_added": [
+      "451/2667",
+      "1469/5334",
+      "333/889",
+      "977/2667"
+    ],
+    "characteristic_minus_generator_base": "lambda**4 - 119*lambda**3 + 3859*lambda**2 - 40917*lambda + 92664",
+    "characteristic_minus_generator_added": "lambda**4 - 121*lambda**3 + 3967*lambda**2 - 42339*lambda + 96012",
+    "survival_comparisons": [
+      {
+        "time": "1/10",
+        "cutoff": 50,
+        "uniformization_rate": 50,
+        "sign_survival_added_minus_base_all_states": -1,
+        "exact_tail_margin_exceeds": 266128105158118103181799446360,
+        "proof": "Each truncated signed sum exceeds the exact geometric tail bound."
+      },
+      {
+        "time": "2",
+        "cutoff": 200,
+        "uniformization_rate": 50,
+        "sign_survival_added_minus_base_all_states": 1,
+        "exact_tail_margin_exceeds": 6616460907652,
+        "proof": "Each truncated signed sum exceeds the exact geometric tail bound."
+      }
+    ],
+    "scope": "General birth-death class, not asserted to be a feasible chemical pair."
+  },
+  "chemical_application": {
+    "drift_coefficients_ascending": [
+      6,
+      -11,
+      6,
+      -1
+    ],
+    "reservoirs": [
+      "1/2",
+      "7"
+    ],
+    "least_coefficients": [
+      11,
+      0,
+      1
+    ],
+    "greatest_coefficients": [
+      12,
+      1,
+      1
+    ],
+    "volume": 16,
+    "absorbing_endpoints": [
+      12,
+      20
+    ],
+    "starting_state": 15,
+    "shared_drift_interior": [
+      "307/64",
+      "55/32",
+      "-117/128",
+      "-25/8",
+      "-79/16",
+      "-51/8",
+      "-955/128"
+    ],
+    "readout_window": [
+      "3/4",
+      "5/4"
+    ],
+    "max_f_prime_on_window": "-11/16",
+    "approximation_constant": "15/4",
+    "sufficient_volume_threshold_strict": "60/11",
+    "discounted_residence_checks": [
+      {
+        "discount": 0,
+        "least_residence_at_center": "1988882935783109078144480/47030540382654352212949689",
+        "greatest_residence_at_center": "5328262563837570058894432/146975051375088186321920397",
+        "strict_concavity_and_order_all_states": true
+      },
+      {
+        "discount": 1,
+        "least_residence_at_center": "3383581233010614117463840/82981980260331754484850111",
+        "greatest_residence_at_center": "602563186056962480059360/17149392497123380266658001",
+        "strict_concavity_and_order_all_states": true
+      },
+      {
+        "discount": 10,
+        "least_residence_at_center": "810066704727617049115808/26302904915534928380733651",
+        "greatest_residence_at_center": "4925345373512118604578976/179220780100318263233109131",
+        "strict_concavity_and_order_all_states": true
+      }
+    ],
+    "capacity_least": {
+      "kappa": "47030540382654352212949689/517590320113268692582016",
+      "return_probability": [
+        "51971328/152159845",
+        "102329064/152159845",
+        "1",
+        "107527760442269/132875870630813",
+        "81753774746525/132875870630813",
+        "55337066553949/132875870630813",
+        "28121276440957/132875870630813"
+      ]
+    },
+    "capacity_greatest": {
+      "kappa": "1028825359625617304253442779/9717987153562978835422592",
+      "return_probability": [
+        "68835392/202173389",
+        "135807908/202173389",
+        "1",
+        "303389051475879/375528030730151",
+        "17708554187139/28886771594627",
+        "155475962476911/375528030730151",
+        "6062971855131/28886771594627"
+      ]
+    }
+  }
+}

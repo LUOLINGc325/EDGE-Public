@@ -254,6 +254,7 @@
 - [Gaussian scale calibration with finite affine-sign and offset budgets](gaussian-affine-sign-identifiability/)
 - [Identifiability and Information Recovery for Random-Clock Ornstein–Uhlenbeck Dynamics](random-clock-ou-identifiability/)
 - [Pointwise minimax rates for sampled birth–death trees under vanishing intervention contrast](controlled-birth-death-inverse-design/)
+- [Sharp observation costs for randomly missed reaction events](blackout-laplace-sensor-boundary/)
 - [Spectral Counts and Learning in Heterogeneously Discounted Scalar Linear–Quadratic Models](heterogeneous-discount-lq-spectral-count/)
 - [Third-Order Identification and Sharp Statistical Scales for Noisy Hawkes DAGs](dag-hawkes-noise-calibration/)
 
@@ -376,6 +377,7 @@
 - [Helly 圆弧图的最大极小团横截与锐利比例界](upper-clique-transversal-helly-circular-arc/)
 - [Hitting and cover-time robustness separate on bounded-degree graphs](bounded-degree-cover-hitting-separation/)
 - [Optimal half guarantees for dynamic matching with NBUE lifetimes](nbue-dynamic-matching-half/)
+- [Predictive Placement with Additive Portfolio Complexity](uniform-metric-prediction-portfolio/)
 - [Proper hat-guessing saturation of windmills and cone bouquets](all-clique-saturation/)
 - [Robust certification hardness for complete four-XOR with near-quadratic equal-weight candidates](pure-four-xor-spectral-certification/)
 - [Upper Clique Transversal on simultaneous interval representations](upper-clique-transversal-simultaneous-xp/)
@@ -512,6 +514,7 @@
 
 [学科目录 / Field directory](../disciplines/computing-information-sciences/information-science/signal-processing/)
 
+- [Calibration and computational limits of Gaussian source irreversibility](gaussian-filter-irreversibility-frontier/)
 - [Critical Gabor phase retrieval: exact range, sharp conditioning, and programmable recoverable subspaces](gabor-density-category-transition/)
 - [Gaussian scale calibration with finite affine-sign and offset budgets](gaussian-affine-sign-identifiability/) · 交叉 / Cross-listed
 - [Joint time–frequency phase retrieval: a sharp product guarantee, critical ambiguities, and locality costs](fourier-two-gap-uncertainty/)
@@ -531,10 +534,21 @@
 
 [学科目录 / Field directory](../disciplines/physical-sciences/physics/theoretical-physics/)
 
+- [Distribution uncertainty in polydisperse dust settling](dust-settling-size-edge/)
+- [Exact strip classification and sharp rectangle bounds in square combinatorial metamaterials](square-strip-signed-path-classification/)
 - [Fixed-Resource Limits of Phase-Engineered Josephson Diode Arrays](josephson-diode-resource-frontier/)
+- [Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening](stellar-jitter-positive-realization/)
+- [Observation noise and startup information in the stimulation cost of hidden dissipation](hidden-dissipation-stimulation-frontier/)
+- [Optimal passive exceptional points with prescribed complete loss spectra](passive-fragmented-ep-response/)
 - [Persistence exponents for ordered families of Brownian and Ornstein–Uhlenbeck walkers](tasep-real-renyi-persistence/) · 交叉 / Cross-listed
+- [Relaxation constraints on entropy skewness in reversible-gated diffusion](reversible-gate-entropy-skewness/)
 - [Sharp Spectral Dissipation and Unstable Thermodynamic Identification](abelian-two-layer-reversible-sampling/)
+- [Sharp two-moment envelopes for fast neutrino flavor growth](neutrino-two-moment-growth-frontier/)
+- [Snapshot precision, hidden fluctuations and time-average noise in nonreciprocal sensors](nonreciprocal-sensor-resource-region/)
+- [Strong Mpemba design under finite kinetic resources and independent rate errors](mpemba-root-budget-design/)
 - [The least dissipation of linear relaxation: spectral determinacy and exact acceleration frontiers](ou-entropy-spectral-frontier/) · 交叉 / Cross-listed
+- [The sharp dissipation cost of information mixing in arbitrary linear incompressible flows](linear-flow-mixing-dissipation/)
+- [The strain cost of forgetting a finite cloud in planar linear flows](finite-cloud-mixing-cost/)
 - [Unbounded Same-Sign Verdet Enhancement in Three-Phase Ideal Reiterated Laminates](multiphase-verdet-enhancement/)
 
 #### 量子信息与物理 / Quantum information and physics
@@ -564,9 +578,12 @@
 - [Policy-uniform memory thresholds and raw-quality exponents in unencoded quantum repeater chains](repeater-memory-quality-separation/)
 - [Product-kernel geometry and finite entanglement horizons in qubit repeater chains](qubit-product-kernel-horizon/)
 - [Purification of Fixed-Marginal Quantum Tests: Counterexamples and Sharp Resource Laws](conditional-entropy-purification-obstruction/)
+- [Reflection symmetry and sharp entanglement lifetimes in forward-reverse quantum switches](reverse-order-switch-eb/)
 - [Replication instability of quantum states over time](coherent-erasure-temporal-amplification/)
 - [Rigidity and stability of optimal quantum polygon approximations](minimizer-rigidity-stability/)
 - [Schmidt 稳定子熵的随机极限与单项局部酉极小态](haar-schmidt-magic/)
+- [Seed completeness in dephasing-limited repeater control](endpoint-triggered-repeater-gap/)
+- [Sharp Block Decoupling and Idle-Time Costs in Gaussian Dephasing Channels](quantum-gaussian-block-forgetting/)
 - [Sharp Conditional Fidelity Laws for Entanglement Swapping in Qubit Chains](certified-entanglement-swapping-frontiers/)
 - [Sharp Jordan-order limits for monitored qubit first-passage kernels](dominant-jordan-order-limit/)
 - [Sharp local cooling capacity of resonant finite machines](two-weight-qutrit-sharp-cooling/)
@@ -621,6 +638,9 @@
 [学科目录 / Field directory](../disciplines/physical-sciences/chemistry/theoretical-chemistry/)
 
 - [Finite-resource response of reversible covalent switches](covalent-switch-finite-resource-response/) · 交叉 / Cross-listed
+- [Geometry of jointly attainable chemical steady states](chemical-probe-attainability-gap/)
+- [Graph topology and log-convex kinetic steady-state spaces](kinetic-steady-state-cactus/)
+- [Thermodynamic completeness and retention limits of one-species chemical memories](thermodynamic-drift-noise-lattice/)
 
 ## 经济与金融科学 / Economics and finance
 
@@ -656,6 +676,7 @@
 
 - [Finite-feedback stabilizability and optimal allocation in a discrete growth–fragmentation network](molecule-blind-fragmentation-reentrance/)
 - [Global and Stable Recovery of Compositional Lotka–Volterra Dynamics](compositional-glv-convex-recovery/) · 交叉 / Cross-listed
+- [Pairwise noise bounds for heterogeneous cyclic biochemical feedback](cyclic-feedback-pairwise-noise/)
 - [Pointwise minimax rates for sampled birth–death trees under vanishing intervention contrast](controlled-birth-death-inverse-design/) · 交叉 / Cross-listed
 - [Universal convex-order bounds for coalescent tree lengths and exact merger-cost criteria](coalescent-convex-order/) · 交叉 / Cross-listed
 
@@ -668,6 +689,7 @@
 
 [学科目录 / Field directory](../disciplines/life-sciences/neuroscience/computational-neuroscience/)
 
+- [A sharp cell-type coverage boundary for identifying inhibition stabilization](isn-hidden-type-coverage/)
 - [Stability boundaries of divisive-normalization circuits: exact recurrence classifications and norm-one counterexamples](divisive-normalization-stability-boundary/) · 交叉 / Cross-listed
 
 ## 工程与系统科学 / Engineering and systems sciences
@@ -679,6 +701,7 @@
 
 [学科目录 / Field directory](../disciplines/engineering-systems/control-dynamics/)
 
+- [Binary diffusion design and an unbounded wave–stationary threshold gap](ternary-diffusion-wave-gap/)
 - [Blind first-count calibration with singular quantum jump maps](first-passage-ray-channel-threshold/) · 交叉 / Cross-listed
 - [Exact Geometry and Uniform Recovery of Congestion Monotonicity on AC Lines](ac-line-congestion-geometry/)
 - [Exact headway and gain limits for positive actuation kernels with bounded mean](mean-bounded-lag-headway/) · 交叉 / Cross-listed
@@ -710,12 +733,16 @@
 
 [学科目录 / Field directory](../disciplines/engineering-systems/electrical-engineering/)
 
+- [Sharp heterogeneity thresholds for passive branches after Kron reduction](kron-rl-sharp-passivity-threshold/)
+- [Topology determines thermal observability in calibrated passive RC networks](rc-thermal-observability/)
 
 #### 电力工程 / Electric power engineering
 
 [学科目录 / Field directory](../disciplines/engineering-systems/electrical-engineering/electrical-power-engineering/)
 
 - [Exact Geometry and Uniform Recovery of Congestion Monotonicity on AC Lines](ac-line-congestion-geometry/) · 交叉 / Cross-listed
+- [Finite-Scenario Obstructions and Exact Certificates for Robust DC Power-Flow Feasibility](dc-robust-feasibility-scenario-obstruction/)
+- [Safe transfer geometry in lossy trees: a terminal topology classification and sharp weak-link margins](lossy-path-transfer-margin/)
 
 ### 交通工程 / Transportation engineering
 

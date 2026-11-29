@@ -1,0 +1,268 @@
+{
+  "schema": "neutrino-two-moment-numerical-checks-v1",
+  "seed": 20261129050719,
+  "limitation": "Floating-point finite-dimensional diagnostics; not a mathematical proof, not an interval certificate, not an astrophysical rate prediction. Bounded-wavevector optimization gives sampled/refined lower estimates of a maximum, not certified upper bounds.",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "matplotlib": "3.10.8"
+  },
+  "script_sha256": "ee59e4bcadb8623241cca22180af10d42232553095a783b2d0e79ff9d8af46c6",
+  "counts": {
+    "random_distributions": 240,
+    "random_wavevectors": 1200,
+    "optimal_chord_cases": 60,
+    "physical_tuning_cases": 32,
+    "equal_mean_rows": 144,
+    "bounded_wavevector_rows": 66,
+    "boundary_rows": 34,
+    "symbolic_identities": 12
+  },
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "name": "exact_symbolic_construction_identities",
+      "passed": true,
+      "value": 12
+    },
+    {
+      "name": "random_growth_upper_bound_1200",
+      "passed": true,
+      "value": 0.8598653809102449,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "random_cross_block_upper_bound_240",
+      "passed": true,
+      "value": 0.9791995969013809,
+      "tolerance": 2e-11
+    },
+    {
+      "name": "chord_exact_mean_float_error",
+      "passed": true,
+      "value": 1.7772239894833365e-16,
+      "tolerance": 2e-14
+    },
+    {
+      "name": "chord_covariance_float_error",
+      "passed": true,
+      "value": 5.779311382901568e-16,
+      "tolerance": 2e-14
+    },
+    {
+      "name": "weighted_unweighted_spectrum_agree",
+      "passed": true,
+      "value": 2.7533531010703882e-14,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "optimal_chord_norm_60",
+      "passed": true,
+      "value": 1.1102230246251565e-15,
+      "tolerance": 2e-12
+    },
+    {
+      "name": "physical_wavevector_tuning_32",
+      "passed": true,
+      "value": 6.794564910705958e-14,
+      "tolerance": 2e-10
+    },
+    {
+      "name": "tuned_eigenvector_residual",
+      "passed": true,
+      "value": 1.667680318145164e-14,
+      "tolerance": 2e-12
+    },
+    {
+      "name": "near_optimal_physical_frontier_limit",
+      "passed": true,
+      "value": 0.9999999881104338,
+      "tolerance": 1e-06
+    },
+    {
+      "name": "equal_mean_large_K_t0.0_eps0.2",
+      "passed": true,
+      "value": 0.9999998862197538,
+      "tolerance": 0.0003
+    },
+    {
+      "name": "equal_mean_large_K_t0.0_eps0.1",
+      "passed": true,
+      "value": 0.9999999444524359,
+      "tolerance": 0.0003
+    },
+    {
+      "name": "equal_mean_large_K_t0.0_eps0.05",
+      "passed": true,
+      "value": 0.9999999720989994,
+      "tolerance": 0.0003
+    },
+    {
+      "name": "equal_mean_large_K_t0.6_eps0.2",
+      "passed": true,
+      "value": 0.9999999276997226,
+      "tolerance": 0.0003
+    },
+    {
+      "name": "equal_mean_large_K_t0.6_eps0.1",
+      "passed": true,
+      "value": 0.9999999645143203,
+      "tolerance": 0.0003
+    },
+    {
+      "name": "equal_mean_large_K_t0.6_eps0.05",
+      "passed": true,
+      "value": 0.9999999821547074,
+      "tolerance": 0.0003
+    },
+    {
+      "name": "equal_mean_large_K_t0.9_eps0.2",
+      "passed": true,
+      "value": 0.9999999787067513,
+      "tolerance": 0.0003
+    },
+    {
+      "name": "equal_mean_large_K_t0.9_eps0.1",
+      "passed": true,
+      "value": 0.9999999893907473,
+      "tolerance": 0.0003
+    },
+    {
+      "name": "equal_mean_large_K_t0.9_eps0.05",
+      "passed": true,
+      "value": 0.9999999943090505,
+      "tolerance": 0.0003
+    },
+    {
+      "name": "equal_mean_preserves_two_moments",
+      "passed": true,
+      "value": 1.1108314532788858e-16,
+      "tolerance": 2e-14
+    },
+    {
+      "name": "bounded_wavevector_sampled_trend",
+      "passed": true,
+      "value": "For all six fixed-radius scans, the final sampled/refined rate is below 8% of the all-k frontier."
+    },
+    {
+      "name": "coincident_pure_beams_zero_growth",
+      "passed": true,
+      "value": 0.0,
+      "tolerance": 1e-14
+    },
+    {
+      "name": "pure_beam_exact_formula_24",
+      "passed": true,
+      "value": 1.9480181540195088e-16,
+      "tolerance": 2e-12
+    },
+    {
+      "name": "one_boundary_approaches_frontier",
+      "passed": true,
+      "value": 9.28731203053701e-08,
+      "tolerance": 2e-06
+    }
+  ],
+  "exact_algebra": {
+    "identities": {
+      "weights_sum_one": true,
+      "weights_positive_mean_zero_alpha": true,
+      "weight_product": true,
+      "positive_endpoint_unit": true,
+      "negative_endpoint_unit": true,
+      "cross_kernel_exact": true,
+      "resonance_exact": true,
+      "common_frequency_exact": true,
+      "other_positive_frequency_gap": true,
+      "other_negative_frequency_gap": true,
+      "four_direction_exact_complex_eigenpair": true,
+      "cross_singular_value_golden_ratio": true
+    },
+    "all_passed": true,
+    "qualification": "Exact finite algebra only; no proof of the infinite-dimensional supremum.",
+    "manual_witness": {
+      "positive_directions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "negative_directions": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "each_atom_mass": 1,
+      "phi": "(1+sqrt(5))/2",
+      "k": [
+        "phi-1",
+        "phi",
+        "-phi"
+      ],
+      "eigenvalue": "i*phi^2",
+      "eigenvector": [
+        "phi",
+        "1",
+        "i",
+        "i*phi"
+      ],
+      "matrix": [
+        [
+          "-1/2 + sqrt(5)/2",
+          "-1",
+          "1",
+          "2"
+        ],
+        [
+          "-1",
+          "1/2 + sqrt(5)/2",
+          "1",
+          "1"
+        ],
+        [
+          "-1",
+          "-1",
+          "-sqrt(5)/2 - 1/2",
+          "1"
+        ],
+        [
+          "-2",
+          "-1",
+          "1",
+          "1/2 - sqrt(5)/2"
+        ]
+      ],
+      "characteristic_polynomial": "(lambda**2 - 3*sqrt(5)/2 - 3/2)*(lambda**2 + 3*sqrt(5)/2 + 7/2)"
+    }
+  },
+  "artifacts": [
+    "num_boundary_cases.csv",
+    "num_bounded_wavevector_scan.csv",
+    "num_equal_mean_double_limit.csv",
+    "num_equal_mean_large_wavevector.pdf",
+    "num_equal_mean_large_wavevector.png",
+    "num_frontier_checks.pdf",
+    "num_frontier_checks.png",
+    "num_near_optimal_tuning.csv",
+    "num_noncommuting_limits.pdf",
+    "num_noncommuting_limits.png",
+    "num_optimal_chords.csv",
+    "num_physical_tuning.csv",
+    "num_random_upper_bounds.csv"
+  ]
+}

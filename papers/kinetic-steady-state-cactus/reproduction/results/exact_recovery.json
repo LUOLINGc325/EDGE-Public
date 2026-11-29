@@ -1,0 +1,4136 @@
+{
+  "bridge_bundles": {
+    "constant": {
+      "channel_rates": [
+        {
+          "K": "3",
+          "channel": "equal0",
+          "factor": "1",
+          "forward": "3",
+          "forward_over_reverse": "3",
+          "head": 1,
+          "reverse": "1",
+          "tail": 0
+        },
+        {
+          "K": "3",
+          "channel": "equal1",
+          "factor": "2",
+          "forward": "6",
+          "forward_over_reverse": "3",
+          "head": 1,
+          "reverse": "2",
+          "tail": 0
+        },
+        {
+          "K": "3",
+          "channel": "equal2",
+          "factor": "5",
+          "forward": "15",
+          "forward_over_reverse": "3",
+          "head": 1,
+          "reverse": "5",
+          "tail": 0
+        }
+      ],
+      "currents": [
+        "0",
+        "0",
+        "0"
+      ],
+      "elimination": {
+        "method": "exact Gauss-Jordan; target vector is not an input",
+        "normalized_system_determinant": "-32",
+        "pivots_before_row_normalization": [
+          "-24",
+          "4/3"
+        ],
+        "replaced_stationary_row": 1,
+        "row_swaps": 0
+      },
+      "exp_affinities": [
+        "1",
+        "1",
+        "1"
+      ],
+      "forces": [
+        "0",
+        "0",
+        "0"
+      ],
+      "generator": [
+        [
+          "-24",
+          "24"
+        ],
+        [
+          "8",
+          "-8"
+        ]
+      ],
+      "raw_weights_for_current_table": [
+        "1",
+        "3"
+      ],
+      "stationary_residual": [
+        "0",
+        "0"
+      ],
+      "stationary_solution": [
+        "1/4",
+        "3/4"
+      ],
+      "vertices": [
+        0,
+        1
+      ],
+      "zero_current_channels_with_positive_rates": [
+        "equal0",
+        "equal1",
+        "equal2"
+      ]
+    },
+    "nonconstant": {
+      "adjusted_target": "18/7",
+      "eta": "1/10",
+      "lower_boundary_cut": {
+        "balance_identity": "sum_{i in S}(Q^T x)_i = -sum_e c_e * outward_force_e",
+        "boundary": [
+          {
+            "channel": "bundle0",
+            "outward_force_coefficient": "0"
+          },
+          {
+            "channel": "bundle1",
+            "outward_force_coefficient": "1"
+          },
+          {
+            "channel": "bundle2",
+            "outward_force_coefficient": "3"
+          }
+        ],
+        "excludes_every_strictly_positive_factor_assignment": true,
+        "source_vertices": [
+          0
+        ],
+        "strict": false
+      },
+      "positive_weights": [
+        "13/30",
+        "1/10",
+        "7/15"
+      ],
+      "ratios": [
+        "1",
+        "2",
+        "4"
+      ],
+      "realization": {
+        "channel_rates": [
+          {
+            "K": "1",
+            "channel": "bundle0",
+            "factor": "13/30",
+            "forward": "13/30",
+            "forward_over_reverse": "1",
+            "head": 1,
+            "reverse": "13/30",
+            "tail": 0
+          },
+          {
+            "K": "2",
+            "channel": "bundle1",
+            "factor": "1/10",
+            "forward": "1/5",
+            "forward_over_reverse": "2",
+            "head": 1,
+            "reverse": "1/10",
+            "tail": 0
+          },
+          {
+            "K": "4",
+            "channel": "bundle2",
+            "factor": "7/15",
+            "forward": "28/15",
+            "forward_over_reverse": "4",
+            "head": 1,
+            "reverse": "7/15",
+            "tail": 0
+          }
+        ],
+        "currents": [
+          "-13/20",
+          "-1/20",
+          "7/10"
+        ],
+        "elimination": {
+          "method": "exact Gauss-Jordan; target vector is not an input",
+          "normalized_system_determinant": "-7/2",
+          "pivots_before_row_normalization": [
+            "-5/2",
+            "7/5"
+          ],
+          "replaced_stationary_row": 1,
+          "row_swaps": 0
+        },
+        "exp_affinities": [
+          "2/5",
+          "4/5",
+          "8/5"
+        ],
+        "forces": [
+          "-3/2",
+          "-1/2",
+          "3/2"
+        ],
+        "generator": [
+          [
+            "-5/2",
+            "5/2"
+          ],
+          [
+            "1",
+            "-1"
+          ]
+        ],
+        "raw_weights_for_current_table": [
+          "1",
+          "5/2"
+        ],
+        "stationary_residual": [
+          "0",
+          "0"
+        ],
+        "stationary_solution": [
+          "2/7",
+          "5/7"
+        ],
+        "vertices": [
+          0,
+          1
+        ],
+        "zero_current_channels_with_positive_rates": []
+      },
+      "target_quotient": "5/2",
+      "upper_boundary_cut": {
+        "balance_identity": "sum_{i in S}(Q^T x)_i = -sum_e c_e * outward_force_e",
+        "boundary": [
+          {
+            "channel": "bundle0",
+            "outward_force_coefficient": "3"
+          },
+          {
+            "channel": "bundle1",
+            "outward_force_coefficient": "2"
+          },
+          {
+            "channel": "bundle2",
+            "outward_force_coefficient": "0"
+          }
+        ],
+        "excludes_every_strictly_positive_factor_assignment": true,
+        "source_vertices": [
+          1
+        ],
+        "strict": false
+      },
+      "weighted_mean": "5/2"
+    },
+    "scope": "Two finite rational examples and two exact endpoint-exclusion cuts, not an enumeration of all bundles."
+  },
+  "cactus_representatives": {
+    "negative": {
+      "channel_rates": [
+        {
+          "K": "1/2",
+          "channel": "c0",
+          "factor": "2",
+          "forward": "1",
+          "forward_over_reverse": "1/2",
+          "head": 1,
+          "reverse": "2",
+          "tail": 0
+        },
+        {
+          "K": "1/2",
+          "channel": "c1",
+          "factor": "2",
+          "forward": "1",
+          "forward_over_reverse": "1/2",
+          "head": 2,
+          "reverse": "2",
+          "tail": 1
+        },
+        {
+          "K": "1/2",
+          "channel": "c2",
+          "factor": "2",
+          "forward": "1",
+          "forward_over_reverse": "1/2",
+          "head": 0,
+          "reverse": "2",
+          "tail": 2
+        },
+        {
+          "K": "3",
+          "channel": "c3",
+          "factor": "2",
+          "forward": "6",
+          "forward_over_reverse": "3",
+          "head": 3,
+          "reverse": "2",
+          "tail": 2
+        }
+      ],
+      "currents": [
+        "-1",
+        "-1",
+        "-1",
+        "0"
+      ],
+      "elimination": {
+        "method": "exact Gauss-Jordan; target vector is not an input",
+        "normalized_system_determinant": "-84",
+        "pivots_before_row_normalization": [
+          "-3",
+          "-7/3",
+          "-6",
+          "2"
+        ],
+        "replaced_stationary_row": 3,
+        "row_swaps": 0
+      },
+      "exp_affinities": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "exp_total_cycle_affinity": "1/8",
+      "forces": [
+        "-1/2",
+        "-1/2",
+        "-1/2",
+        "0"
+      ],
+      "generator": [
+        [
+          "-3",
+          "1",
+          "2",
+          "0"
+        ],
+        [
+          "2",
+          "-3",
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "2",
+          "-9",
+          "6"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "-2"
+        ]
+      ],
+      "raw_weights_for_current_table": [
+        "1",
+        "1",
+        "1",
+        "3"
+      ],
+      "stationary_residual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "stationary_solution": [
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/2"
+      ],
+      "vertices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "zero_current_channels_with_positive_rates": [
+        "c3"
+      ]
+    },
+    "positive": {
+      "channel_rates": [
+        {
+          "K": "2",
+          "channel": "c0",
+          "factor": "1",
+          "forward": "2",
+          "forward_over_reverse": "2",
+          "head": 1,
+          "reverse": "1",
+          "tail": 0
+        },
+        {
+          "K": "2",
+          "channel": "c1",
+          "factor": "1",
+          "forward": "2",
+          "forward_over_reverse": "2",
+          "head": 2,
+          "reverse": "1",
+          "tail": 1
+        },
+        {
+          "K": "2",
+          "channel": "c2",
+          "factor": "1",
+          "forward": "2",
+          "forward_over_reverse": "2",
+          "head": 0,
+          "reverse": "1",
+          "tail": 2
+        },
+        {
+          "K": "3",
+          "channel": "c3",
+          "factor": "2",
+          "forward": "6",
+          "forward_over_reverse": "3",
+          "head": 3,
+          "reverse": "2",
+          "tail": 2
+        }
+      ],
+      "currents": [
+        "1",
+        "1",
+        "1",
+        "0"
+      ],
+      "elimination": {
+        "method": "exact Gauss-Jordan; target vector is not an input",
+        "normalized_system_determinant": "-84",
+        "pivots_before_row_normalization": [
+          "-3",
+          "-7/3",
+          "-6",
+          "2"
+        ],
+        "replaced_stationary_row": 3,
+        "row_swaps": 0
+      },
+      "exp_affinities": [
+        "2",
+        "2",
+        "2",
+        "1"
+      ],
+      "exp_total_cycle_affinity": "8",
+      "forces": [
+        "1",
+        "1",
+        "1",
+        "0"
+      ],
+      "generator": [
+        [
+          "-3",
+          "2",
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "-3",
+          "2",
+          "0"
+        ],
+        [
+          "2",
+          "1",
+          "-9",
+          "6"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "-2"
+        ]
+      ],
+      "raw_weights_for_current_table": [
+        "1",
+        "1",
+        "1",
+        "3"
+      ],
+      "stationary_residual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "stationary_solution": [
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/2"
+      ],
+      "vertices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "zero_current_channels_with_positive_rates": [
+        "c3"
+      ]
+    },
+    "strict_face_exclusion": {
+      "cut": {
+        "balance_identity": "sum_{i in S}(Q^T x)_i = -sum_e c_e * outward_force_e",
+        "boundary": [
+          {
+            "channel": "c0",
+            "outward_force_coefficient": "0"
+          },
+          {
+            "channel": "c1",
+            "outward_force_coefficient": "2"
+          }
+        ],
+        "excludes_every_strictly_positive_factor_assignment": true,
+        "source_vertices": [
+          1
+        ],
+        "strict": false
+      },
+      "exp_affinities": [
+        "1",
+        "2",
+        "4",
+        "1"
+      ],
+      "weights": [
+        "1",
+        "2",
+        "2",
+        "6"
+      ]
+    },
+    "zero": {
+      "channel_rates": [
+        {
+          "K": "2",
+          "channel": "c0",
+          "factor": "1",
+          "forward": "2",
+          "forward_over_reverse": "2",
+          "head": 1,
+          "reverse": "1",
+          "tail": 0
+        },
+        {
+          "K": "3/2",
+          "channel": "c1",
+          "factor": "3",
+          "forward": "9/2",
+          "forward_over_reverse": "3/2",
+          "head": 2,
+          "reverse": "3",
+          "tail": 1
+        },
+        {
+          "K": "1/3",
+          "channel": "c2",
+          "factor": "2",
+          "forward": "2/3",
+          "forward_over_reverse": "1/3",
+          "head": 0,
+          "reverse": "2",
+          "tail": 2
+        },
+        {
+          "K": "2",
+          "channel": "c3",
+          "factor": "5",
+          "forward": "10",
+          "forward_over_reverse": "2",
+          "head": 3,
+          "reverse": "5",
+          "tail": 2
+        }
+      ],
+      "currents": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "elimination": {
+        "method": "exact Gauss-Jordan; target vector is not an input",
+        "normalized_system_determinant": "-400",
+        "pivots_before_row_normalization": [
+          "-4",
+          "-5",
+          "-10",
+          "2"
+        ],
+        "replaced_stationary_row": 3,
+        "row_swaps": 0
+      },
+      "exp_affinities": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "exp_total_cycle_affinity": "1",
+      "forces": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "generator": [
+        [
+          "-4",
+          "2",
+          "2",
+          "0"
+        ],
+        [
+          "1",
+          "-11/2",
+          "9/2",
+          "0"
+        ],
+        [
+          "2/3",
+          "3",
+          "-41/3",
+          "10"
+        ],
+        [
+          "0",
+          "0",
+          "5",
+          "-5"
+        ]
+      ],
+      "raw_weights_for_current_table": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "stationary_residual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "stationary_solution": [
+        "1/12",
+        "1/6",
+        "1/4",
+        "1/2"
+      ],
+      "vertices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "zero_current_channels_with_positive_rates": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "check": "frozen manuscript SHA-256 binding",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: dimensions",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: connected support",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: current balance",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: displayed force table",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: displayed current table",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: positive directions 01",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: fixed K 01",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: positive directions 02",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: fixed K 02",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: positive directions 03",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: fixed K 03",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: positive directions 12",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: fixed K 12",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: positive directions 23",
+      "passed": true
+    },
+    {
+      "check": "diamond.p: fixed K 23",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: dimensions",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: connected support",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: current balance",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: displayed force table",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: displayed current table",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: positive directions 01",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: fixed K 01",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: positive directions 02",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: fixed K 02",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: positive directions 03",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: fixed K 03",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: positive directions 12",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: fixed K 12",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: positive directions 23",
+      "passed": true
+    },
+    {
+      "check": "diamond.q: fixed K 23",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: dimensions",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: connected support",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: current balance",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: displayed current table",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: positive directions 01",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: fixed K 01",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: positive directions 02",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: fixed K 02",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: positive directions 03",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: fixed K 03",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: positive directions 12",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: fixed K 12",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: positive directions 23",
+      "passed": true
+    },
+    {
+      "check": "diamond.uniform: fixed K 23",
+      "passed": true
+    },
+    {
+      "check": "diamond.midpoint: exact positive coordinate square certificates",
+      "passed": true
+    },
+    {
+      "check": "diamond.midpoint: normalized geometric midpoint",
+      "passed": true
+    },
+    {
+      "check": "diamond.midpoint: common positive normalization square",
+      "passed": true
+    },
+    {
+      "check": "diamond.cut: proper nonempty cut",
+      "passed": true
+    },
+    {
+      "check": "diamond.cut: nonempty boundary",
+      "passed": true
+    },
+    {
+      "check": "diamond.cut: strict source",
+      "passed": true
+    },
+    {
+      "check": "diamond: vertex-1 balance is -(c01+c12)/10",
+      "passed": true
+    },
+    {
+      "check": "diamond: exp(min absolute endpoint affinity)=4/3",
+      "passed": true
+    },
+    {
+      "check": "diamond: mu > delta/2 by exact exponent comparison",
+      "passed": true
+    },
+    {
+      "check": "diamond.rate_interval: exact extrema",
+      "passed": true
+    },
+    {
+      "check": "diamond.rate_interval: exact common scaled interval",
+      "passed": true
+    },
+    {
+      "check": "diamond.rate_interval: time scaling is exactly a scalar generator multiple",
+      "passed": true
+    },
+    {
+      "check": "diamond.rate_interval: time scaling is exactly a scalar generator multiple",
+      "passed": true
+    },
+    {
+      "check": "diamond.hilbert: exp(d_H(uniform,r))=3/2",
+      "passed": true
+    },
+    {
+      "check": "diamond.hilbert: all physical peak channels have K=1",
+      "passed": true
+    },
+    {
+      "check": "diamond.hilbert: each source margin exponent is exactly 3/2",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: dimensions",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: connected support",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: current balance",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: displayed current table",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: positive directions AB_high",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: fixed K AB_high",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: positive directions AB_low",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: fixed K AB_low",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: positive directions Av",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: fixed K Av",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: positive directions vB",
+      "passed": true
+    },
+    {
+      "check": "parallel.p: fixed K vB",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: dimensions",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: connected support",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: current balance",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: displayed current table",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: positive directions AB_high",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: fixed K AB_high",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: positive directions AB_low",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: fixed K AB_low",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: positive directions Av",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: fixed K Av",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: positive directions vB",
+      "passed": true
+    },
+    {
+      "check": "parallel.q: fixed K vB",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: dimensions",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: connected support",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: current balance",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: displayed current table",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: positive directions AB_high",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: fixed K AB_high",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: positive directions AB_low",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: fixed K AB_low",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: positive directions Av",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: fixed K Av",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: positive directions vB",
+      "passed": true
+    },
+    {
+      "check": "parallel.uniform: fixed K vB",
+      "passed": true
+    },
+    {
+      "check": "parallel.midpoint: exact positive coordinate square certificates",
+      "passed": true
+    },
+    {
+      "check": "parallel.midpoint: normalized geometric midpoint",
+      "passed": true
+    },
+    {
+      "check": "parallel.midpoint: common positive normalization square",
+      "passed": true
+    },
+    {
+      "check": "parallel.cut: proper nonempty cut",
+      "passed": true
+    },
+    {
+      "check": "parallel.cut: nonempty boundary",
+      "passed": true
+    },
+    {
+      "check": "parallel.cut: strict source",
+      "passed": true
+    },
+    {
+      "check": "parallel: vertex-v balance is -(cAv+cvB)/7",
+      "passed": true
+    },
+    {
+      "check": "parallel.rate_interval: exact extrema",
+      "passed": true
+    },
+    {
+      "check": "parallel.rate_interval: exact common scaled interval",
+      "passed": true
+    },
+    {
+      "check": "parallel.rate_interval: time scaling is exactly a scalar generator multiple",
+      "passed": true
+    },
+    {
+      "check": "parallel.rate_interval: time scaling is exactly a scalar generator multiple",
+      "passed": true
+    },
+    {
+      "check": "parallel.hilbert: exp(d_H(uniform,r))=3/2",
+      "passed": true
+    },
+    {
+      "check": "parallel.hilbert: all physical peak channels have K=1",
+      "passed": true
+    },
+    {
+      "check": "parallel.hilbert: each source margin exponent is exactly 3/2",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: dimensions",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: connected support",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: current balance",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: positive directions c0",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: fixed K c0",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: positive directions c1",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: fixed K c1",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: positive directions c2",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: fixed K c2",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: positive directions c3",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: fixed K c3",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: cycle affinity exponent",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: bridge affinity zero",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: all coherent cycle signs",
+      "passed": true
+    },
+    {
+      "check": "cactus.positive: common cycle current",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: dimensions",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: connected support",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: current balance",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: positive directions c0",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: fixed K c0",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: positive directions c1",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: fixed K c1",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: positive directions c2",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: fixed K c2",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: positive directions c3",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: fixed K c3",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: cycle affinity exponent",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: bridge affinity zero",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: all coherent cycle signs",
+      "passed": true
+    },
+    {
+      "check": "cactus.zero: common cycle current",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: dimensions",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: connected support",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: current balance",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: positive directions c0",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: fixed K c0",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: positive directions c1",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: fixed K c1",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: positive directions c2",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: fixed K c2",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: positive directions c3",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: fixed K c3",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: cycle affinity exponent",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: bridge affinity zero",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: all coherent cycle signs",
+      "passed": true
+    },
+    {
+      "check": "cactus.negative: common cycle current",
+      "passed": true
+    },
+    {
+      "check": "cactus.boundary: one zero cycle affinity, positive total",
+      "passed": true
+    },
+    {
+      "check": "cactus.boundary: proper nonempty cut",
+      "passed": true
+    },
+    {
+      "check": "cactus.boundary: nonempty boundary",
+      "passed": true
+    },
+    {
+      "check": "cactus.boundary: weak source",
+      "passed": true
+    },
+    {
+      "check": "bridge: exact eta construction is interior",
+      "passed": true
+    },
+    {
+      "check": "bridge: all positive weights sum to one",
+      "passed": true
+    },
+    {
+      "check": "bridge: exact strict weighted mean",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: dimensions",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: connected support",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: current balance",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: positive directions bundle0",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: fixed K bundle0",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: positive directions bundle1",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: fixed K bundle1",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: positive directions bundle2",
+      "passed": true
+    },
+    {
+      "check": "bridge.interior: fixed K bundle2",
+      "passed": true
+    },
+    {
+      "check": "bridge: solved stationary quotient equals weighted mean",
+      "passed": true
+    },
+    {
+      "check": "bridge.lower_boundary: proper nonempty cut",
+      "passed": true
+    },
+    {
+      "check": "bridge.lower_boundary: nonempty boundary",
+      "passed": true
+    },
+    {
+      "check": "bridge.lower_boundary: weak source",
+      "passed": true
+    },
+    {
+      "check": "bridge.upper_boundary: proper nonempty cut",
+      "passed": true
+    },
+    {
+      "check": "bridge.upper_boundary: nonempty boundary",
+      "passed": true
+    },
+    {
+      "check": "bridge.upper_boundary: weak source",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: dimensions",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: connected support",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: current balance",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: displayed current table",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: positive directions equal0",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: fixed K equal0",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: positive directions equal1",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: fixed K equal1",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: positive directions equal2",
+      "passed": true
+    },
+    {
+      "check": "bridge.constant: fixed K equal2",
+      "passed": true
+    },
+    {
+      "check": "bridge: constant bundle has the stated singleton quotient",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: dimensions",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: connected support",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: current balance",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: positive directions 01",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: fixed K 01",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: positive directions 02",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: fixed K 02",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: positive directions 03",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: fixed K 03",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: positive directions 12",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: fixed K 12",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: positive directions 23",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: fixed K 23",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: positive directions 14_forest",
+      "passed": true
+    },
+    {
+      "check": "theta.base.p: fixed K 14_forest",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: dimensions",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: connected support",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: claimed target matched",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: current balance",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: positive directions 01",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: fixed K 01",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: positive directions 02",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: fixed K 02",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: positive directions 03",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: fixed K 03",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: positive directions 12",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: fixed K 12",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: positive directions 23",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: fixed K 23",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: positive directions 14_forest",
+      "passed": true
+    },
+    {
+      "check": "theta.base.q: fixed K 14_forest",
+      "passed": true
+    },
+    {
+      "check": "theta.base.midpoint: exact positive coordinate square certificates",
+      "passed": true
+    },
+    {
+      "check": "theta.base.midpoint: normalized geometric midpoint",
+      "passed": true
+    },
+    {
+      "check": "theta.base.midpoint: common positive normalization square",
+      "passed": true
+    },
+    {
+      "check": "theta.base.cut: proper nonempty cut",
+      "passed": true
+    },
+    {
+      "check": "theta.base.cut: nonempty boundary",
+      "passed": true
+    },
+    {
+      "check": "theta.base.cut: strict source",
+      "passed": true
+    },
+    {
+      "check": "theta.base: exactly two selected cut channels",
+      "passed": true
+    },
+    {
+      "check": "theta: all ten edges of the complete five-vertex graph retained",
+      "passed": true
+    },
+    {
+      "check": "theta: prescribed missing-edge outward ratio 04_restored",
+      "passed": true
+    },
+    {
+      "check": "theta: prescribed missing-edge outward ratio 13_restored",
+      "passed": true
+    },
+    {
+      "check": "theta: prescribed missing-edge outward ratio 24_restored",
+      "passed": true
+    },
+    {
+      "check": "theta: prescribed missing-edge outward ratio 34_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: dimensions",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: connected support",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: current balance",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 01",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 01",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 02",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 02",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 03",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 03",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 12",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 12",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 23",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 23",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 14_forest",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 14_forest",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 04_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 04_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 13_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 13_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 24_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 24_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: positive directions 34_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.p.1/100: fixed K 34_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: dimensions",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: distinct physical channel identities",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: every factor positive",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: zero row sums",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: nonnegative off-diagonals",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: connected support",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive normalized solution",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: every original Q^T equation",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: independent incidence and matrix balances agree",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: current balance",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 01",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 01",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 02",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 02",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 03",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 03",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 12",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 12",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 23",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 23",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 14_forest",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 14_forest",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 04_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 04_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 13_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 13_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 24_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 24_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: positive directions 34_restored",
+      "passed": true
+    },
+    {
+      "check": "theta.positive.q.1/100: fixed K 34_restored",
+      "passed": true
+    },
+    {
+      "check": "theta: a strictly positive rational epsilon retains the cut",
+      "passed": true
+    },
+    {
+      "check": "theta: all six full-graph crossing channels included",
+      "passed": true
+    },
+    {
+      "check": "source bytes unchanged during execution",
+      "passed": true
+    }
+  ],
+  "checks_passed": 399,
+  "checks_total": 399,
+  "counting_note": "Counts are this execution's named operations; categories can overlap and are not the historical 8+8+3.",
+  "current_run_counts": {
+    "bridge_boundary_exclusion_examples": 2,
+    "bridge_bundle_finite_examples": 2,
+    "cactus_boundary_exclusion_examples": 1,
+    "cactus_sign_representatives": 3,
+    "claimed_stationary_targets_independently_matched": 13,
+    "endpoint_rate_interval_certificates": 2,
+    "exact_hilbert_attainment_certificates": 2,
+    "full_positive_restored_theta_witnesses": 1,
+    "general_midpoint_cut_square_certificates": 1,
+    "manuscript_counterexample_families": 2,
+    "positive_rate_realizations_checked": 15,
+    "rational_midpoint_square_certificates": 3,
+    "stationary_systems_independently_solved": 15,
+    "strict_cut_certificates": 3,
+    "theta_positive_epsilon_trials_attempted": 1,
+    "weak_cut_certificates": 3
+  },
+  "kind": "post_recovery_exact_finite_reproduction",
+  "manuscript_witnesses": {
+    "diamond": {
+      "endpoint_rates": {
+        "applies_to": "the two displayed endpoint channel generators only",
+        "common_scale": "1/4",
+        "maximum": "4",
+        "minimum": "1/62",
+        "present_directed_rates_count": 20,
+        "scaled_maximum": "1",
+        "scaled_minimum": "1/248"
+      },
+      "hilbert": {
+        "exact_distance": "log(3/2)",
+        "exp_distance": "3/2",
+        "maximum_quotient": "5/4",
+        "minimum_quotient": "5/6",
+        "scope": "Exact attainment and lower-bound input certificates. The universal Hilbert-ball exclusion argument is the manuscript proof, not numerical optimization over the attainable set.",
+        "source_neighbor_ratio_margins": [
+          "3/2",
+          "3/2"
+        ],
+        "uniform_over_midpoint": [
+          "5/4",
+          "5/6",
+          "5/4",
+          "5/6"
+        ]
+      },
+      "manuscript_sections": [
+        "2.6-2.10",
+        "5.1",
+        "5.3",
+        "5.4"
+      ],
+      "midpoint": {
+        "endpoint_coordinate_products": [
+          "4/121",
+          "9/121",
+          "4/121",
+          "9/121"
+        ],
+        "midpoint_squared_over_endpoint_product": [
+          "121/100",
+          "121/100",
+          "121/100",
+          "121/100"
+        ],
+        "normalized_midpoint": [
+          "1/5",
+          "3/10",
+          "1/5",
+          "3/10"
+        ],
+        "positive_rational_square_roots": [
+          "2/11",
+          "3/11",
+          "2/11",
+          "3/11"
+        ],
+        "root_sum": "10/11"
+      },
+      "p": {
+        "channel_rates": [
+          {
+            "K": "1",
+            "channel": "01",
+            "factor": "1/2",
+            "forward": "1/2",
+            "forward_over_reverse": "1",
+            "head": 1,
+            "reverse": "1/2",
+            "tail": 0
+          },
+          {
+            "K": "8",
+            "channel": "02",
+            "factor": "1/2",
+            "forward": "4",
+            "forward_over_reverse": "8",
+            "head": 2,
+            "reverse": "1/2",
+            "tail": 0
+          },
+          {
+            "K": "1/2",
+            "channel": "03",
+            "factor": "2/5",
+            "forward": "1/5",
+            "forward_over_reverse": "1/2",
+            "head": 3,
+            "reverse": "2/5",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "12",
+            "factor": "1",
+            "forward": "1",
+            "forward_over_reverse": "1",
+            "head": 2,
+            "reverse": "1",
+            "tail": 1
+          },
+          {
+            "K": "4",
+            "channel": "23",
+            "factor": "1/13",
+            "forward": "4/13",
+            "forward_over_reverse": "4",
+            "head": 3,
+            "reverse": "1/13",
+            "tail": 2
+          }
+        ],
+        "currents": [
+          "-1",
+          "2",
+          "-1",
+          "-1",
+          "1"
+        ],
+        "elimination": {
+          "method": "exact Gauss-Jordan; target vector is not an input",
+          "normalized_system_determinant": "-2233/260",
+          "pivots_before_row_normalization": [
+            "-47/10",
+            "-68/47",
+            "-609/1768",
+            "11/3"
+          ],
+          "replaced_stationary_row": 3,
+          "row_swaps": 0
+        },
+        "exp_affinities": [
+          "1/3",
+          "2",
+          "1/6",
+          "3/4",
+          "16/3"
+        ],
+        "forces": [
+          "-2",
+          "4",
+          "-5/2",
+          "-1",
+          "13"
+        ],
+        "generator": [
+          [
+            "-47/10",
+            "1/2",
+            "4",
+            "1/5"
+          ],
+          [
+            "1/2",
+            "-3/2",
+            "1",
+            "0"
+          ],
+          [
+            "1/2",
+            "1",
+            "-47/26",
+            "4/13"
+          ],
+          [
+            "2/5",
+            "0",
+            "1/13",
+            "-31/65"
+          ]
+        ],
+        "raw_weights_for_current_table": [
+          "1",
+          "3",
+          "4",
+          "3"
+        ],
+        "stationary_residual": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "stationary_solution": [
+          "1/11",
+          "3/11",
+          "4/11",
+          "3/11"
+        ],
+        "vertices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "zero_current_channels_with_positive_rates": []
+      },
+      "q": {
+        "channel_rates": [
+          {
+            "K": "1",
+            "channel": "01",
+            "factor": "1/2",
+            "forward": "1/2",
+            "forward_over_reverse": "1",
+            "head": 1,
+            "reverse": "1/2",
+            "tail": 0
+          },
+          {
+            "K": "8",
+            "channel": "02",
+            "factor": "1/62",
+            "forward": "4/31",
+            "forward_over_reverse": "8",
+            "head": 2,
+            "reverse": "1/62",
+            "tail": 0
+          },
+          {
+            "K": "1/2",
+            "channel": "03",
+            "factor": "1",
+            "forward": "1/2",
+            "forward_over_reverse": "1/2",
+            "head": 3,
+            "reverse": "1",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "12",
+            "factor": "1/4",
+            "forward": "1/4",
+            "forward_over_reverse": "1",
+            "head": 2,
+            "reverse": "1/4",
+            "tail": 1
+          },
+          {
+            "K": "4",
+            "channel": "23",
+            "factor": "1",
+            "forward": "4",
+            "forward_over_reverse": "4",
+            "head": 3,
+            "reverse": "1",
+            "tail": 2
+          }
+        ],
+        "currents": [
+          "1/2",
+          "1/2",
+          "-1",
+          "1/2",
+          "1"
+        ],
+        "elimination": {
+          "method": "exact Gauss-Jordan; target vector is not an input",
+          "normalized_system_determinant": "-2233/248",
+          "pivots_before_row_normalization": [
+            "-35/31",
+            "-37/70",
+            "-609/148",
+            "11/3"
+          ],
+          "replaced_stationary_row": 3,
+          "row_swaps": 0
+        },
+        "exp_affinities": [
+          "4/3",
+          "32",
+          "2/3",
+          "3",
+          "4/3"
+        ],
+        "forces": [
+          "1",
+          "31",
+          "-1",
+          "2",
+          "1"
+        ],
+        "generator": [
+          [
+            "-35/31",
+            "1/2",
+            "4/31",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "-3/4",
+            "1/4",
+            "0"
+          ],
+          [
+            "1/62",
+            "1/4",
+            "-529/124",
+            "4"
+          ],
+          [
+            "1",
+            "0",
+            "1",
+            "-2"
+          ]
+        ],
+        "raw_weights_for_current_table": [
+          "4",
+          "3",
+          "1",
+          "3"
+        ],
+        "stationary_residual": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "stationary_solution": [
+          "4/11",
+          "3/11",
+          "1/11",
+          "3/11"
+        ],
+        "vertices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "zero_current_channels_with_positive_rates": []
+      },
+      "robustness_constants": {
+        "delta": "log(4/3)",
+        "epsilon0": "log(4/3)/6",
+        "exp_absolute_endpoint_affinities": [
+          "3",
+          "2",
+          "6",
+          "4/3",
+          "16/3",
+          "4/3",
+          "32",
+          "3/2",
+          "3",
+          "4/3"
+        ],
+        "exp_delta": "4/3",
+        "exp_mu": "3/2",
+        "mu": "log(3/2)",
+        "scope": "Exact constants only; the universal perturbation-neighborhood proof remains in section 5.3.",
+        "strict_margin_check": "(3/2)^2 > 4/3"
+      },
+      "strict_source_cut": {
+        "balance_identity": "sum_{i in S}(Q^T x)_i = -sum_e c_e * outward_force_e",
+        "boundary": [
+          {
+            "channel": "01",
+            "outward_force_coefficient": "1/10"
+          },
+          {
+            "channel": "12",
+            "outward_force_coefficient": "1/10"
+          }
+        ],
+        "excludes_every_strictly_positive_factor_assignment": true,
+        "source_vertices": [
+          1
+        ],
+        "strict": true
+      },
+      "uniform": {
+        "channel_rates": [
+          {
+            "K": "1",
+            "channel": "01",
+            "factor": "1",
+            "forward": "1",
+            "forward_over_reverse": "1",
+            "head": 1,
+            "reverse": "1",
+            "tail": 0
+          },
+          {
+            "K": "8",
+            "channel": "02",
+            "factor": "1/7",
+            "forward": "8/7",
+            "forward_over_reverse": "8",
+            "head": 2,
+            "reverse": "1/7",
+            "tail": 0
+          },
+          {
+            "K": "1/2",
+            "channel": "03",
+            "factor": "2",
+            "forward": "1",
+            "forward_over_reverse": "1/2",
+            "head": 3,
+            "reverse": "2",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "12",
+            "factor": "1",
+            "forward": "1",
+            "forward_over_reverse": "1",
+            "head": 2,
+            "reverse": "1",
+            "tail": 1
+          },
+          {
+            "K": "4",
+            "channel": "23",
+            "factor": "1/3",
+            "forward": "4/3",
+            "forward_over_reverse": "4",
+            "head": 3,
+            "reverse": "1/3",
+            "tail": 2
+          }
+        ],
+        "currents": [
+          "0",
+          "1",
+          "-1",
+          "0",
+          "1"
+        ],
+        "elimination": {
+          "method": "exact Gauss-Jordan; target vector is not an input",
+          "normalized_system_determinant": "-100/3",
+          "pivots_before_row_normalization": [
+            "-22/7",
+            "-37/22",
+            "-175/111",
+            "4"
+          ],
+          "replaced_stationary_row": 3,
+          "row_swaps": 0
+        },
+        "exp_affinities": [
+          "1",
+          "8",
+          "1/2",
+          "1",
+          "4"
+        ],
+        "forces": [
+          "0",
+          "7",
+          "-1/2",
+          "0",
+          "3"
+        ],
+        "generator": [
+          [
+            "-22/7",
+            "1",
+            "8/7",
+            "1"
+          ],
+          [
+            "1",
+            "-2",
+            "1",
+            "0"
+          ],
+          [
+            "1/7",
+            "1",
+            "-52/21",
+            "4/3"
+          ],
+          [
+            "2",
+            "0",
+            "1/3",
+            "-7/3"
+          ]
+        ],
+        "raw_weights_for_current_table": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "stationary_residual": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "stationary_solution": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "vertices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "zero_current_channels_with_positive_rates": [
+          "01",
+          "12"
+        ]
+      }
+    },
+    "parallel_three_state": {
+      "endpoint_rates": {
+        "applies_to": "the two displayed endpoint channel generators only",
+        "common_scale": "1/16",
+        "maximum": "16",
+        "minimum": "1/31",
+        "present_directed_rates_count": 16,
+        "scaled_maximum": "1",
+        "scaled_minimum": "1/496"
+      },
+      "hilbert": {
+        "exact_distance": "log(3/2)",
+        "exp_distance": "3/2",
+        "maximum_quotient": "7/6",
+        "minimum_quotient": "7/9",
+        "scope": "Exact attainment and lower-bound input certificates. The universal Hilbert-ball exclusion argument is the manuscript proof, not numerical optimization over the attainable set.",
+        "source_neighbor_ratio_margins": [
+          "3/2",
+          "3/2"
+        ],
+        "uniform_over_midpoint": [
+          "7/6",
+          "7/6",
+          "7/9"
+        ]
+      },
+      "manuscript_sections": [
+        "7.3"
+      ],
+      "midpoint": {
+        "endpoint_coordinate_products": [
+          "1/16",
+          "1/16",
+          "9/64"
+        ],
+        "midpoint_squared_over_endpoint_product": [
+          "64/49",
+          "64/49",
+          "64/49"
+        ],
+        "normalized_midpoint": [
+          "2/7",
+          "2/7",
+          "3/7"
+        ],
+        "positive_rational_square_roots": [
+          "1/4",
+          "1/4",
+          "3/8"
+        ],
+        "root_sum": "7/8"
+      },
+      "p": {
+        "channel_rates": [
+          {
+            "K": "8",
+            "channel": "AB_high",
+            "factor": "1/2",
+            "forward": "4",
+            "forward_over_reverse": "8",
+            "head": 1,
+            "reverse": "1/2",
+            "tail": 0
+          },
+          {
+            "K": "1/8",
+            "channel": "AB_low",
+            "factor": "8/31",
+            "forward": "1/31",
+            "forward_over_reverse": "1/8",
+            "head": 1,
+            "reverse": "8/31",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "Av",
+            "factor": "1/2",
+            "forward": "1/2",
+            "forward_over_reverse": "1",
+            "head": 2,
+            "reverse": "1/2",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "vB",
+            "factor": "1",
+            "forward": "1",
+            "forward_over_reverse": "1",
+            "head": 1,
+            "reverse": "1",
+            "tail": 2
+          }
+        ],
+        "currents": [
+          "2",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "elimination": {
+          "method": "exact Gauss-Jordan; target vector is not an input",
+          "normalized_system_determinant": "406/31",
+          "pivots_before_row_normalization": [
+            "-281/62",
+            "-609/562",
+            "8/3"
+          ],
+          "replaced_stationary_row": 2,
+          "row_swaps": 0
+        },
+        "exp_affinities": [
+          "2",
+          "1/32",
+          "1/3",
+          "3/4"
+        ],
+        "forces": [
+          "4",
+          "-31/8",
+          "-2",
+          "-1"
+        ],
+        "generator": [
+          [
+            "-281/62",
+            "125/31",
+            "1/2"
+          ],
+          [
+            "47/62",
+            "-109/62",
+            "1"
+          ],
+          [
+            "1/2",
+            "1",
+            "-3/2"
+          ]
+        ],
+        "raw_weights_for_current_table": [
+          "1",
+          "4",
+          "3"
+        ],
+        "stationary_residual": [
+          "0",
+          "0",
+          "0"
+        ],
+        "stationary_solution": [
+          "1/8",
+          "1/2",
+          "3/8"
+        ],
+        "vertices": [
+          0,
+          1,
+          2
+        ],
+        "zero_current_channels_with_positive_rates": []
+      },
+      "q": {
+        "channel_rates": [
+          {
+            "K": "8",
+            "channel": "AB_high",
+            "factor": "4/31",
+            "forward": "32/31",
+            "forward_over_reverse": "8",
+            "head": 1,
+            "reverse": "4/31",
+            "tail": 0
+          },
+          {
+            "K": "1/8",
+            "channel": "AB_low",
+            "factor": "16",
+            "forward": "2",
+            "forward_over_reverse": "1/8",
+            "head": 1,
+            "reverse": "16",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "Av",
+            "factor": "4",
+            "forward": "4",
+            "forward_over_reverse": "1",
+            "head": 2,
+            "reverse": "4",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "vB",
+            "factor": "2",
+            "forward": "2",
+            "forward_over_reverse": "1",
+            "head": 1,
+            "reverse": "2",
+            "tail": 2
+          }
+        ],
+        "currents": [
+          "1",
+          "-2",
+          "1",
+          "1"
+        ],
+        "elimination": {
+          "method": "exact Gauss-Jordan; target vector is not an input",
+          "normalized_system_determinant": "6496/31",
+          "pivots_before_row_normalization": [
+            "-218/31",
+            "-1218/109",
+            "8/3"
+          ],
+          "replaced_stationary_row": 2,
+          "row_swaps": 0
+        },
+        "exp_affinities": [
+          "32",
+          "1/2",
+          "4/3",
+          "3"
+        ],
+        "forces": [
+          "31/4",
+          "-1/8",
+          "1/4",
+          "1/2"
+        ],
+        "generator": [
+          [
+            "-218/31",
+            "94/31",
+            "4"
+          ],
+          [
+            "500/31",
+            "-562/31",
+            "2"
+          ],
+          [
+            "4",
+            "2",
+            "-6"
+          ]
+        ],
+        "raw_weights_for_current_table": [
+          "1",
+          "1/4",
+          "3/4"
+        ],
+        "stationary_residual": [
+          "0",
+          "0",
+          "0"
+        ],
+        "stationary_solution": [
+          "1/2",
+          "1/8",
+          "3/8"
+        ],
+        "vertices": [
+          0,
+          1,
+          2
+        ],
+        "zero_current_channels_with_positive_rates": []
+      },
+      "strict_source_cut": {
+        "balance_identity": "sum_{i in S}(Q^T x)_i = -sum_e c_e * outward_force_e",
+        "boundary": [
+          {
+            "channel": "Av",
+            "outward_force_coefficient": "1/7"
+          },
+          {
+            "channel": "vB",
+            "outward_force_coefficient": "1/7"
+          }
+        ],
+        "excludes_every_strictly_positive_factor_assignment": true,
+        "source_vertices": [
+          2
+        ],
+        "strict": true
+      },
+      "uniform": {
+        "channel_rates": [
+          {
+            "K": "8",
+            "channel": "AB_high",
+            "factor": "1",
+            "forward": "8",
+            "forward_over_reverse": "8",
+            "head": 1,
+            "reverse": "1",
+            "tail": 0
+          },
+          {
+            "K": "1/8",
+            "channel": "AB_low",
+            "factor": "8",
+            "forward": "1",
+            "forward_over_reverse": "1/8",
+            "head": 1,
+            "reverse": "8",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "Av",
+            "factor": "1",
+            "forward": "1",
+            "forward_over_reverse": "1",
+            "head": 2,
+            "reverse": "1",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "vB",
+            "factor": "1",
+            "forward": "1",
+            "forward_over_reverse": "1",
+            "head": 1,
+            "reverse": "1",
+            "tail": 2
+          }
+        ],
+        "currents": [
+          "7",
+          "-7",
+          "0",
+          "0"
+        ],
+        "elimination": {
+          "method": "exact Gauss-Jordan; target vector is not an input",
+          "normalized_system_determinant": "57",
+          "pivots_before_row_normalization": [
+            "-10",
+            "-19/10",
+            "3"
+          ],
+          "replaced_stationary_row": 2,
+          "row_swaps": 0
+        },
+        "exp_affinities": [
+          "8",
+          "1/8",
+          "1",
+          "1"
+        ],
+        "forces": [
+          "7",
+          "-7/8",
+          "0",
+          "0"
+        ],
+        "generator": [
+          [
+            "-10",
+            "9",
+            "1"
+          ],
+          [
+            "9",
+            "-10",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "-2"
+          ]
+        ],
+        "raw_weights_for_current_table": [
+          "1",
+          "1",
+          "1"
+        ],
+        "stationary_residual": [
+          "0",
+          "0",
+          "0"
+        ],
+        "stationary_solution": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "vertices": [
+          0,
+          1,
+          2
+        ],
+        "zero_current_channels_with_positive_rates": [
+          "Av",
+          "vB"
+        ]
+      }
+    }
+  },
+  "schema_version": 1,
+  "scope": {
+    "finite_certificates_only": true,
+    "general_theorems_remain_supported_by_manuscript_proofs": true,
+    "lean_implemented_or_verified": false,
+    "new_mathematical_result_claimed": false
+  },
+  "status": "PASS",
+  "theta_full_positive_restoration": {
+    "accepted_full_positive_witness": {
+      "epsilon": "1/100",
+      "midpoint_cut_square_certificate": {
+        "all_strictly_outward": true,
+        "boundary": [
+          {
+            "channel": "01",
+            "squared_outward_flux_ratio": "23352971254263046449/10890945015425255216",
+            "strictly_outward": true
+          },
+          {
+            "channel": "12",
+            "squared_outward_flux_ratio": "23352971254263046449/10908397764122302496",
+            "strictly_outward": true
+          },
+          {
+            "channel": "04_restored",
+            "squared_outward_flux_ratio": "1159905824040813568/311499486670002003",
+            "strictly_outward": true
+          },
+          {
+            "channel": "13_restored",
+            "squared_outward_flux_ratio": "2259964960089972237/614177682099645287",
+            "strictly_outward": true
+          },
+          {
+            "channel": "24_restored",
+            "squared_outward_flux_ratio": "34217221809204000256/9203960613478192731",
+            "strictly_outward": true
+          },
+          {
+            "channel": "34_restored",
+            "squared_outward_flux_ratio": "68434443618408000512/19039508145089003897",
+            "strictly_outward": true
+          }
+        ],
+        "normalized_midpoint_definition": "r_i=sqrt(p_i*q_i)/sum_j sqrt(p_j*q_j)",
+        "raw_midpoint_squared_weights": [
+          "21781890030850510432/1046866805965180977175",
+          "46705942508526092898/1046866805965180977175",
+          "21816795528244604992/1046866805965180977175",
+          "152316065160712031176/3140600417895542931525",
+          "136868887236816001024/3140600417895542931525"
+        ],
+        "source_vertices": [
+          1,
+          4
+        ]
+      },
+      "p": {
+        "channel_rates": [
+          {
+            "K": "1",
+            "channel": "01",
+            "factor": "1/2",
+            "forward": "1/2",
+            "forward_over_reverse": "1",
+            "head": 1,
+            "reverse": "1/2",
+            "tail": 0
+          },
+          {
+            "K": "8",
+            "channel": "02",
+            "factor": "1/2",
+            "forward": "4",
+            "forward_over_reverse": "8",
+            "head": 2,
+            "reverse": "1/2",
+            "tail": 0
+          },
+          {
+            "K": "1/2",
+            "channel": "03",
+            "factor": "2/5",
+            "forward": "1/5",
+            "forward_over_reverse": "1/2",
+            "head": 3,
+            "reverse": "2/5",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "12",
+            "factor": "1",
+            "forward": "1",
+            "forward_over_reverse": "1",
+            "head": 2,
+            "reverse": "1",
+            "tail": 1
+          },
+          {
+            "K": "4",
+            "channel": "23",
+            "factor": "1/13",
+            "forward": "4/13",
+            "forward_over_reverse": "4",
+            "head": 3,
+            "reverse": "1/13",
+            "tail": 2
+          },
+          {
+            "K": "1",
+            "channel": "14_forest",
+            "factor": "1",
+            "forward": "1",
+            "forward_over_reverse": "1",
+            "head": 4,
+            "reverse": "1",
+            "tail": 1
+          },
+          {
+            "K": "3/4",
+            "channel": "04_restored",
+            "factor": "1/100",
+            "forward": "3/400",
+            "forward_over_reverse": "3/4",
+            "head": 4,
+            "reverse": "1/100",
+            "tail": 0
+          },
+          {
+            "K": "2",
+            "channel": "13_restored",
+            "factor": "1/100",
+            "forward": "1/50",
+            "forward_over_reverse": "2",
+            "head": 3,
+            "reverse": "1/100",
+            "tail": 1
+          },
+          {
+            "K": "3/4",
+            "channel": "24_restored",
+            "factor": "1/100",
+            "forward": "3/400",
+            "forward_over_reverse": "3/4",
+            "head": 4,
+            "reverse": "1/100",
+            "tail": 2
+          },
+          {
+            "K": "1/2",
+            "channel": "34_restored",
+            "factor": "1/100",
+            "forward": "1/200",
+            "forward_over_reverse": "1/2",
+            "head": 4,
+            "reverse": "1/100",
+            "tail": 3
+          }
+        ],
+        "currents": [
+          "-11594318797/166113369170",
+          "12072385672/83056684585",
+          "-30731895104/415283422925",
+          "-6171598763/83056684585",
+          "1179277956/16611336917",
+          "41280769/16611336917",
+          "-1288472527/830566845850",
+          "336071039/166113369170",
+          "4397129/83056684585",
+          "-819537213/830566845850"
+        ],
+        "elimination": {
+          "method": "exact Gauss-Jordan; target vector is not an input",
+          "normalized_system_determinant": "49834010751/4160000000",
+          "pivots_before_row_normalization": [
+            "-1883/400",
+            "-116129/47075",
+            "-36328587/46451600",
+            "-1085947264/3935596925",
+            "83056684585/17375156224"
+          ],
+          "replaced_stationary_row": 4,
+          "row_swaps": 0
+        },
+        "exp_affinities": [
+          "5987241272/17581560069",
+          "2993620636/1484572427",
+          "748405159/4589892047",
+          "17581560069/23753158832",
+          "1827166064/353068619",
+          "17581560069/17375156224",
+          "2245215477/8687578112",
+          "17581560069/9179784094",
+          "4453717281/4343789056",
+          "4589892047/8687578112"
+        ],
+        "forces": [
+          "-11594318797/83056684585",
+          "24144771344/83056684585",
+          "-15365947552/83056684585",
+          "-6171598763/83056684585",
+          "15330613428/16611336917",
+          "41280769/16611336917",
+          "-2576945054/16611336917",
+          "3360710390/16611336917",
+          "87942580/16611336917",
+          "-1639074426/16611336917"
+        ],
+        "generator": [
+          [
+            "-1883/400",
+            "1/2",
+            "4",
+            "1/5",
+            "3/400"
+          ],
+          [
+            "1/2",
+            "-63/25",
+            "1",
+            "1/50",
+            "1"
+          ],
+          [
+            "1/2",
+            "1",
+            "-9439/5200",
+            "4/13",
+            "3/400"
+          ],
+          [
+            "2/5",
+            "1/100",
+            "1/13",
+            "-1279/2600",
+            "1/200"
+          ],
+          [
+            "1/100",
+            "1",
+            "1/100",
+            "1/100",
+            "-103/100"
+          ]
+        ],
+        "raw_weights_for_current_table": [
+          "5987241272/83056684585",
+          "17581560069/83056684585",
+          "23753158832/83056684585",
+          "18359568188/83056684585",
+          "17375156224/83056684585"
+        ],
+        "stationary_residual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "stationary_solution": [
+          "5987241272/83056684585",
+          "17581560069/83056684585",
+          "23753158832/83056684585",
+          "18359568188/83056684585",
+          "17375156224/83056684585"
+        ],
+        "vertices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "zero_current_channels_with_positive_rates": []
+      },
+      "q": {
+        "channel_rates": [
+          {
+            "K": "1",
+            "channel": "01",
+            "factor": "1/2",
+            "forward": "1/2",
+            "forward_over_reverse": "1",
+            "head": 1,
+            "reverse": "1/2",
+            "tail": 0
+          },
+          {
+            "K": "8",
+            "channel": "02",
+            "factor": "1/62",
+            "forward": "4/31",
+            "forward_over_reverse": "8",
+            "head": 2,
+            "reverse": "1/62",
+            "tail": 0
+          },
+          {
+            "K": "1/2",
+            "channel": "03",
+            "factor": "1",
+            "forward": "1/2",
+            "forward_over_reverse": "1/2",
+            "head": 3,
+            "reverse": "1",
+            "tail": 0
+          },
+          {
+            "K": "1",
+            "channel": "12",
+            "factor": "1/4",
+            "forward": "1/4",
+            "forward_over_reverse": "1",
+            "head": 2,
+            "reverse": "1/4",
+            "tail": 1
+          },
+          {
+            "K": "4",
+            "channel": "23",
+            "factor": "1",
+            "forward": "4",
+            "forward_over_reverse": "4",
+            "head": 3,
+            "reverse": "1",
+            "tail": 2
+          },
+          {
+            "K": "1",
+            "channel": "14_forest",
+            "factor": "1",
+            "forward": "1",
+            "forward_over_reverse": "1",
+            "head": 4,
+            "reverse": "1",
+            "tail": 1
+          },
+          {
+            "K": "3/4",
+            "channel": "04_restored",
+            "factor": "1/100",
+            "forward": "3/400",
+            "forward_over_reverse": "3/4",
+            "head": 4,
+            "reverse": "1/100",
+            "tail": 0
+          },
+          {
+            "K": "2",
+            "channel": "13_restored",
+            "factor": "1/100",
+            "forward": "1/50",
+            "forward_over_reverse": "2",
+            "head": 3,
+            "reverse": "1/100",
+            "tail": 1
+          },
+          {
+            "K": "3/4",
+            "channel": "24_restored",
+            "factor": "1/100",
+            "forward": "3/400",
+            "forward_over_reverse": "3/4",
+            "head": 4,
+            "reverse": "1/100",
+            "tail": 2
+          },
+          {
+            "K": "1/2",
+            "channel": "34_restored",
+            "factor": "1/100",
+            "forward": "1/200",
+            "forward_over_reverse": "1/2",
+            "head": 4,
+            "reverse": "1/100",
+            "tail": 3
+          }
+        ],
+        "currents": [
+          "490760557/12604245055",
+          "454611766/12604245055",
+          "-2839200368/37812735165",
+          "869025143/25208490110",
+          "545095994/7562547033",
+          "18462985/7562547033",
+          "3083399/37812735165",
+          "152858063/75625470330",
+          "-23242783/15125094066",
+          "-24860911/25208490110"
+        ],
+        "elimination": {
+          "method": "exact Gauss-Jordan; target vector is not an input",
+          "normalized_system_determinant": "249564052089/19840000000",
+          "pivots_before_row_normalization": [
+            "-14093/12400",
+            "-2184461/1409300",
+            "-3688170783/873784400",
+            "-7877275201/22352550200",
+            "37812735165/7877275201"
+          ],
+          "replaced_stationary_row": 4,
+          "row_swaps": 0
+        },
+        "exp_affinities": [
+          "1819025578/1328265021",
+          "7276102312/229619939",
+          "2728538367/4148138551",
+          "1328265021/459239878",
+          "5510878536/4148138551",
+          "7969590126/7877275201",
+          "138739239/133513139",
+          "7969590126/4148138551",
+          "2066579451/7877275201",
+          "4148138551/7877275201"
+        ],
+        "forces": [
+          "981521114/12604245055",
+          "28185929492/12604245055",
+          "-2839200368/37812735165",
+          "1738050286/12604245055",
+          "545095994/7562547033",
+          "18462985/7562547033",
+          "61667980/7562547033",
+          "1528580630/7562547033",
+          "-1162139150/7562547033",
+          "-248609110/2520849011"
+        ],
+        "generator": [
+          [
+            "-14093/12400",
+            "1/2",
+            "4/31",
+            "1/2",
+            "3/400"
+          ],
+          [
+            "1/2",
+            "-177/100",
+            "1/4",
+            "1/50",
+            "1"
+          ],
+          [
+            "1/62",
+            "1/4",
+            "-52993/12400",
+            "4",
+            "3/400"
+          ],
+          [
+            "1",
+            "1/100",
+            "1",
+            "-403/200",
+            "1/200"
+          ],
+          [
+            "1/100",
+            "1",
+            "1/100",
+            "1/100",
+            "-103/100"
+          ]
+        ],
+        "raw_weights_for_current_table": [
+          "3638051156/12604245055",
+          "2656530042/12604245055",
+          "918479756/12604245055",
+          "8296277102/37812735165",
+          "7877275201/37812735165"
+        ],
+        "stationary_residual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "stationary_solution": [
+          "3638051156/12604245055",
+          "2656530042/12604245055",
+          "918479756/12604245055",
+          "8296277102/37812735165",
+          "7877275201/37812735165"
+        ],
+        "vertices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "zero_current_channels_with_positive_rates": []
+      }
+    },
+    "base_cut": {
+      "balance_identity": "sum_{i in S}(Q^T x)_i = -sum_e c_e * outward_force_e",
+      "boundary": [
+        {
+          "channel": "01",
+          "outward_force_coefficient": "1/13"
+        },
+        {
+          "channel": "12",
+          "outward_force_coefficient": "1/13"
+        }
+      ],
+      "excludes_every_strictly_positive_factor_assignment": true,
+      "source_vertices": [
+        1,
+        4
+      ],
+      "strict": true
+    },
+    "base_midpoint": {
+      "endpoint_coordinate_products": [
+        "1/49",
+        "9/196",
+        "1/49",
+        "9/196",
+        "9/196"
+      ],
+      "midpoint_squared_over_endpoint_product": [
+        "196/169",
+        "196/169",
+        "196/169",
+        "196/169",
+        "196/169"
+      ],
+      "normalized_midpoint": [
+        "2/13",
+        "3/13",
+        "2/13",
+        "3/13",
+        "3/13"
+      ],
+      "positive_rational_square_roots": [
+        "1/7",
+        "3/14",
+        "1/7",
+        "3/14",
+        "3/14"
+      ],
+      "root_sum": "13/14"
+    },
+    "base_support_p": {
+      "channel_rates": [
+        {
+          "K": "1",
+          "channel": "01",
+          "factor": "1/2",
+          "forward": "1/2",
+          "forward_over_reverse": "1",
+          "head": 1,
+          "reverse": "1/2",
+          "tail": 0
+        },
+        {
+          "K": "8",
+          "channel": "02",
+          "factor": "1/2",
+          "forward": "4",
+          "forward_over_reverse": "8",
+          "head": 2,
+          "reverse": "1/2",
+          "tail": 0
+        },
+        {
+          "K": "1/2",
+          "channel": "03",
+          "factor": "2/5",
+          "forward": "1/5",
+          "forward_over_reverse": "1/2",
+          "head": 3,
+          "reverse": "2/5",
+          "tail": 0
+        },
+        {
+          "K": "1",
+          "channel": "12",
+          "factor": "1",
+          "forward": "1",
+          "forward_over_reverse": "1",
+          "head": 2,
+          "reverse": "1",
+          "tail": 1
+        },
+        {
+          "K": "4",
+          "channel": "23",
+          "factor": "1/13",
+          "forward": "4/13",
+          "forward_over_reverse": "4",
+          "head": 3,
+          "reverse": "1/13",
+          "tail": 2
+        },
+        {
+          "K": "1",
+          "channel": "14_forest",
+          "factor": "1",
+          "forward": "1",
+          "forward_over_reverse": "1",
+          "head": 4,
+          "reverse": "1",
+          "tail": 1
+        }
+      ],
+      "currents": [
+        "-1",
+        "2",
+        "-1",
+        "-1",
+        "1",
+        "0"
+      ],
+      "elimination": {
+        "method": "exact Gauss-Jordan; target vector is not an input",
+        "normalized_system_determinant": "1421/130",
+        "pivots_before_row_normalization": [
+          "-47/10",
+          "-115/47",
+          "-1149/1495",
+          "-203/766",
+          "14/3"
+        ],
+        "replaced_stationary_row": 4,
+        "row_swaps": 0
+      },
+      "exp_affinities": [
+        "1/3",
+        "2",
+        "1/6",
+        "3/4",
+        "16/3",
+        "1"
+      ],
+      "forces": [
+        "-2",
+        "4",
+        "-5/2",
+        "-1",
+        "13",
+        "0"
+      ],
+      "generator": [
+        [
+          "-47/10",
+          "1/2",
+          "4",
+          "1/5",
+          "0"
+        ],
+        [
+          "1/2",
+          "-5/2",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "1/2",
+          "1",
+          "-47/26",
+          "4/13",
+          "0"
+        ],
+        [
+          "2/5",
+          "0",
+          "1/13",
+          "-31/65",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1"
+        ]
+      ],
+      "raw_weights_for_current_table": [
+        "1",
+        "3",
+        "4",
+        "3",
+        "3"
+      ],
+      "stationary_residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "stationary_solution": [
+        "1/14",
+        "3/14",
+        "2/7",
+        "3/14",
+        "3/14"
+      ],
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_current_channels_with_positive_rates": [
+        "14_forest"
+      ]
+    },
+    "base_support_q": {
+      "channel_rates": [
+        {
+          "K": "1",
+          "channel": "01",
+          "factor": "1/2",
+          "forward": "1/2",
+          "forward_over_reverse": "1",
+          "head": 1,
+          "reverse": "1/2",
+          "tail": 0
+        },
+        {
+          "K": "8",
+          "channel": "02",
+          "factor": "1/62",
+          "forward": "4/31",
+          "forward_over_reverse": "8",
+          "head": 2,
+          "reverse": "1/62",
+          "tail": 0
+        },
+        {
+          "K": "1/2",
+          "channel": "03",
+          "factor": "1",
+          "forward": "1/2",
+          "forward_over_reverse": "1/2",
+          "head": 3,
+          "reverse": "1",
+          "tail": 0
+        },
+        {
+          "K": "1",
+          "channel": "12",
+          "factor": "1/4",
+          "forward": "1/4",
+          "forward_over_reverse": "1",
+          "head": 2,
+          "reverse": "1/4",
+          "tail": 1
+        },
+        {
+          "K": "4",
+          "channel": "23",
+          "factor": "1",
+          "forward": "4",
+          "forward_over_reverse": "4",
+          "head": 3,
+          "reverse": "1",
+          "tail": 2
+        },
+        {
+          "K": "1",
+          "channel": "14_forest",
+          "factor": "1",
+          "forward": "1",
+          "forward_over_reverse": "1",
+          "head": 4,
+          "reverse": "1",
+          "tail": 1
+        }
+      ],
+      "currents": [
+        "1/2",
+        "1/2",
+        "-1",
+        "1/2",
+        "1",
+        "0"
+      ],
+      "elimination": {
+        "method": "exact Gauss-Jordan; target vector is not an input",
+        "normalized_system_determinant": "1421/124",
+        "pivots_before_row_normalization": [
+          "-35/31",
+          "-107/70",
+          "-1803/428",
+          "-203/601",
+          "14/3"
+        ],
+        "replaced_stationary_row": 4,
+        "row_swaps": 0
+      },
+      "exp_affinities": [
+        "4/3",
+        "32",
+        "2/3",
+        "3",
+        "4/3",
+        "1"
+      ],
+      "forces": [
+        "1",
+        "31",
+        "-1",
+        "2",
+        "1",
+        "0"
+      ],
+      "generator": [
+        [
+          "-35/31",
+          "1/2",
+          "4/31",
+          "1/2",
+          "0"
+        ],
+        [
+          "1/2",
+          "-7/4",
+          "1/4",
+          "0",
+          "1"
+        ],
+        [
+          "1/62",
+          "1/4",
+          "-529/124",
+          "4",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "1",
+          "-2",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1"
+        ]
+      ],
+      "raw_weights_for_current_table": [
+        "4",
+        "3",
+        "1",
+        "3",
+        "3"
+      ],
+      "stationary_residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "stationary_solution": [
+        "2/7",
+        "3/14",
+        "1/14",
+        "3/14",
+        "3/14"
+      ],
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_current_channels_with_positive_rates": [
+        "14_forest"
+      ]
+    },
+    "epsilon_trials": [
+      {
+        "all_strictly_outward": true,
+        "epsilon": "1/100",
+        "minimum_squared_outward_ratio": "23352971254263046449/10908397764122302496"
+      }
+    ],
+    "fixed_ratio_rule": "Section 4.4: 2*r_j/r_i for S-to-complement, r_j/(2*r_i) for the reverse, 1 otherwise.",
+    "missing_channel_ratios": [
+      {
+        "K": "3/4",
+        "channel": "04_restored",
+        "head": 4,
+        "tail": 0
+      },
+      {
+        "K": "2",
+        "channel": "13_restored",
+        "head": 3,
+        "tail": 1
+      },
+      {
+        "K": "3/4",
+        "channel": "24_restored",
+        "head": 4,
+        "tail": 2
+      },
+      {
+        "K": "1/2",
+        "channel": "34_restored",
+        "head": 4,
+        "tail": 3
+      }
+    ],
+    "scope": "One exact finite simple-graph restoration example. The seed is the rational diamond theta with one peak-root leaf; no general subdivision or continuity theorem is inferred from this test.",
+    "vertices": [
+      "0",
+      "1 (peak)",
+      "2",
+      "3",
+      "4 (peak-root leaf)"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meaning": "Analytic bounds, not empirical target probabilities",
+  "finite_box": "all local and exchange prefactors in [1/32,256]",
+  "rows": [
+    {
+      "modules": 1,
+      "species": 2,
+      "finite_box_attainable_fraction_upper": 0.7619047619047619,
+      "finite_box_false_admission_fraction_lower": 0.23809523809523814,
+      "unrestricted_attainable_fraction_exact": 0.5
+    },
+    {
+      "modules": 2,
+      "species": 4,
+      "finite_box_attainable_fraction_upper": 0.5804988662131518,
+      "finite_box_false_admission_fraction_lower": 0.41950113378684817,
+      "unrestricted_attainable_fraction_exact": 0.25
+    },
+    {
+      "modules": 5,
+      "species": 10,
+      "finite_box_attainable_fraction_upper": 0.2567458542283846,
+      "finite_box_false_admission_fraction_lower": 0.7432541457716154,
+      "unrestricted_attainable_fraction_exact": 0.03125
+    },
+    {
+      "modules": 10,
+      "species": 20,
+      "finite_box_attainable_fraction_upper": 0.06591843366346291,
+      "finite_box_false_admission_fraction_lower": 0.934081566336537,
+      "unrestricted_attainable_fraction_exact": 0.0009765625
+    },
+    {
+      "modules": 20,
+      "species": 40,
+      "finite_box_attainable_fraction_upper": 0.004345239896644359,
+      "finite_box_false_admission_fraction_lower": 0.9956547601033556,
+      "unrestricted_attainable_fraction_exact": 9.5367431640625e-07
+    },
+    {
+      "modules": 30,
+      "species": 60,
+      "finite_box_attainable_fraction_upper": 0.00028643140787878367,
+      "finite_box_false_admission_fraction_lower": 0.9997135685921212,
+      "unrestricted_attainable_fraction_exact": 9.313225746154785e-10
+    },
+    {
+      "modules": 50,
+      "species": 100,
+      "finite_box_attainable_fraction_upper": 1.2446131811669042e-06,
+      "finite_box_false_admission_fraction_lower": 0.9999987553868188,
+      "unrestricted_attainable_fraction_exact": 8.881784197001252e-16
+    }
+  ]
+}

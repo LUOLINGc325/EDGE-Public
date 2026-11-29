@@ -1,0 +1,174 @@
+{
+  "method": "V8 BigInt exact rational arithmetic and polynomial identities; not Lean or symbolic sampling",
+  "checks": [
+    {
+      "label": "I seed orthogonality",
+      "passed": true
+    },
+    {
+      "label": "I seed conjugate matrix",
+      "passed": true
+    },
+    {
+      "label": "I seed both strict Dale",
+      "passed": true
+    },
+    {
+      "label": "I seed characteristic polynomial",
+      "passed": true,
+      "detail": [
+        "13/2",
+        "10",
+        "9/2",
+        "1"
+      ]
+    },
+    {
+      "label": "I seed controllability",
+      "passed": true
+    },
+    {
+      "label": "I seed observability",
+      "passed": true
+    },
+    {
+      "label": "I seed transfer cofactor",
+      "passed": true
+    },
+    {
+      "label": "E seed conjugated connection entries",
+      "passed": true
+    },
+    {
+      "label": "E seed both strict Dale",
+      "passed": true
+    },
+    {
+      "label": "E seed characteristic polynomial",
+      "passed": true,
+      "detail": [
+        "507/200",
+        "25/4",
+        "3",
+        "1"
+      ]
+    },
+    {
+      "label": "E seed original E polynomial",
+      "passed": true
+    },
+    {
+      "label": "E seed transformed E determinant",
+      "passed": true
+    },
+    {
+      "label": "E seed cubic Hurwitz margin",
+      "passed": true
+    },
+    {
+      "label": "E seed controllability",
+      "passed": true
+    },
+    {
+      "label": "E seed observability",
+      "passed": true
+    },
+    {
+      "label": "E seed transfer cofactor",
+      "passed": true
+    },
+    {
+      "label": "zeroSelf orthogonality",
+      "passed": true
+    },
+    {
+      "label": "zeroSelf conjugated matrix",
+      "passed": true
+    },
+    {
+      "label": "zeroSelf exact diagonals and strict offdiagonal Dale",
+      "passed": true
+    },
+    {
+      "label": "zeroSelf characteristic polynomial",
+      "passed": true,
+      "detail": [
+        "193/40",
+        "717/20",
+        "349/20",
+        "4",
+        "1"
+      ]
+    },
+    {
+      "label": "zeroSelf Hurwitz determinants",
+      "passed": true,
+      "detail": [
+        "4",
+        "679/20",
+        "455963/400",
+        "88000859/16000"
+      ]
+    },
+    {
+      "label": "zeroSelf controllability",
+      "passed": true
+    },
+    {
+      "label": "zeroSelf observability",
+      "passed": true
+    },
+    {
+      "label": "zeroSelf transfer cofactor",
+      "passed": true
+    },
+    {
+      "label": "zeroSelf E offdiagonal product",
+      "passed": true
+    },
+    {
+      "label": "three-dimensional baseline transport",
+      "passed": true
+    },
+    {
+      "label": "three-dimensional equilibrium and positivity",
+      "passed": true
+    },
+    {
+      "label": "four-dimensional baseline transport",
+      "passed": true
+    },
+    {
+      "label": "four-dimensional equilibrium and positivity",
+      "passed": true
+    },
+    {
+      "label": "heterogeneous leak symbolic conjugation for arbitrary a,b,M",
+      "passed": true
+    },
+    {
+      "label": "three-dimensional boundary endpoint signs",
+      "passed": true,
+      "detail": {
+        "N0": "-1/2",
+        "Nend": "29/72",
+        "minimum_derivative": "4/3"
+      }
+    },
+    {
+      "label": "zeroSelf pq numerator",
+      "passed": true
+    },
+    {
+      "label": "zeroSelf boundary endpoint signs",
+      "passed": true,
+      "detail": {
+        "F0": "15",
+        "Fend": "-35/3",
+        "maximum_derivative": "-49"
+      }
+    }
+  ],
+  "count": 33,
+  "passed": true
+}

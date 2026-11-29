@@ -1,0 +1,1672 @@
+{
+  "schema": "fixed-loss-structure-and-stability-checks-v1",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "mpmath": "1.3.0",
+  "precision_decimal_digits": 75,
+  "floating_tolerance": "1.0e-45",
+  "scope": "finite exact algebraic examples plus 75-digit unrounded diagnostics; no interval or universal formal certification",
+  "development_corrections": [
+    "Initial sine check caught an unsupported mpmath matrix(n,n,callable) constructor, which produced zero matrices. Both eigenvector constructors were replaced by explicit list matrices before the successful run. This was an implementation correction, not a mathematical counterexample."
+  ],
+  "exact_path_cases": [
+    {
+      "n": 2,
+      "t": "3/7",
+      "gamma": "9/7",
+      "exact_response": "6/7",
+      "checks": {
+        "loss_characteristic_polynomial_chebyshev": true,
+        "loss_diagonal_is_gamma": true,
+        "strict_loss_diagonal_dominance": true,
+        "passive_decomposition": true,
+        "coherent_part_hermitian": true,
+        "nilpotent_index_n": true,
+        "highest_power_exact": true,
+        "response_exact": true,
+        "frobenius_budget_exact": true
+      },
+      "number_of_boolean_checks": 9
+    },
+    {
+      "n": 3,
+      "t": "3/7",
+      "gamma": "9/7",
+      "exact_response": "36/49",
+      "checks": {
+        "loss_characteristic_polynomial_chebyshev": true,
+        "loss_diagonal_is_gamma": true,
+        "strict_loss_diagonal_dominance": true,
+        "passive_decomposition": true,
+        "coherent_part_hermitian": true,
+        "nilpotent_index_n": true,
+        "highest_power_exact": true,
+        "response_exact": true,
+        "frobenius_budget_exact": true
+      },
+      "number_of_boolean_checks": 9
+    },
+    {
+      "n": 4,
+      "t": "3/7",
+      "gamma": "9/7",
+      "exact_response": "216/343",
+      "checks": {
+        "loss_characteristic_polynomial_chebyshev": true,
+        "loss_diagonal_is_gamma": true,
+        "strict_loss_diagonal_dominance": true,
+        "passive_decomposition": true,
+        "coherent_part_hermitian": true,
+        "nilpotent_index_n": true,
+        "highest_power_exact": true,
+        "response_exact": true,
+        "frobenius_budget_exact": true
+      },
+      "number_of_boolean_checks": 9
+    },
+    {
+      "n": 5,
+      "t": "3/7",
+      "gamma": "9/7",
+      "exact_response": "1296/2401",
+      "checks": {
+        "loss_characteristic_polynomial_chebyshev": true,
+        "loss_diagonal_is_gamma": true,
+        "strict_loss_diagonal_dominance": true,
+        "passive_decomposition": true,
+        "coherent_part_hermitian": true,
+        "nilpotent_index_n": true,
+        "highest_power_exact": true,
+        "response_exact": true,
+        "frobenius_budget_exact": true
+      },
+      "number_of_boolean_checks": 9
+    },
+    {
+      "n": 6,
+      "t": "3/7",
+      "gamma": "9/7",
+      "exact_response": "7776/16807",
+      "checks": {
+        "loss_characteristic_polynomial_chebyshev": true,
+        "loss_diagonal_is_gamma": true,
+        "strict_loss_diagonal_dominance": true,
+        "passive_decomposition": true,
+        "coherent_part_hermitian": true,
+        "nilpotent_index_n": true,
+        "highest_power_exact": true,
+        "response_exact": true,
+        "frobenius_budget_exact": true
+      },
+      "number_of_boolean_checks": 9
+    },
+    {
+      "n": 7,
+      "t": "3/7",
+      "gamma": "9/7",
+      "exact_response": "46656/117649",
+      "checks": {
+        "loss_characteristic_polynomial_chebyshev": true,
+        "loss_diagonal_is_gamma": true,
+        "strict_loss_diagonal_dominance": true,
+        "passive_decomposition": true,
+        "coherent_part_hermitian": true,
+        "nilpotent_index_n": true,
+        "highest_power_exact": true,
+        "response_exact": true,
+        "frobenius_budget_exact": true
+      },
+      "number_of_boolean_checks": 9
+    },
+    {
+      "n": 8,
+      "t": "3/7",
+      "gamma": "9/7",
+      "exact_response": "279936/823543",
+      "checks": {
+        "loss_characteristic_polynomial_chebyshev": true,
+        "loss_diagonal_is_gamma": true,
+        "strict_loss_diagonal_dominance": true,
+        "passive_decomposition": true,
+        "coherent_part_hermitian": true,
+        "nilpotent_index_n": true,
+        "highest_power_exact": true,
+        "response_exact": true,
+        "frobenius_budget_exact": true
+      },
+      "number_of_boolean_checks": 9
+    },
+    {
+      "n": 9,
+      "t": "3/7",
+      "gamma": "9/7",
+      "exact_response": "1679616/5764801",
+      "checks": {
+        "loss_characteristic_polynomial_chebyshev": true,
+        "loss_diagonal_is_gamma": true,
+        "strict_loss_diagonal_dominance": true,
+        "passive_decomposition": true,
+        "coherent_part_hermitian": true,
+        "nilpotent_index_n": true,
+        "highest_power_exact": true,
+        "response_exact": true,
+        "frobenius_budget_exact": true
+      },
+      "number_of_boolean_checks": 9
+    },
+    {
+      "n": 10,
+      "t": "3/7",
+      "gamma": "9/7",
+      "exact_response": "10077696/40353607",
+      "checks": {
+        "loss_characteristic_polynomial_chebyshev": true,
+        "loss_diagonal_is_gamma": true,
+        "strict_loss_diagonal_dominance": true,
+        "passive_decomposition": true,
+        "coherent_part_hermitian": true,
+        "nilpotent_index_n": true,
+        "highest_power_exact": true,
+        "response_exact": true,
+        "frobenius_budget_exact": true
+      },
+      "number_of_boolean_checks": 9
+    }
+  ],
+  "sine_basis_cases": [
+    {
+      "n": 2,
+      "precision_decimal_digits": 75,
+      "loss_eigenvalues": [
+        "1.714285714285714285714285714285714285714285714285714286",
+        "0.8571428571428571428571428571428571428571428571428571429"
+      ],
+      "same_parity_entries_checked": 2,
+      "opposite_parity_entries_checked": 2,
+      "smallest_cross_parity_coupling_modulus": "0.4285714285714285714285714285714285714285714285714285714",
+      "residuals": {
+        "sine_basis_orthogonality": "1.381786968815111140061816298048063931378560058309805022e-76",
+        "loss_diagonalization": "2.763573937630222280123632596096127862757120116619610043e-76",
+        "signed_coherent_entry_formula": "6.908934844075555700309081490240319656892800291549025108e-77",
+        "real_reciprocal_couplings": "0.0",
+        "symmetric_reciprocal_couplings": "0.0",
+        "unitary_similarity_of_full_H": "2.763573937630222280123632596096127862757120116619610043e-76",
+        "nilpotency_in_independent_loss_basis": "1.184388830412952405767271112612626226895908621408404304e-76",
+        "highest_power_frobenius_norm": "1.381786968815111140061816298048063931378560058309805022e-76"
+      },
+      "tolerance": "1.0e-45",
+      "all_tolerance_checks_pass": true,
+      "scope": "75-digit floating point sine-basis identities, not interval certification"
+    },
+    {
+      "n": 3,
+      "precision_decimal_digits": 75,
+      "loss_eigenvalues": [
+        "1.891805812445612163772152310375584890815573660875834889",
+        "1.285714285714285714285714285714285714285714285714285714",
+        "0.6796227589829592647992762610529865377558549105527365401"
+      ],
+      "same_parity_entries_checked": 5,
+      "opposite_parity_entries_checked": 4,
+      "smallest_cross_parity_coupling_modulus": "0.4285714285714285714285714285714285714285714285714285714",
+      "residuals": {
+        "sine_basis_orthogonality": "4.145360906445333420185448894144191794135680174929415065e-76",
+        "loss_diagonalization": "4.315237657257288986504763764585280120845622052551026433e-76",
+        "signed_coherent_entry_formula": "6.908934844075555700309081490240319656892800291549025108e-77",
+        "real_reciprocal_couplings": "6.281170301599518604423864992228888841393407050484311357e-77",
+        "symmetric_reciprocal_couplings": "1.256234060319903720884772998445777768278681410096862271e-76",
+        "unitary_similarity_of_full_H": "4.796758798278193936388209747201682458488455180023118565e-76",
+        "nilpotency_in_independent_loss_basis": "1.102817349211182759097053594827311637009389534113822893e-76",
+        "highest_power_frobenius_norm": "1.381786968815111140061816298048063931378560058309805022e-76"
+      },
+      "tolerance": "1.0e-45",
+      "all_tolerance_checks_pass": true,
+      "scope": "75-digit floating point sine-basis identities, not interval certification"
+    },
+    {
+      "n": 4,
+      "precision_decimal_digits": 75,
+      "loss_eigenvalues": [
+        "1.979157423749954934944822929013844907594418219916755512",
+        "1.550585995178526363516251500442416336165846791345326941",
+        "1.020842576250045065055177070986155092405581780083244488",
+        "0.5922711476786164936266056424147265209770103515118159162"
+      ],
+      "same_parity_entries_checked": 8,
+      "opposite_parity_entries_checked": 8,
+      "smallest_cross_parity_coupling_modulus": "0.07320873996425867525260804312259265884236521766433902169",
+      "residuals": {
+        "sine_basis_orthogonality": "2.763573937630222280123632596096127862757120116619610043e-76",
+        "loss_diagonalization": "4.821525408154612865317603767656993910130793777730657264e-76",
+        "signed_coherent_entry_formula": "1.381786968815111140061816298048063931378560058309805022e-76",
+        "real_reciprocal_couplings": "1.226357437110521093413170701603526344018557572829315538e-76",
+        "symmetric_reciprocal_couplings": "2.306461316721518792465069287208852115133112113253945038e-76",
+        "unitary_similarity_of_full_H": "4.145360906445333420185448894144191794135680174929415065e-76",
+        "nilpotency_in_independent_loss_basis": "3.823021104876921557705793702660228786969957201885412667e-77",
+        "highest_power_frobenius_norm": "1.381786968815111140061816298048063931378560058309805022e-76"
+      },
+      "tolerance": "1.0e-45",
+      "all_tolerance_checks_pass": true,
+      "scope": "75-digit floating point sine-basis identities, not interval certification"
+    },
+    {
+      "n": 5,
+      "precision_decimal_digits": 75,
+      "loss_eigenvalues": [
+        "2.028021774672375982940334146359659585832630823061591698",
+        "1.714285714285714285714285714285714285714285714285714286",
+        "1.285714285714285714285714285714285714285714285714285714",
+        "0.8571428571428571428571428571428571428571428571428571429",
+        "0.5434067967561954456310944250689118427387977483669797308"
+      ],
+      "same_parity_entries_checked": 13,
+      "opposite_parity_entries_checked": 12,
+      "smallest_cross_parity_coupling_modulus": "0.09056779945936590760518240417815197378979962472782995514",
+      "residuals": {
+        "sine_basis_orthogonality": "2.763573937630222280123632596096127862757120116619610043e-76",
+        "loss_diagonalization": "5.527147875260444560247265192192255725514240233239220086e-76",
+        "signed_coherent_entry_formula": "1.381786968815111140061816298048063931378560058309805022e-76",
+        "real_reciprocal_couplings": "5.692371666992218832266957534955996574188802229751388816e-77",
+        "symmetric_reciprocal_couplings": "1.081490399226435092286967857628950960402335222433413707e-76",
+        "unitary_similarity_of_full_H": "2.763573937630222280123632596096127862757120116619610043e-76",
+        "nilpotency_in_independent_loss_basis": "1.814692750802341830452372628366006507312652966003924695e-76",
+        "highest_power_frobenius_norm": "4.145360906445333420185448894144191794135680174929415065e-76"
+      },
+      "tolerance": "1.0e-45",
+      "all_tolerance_checks_pass": true,
+      "scope": "75-digit floating point sine-basis identities, not interval certification"
+    },
+    {
+      "n": 6,
+      "precision_decimal_digits": 75,
+      "loss_eigenvalues": [
+        "2.057973315344930679630944845292095758142216424684448986",
+        "1.820134115878914454735718472003634123399092626482630376",
+        "1.476446514819698060819059340997252650971161916083895676",
+        "1.094982056608873367752369230431318777600266655344675753",
+        "0.7512944555496569738357100994249373051723359449459410525",
+        "0.5134552560836407489404837261364756704292121467441224428"
+      ],
+      "same_parity_entries_checked": 18,
+      "opposite_parity_entries_checked": 18,
+      "smallest_cross_parity_coupling_modulus": "0.02558539546191713346223927622514807073085615054815873821",
+      "residuals": {
+        "sine_basis_orthogonality": "2.763573937630222280123632596096127862757120116619610043e-76",
+        "loss_diagonalization": "5.527147875260444560247265192192255725514240233239220086e-76",
+        "signed_coherent_entry_formula": "1.381786968815111140061816298048063931378560058309805022e-76",
+        "real_reciprocal_couplings": "7.191455271510730687120710598352718073925114689343265624e-77",
+        "symmetric_reciprocal_couplings": "1.224979433061450845011258066286338674983134524576077349e-76",
+        "unitary_similarity_of_full_H": "2.763573937630222280123632596096127862757120116619610043e-76",
+        "nilpotency_in_independent_loss_basis": "1.030704584728744756270621761697669973022300900818964893e-76",
+        "highest_power_frobenius_norm": "3.454467422037777850154540745120159828446400145774512554e-76"
+      },
+      "tolerance": "1.0e-45",
+      "all_tolerance_checks_pass": true,
+      "scope": "75-digit floating point sine-basis identities, not interval certification"
+    },
+    {
+      "n": 7,
+      "precision_decimal_digits": 75,
+      "loss_eigenvalues": [
+        "2.077611027866817219538442733768675674419214250740264988",
+        "1.891805812445612163772152310375584890815573660875834889",
+        "1.613728656312934090052965700597484742938295339273394607",
+        "1.285714285714285714285714285714285714285714285714285714",
+        "0.9576999151156373385184628708310866856331332321551768216",
+        "0.6796227589829592647992762610529865377558549105527365401",
+        "0.4938175435617542090329858376598957541522143206883064405"
+      ],
+      "same_parity_entries_checked": 25,
+      "opposite_parity_entries_checked": 24,
+      "smallest_cross_parity_coupling_modulus": "0.03555228879436083000024024787252706126223511592366969827",
+      "residuals": {
+        "sine_basis_orthogonality": "5.933696148312803713316484625703027085059136554539861413e-76",
+        "loss_diagonalization": "7.090883161006585619167198331498138709825557965041800767e-76",
+        "signed_coherent_entry_formula": "5.527147875260444560247265192192255725514240233239220086e-76",
+        "real_reciprocal_couplings": "2.170058887324013974454040334934582749078667606128547705e-76",
+        "symmetric_reciprocal_couplings": "4.28746456210783696359002264341627379239009848225748888e-76",
+        "unitary_similarity_of_full_H": "6.73621147297366680780135445298431166547048028426029948e-76",
+        "nilpotency_in_independent_loss_basis": "1.835326417912462625606185794626491083383741533189555907e-76",
+        "highest_power_frobenius_norm": "2.763573937630222280123632596096127862757120116619610043e-76"
+      },
+      "tolerance": "1.0e-45",
+      "all_tolerance_checks_pass": true,
+      "scope": "75-digit floating point sine-basis identities, not interval certification"
+    },
+    {
+      "n": 8,
+      "precision_decimal_digits": 75,
+      "loss_eigenvalues": [
+        "2.091165103530778614903522237706912688516749829369541114",
+        "1.942323808387695458744907986190357149087856391783195925",
+        "1.714285714285714285714285714285714285714285714285714286",
+        "1.434555580857368870444328537230841253714607723300630903",
+        "1.136872990571202558127100034197730174856820848127940525",
+        "0.8571428571428571428571428571428571428571428571428571429",
+        "0.6291047630408759698265205852382142794835721796453755036",
+        "0.4802634678977928136679063337216587400546787420590303145"
+      ],
+      "same_parity_entries_checked": 32,
+      "opposite_parity_entries_checked": 32,
+      "smallest_cross_parity_coupling_modulus": "0.0118557287323813101671867928473271643625830184816301286",
+      "residuals": {
+        "sine_basis_orthogonality": "1.27031620172723828704828858930065038728073165628499931e-75",
+        "loss_diagonalization": "1.133723351768495789281051575128057774548244979741509475e-75",
+        "signed_coherent_entry_formula": "4.171724007139126506115241030955772749597200806415345297e-76",
+        "real_reciprocal_couplings": "4.171724007139126506115241030955772749597200806415345297e-76",
+        "symmetric_reciprocal_couplings": "8.229609242364833474577328562895592520807352841470392825e-76",
+        "unitary_similarity_of_full_H": "1.174518923492844469052543853340854341671776049563334268e-75",
+        "nilpotency_in_independent_loss_basis": "1.703549325658716227450649590184390828335167087796261235e-76",
+        "highest_power_frobenius_norm": "6.908934844075555700309081490240319656892800291549025108e-77"
+      },
+      "tolerance": "1.0e-45",
+      "all_tolerance_checks_pass": true,
+      "scope": "75-digit floating point sine-basis identities, not interval certification"
+    },
+    {
+      "n": 9,
+      "precision_decimal_digits": 75,
+      "loss_eigenvalues": [
+        "2.100905585395845918956948000039470408633455972107785905",
+        "1.979157423749954934944822929013844907594418219916755512",
+        "1.789530216250691253573176532547776658797987803694125135",
+        "1.550585995178526363516251500442416336165846791345326941",
+        "1.285714285714285714285714285714285714285714285714285714",
+        "1.020842576250045065055177070986155092405581780083244488",
+        "0.7818983551778801749982520388807947697734407677344462934",
+        "0.5922711476786164936266056424147265209770103515118159162",
+        "0.4705229860327255096144805713891010199379725993207855236"
+      ],
+      "same_parity_entries_checked": 41,
+      "opposite_parity_entries_checked": 40,
+      "smallest_cross_parity_coupling_modulus": "0.01769104342844219086782867911624711529294736670639529906",
+      "residuals": {
+        "sine_basis_orthogonality": "6.607243435731021208398886472825424036144219201650561234e-76",
+        "loss_diagonalization": "9.609231604660433704132921407649166414889284314461991894e-76",
+        "signed_coherent_entry_formula": "4.853040299178946408747595051331469520551536614260065314e-76",
+        "real_reciprocal_couplings": "4.853040299178946408747595051331469520551536614260065314e-76",
+        "symmetric_reciprocal_couplings": "9.695045706955414351267924224288457539087514715695246949e-76",
+        "unitary_similarity_of_full_H": "9.758870467256722426686577604964451515361080411812997965e-76",
+        "nilpotency_in_independent_loss_basis": "1.599373032809961937181325310554901581244956366406099041e-76",
+        "highest_power_frobenius_norm": "1.381786968815111140061816298048063931378560058309805022e-76"
+      },
+      "tolerance": "1.0e-45",
+      "all_tolerance_checks_pass": true,
+      "scope": "75-digit floating point sine-basis identities, not interval certification"
+    },
+    {
+      "n": 10,
+      "precision_decimal_digits": 75,
+      "loss_eigenvalues": [
+        "2.108136834526712048477458334628280884910675584361853104",
+        "2.006788742426726716167267127645172329297107855789032485",
+        "1.847023486238815769191650062113965902728963885145938652",
+        "1.641784296858759793310806413625391317306289923255317268",
+        "1.407698432805672977523250858814031144678044023822272282",
+        "1.163730138622898451048177712614540283893384547606299147",
+        "0.9296442745698116352606221578031801112651386481732541608",
+        "0.7244050851897556593797785093146055258424646862826327763",
+        "0.564639829001844712404161443783399099274320715639538944",
+        "0.4632917369018593800939702368002905436607529870667183242"
+      ],
+      "same_parity_entries_checked": 50,
+      "opposite_parity_entries_checked": 50,
+      "smallest_cross_parity_coupling_modulus": "0.006446037086642186181742461037947343036238960734151032538",
+      "residuals": {
+        "sine_basis_orthogonality": "1.105429575052088912049453038438451145102848046647844017e-75",
+        "loss_diagonalization": "1.323982998899883860908793878853813361147436395041056571e-75",
+        "signed_coherent_entry_formula": "5.527147875260444560247265192192255725514240233239220086e-76",
+        "real_reciprocal_couplings": "5.168334737134624212995946356804941483310560721689652996e-76",
+        "symmetric_reciprocal_couplings": "1.032484683730284397825390653525810047811152523651076396e-75",
+        "unitary_similarity_of_full_H": "1.325036349416315238213933287305437783694080652843768301e-75",
+        "nilpotency_in_independent_loss_basis": "2.648769420906157945237813642186766772786326329919080982e-76",
+        "highest_power_frobenius_norm": "1.727233711018888925077270372560079914223200072887256277e-76"
+      },
+      "tolerance": "1.0e-45",
+      "all_tolerance_checks_pass": true,
+      "scope": "75-digit floating point sine-basis identities, not interval certification"
+    }
+  ],
+  "stability_cases": [
+    {
+      "type": "analytic_cosine_spectrum",
+      "n": 2,
+      "t": "3/7",
+      "c": "7/3",
+      "support_value": "0.8571428571428571428571428571428571428571428571428571429",
+      "reference_diagonal_residual": "0",
+      "root_method": "none; explicit analytic reference",
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              1
+            ]
+          ],
+          "second_rotation_multiplier": null,
+          "response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "3.729933988457720953606832144453027861381454822443337035e-159",
+          "stability_right_hand_side": "0.0",
+          "bound_ratio_distance_over_rhs": null,
+          "support_gap": "0.0",
+          "quadratic_lower": "4.351589653200674445874637501861865838278363959517226541e-159",
+          "response_gap_upper": "0.0",
+          "loss_spectrum_residual": "1.381786968815111140061816298048063931378560058309805022e-76",
+          "zero_diagonal_residual": "4.318526362347300152004206212448147441280119320369629041e-80",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              1
+            ]
+          ],
+          "second_rotation_multiplier": null,
+          "response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "9.54970546430941542900817966306324579506518544783529015e-153",
+          "stability_right_hand_side": "-1.184388830412952405767271112612626226895908621408404304e-76",
+          "bound_ratio_distance_over_rhs": null,
+          "support_gap": "-1.381786968815111140061816298048063931378560058309805022e-76",
+          "quadratic_lower": "1.114132304169431800050954294024045342757604968914117184e-152",
+          "response_gap_upper": "-1.381786968815111140061816298048063931378560058309805022e-76",
+          "loss_spectrum_residual": "2.763573937630222280123632596096127862757120116619610043e-76",
+          "zero_diagonal_residual": "1.230716940070054775498223809194962032738869596067230672e-78",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              1
+            ]
+          ],
+          "second_rotation_multiplier": null,
+          "response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "9.549180335980136011127579873719188508282775175869454351e-153",
+          "stability_right_hand_side": "1.184388830412952405767271112612626226895908621408404304e-76",
+          "bound_ratio_distance_over_rhs": null,
+          "support_gap": "1.381786968815111140061816298048063931378560058309805022e-76",
+          "quadratic_lower": "1.114071039197682534631550985267238659299657103851436341e-152",
+          "response_gap_upper": "1.381786968815111140061816298048063931378560058309805022e-76",
+          "loss_spectrum_residual": "1.381786968815111140061816298048063931378560058309805022e-76",
+          "zero_diagonal_residual": "1.118972752990746355810528539914239038459553390691608277e-78",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    },
+    {
+      "type": "analytic_cosine_spectrum",
+      "n": 3,
+      "t": "3/7",
+      "c": "7/3",
+      "support_value": "1.714285714285714285714285714285714285714285714285714286",
+      "reference_diagonal_residual": "0",
+      "root_method": "none; explicit analytic reference",
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ]
+          ],
+          "second_rotation_multiplier": null,
+          "response_root": "0.8570571414283904571746663198441358230202104396452217834",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.00007346877551224489431487285390039854494118272285812243257",
+          "stability_right_hand_side": "0.0001469412248000325985312067978079768633127157102320447395",
+          "bound_ratio_distance_over_rhs": "0.4999874991665959997958194699061147277258676594259756595",
+          "support_gap": "0.00008571357143095237670068499621713163576471317666780950467",
+          "quadratic_lower": "0.00008571357143095237670068499621713163576471317666780950467",
+          "response_gap_upper": "0.0001714314289333713649530745974426396738648349952707188628",
+          "loss_spectrum_residual": "1.381786968815111140061816298048063931378560058309805022e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ]
+          ],
+          "second_rotation_multiplier": null,
+          "response_root": "0.8529394057437544271192774733103600394556556914044328912",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.003598530240078992393767263762017134038093388977892638799",
+          "stability_right_hand_side": "0.007205916684176084122054943712852177259692284123013002866",
+          "bound_ratio_distance_over_rhs": "0.4993854908121858237752867781182755064709844302817418994",
+          "support_gap": "0.004198285280092157792728474389019989711108953807541411932",
+          "quadratic_lower": "0.004198285280092157792728474389019989711108953807541411932",
+          "response_gap_upper": "0.008406902798205431475730767664994206802974331476848503344",
+          "loss_spectrum_residual": "1.381786968815111140061816298048063931378560058309805022e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ]
+          ],
+          "second_rotation_multiplier": null,
+          "response_root": "0.7786970034608758659942586944121377259723914507557532399",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.06562801597870135889293191051225321074319563368353647826",
+          "stability_right_hand_side": "0.1344786063119679031935157075383761432310024109493209765",
+          "bound_ratio_distance_over_rhs": "0.4880182638601661620164027287276297700107960023167953693",
+          "support_gap": "0.07656601864181825204175389559762874586706157263079255797",
+          "quadratic_lower": "0.07656601864181825204175389559762874586706157263079255797",
+          "response_gap_upper": "0.1568917073639625537257683254614388337695028127742078059",
+          "loss_spectrum_residual": "4.233520041908501986294153513962775614532496668555322704e-77",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    },
+    {
+      "type": "analytic_cosine_spectrum",
+      "n": 4,
+      "t": "3/7",
+      "c": "7/3",
+      "support_value": "2.571428571428571428571428571428571428571428571428571429",
+      "reference_diagonal_residual": "0",
+      "root_method": "none; explicit analytic reference",
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8570299344398211271553373266759152583096999659902876869",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.000179655647267256986688494067567484220809669715962982104",
+          "stability_right_hand_side": "0.0002903726649497546617856497721362745505674343923214580751",
+          "bound_ratio_distance_over_rhs": "0.6187071613588150154099673545869546195947249037874869398",
+          "support_gap": "0.0002095982551451331511365764121620649242779480019568124547",
+          "quadratic_lower": "0.0002095982551451331511365764121620649242779480019568124547",
+          "response_gap_upper": "0.0003387681091080471054165914008256536423286734577083677543",
+          "loss_spectrum_residual": "1.381786968815111140061816298048063931378560058309805022e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8516065224810599789492990406730674212729861376937921176",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.008796731035920290602207795139779173581203814111225593217",
+          "stability_right_hand_side": "0.01423628913033556433445552806517356978783156429759577914",
+          "bound_ratio_distance_over_rhs": "0.6179089898627917500907344797775773574949807209135034482",
+          "support_gap": "0.01026285287524033903590909432974236917807111646309652542",
+          "quadratic_lower": "0.01026285287524033903590909432974236917807111646309652542",
+          "response_gap_upper": "0.01660900398539149172353144940936916475247015834719507566",
+          "loss_spectrum_residual": "2.763573937630222280123632596096127862757120116619610043e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.753984991458875525301007832359296003135182744252766584",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.159501534629838774451453283143609476283138878025124379",
+          "stability_right_hand_side": "0.2652630831873813022872043494434429307136117188602328657",
+          "bound_ratio_distance_over_rhs": "0.6012956371964025423544407147561915080651448430081817372",
+          "support_gap": "0.1860851237348119035266954970008777223303286910293117755",
+          "quadratic_lower": "0.1860851237348119035266954970008777223303286910293117755",
+          "response_gap_upper": "0.3094735970519448526684050743506834191658803386702716767",
+          "loss_spectrum_residual": "5.527147875260444560247265192192255725514240233239220086e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    },
+    {
+      "type": "analytic_cosine_spectrum",
+      "n": 5,
+      "t": "3/7",
+      "c": "7/3",
+      "support_value": "3.428571428571428571428571428571428571428571428571428571",
+      "reference_diagonal_residual": "0",
+      "root_method": "none; explicit analytic reference",
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8570848842716652755914291290499639769153295531920928708",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.0001252895819390080831513015657147443913639642489354205926",
+          "stability_right_hand_side": "0.0001987641298006877681613534613479975147884706883346472094",
+          "bound_ratio_distance_over_rhs": "0.6303430204667369176945586426906480915865255237270190734",
+          "support_gap": "0.0001461711789288427636765184933338684565912916237579906914",
+          "quadratic_lower": "0.0001461711789288427636765184933338684565912916237579906914",
+          "response_gap_upper": "0.000231891484767469062854912371572663767253215803057088411",
+          "loss_spectrum_residual": "2.763573937630222280123632596096127862757120116619610043e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8542996162832609632951265898137570790546651294347625541",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.006135807138226142822503201117467094347197131192935568478",
+          "stability_right_hand_side": "0.009748254375758329926912916556914504465637923570610018497",
+          "bound_ratio_distance_over_rhs": "0.629426244096018479700453636066452277449563254317651596",
+          "support_gap": "0.007158441661263833292920401303711610071729986391758163224",
+          "quadratic_lower": "0.007158441661263833292920401303711610071729986391758163224",
+          "response_gap_upper": "0.01137296343838471824806506931640025520991091083237835491",
+          "loss_spectrum_residual": "4.145360906445333420185448894144191794135680174929415065e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.803968829048964351172255054858702901846541626184403317",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.1116024466811285509796178275439530490235555560575331663",
+          "stability_right_hand_side": "0.1823109534647752857767581792599573977506327918575559743",
+          "bound_ratio_distance_over_rhs": "0.6121543690060921857246846386255769925852497792238049391",
+          "support_gap": "0.1302028544613166428095541321346118905274814820671220273",
+          "quadratic_lower": "0.1302028544613166428095541321346118905274814820671220273",
+          "response_gap_upper": "0.2126961123755711667395512091366169640424049238338153034",
+          "loss_spectrum_residual": "5.527147875260444560247265192192255725514240233239220086e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    },
+    {
+      "type": "analytic_cosine_spectrum",
+      "n": 6,
+      "t": "3/7",
+      "c": "7/3",
+      "support_value": "4.285714285714285714285714285714285714285714285714285714",
+      "reference_diagonal_residual": "0",
+      "root_method": "none; explicit analytic reference",
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.85709647853221547497519549953869894500622139972396281",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.0001252895819390080831513015657147443913639642489354205926",
+          "stability_right_hand_side": "0.0001987654741785766369172468749637050753776746524042834702",
+          "bound_ratio_distance_over_rhs": "0.6303387570541768627179644727689812150062875537717074085",
+          "support_gap": "0.0001461711789288427636765184933338684565912916237579906914",
+          "quadratic_lower": "0.0001461711789288427636765184933338684565912916237579906914",
+          "response_gap_upper": "0.0002318930532083394097367880207909892546072870944716640486",
+          "loss_spectrum_residual": "1.381786968815111140061816298048063931378560058309805022e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8548675089438322795158029398432739393760103847010242712",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.006135807138226142822503201117467094347197131192935568478",
+          "stability_right_hand_side": "0.009751492281535128605742502712499443490567739036426592677",
+          "bound_ratio_distance_over_rhs": "0.6292172480969459810435292694877636848105492872322963433",
+          "support_gap": "0.007158441661263833292920401303711610071729986391758163224",
+          "quadratic_lower": "0.007158441661263833292920401303711610071729986391758163224",
+          "response_gap_upper": "0.01137674099512431670669958649791601740566236220916435812",
+          "loss_spectrum_residual": "5.527147875260444560247265192192255725514240233239220086e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8143329555736217365404275203085546211111184187875842493",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.1116024466811285509796178275439530490235555560575331663",
+          "stability_right_hand_side": "0.183471006725294598500208586432725093197247592951169544",
+          "bound_ratio_distance_over_rhs": "0.608283830088900121151131177167248996677626945077071391",
+          "support_gap": "0.1302028544613166428095541321346118905274814820671220273",
+          "quadratic_lower": "0.1302028544613166428095541321346118905274814820671220273",
+          "response_gap_upper": "0.2140495078461770315835766841715126087301221917763644679",
+          "loss_spectrum_residual": "3.109020679834000065139086670608143845601760131197061299e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    },
+    {
+      "type": "analytic_cosine_spectrum",
+      "n": 8,
+      "t": "3/7",
+      "c": "7/3",
+      "support_value": "6.0",
+      "reference_diagonal_residual": "0",
+      "root_method": "none; explicit analytic reference",
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8571097293077529269626680653500799511225473863255184323",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.0001252895819390080831513015657147443913639642489354205926",
+          "stability_right_hand_side": "0.0001987670106252953668487507566631504075728249040322633843",
+          "bound_ratio_distance_over_rhs": "0.6303338846062192389937222443602278617218794412318320264",
+          "support_gap": "0.0001461711789288427636765184933338684565912916237579906914",
+          "quadratic_lower": "0.0001461711789288427636765184933338684565912916237579906914",
+          "response_gap_upper": "0.0002318948457295112613235425494403421421682957213709739483",
+          "loss_spectrum_residual": "4.145360906445333420185448894144191794135680174929415065e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8555169913925591460990940621743946705778914042512762392",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.006135807138226142822503201117467094347197131192935568478",
+          "stability_right_hand_side": "0.009755194501787980548292769810774833675508717349485421764",
+          "bound_ratio_distance_over_rhs": "0.6289784521571088700231446862005638942979857104559273606",
+          "support_gap": "0.007158441661263833292920401303711610071729986391758163224",
+          "quadratic_lower": "0.007158441661263833292920401303711610071729986391758163224",
+          "response_gap_upper": "0.01138106025208597730634156477923730595476017024106632539",
+          "loss_spectrum_residual": "4.145360906445333420185448894144191794135680174929415065e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8263413710277815948583221519972671321384114769341688789",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.1116024466811285509796178275439530490235555560575331663",
+          "stability_right_hand_side": "0.1848089166904532879929242308735400643123882812521295837",
+          "bound_ratio_distance_over_rhs": "0.6038802059970822900940989170651649907993760055188041405",
+          "support_gap": "0.1302028544613166428095541321346118905274814820671220273",
+          "quadratic_lower": "0.1302028544613166428095541321346118905274814820671220273",
+          "response_gap_upper": "0.2156104028055288359917449360191300750311196614608178476",
+          "loss_spectrum_residual": "4.145360906445333420185448894144191794135680174929415065e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    },
+    {
+      "type": "analytic_cosine_spectrum",
+      "n": 10,
+      "t": "3/7",
+      "c": "7/3",
+      "support_value": "7.714285714285714285714285714285714285714285714285714286",
+      "reference_diagonal_residual": "0",
+      "root_method": "none; explicit analytic reference",
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8571170909382368551124397358105375043259081370075209948",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.0001252895819390080831513015657147443913639642489354205926",
+          "stability_right_hand_side": "0.0001987678642136483162812217064657829552392696154502852495",
+          "bound_ratio_distance_over_rhs": "0.6303311777015367450736839436269118427074112718365932846",
+          "support_gap": "0.0001461711789288427636765184933338684565912916237579906914",
+          "quadratic_lower": "0.0001461711789288427636765184933338684565912916237579906914",
+          "response_gap_upper": "0.0002318958415825897023280919908767467811124812180253327911",
+          "loss_spectrum_residual": "4.145360906445333420185448894144191794135680174929415065e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8558780281668307683134721575192325969920783507189643035",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.006135807138226142822503201117467094347197131192935568478",
+          "stability_right_hand_side": "0.009757252100774889336888254239389353816211906698601903491",
+          "bound_ratio_distance_over_rhs": "0.6288458138474106769062599594662190887326514116705598401",
+          "support_gap": "0.007158441661263833292920401303711610071729986391758163224",
+          "quadratic_lower": "0.007158441661263833292920401303711610071729986391758163224",
+          "response_gap_upper": "0.01138346078423737089303629661262091278558055781503555407",
+          "loss_spectrum_residual": "5.527147875260444560247265192192255725514240233239220086e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "0.8330890626997305355489326446178608303465038314638173137",
+          "optimum_response_root": "0.8571428571428571428571428571428571428571428571428571429",
+          "squared_frobenius_distance": "0.1116024466811285509796178275439530490235555560575331663",
+          "stability_right_hand_side": "0.1855578428469766849490502109071144107963581980954501106",
+          "bound_ratio_distance_over_rhs": "0.6014428976368481336025089701295097125129063711973745244",
+          "support_gap": "0.1302028544613166428095541321346118905274814820671220273",
+          "quadratic_lower": "0.1302028544613166428095541321346118905274814820671220273",
+          "response_gap_upper": "0.2164841499881394657738919127249668125957512311113584624",
+          "loss_spectrum_residual": "4.145360906445333420185448894144191794135680174929415065e-76",
+          "zero_diagonal_residual": "0.0",
+          "positive_edge_gauge_imaginary_residual": "0.0",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    },
+    {
+      "type": "generic_full_loss_spectrum",
+      "loss_spectrum": [
+        "3.0",
+        "1.0",
+        "0.0",
+        "0.0"
+      ],
+      "root_method": "75-digit mpmath multidimensional KKT root refinement",
+      "root_residual_max_abs": "1.360558163857314147661456728582043268392640628961352822e-75",
+      "reference_diagonal_residual": "1.348873414771284173675371559197139155339694857886065177e-75",
+      "c": "0.3863675690103564494933810801702371817719727750543153778",
+      "support_value": "5.331631195937309443697588713882175983003480462404727786",
+      "A_star": [
+        [
+          "-6.283425897760952803591840253379276510320683032482560533e-77",
+          "0.9191652267054844867369405714730514926996282979240797682",
+          "0.5439718403970999500998343761165158585136178602794893004",
+          "0.1695004949013579431634324704489700760922057129535472313"
+        ],
+        [
+          "0.9191652267054844867369405714730514926996282979240797682",
+          "1.287868380919859407268218153961713158918864189284802471e-75",
+          "0.8304995050986420568365675295510299239077942870464527687",
+          "0.5439718403970999500998343761165158585136178602794893004"
+        ],
+        [
+          "0.5439718403970999500998343761165158585136178602794893004",
+          "0.8304995050986420568365675295510299239077942870464527687",
+          "1.348873414771284173675371559197139155339694857886065177e-75",
+          "0.9191652267054844867369405714730514926996282979240797682"
+        ],
+        [
+          "0.1695004949013579431634324704489700760922057129535472313",
+          "0.5439718403970999500998343761165158585136178602794893004",
+          "0.9191652267054844867369405714730514926996282979240797682",
+          "-1.168474908602997398608516938490411305294577107528764468e-77"
+        ]
+      ],
+      "B": [
+        [
+          "0.3166083093173542155082197702077010636217910367126148945",
+          "0.9667524113242030748649931978701052385281556716453086005",
+          "0.0",
+          "0.0"
+        ],
+        [
+          "0.9667524113242030748649931978701052385281556716453086005",
+          "-0.3166083093173542155082197702077010636217910367126148945",
+          "1.069964754786146902192545328422889286714701989732323774",
+          "0.0"
+        ],
+        [
+          "0.0",
+          "1.069964754786146902192545328422889286714701989732323774",
+          "-0.3166083093173542155082197702077010636217910367126148945",
+          "0.9667524113242030748649931978701052385281556716453086005"
+        ],
+        [
+          "0.0",
+          "0.0",
+          "0.9667524113242030748649931978701052385281556716453086005",
+          "0.3166083093173542155082197702077010636217910367126148945"
+        ]
+      ],
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "1.777165097520870970061352858853975574487797089050136451",
+          "optimum_response_root": "1.777210398645769814565862904627391994334493487468242595",
+          "squared_frobenius_distance": "0.0003957606332665097903736406839338137462364343622828420407",
+          "stability_right_hand_side": "0.0007034926613775426395680582633068258879127296986519018488",
+          "bound_ratio_distance_over_rhs": "0.5625654040108278582507083515349276054979125387774481522",
+          "support_gap": "0.0001358951612932728642835061544730532640094695948569490856",
+          "quadratic_lower": "0.00007645453689259029591562813675644898889417101606749875561",
+          "response_gap_upper": "0.0001359033746965335135301373202492595400891952543184323021",
+          "loss_spectrum_residual": "1.658144362578133368074179557657676717654272069971766026e-75",
+          "zero_diagonal_residual": "1.348732395284686383707242135756000067579148981327792449e-75",
+          "positive_edge_gauge_imaginary_residual": "2.662213944859628083294957447506124764385417612280606021e-79",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "1.774982032152656542362369430335413316071215427062933673",
+          "optimum_response_root": "1.777210398645769814565862904627391994334493487468242595",
+          "squared_frobenius_distance": "0.01932979789749707274761742560574040484994898928203654347",
+          "stability_right_hand_side": "0.03460486860459359529482735536012608189585411934323648682",
+          "bound_ratio_distance_over_rhs": "0.5585860798480579798956765594248889027258518297595766774",
+          "support_gap": "0.006665485099210821051259525855846005722759883428930501528",
+          "quadratic_lower": "0.003734203511558721628877893750513873887048752294815710128",
+          "response_gap_upper": "0.006685099479339816610480422875936034789834181215926767301",
+          "loss_spectrum_residual": "2.210859150104177824098906076876902290205696093295688035e-75",
+          "zero_diagonal_residual": "1.341968233552242299570185174233619190911345729278192747e-75",
+          "positive_edge_gauge_imaginary_residual": "6.351039087183901807559805807342188666360580818878083332e-78",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "1.733825389290948711042011564543568230430084736105497881",
+          "optimum_response_root": "1.777210398645769814565862904627391994334493487468242595",
+          "squared_frobenius_distance": "0.3358861628610119528086988962221103425499421306250509702",
+          "stability_right_hand_side": "0.6737368169789351544312311730031461130586617362271586941",
+          "bound_ratio_distance_over_rhs": "0.4985420929898709469027893657873623108979244408108826061",
+          "support_gap": "0.1241098559762401300443404503114813907885711105041812144",
+          "quadratic_lower": "0.06488776010441293058391767840528801745359220912388208644",
+          "response_gap_upper": "0.130155028064463310571554020251471291713226254088234142",
+          "loss_spectrum_residual": "3.316288725156266736148359115315353435308544139943532052e-75",
+          "zero_diagonal_residual": "1.27192225437373095695243668521045010336407383187580981e-75",
+          "positive_edge_gauge_imaginary_residual": "3.636965237349586983954843851637911670391636562322862739e-77",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    },
+    {
+      "type": "generic_full_loss_spectrum",
+      "loss_spectrum": [
+        "2.5",
+        "1.0",
+        "0.5",
+        "0.0"
+      ],
+      "root_method": "75-digit mpmath multidimensional KKT root refinement",
+      "root_residual_max_abs": "8.29072181289066684037089778828838358827136034985883013e-76",
+      "reference_diagonal_residual": "4.363118534733626542617378941130270924655468009703125247e-76",
+      "c": "0.5246357666716653786768178487134525603103082296856135069",
+      "support_value": "4.301935542057847788216197550271655309194294789509054097",
+      "A_star": [
+        [
+          "1.077537449386784861704214066233419364183016007926938151e-76",
+          "0.6935740324560505456019832062332044773348601351926483713",
+          "0.2703388408819663307670831770393146172180694252185253533",
+          "0.2337820956185549227871257811722954729261179268706083053"
+        ],
+        [
+          "0.6935740324560505456019832062332044773348601351926483713",
+          "-4.931219710644666140578353811670276919329747295228668882e-77",
+          "0.7662179043814450772128742188277045270738820731293916947",
+          "0.2703388408819663307670831770393146172180694252185253533"
+        ],
+        [
+          "0.2703388408819663307670831770393146172180694252185253533",
+          "0.7662179043814450772128742188277045270738820731293916947",
+          "-3.788481177868636601710429862090489026870532131523468033e-76",
+          "0.6935740324560505456019832062332044773348601351926483713"
+        ],
+        [
+          "0.2337820956185549227871257811722954729261179268706083053",
+          "0.2703388408819663307670831770393146172180694252185253533",
+          "0.6935740324560505456019832062332044773348601351926483713",
+          "-4.363118534733626542617378941130270924655468009703125247e-76"
+        ]
+      ],
+      "B": [
+        [
+          "0.1823668847661488374976228024632217737776114913545863281",
+          "1.033760238212312968167284941727127048387222748829106615",
+          "0.0",
+          "0.0"
+        ],
+        [
+          "1.033760238212312968167284941727127048387222748829106615",
+          "-0.1823668847661488374976228024632217737776114913545863281",
+          "0.9357511132403709041938892604345608427417727355759921603",
+          "0.0"
+        ],
+        [
+          "0.0",
+          "0.9357511132403709041938892604345608427417727355759921603",
+          "-0.1823668847661488374976228024632217737776114913545863281",
+          "1.033760238212312968167284941727127048387222748829106615"
+        ],
+        [
+          "0.0",
+          "0.0",
+          "1.033760238212312968167284941727127048387222748829106615",
+          "0.1823668847661488374976228024632217737776114913545863281"
+        ]
+      ],
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "1.433942406637044417728483532832726660390146133237311564",
+          "optimum_response_root": "1.433978514019282596072065850090551769731431596503018032",
+          "squared_frobenius_distance": "0.0001247247475670394435282490088681664331838749696275540132",
+          "stability_right_hand_side": "0.0004129422871861752250404710257467524387011783936612583724",
+          "bound_ratio_distance_over_rhs": "0.3020391745706761008748790897626946955426655291419440911",
+          "support_gap": "0.0001083200900229674497559505401333915010853672390204282792",
+          "quadratic_lower": "0.0000327175317813818348063213624571271881470703113310703541",
+          "response_gap_upper": "0.000108322146714535030746951773475328023856389797119406309",
+          "loss_spectrum_residual": "8.29072181289066684037089778828838358827136034985883013e-76",
+          "zero_diagonal_residual": "4.363065556231093187503537618869144823019914707748496162e-76",
+          "positive_edge_gauge_imaginary_residual": "2.069260516227540698256040146912824469037081228812357373e-79",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "1.432209521277933266465817478392665542843850957933992118",
+          "optimum_response_root": "1.433978514019282596072065850090551769731431596503018032",
+          "squared_frobenius_distance": "0.00609479188491215254758673703174728178894636819768935039",
+          "stability_right_hand_side": "0.0202310957856187239540882850752473050108467874397860936",
+          "bound_ratio_distance_over_rhs": "0.3012586144367244725819624576414589062926376199126817032",
+          "support_gap": "0.005302049417127647482630793982208927421332175192618599298",
+          "quadratic_lower": "0.001598772906622565846923968301831130923565650938511343101",
+          "response_gap_upper": "0.005306978224047988818745115093658680662741915707077744304",
+          "loss_spectrum_residual": "5.527147875260444560247265192192255725514240233239220086e-76",
+          "zero_diagonal_residual": "4.36053922813612949668861398039803662303745567916797127e-76",
+          "positive_edge_gauge_imaginary_residual": "3.857656732392379207802889486974184989826817676849259633e-78",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "1.40160792056868195068296571812702033082875068974026676",
+          "optimum_response_root": "1.433978514019282596072065850090551769731431596503018032",
+          "squared_frobenius_distance": "0.1065987375330860916440106509540963833823175599092418529",
+          "stability_right_hand_side": "0.3702064804612444139902331676382351933641885961629446676",
+          "bound_ratio_distance_over_rhs": "0.2879440073557694795326093932699707006018301383213108141",
+          "support_gap": "0.09550141950447728477863601416833327017477571250740183091",
+          "quadratic_lower": "0.02796275519595112672261635631939567090338897253670560461",
+          "response_gap_upper": "0.09711178035180193616730039589059431670804272028825381836",
+          "loss_spectrum_residual": "1.381786968815111140061816298048063931378560058309805022e-75",
+          "zero_diagonal_residual": "4.315893094727292582553080988401993011133432966384901438e-76",
+          "positive_edge_gauge_imaginary_residual": "2.376087853436896023359184291914388392805336044083533183e-77",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    },
+    {
+      "type": "generic_full_loss_spectrum",
+      "loss_spectrum": [
+        "2.4",
+        "1.3",
+        "0.8",
+        "0.4",
+        "0.1"
+      ],
+      "root_method": "75-digit mpmath multidimensional KKT root refinement",
+      "root_residual_max_abs": "1.105429575052088912049453038438451145102848046647844017e-75",
+      "reference_diagonal_residual": "6.271758453578081154060388612833600723764441224637056456e-76",
+      "c": "0.5227889620750756822153891537227721863334830954626308613",
+      "support_value": "4.844419503129351853171120128812405009780116069782928989",
+      "A_star": [
+        [
+          "-3.061174715797538631504028271677562179050294728640703509e-76",
+          "0.5868087296071697764557599495319893675936834599825312222",
+          "0.1827278684570414580649095686176334736538404747208507448",
+          "0.1415426696612352115956319376164788608603755420933598293",
+          "0.0848990333387943726233129541731136140333006216041524233"
+        ],
+        [
+          "0.5868087296071697764557599495319893675936834599825312222",
+          "-3.373169148620947005354249308594052683007565343898656114e-76",
+          "0.6248948533560767781339149343285484595749440486480006391",
+          "0.2151009666612056273766870458268863859666993783958475767",
+          "0.1415426696612352115956319376164788608603755420933598293"
+        ],
+        [
+          "0.1827278684570414580649095686176334736538404747208507448",
+          "0.6248948533560767781339149343285484595749440486480006391",
+          "3.797342582158071518142430627218357820655511868148638833e-76",
+          "0.6248948533560767781339149343285484595749440486480006391",
+          "0.1827278684570414580649095686176334736538404747208507448"
+        ],
+        [
+          "0.1415426696612352115956319376164788608603755420933598293",
+          "0.2151009666612056273766870458268863859666993783958475767",
+          "0.6248948533560767781339149343285484595749440486480006391",
+          "6.271758453578081154060388612833600723764441224637056456e-76",
+          "0.5868087296071697764557599495319893675936834599825312222"
+        ],
+        [
+          "0.0848990333387943726233129541731136140333006216041524233",
+          "0.1415426696612352115956319376164788608603755420933598293",
+          "0.1827278684570414580649095686176334736538404747208507448",
+          "0.5868087296071697764557599495319893675936834599825312222",
+          "3.240484156696522591333799869427349894539432957602649257e-76"
+        ]
+      ],
+      "B": [
+        [
+          "0.1874145600808215131299264114959492075799048357442138044",
+          "1.031941767970198563751363097707198890393125666439215118",
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        [
+          "1.031941767970198563751363097707198890393125666439215118",
+          "-0.1143394368040554541033601362598683967880537193468737985",
+          "0.9690469278775030552335186121317690291093211296740674045",
+          "0.0",
+          "0.0"
+        ],
+        [
+          "0.0",
+          "0.9690469278775030552335186121317690291093211296740674045",
+          "-0.1461502465535321180531325504721616215837022327946800118",
+          "0.9690469278775030552335186121317690291093211296740674045",
+          "0.0"
+        ],
+        [
+          "0.0",
+          "0.0",
+          "0.9690469278775030552335186121317690291093211296740674045",
+          "-0.1143394368040554541033601362598683967880537193468737985",
+          "1.031941767970198563751363097707198890393125666439215118"
+        ],
+        [
+          "0.0",
+          "0.0",
+          "0.0",
+          "1.031941767970198563751363097707198890393125666439215118",
+          "0.1874145600808215131299264114959492075799048357442138044"
+        ]
+      ],
+      "trials": [
+        {
+          "angle_radians": "0.01",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "1.211084826679306001830968221815103542548938294555479747",
+          "optimum_response_root": "1.211104875782337963292780032203101252445029017445732247",
+          "squared_frobenius_distance": "0.0001090200703013109099473721358735760917618203486139255717",
+          "stability_right_hand_side": "0.0003068022393186226205602795813340056869697447597944863469",
+          "bound_ratio_distance_over_rhs": "0.3553431374667723604507249347466023019416165327908835459",
+          "support_gap": "0.00008019564163382708235303906100758704455958925730549046613",
+          "quadratic_lower": "0.00002849724469908705700185137814020292084890823831591104976",
+          "response_gap_upper": "0.00008019641212784584724724155199083958436289156101000000574",
+          "loss_spectrum_residual": "1.381786968815111140061816298048063931378560058309805022e-75",
+          "zero_diagonal_residual": "6.271758453578081154060388612833600723764441224637056456e-76",
+          "positive_edge_gauge_imaginary_residual": "8.187547837454356985897023407774972152969789567507144049e-79",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.07",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "1.210122375463786035781905215833496961934341628186004602",
+          "optimum_response_root": "1.211104875782337963292780032203101252445029017445732247",
+          "squared_frobenius_distance": "0.005338919354488130486236687699499903801008311884098307268",
+          "stability_right_hand_side": "0.01503475229702090726498601399692502676906437728400225468",
+          "bound_ratio_distance_over_rhs": "0.3551052421093776139677483830346136399051236106600972986",
+          "support_gap": "0.003928150498910243214230336437025811641806524778102278481",
+          "quadratic_lower": "0.001395564053967691395525687363728130579087744458263249452",
+          "response_gap_upper": "0.003930001274207710043499265478417162042749557038910581555",
+          "loss_spectrum_residual": "1.105429575052088912049453038438451145102848046647844017e-75",
+          "zero_diagonal_residual": "6.271758453578081154060388612833600723764441224637056456e-76",
+          "positive_edge_gauge_imaginary_residual": "5.398320484550936016762606329828929161883900850627145484e-78",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        },
+        {
+          "angle_radians": "0.3",
+          "rotation_pairs_zero_based": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "second_rotation_multiplier": "-0.37",
+          "response_root": "1.193026948387731885569054412830725540500010905108115273",
+          "optimum_response_root": "1.211104875782337963292780032203101252445029017445732247",
+          "squared_frobenius_distance": "0.09706440748410146065613314726258354747393325022583185568",
+          "stability_right_hand_side": "0.2766382415244639711434653930808729683116489612122922308",
+          "bound_ratio_distance_over_rhs": "0.3508712568053168323605629948726671939406723362357915383",
+          "support_gap": "0.07168233532902817133595484880668567326971736852642990476",
+          "quadratic_lower": "0.02537210042152280536490256444587874316247781686340830713",
+          "response_gap_upper": "0.07231170957842431089490247748950284778007244935046789674",
+          "loss_spectrum_residual": "2.210859150104177824098906076876902290205696093295688035e-75",
+          "zero_diagonal_residual": "6.271758453578081154060388612833600723764441224637056456e-76",
+          "positive_edge_gauge_imaginary_residual": "1.27500701817954464933749277043138175470183476122916388e-77",
+          "inequalities": {
+            "support_gap_dominates_quadratic": true,
+            "response_deficit_dominates_support_gap": true,
+            "stability_bound": true
+          },
+          "all_checks_pass": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "exact_dimensions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "exact_boolean_checks": 81,
+    "sine_basis_dimensions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "stability_reference_cases": 10,
+    "stability_trials": 30,
+    "all_checks_passed": true,
+    "elapsed_seconds": 0.7563641020001342,
+    "method_limits": "finite checks only; generic references are numerical KKT roots; the positive-edge-gauge stability theorem requires a separate proof"
+  }
+}

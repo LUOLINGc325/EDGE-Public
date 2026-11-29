@@ -1,0 +1,668 @@
+{
+  "status": "all_requested_reproduction_checks_completed",
+  "scope": "Research-author computation, not an independent final review or formal proof.",
+  "source_manuscript_sha256_at_run": "6e049769676e7de1f75dfb4c9df37bc16c5e1895708291ac396195d5370931b7",
+  "seed": 20261128,
+  "environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8"
+  },
+  "checks": {
+    "finite_time_functions": {
+      "status": "verified",
+      "method": "exact symbolic identities and rational endpoint certificate",
+      "equations": "(5.2)--(5.4)",
+      "f_second_derivative": "exp(-x)",
+      "j_second_derivative": "x*exp(-x)",
+      "ratio_derivative_numerator": "exp(-x)*(2*cosh(x)-2-x^2)",
+      "ratio_limits": [
+        0,
+        1
+      ],
+      "exp2_taylor_lower_bound": "109/15",
+      "q2_root_bracket": [
+        2,
+        3
+      ],
+      "q2_root_90_digit_evaluation": "2.1491257999070625420790801494251499255288285",
+      "scope": "The manuscript supplies the analytic positivity argument; sampled curves do not prove uniqueness."
+    },
+    "gaussian_clock_factors": {
+      "status": "verified",
+      "method": "symbolic CGF composition",
+      "equations": "(2.4)--(2.5)",
+      "derivatives": [
+        "c1",
+        "2*c1+c2",
+        "6*c2+c3"
+      ]
+    },
+    "sphere_moments_and_modes": {
+      "status": "verified",
+      "method": "exact polynomial integration and generator action",
+      "equations": "Section 8",
+      "mean": "2/3",
+      "variance": "4/45",
+      "third_centered_moment": "-16/945",
+      "activity_decay_over_epsilon": 6,
+      "linear_sphere_mode_decay_over_epsilon": 2,
+      "scope": "The calculation explicitly distinguishes the activity eigenvalue from a slower gate mode."
+    },
+    "explicit_torus_generator": {
+      "status": "verified",
+      "method": "symbolic stationary current, eigenfunction, integrals, and rate reduction",
+      "equations": "(7.1)--(7.2)",
+      "centered_moments": [
+        "0",
+        "7/16",
+        "-5/32"
+      ],
+      "diffusivity_over_lambda_range": [
+        "3/4",
+        "5/4"
+      ],
+      "activity_minimum": "sigma-5*b/4",
+      "third_rate": "6*W-60*W^2/(49*b)",
+      "scope": "No numerical or symbolic assertion identifies lambda with the full gate gap."
+    },
+    "poisson_smooth_family": {
+      "status": "verified",
+      "method": "symbolic identities plus exact rational admissibility examples",
+      "equations": "(6.7)--(6.11)",
+      "positivity_identity": "w-R*(1+mu)^2=2*h-(3/2+R)*h^2",
+      "limit": "v^2/sigma-sigma*v",
+      "rational_examples": [
+        {
+          "R": "1/100",
+          "h0": "1/202",
+          "h": "1/404",
+          "r_squared_minus_mu_squared": "3595/81608",
+          "squared_activity_positivity_margin": "80649/16321600"
+        },
+        {
+          "R": "1/10",
+          "h0": "1/22",
+          "h": "1/44",
+          "r_squared_minus_mu_squared": "355/968",
+          "squared_activity_positivity_margin": "27/605"
+        },
+        {
+          "R": "1",
+          "h0": "1/5",
+          "h": "1/10",
+          "r_squared_minus_mu_squared": "49/50",
+          "squared_activity_positivity_margin": "7/40"
+        },
+        {
+          "R": "10",
+          "h0": "1/23",
+          "h": "1/46",
+          "r_squared_minus_mu_squared": "37645/128018",
+          "squared_activity_positivity_margin": "7/184"
+        },
+        {
+          "R": "100",
+          "h0": "1/203",
+          "h": "1/406",
+          "r_squared_minus_mu_squared": "28897405/840746018",
+          "squared_activity_positivity_margin": "1/232"
+        }
+      ],
+      "scope": "The general parameter interval and smooth inverse-generator argument are analytical, not grid tests."
+    },
+    "jacobi_constraints_and_limit": {
+      "status": "verified",
+      "method": "symbolic mean, variance, third moment, and polynomial generator",
+      "equations": "(4.1)--(4.5)",
+      "centered_third": "2*v*(v*(s+1)-d^2)/(d*(s+2)), d=sigma-r",
+      "limit": "v^2/sigma-sigma*v",
+      "eigenvalue": "gamma*n*(n+s-1)/s",
+      "scope": "Completeness and the conservative boundary realization are established in the manuscript, not by this algebra."
+    },
+    "occupation_certificate": {
+      "status": "verified",
+      "method": "exact rational arithmetic",
+      "equations": "(8.2)--(8.7)",
+      "epsilon": "1/68719476736",
+      "horizon": "1048576",
+      "delta": "1/16",
+      "gate_error": "1/240",
+      "gaussian_error": "1/192",
+      "sqrt_comparison_squared_margin": "13/30000",
+      "strict_below_fraction_upper_bound": "783/1600",
+      "strict_above_fraction_lower_bound": "817/1600",
+      "margin_above_one_half": "17/1600",
+      "scope": "This certifies constants in the analytical occupation proof; it is not a trajectory Monte Carlo estimate."
+    },
+    "sphere_full_generator_ode": {
+      "status": "verified",
+      "method": "independent 10-dimensional moment ODE, mpmath matrix exponential",
+      "working_decimal_digits": 90,
+      "scaled_tolerance": "1e-65",
+      "diagnostics": [
+        {
+          "parameters": {
+            "t": "270",
+            "baseline": "5/6",
+            "amplitude": "1/4",
+            "epsilon": "1/540"
+          },
+          "generator_cumulants": [
+            "270.0",
+            "724.480836153107754868140817408505559896852963",
+            "-338.311592923994855171636214667181205416572718"
+          ],
+          "max_absolute_disagreement": "2.86257487239e-84",
+          "max_scaled_disagreement": "8.46135613517e-87"
+        },
+        {
+          "parameters": {
+            "t": "1",
+            "baseline": "1",
+            "amplitude": "1",
+            "epsilon": "1"
+          },
+          "generator_cumulants": [
+            "1.66666666666666666666666666666666666666666667",
+            "3.35803693210951440176999034650583119342168645",
+            "0.146331020044546337313706047834777150727352313"
+          ],
+          "max_absolute_disagreement": "2.30113756186e-90",
+          "max_scaled_disagreement": "2.30113756186e-90"
+        },
+        {
+          "parameters": {
+            "t": "7/3",
+            "baseline": "2/5",
+            "amplitude": "3/2",
+            "epsilon": "1/100"
+          },
+          "generator_cumulants": [
+            "3.26666666666666666666666666666666666666666667",
+            "7.57313726653397996256493513013142583540674204",
+            "5.56164303818093679284889553264369534587878294"
+          ],
+          "max_absolute_disagreement": "3.96654751996e-88",
+          "max_scaled_disagreement": "7.13197070134e-89"
+        },
+        {
+          "parameters": {
+            "t": "60",
+            "baseline": "2/3",
+            "amplitude": "1/2",
+            "epsilon": "1/135"
+          },
+          "generator_cumulants": [
+            "60.0",
+            "159.063377652513034532528117603865559884270616",
+            "91.0503649111157426478966060786551342060766353"
+          ],
+          "max_absolute_disagreement": "1.55802844764e-85",
+          "max_scaled_disagreement": "1.71117210696e-87"
+        },
+        {
+          "parameters": {
+            "t": "1048576",
+            "baseline": "1/3",
+            "amplitude": "1",
+            "epsilon": "1/68719476736"
+          },
+          "generator_cumulants": [
+            "1048576.0",
+            "97733481517.5098611301843479806870264161096569",
+            "-19518884164044887.570372033471637356806736431"
+          ],
+          "max_absolute_disagreement": "5.37624602307e-64",
+          "max_scaled_disagreement": "2.7543818478e-80"
+        }
+      ],
+      "exact_negative_witness": "-(540/7)*(1+68*exp(-3))",
+      "scope": "Finite numerical corroboration of closed formulas, including the occupation parameter scale; no theorem is inferred from it."
+    },
+    "finite_reversible_multimode_chain": {
+      "status": "verified",
+      "method": "exact rational Poisson and full tilted characteristic-polynomial calculations",
+      "seed": 20261128,
+      "stationary_probabilities": [
+        "1/10",
+        "1/5",
+        "3/10",
+        "2/5"
+      ],
+      "base_conductance_matrix": [
+        [
+          "0",
+          "1/1000",
+          "9/1000",
+          "7/1000"
+        ],
+        [
+          "1/1000",
+          "0",
+          "7/1000",
+          "9/1000"
+        ],
+        [
+          "9/1000",
+          "7/1000",
+          "0",
+          "7/1000"
+        ],
+        [
+          "7/1000",
+          "9/1000",
+          "7/1000",
+          "0"
+        ]
+      ],
+      "diagnostics": [
+        {
+          "name": "slow_negative_skew_activity",
+          "speed_factor": 1,
+          "activity": [
+            "1/10",
+            "2",
+            "2",
+            "2"
+          ],
+          "sigma_exact": "181/100",
+          "W_exact": "3850787/1072000",
+          "h_exact": [
+            "-202673/21440",
+            "741/320",
+            "-2603/21440",
+            "27797/21440"
+          ],
+          "cumulant_rates_exact": [
+            "181/100",
+            "7731427/1072000",
+            "-391504860639/5745920000"
+          ],
+          "tilted_polynomial_rates_match_exactly": true,
+          "certified_gap_lower_bound": "1/20",
+          "rational_bound_margin": "48210790106913/166401843200",
+          "numerical_actual_gap": 0.0855709697065229,
+          "numerical_actual_gap_bound_margin": 127.56134318417382,
+          "centered_mode_spectral_weights": [
+            0.0089571048632847,
+            0.022044448543199025,
+            0.29389844659351655
+          ],
+          "active_nonconstant_modes": 3
+        },
+        {
+          "name": "slow_positive_skew_activity",
+          "speed_factor": 1,
+          "activity": [
+            "2",
+            "1/10",
+            "1/10",
+            "1/10"
+          ],
+          "sigma_exact": "29/100",
+          "W_exact": "3850787/1072000",
+          "h_exact": [
+            "202673/21440",
+            "-741/320",
+            "2603/21440",
+            "-27797/21440"
+          ],
+          "cumulant_rates_exact": [
+            "29/100",
+            "4472547/1072000",
+            "639187480479/5745920000"
+          ],
+          "tilted_polynomial_rates_match_exactly": true,
+          "certified_gap_lower_bound": "1/20",
+          "rational_bound_margin": "2278187635353/26661068800",
+          "numerical_actual_gap": 0.0855709697065229,
+          "numerical_actual_gap_bound_margin": 59.46793613321907,
+          "centered_mode_spectral_weights": [
+            0.0089571048632847,
+            0.022044448543199025,
+            0.29389844659351655
+          ],
+          "active_nonconstant_modes": 3
+        },
+        {
+          "name": "faster_multilevel_activity",
+          "speed_factor": 30,
+          "activity": [
+            "1/10",
+            "7/10",
+            "11/10",
+            "17/10"
+          ],
+          "sigma_exact": "29/25",
+          "W_exact": "386321/2680000",
+          "h_exact": [
+            "-60439/321600",
+            "-637/4800",
+            "-27629/321600",
+            "19057/107200"
+          ],
+          "cumulant_rates_exact": [
+            "29/25",
+            "6603921/2680000",
+            "62693242943/71824000000"
+          ],
+          "tilted_polynomial_rates_match_exactly": true,
+          "certified_gap_lower_bound": "3/2",
+          "rational_bound_margin": "8412447109/26661068800",
+          "numerical_actual_gap": 2.5671290911956874,
+          "numerical_actual_gap_bound_margin": 0.17651509211909033,
+          "centered_mode_spectral_weights": [
+            0.09111588311061683,
+            0.041141609648411244,
+            0.14014250724097188
+          ],
+          "active_nonconstant_modes": 3
+        }
+      ],
+      "scope": "Finite examples corroborate factors and the multimode implementation; they do not prove the general bound. Numerical actual gaps are labeled separately from rational certified lower bounds."
+    },
+    "jacobi_plot_sequence": {
+      "status": "verified",
+      "method": "exact rational parameters and constraints before plotting",
+      "sigma": "1",
+      "W": "1",
+      "gamma": "1/5",
+      "infimum": "-15/2",
+      "samples": [
+        {
+          "n": 2,
+          "r": "1/2",
+          "s": "1/2",
+          "p": "5/8",
+          "alpha": "5/16",
+          "beta": "3/16",
+          "b": "4/5",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "18/5",
+          "margin_above_infimum": "111/10"
+        },
+        {
+          "n": 3,
+          "r": "1/3",
+          "s": "1/3",
+          "p": "10/13",
+          "alpha": "10/39",
+          "beta": "1/13",
+          "b": "13/15",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "0",
+          "margin_above_infimum": "15/2"
+        },
+        {
+          "n": 4,
+          "r": "1/4",
+          "s": "1/4",
+          "p": "9/11",
+          "alpha": "9/44",
+          "beta": "1/22",
+          "b": "11/12",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-16/9",
+          "margin_above_infimum": "103/18"
+        },
+        {
+          "n": 6,
+          "r": "1/6",
+          "s": "1/6",
+          "p": "125/146",
+          "alpha": "125/876",
+          "beta": "7/292",
+          "b": "73/75",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-18/5",
+          "margin_above_infimum": "39/10"
+        },
+        {
+          "n": 8,
+          "r": "1/8",
+          "s": "1/8",
+          "p": "245/281",
+          "alpha": "245/2248",
+          "beta": "9/562",
+          "b": "281/280",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-540/119",
+          "margin_above_infimum": "705/238"
+        },
+        {
+          "n": 12,
+          "r": "1/12",
+          "s": "1/12",
+          "p": "605/683",
+          "alpha": "605/8196",
+          "beta": "13/1366",
+          "b": "683/660",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-1512/275",
+          "margin_above_infimum": "1101/550"
+        },
+        {
+          "n": 16,
+          "r": "1/16",
+          "s": "1/16",
+          "p": "1125/1261",
+          "alpha": "1125/20176",
+          "beta": "17/2522",
+          "b": "1261/1200",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-988/165",
+          "margin_above_infimum": "499/330"
+        },
+        {
+          "n": 24,
+          "r": "1/24",
+          "s": "1/24",
+          "p": "529/589",
+          "alpha": "529/14136",
+          "beta": "5/1178",
+          "b": "589/552",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-1044/161",
+          "margin_above_infimum": "327/322"
+        },
+        {
+          "n": 32,
+          "r": "1/32",
+          "s": "1/32",
+          "p": "4805/5333",
+          "alpha": "4805/170656",
+          "beta": "33/10666",
+          "b": "5333/4960",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-1044/155",
+          "margin_above_infimum": "237/310"
+        },
+        {
+          "n": 48,
+          "r": "1/48",
+          "s": "1/48",
+          "p": "11045/12221",
+          "alpha": "11045/586608",
+          "beta": "49/24442",
+          "b": "12221/11280",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-31860/4559",
+          "margin_above_infimum": "4665/9118"
+        },
+        {
+          "n": 64,
+          "r": "1/64",
+          "s": "1/64",
+          "p": "3969/4385",
+          "alpha": "3969/280640",
+          "beta": "13/8770",
+          "b": "4385/4032",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-19276/2709",
+          "margin_above_infimum": "2083/5418"
+        },
+        {
+          "n": 96,
+          "r": "1/96",
+          "s": "1/96",
+          "p": "45125/49781",
+          "alpha": "45125/4778976",
+          "beta": "97/99562",
+          "b": "49781/45600",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-132804/18335",
+          "margin_above_infimum": "9417/36670"
+        },
+        {
+          "n": 128,
+          "r": "1/128",
+          "s": "1/128",
+          "p": "80645/88901",
+          "alpha": "80645/11379328",
+          "beta": "129/177802",
+          "b": "88901/81280",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-238500/32639",
+          "margin_above_infimum": "12585/65278"
+        },
+        {
+          "n": 256,
+          "r": "1/256",
+          "s": "1/256",
+          "p": "325125/358021",
+          "alpha": "325125/91653376",
+          "beta": "257/716042",
+          "b": "358021/326400",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-322828/43605",
+          "margin_above_infimum": "8419/87210"
+        },
+        {
+          "n": 512,
+          "r": "1/512",
+          "s": "1/512",
+          "p": "1305605/1436933",
+          "alpha": "1305605/735709696",
+          "beta": "513/2873866",
+          "b": "1436933/1308160",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-3903012/523775",
+          "margin_above_infimum": "50601/1047550"
+        },
+        {
+          "n": 1024,
+          "r": "1/1024",
+          "s": "1/1024",
+          "p": "1046529/1151489",
+          "alpha": "1046529/1179124736",
+          "beta": "205/2302978",
+          "b": "1151489/1047552",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-5223436/698709",
+          "margin_above_infimum": "33763/1397418"
+        },
+        {
+          "n": 2048,
+          "r": "1/2048",
+          "s": "1/2048",
+          "p": "20951045/23049221",
+          "alpha": "20951045/47204804608",
+          "beta": "2049/46098442",
+          "b": "23049221/20961280",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-62797860/8386559",
+          "margin_above_infimum": "202665/16773118"
+        },
+        {
+          "n": 4096,
+          "r": "1/4096",
+          "s": "1/4096",
+          "p": "83845125/92235781",
+          "alpha": "83845125/377797758976",
+          "beta": "4097/184471562",
+          "b": "92235781/83865600",
+          "sigma": "1",
+          "variance": "1/10",
+          "W": "1",
+          "gamma": "1/5",
+          "C3": "-83808268/11183445",
+          "margin_above_infimum": "135139/22366890"
+        }
+      ],
+      "scope": "The plot shows convergence of admissible continuous Jacobi gates. It does not assert boundary ellipticity or a uniform regularity limit."
+    }
+  },
+  "figure": {
+    "panel_A_normalization": "kappa3(S_t)/(6*Var(A_t)) = 1-q*j(x)/f(x), continuous extension 1 at x=0",
+    "panel_B": "B(1,1,gamma)=15/2-3/gamma; negative rates are possible only left of gamma=2/5 in the stated class",
+    "panel_C": "sigma=W=1, actual Jacobi gap gamma=1/5, r=s=1/n; exact infimum -15/2",
+    "data_rows": 1642,
+    "data_rows_are_not_test_count": true
+  },
+  "artifacts": [
+    "results/science_checks.json",
+    "results/frontier_samples.csv",
+    "figures/frontiers.png",
+    "figures/frontiers.pdf"
+  ],
+  "limitations": [
+    "No experimental validation or Monte Carlo trajectory evidence.",
+    "Finite diagnostics do not establish infinite-dimensional theorems.",
+    "Jacobi boundary degeneracy and strict-positive infimum nonattainment remain as stated in the manuscript.",
+    "The observable eigenvalue is not substituted for an unknown full spectral gap."
+  ]
+}

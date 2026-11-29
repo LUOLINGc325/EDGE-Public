@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "checks": 1210,
+  "scope": "Finite floating-point diagnostics; all universal claims rely on the separate written proof.",
+  "max_matrix_exponential_error": 1.9984014443252818e-15,
+  "max_integrated_row_KL_over_parameter_distance_squared": 0.08235508953036644,
+  "analytic_bound": 0.3292181069958848,
+  "rare_detection_fisher_limit": 0.08980306807093066,
+  "fisher_rates": [
+    {
+      "epsilon": 0.001,
+      "rate_divided_by_epsilon_squared": 0.08990125708442558
+    },
+    {
+      "epsilon": 0.01,
+      "rate_divided_by_epsilon_squared": 0.09079152559121266
+    },
+    {
+      "epsilon": 0.1,
+      "rate_divided_by_epsilon_squared": 0.10038743544884793
+    },
+    {
+      "epsilon": 0.25,
+      "rate_divided_by_epsilon_squared": 0.1196859355039942
+    },
+    {
+      "epsilon": 0.5,
+      "rate_divided_by_epsilon_squared": 0.16484928390818737
+    }
+  ],
+  "entropy_production": [
+    {
+      "theta": -0.25,
+      "sigma": 0.25541281188299536
+    },
+    {
+      "theta": -0.1,
+      "sigma": 0.04013413909243025
+    },
+    {
+      "theta": 0.0,
+      "sigma": 0.0
+    },
+    {
+      "theta": 0.1,
+      "sigma": 0.04013413909243025
+    },
+    {
+      "theta": 0.25,
+      "sigma": 0.25541281188299536
+    }
+  ],
+  "block_estimator_derivative_lower_bound": 0.008846924553639942
+}

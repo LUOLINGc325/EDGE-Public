@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "status": "PASS_FINITE_RESEARCH_CHECKS_ONLY",
+  "script": "code/verify_lower.py",
+  "runtime": {
+    "python": "3.12.14",
+    "mpmath": "1.3.0"
+  },
+  "scope": "New continuation lower-bound identities, combinatorial coupling, analytic finite diagnostics and endpoint witnesses.",
+  "formal_proof": false,
+  "lean_executed": false,
+  "universal_proof_claimed_from_checks": false,
+  "rational_coverage": {
+    "kind": "exact_integer_and_rational_arithmetic",
+    "checks": 61072,
+    "parameter_pairs": 1824,
+    "weaker_bound_checked": "r_s(n) >= [3(K-1)]^(-n), 0 <= n <= s",
+    "not_claimed": "The finite grid does not prove the sharper e(K-1) bound universally.",
+    "boundaries": {
+      "n_zero": 1824,
+      "n_equals_s": 1824
+    },
+    "smallest_positive_slack_case": [
+      513,
+      127,
+      127
+    ],
+    "smallest_positive_slack_decimal": "1.87096531106384356298740483183e-398"
+  },
+  "mask_pattern_enumeration": {
+    "kind": "complete_finite_combinatorial_enumeration",
+    "pattern_checks": 9488,
+    "mask_pattern_containment_tests": 1224768,
+    "cases": [
+      {
+        "K": 5,
+        "s": 1,
+        "window_length": 4,
+        "all_masks": 4,
+        "all_high_patterns": 16,
+        "empty_high_pattern_probability": "1",
+        "full_budget_high_pattern_probability": "1/4",
+        "over_budget_high_pattern_probability": "0"
+      },
+      {
+        "K": 5,
+        "s": 2,
+        "window_length": 8,
+        "all_masks": 28,
+        "all_high_patterns": 256,
+        "empty_high_pattern_probability": "1",
+        "full_budget_high_pattern_probability": "1/28",
+        "over_budget_high_pattern_probability": "0"
+      },
+      {
+        "K": 5,
+        "s": 3,
+        "window_length": 12,
+        "all_masks": 220,
+        "all_high_patterns": 4096,
+        "empty_high_pattern_probability": "1",
+        "full_budget_high_pattern_probability": "1/220",
+        "over_budget_high_pattern_probability": "0"
+      },
+      {
+        "K": 6,
+        "s": 2,
+        "window_length": 10,
+        "all_masks": 45,
+        "all_high_patterns": 1024,
+        "empty_high_pattern_probability": "1",
+        "full_budget_high_pattern_probability": "1/45",
+        "over_budget_high_pattern_probability": "0"
+      },
+      {
+        "K": 7,
+        "s": 2,
+        "window_length": 12,
+        "all_masks": 66,
+        "all_high_patterns": 4096,
+        "empty_high_pattern_probability": "1",
+        "full_budget_high_pattern_probability": "1/66",
+        "over_budget_high_pattern_probability": "0"
+      }
+    ],
+    "empty_window_check": {
+      "window_length": 0,
+      "mask_count": 1,
+      "pattern_count": 1,
+      "coverage_probability": "1",
+      "geometric_sum": "0",
+      "scope": "Combinatorial convention only; the masking theorem requires s >= 1."
+    }
+  },
+  "adaptive_coupling": {
+    "kind": "exact_actual_policy_execution",
+    "transcript_checks": 9456,
+    "matching_histories": 2845,
+    "strict_regret_failure_implications": 2845,
+    "cases": [
+      {
+        "K": 5,
+        "s": 1,
+        "A": "0",
+        "b": 1,
+        "horizon": 5,
+        "masks": 4,
+        "policy_families": 4,
+        "seeds_per_family": 12
+      },
+      {
+        "K": 5,
+        "s": 2,
+        "A": "0",
+        "b": 2,
+        "horizon": 10,
+        "masks": 28,
+        "policy_families": 4,
+        "seeds_per_family": 12
+      },
+      {
+        "K": 6,
+        "s": 2,
+        "A": "1/4",
+        "b": 2,
+        "horizon": 12,
+        "masks": 45,
+        "policy_families": 4,
+        "seeds_per_family": 12
+      },
+      {
+        "K": 9,
+        "s": 2,
+        "A": "1",
+        "b": 2,
+        "horizon": 18,
+        "masks": 120,
+        "policy_families": 4,
+        "seeds_per_family": 12
+      }
+    ],
+    "scope": "Checks actual feedback-adaptive executions, not assumed regret equations."
+  },
+  "counterfeit_example": {
+    "kind": "exact_counterfeit_valuation_and_derandomization_witness",
+    "description": "A legal adaptive policy with one uniform probe time; masks fixed before prices.",
+    "K": 9,
+    "s": 2,
+    "T": 18,
+    "A": "1",
+    "b": "2",
+    "budget": 4,
+    "seeds": 16,
+    "masks": 120,
+    "clean_regret_every_seed": "1/2",
+    "random_mask_mean_failure_probability": "29/64",
+    "random_mask_mean_cover_probability": "1/8",
+    "one_maximizing_fixed_window_mask": [
+      3,
+      4
+    ],
+    "fixed_mask_failure_probability": "1/2",
+    "concrete_attack": {
+      "seed": 1,
+      "marked_rounds": [
+        1,
+        2,
+        4,
+        13
+      ],
+      "prices": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "3/4",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "reports": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "true_high_regret": "35/4",
+      "claimed_AC_plus_b": "6"
+    },
+    "not_claimed": "This witness is a validation instance, not the universal lower-bound proof."
+  },
+  "numerical_diagnostics": {
+    "kind": "finite_high_precision_numerical_diagnostics",
+    "decimal_digits": 80,
+    "relative_tolerance": "1.0e-65",
+    "quadrature_and_geometric_integral_checks": 252,
+    "stable_logsum_lower_checks": 1728,
+    "sparse_weight_probability_checks": 432,
+    "finite_window_necessary_condition_implications": 3451,
+    "implications_with_true_antecedent": 2998,
+    "largest_sampled_capped_inherited_upper_divided_by_F": "34.7174231272883735960597851827",
+    "linear_and_superexponential_confidence_samples": [
+      {
+        "T": 2,
+        "L": "2.0",
+        "F_over_T": "0.693147180559945309417232121458",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.000764395020794203674333409202914",
+        "delta_representation": "exp(-L)"
+      },
+      {
+        "T": 2,
+        "L": "2.0",
+        "F_over_T": "0.693147180559945309417232121458",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.000764395020794203674333409202914",
+        "delta_representation": "exp(-L)"
+      },
+      {
+        "T": 2,
+        "L": "20.0",
+        "F_over_T": "0.953101798043248600439521232808",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.00105107008896107773046866964085",
+        "delta_representation": "exp(-L)"
+      },
+      {
+        "T": 2,
+        "L": "2000000.0",
+        "F_over_T": "0.999999500000333333083333533333",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.00110278835438592840998413822451",
+        "delta_representation": "exp(-L)"
+      },
+      {
+        "T": 1024,
+        "L": "1024.0",
+        "F_over_T": "0.693147180559945309417232121458",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.000764395020794203674333409202914",
+        "delta_representation": "exp(-L)"
+      },
+      {
+        "T": 1024,
+        "L": "10240.0",
+        "F_over_T": "0.953101798043248600439521232808",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.00105107008896107773046866964085",
+        "delta_representation": "exp(-L)"
+      },
+      {
+        "T": 1024,
+        "L": "1024000000.0",
+        "F_over_T": "0.999999500000333333083333533333",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.00110278835438592840998413822451",
+        "delta_representation": "exp(-L)"
+      },
+      {
+        "T": 1000000,
+        "L": "1000000.0",
+        "F_over_T": "0.693147180559945309417232121458",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.000764395020794203674333409202914",
+        "delta_representation": "exp(-L)"
+      },
+      {
+        "T": 1000000,
+        "L": "10000000.0",
+        "F_over_T": "0.953101798043248600439521232808",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.00105107008896107773046866964085",
+        "delta_representation": "exp(-L)"
+      },
+      {
+        "T": 1000000,
+        "L": "1000000000000.0",
+        "F_over_T": "0.999999500000333333083333533333",
+        "lower_constant_cA": "0.00110278890578001370396476054154",
+        "cA_F_over_T": "0.00110278835438592840998413822451",
+        "delta_representation": "exp(-L)"
+      }
+    ],
+    "not_claimed": "Finite floating-point calculations are not universal bounds, interval certificates, or policy existence proofs."
+  },
+  "zero_cost_endpoint": {
+    "kind": "exact_endpoint_witnesses",
+    "fixed_price_valuation_checks": 390,
+    "adaptive_off_path_seed_checks": 36,
+    "clean_zero_regret_value": "1/2",
+    "uniform_actual_regret_ceiling": "T/2",
+    "truthful_high_regret_on_same_clean_zero_path": "T/2",
+    "not_claimed": "The universal zero-mean implication is proved in the manuscript, not by this finite sample."
+  }
+}

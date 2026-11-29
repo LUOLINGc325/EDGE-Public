@@ -1,0 +1,77 @@
+{
+  "status": "all_exact_rational_checks_passed",
+  "scope": "reproducibility_certificate_only_not_Lean_or_value_approval",
+  "maximum_catalytic_order": 5,
+  "maximum_written_molecularity": 6,
+  "factorization": "-(x-4/5)(x-9/10)(x-1)(x-11/10)(x-6/5)(x+2)",
+  "coefficients_ascending": [
+    "1188/625",
+    "-5469/625",
+    "9281/625",
+    "-201/20",
+    "1/20",
+    "3",
+    "-1"
+  ],
+  "active_orders": [
+    0,
+    2,
+    4,
+    5
+  ],
+  "rates": [
+    {
+      "order": 0,
+      "reverse": "5469/625",
+      "setpoint": "396/1823",
+      "forward": "1188/625"
+    },
+    {
+      "order": 2,
+      "reverse": "201/20",
+      "setpoint": "37124/25125",
+      "forward": "9281/625"
+    },
+    {
+      "order": 4,
+      "reverse": "1/60",
+      "setpoint": "3",
+      "forward": "1/20"
+    },
+    {
+      "order": 5,
+      "reverse": "1",
+      "setpoint": "181/60",
+      "forward": "181/60"
+    }
+  ],
+  "positive_roots": [
+    "4/5",
+    "9/10",
+    "1",
+    "11/10",
+    "6/5"
+  ],
+  "derivatives_at_roots": [
+    "-21/3125",
+    "87/50000",
+    "-3/2500",
+    "93/50000",
+    "-24/3125"
+  ],
+  "stable_positive_roots": [
+    "4/5",
+    "1",
+    "6/5"
+  ],
+  "window": {
+    "lower": "396/1823",
+    "upper": "181/60"
+  },
+  "window_ratio_exact": "329963/23760",
+  "window_ratio_decimal": 13.88733164983165,
+  "less_than_centered_threshold_16": true,
+  "greater_than_global_infimum_27_over_2": true,
+  "critical_factorization_identity_verified": true,
+  "scalar_h_polynomial_identity_verified": true
+}

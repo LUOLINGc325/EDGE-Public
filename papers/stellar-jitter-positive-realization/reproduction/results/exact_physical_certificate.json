@@ -1,0 +1,21 @@
+{
+  "method": "exact Cartesian monomial integration over observer hemisphere; no kernel response formulas imported",
+  "response_order": [
+    "flux at quarter phase",
+    "X first moment at phase zero",
+    "Y first moment at quarter phase"
+  ],
+  "response_in_units_pi": [
+    "0",
+    "4/5",
+    "8/25"
+  ],
+  "normalized_centroid_before_epsilon": [
+    "cos(phi)",
+    "(2/5)sin(phi)"
+  ],
+  "epsilon": "65529/474713359375",
+  "global_intensity_lower_bound": "4/5",
+  "all_exact_checks_passed": true,
+  "note": "This checks the displayed finite exact example; it does not prove the continuum theorem or validate the numerical least-squares examples as instances of the analytic jet construction."
+}

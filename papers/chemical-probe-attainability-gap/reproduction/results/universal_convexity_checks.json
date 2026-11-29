@@ -1,0 +1,114 @@
+{
+  "kind": "author_exact_diagnostics_not_formal_proof",
+  "checks": [
+    {
+      "name": "duplicate_first_endpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "duplicate_second_endpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "duplicate_strict_separator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four_direction_first_balance_symbolic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four_direction_second_balance_symbolic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four_direction_separator_symbolic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four_direction_weights_positive_3/2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four_direction_weights_positive_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four_direction_weights_positive_7/5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four_direction_weights_positive_11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four_direction_weights_positive_1001/1000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "circuit_barycentric_surjectivity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "circuit_kernel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "finite_positive_contraction_deletion_lift",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": true,
+  "count": 14,
+  "finite_lift_witness": {
+    "T": 100,
+    "b": [
+      "0",
+      "0",
+      "0",
+      "1",
+      "4",
+      "-11/16",
+      "13/16"
+    ],
+    "first_point": [
+      "5103337795/40954069224",
+      "643564633/5119258653",
+      "-2711213/27302712816"
+    ],
+    "second_point": [
+      "-87997390/419917073",
+      "73838163/50139352",
+      "-158543893/6718673168"
+    ],
+    "midpoint": [
+      "-1460872532184651325/34394625751962922704",
+      "410264568528112255/513352623163625712",
+      "-33960110416761449/2866218812663576892"
+    ],
+    "separator_products": [
+      "1460872532184651325/34394625751962922704",
+      "0",
+      "0",
+      "243758153271255287/955406270887858964",
+      "83656402032268162583/34394625751962922704",
+      "2834381957123383025/2866218812663576892",
+      "0"
+    ]
+  },
+  "limits": "These identities and one finite lift are checks of explicit formulas. The universal classification and the general lifting limit require the written proof."
+}

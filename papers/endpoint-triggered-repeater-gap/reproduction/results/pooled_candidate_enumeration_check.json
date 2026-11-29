@@ -1,0 +1,1911 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact Python fractions.Fraction",
+  "instances": 190,
+  "objective_comparisons": 380,
+  "failures": 0,
+  "method": "Candidate prefix rules versus independent exhaustive subset enumeration",
+  "scope": "Finite deterministic diagnostics; not a universal theorem or Lean proof",
+  "records": [
+    {
+      "name": "random-n2-0",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "1/3",
+      "pooled_optimum": "7/36",
+      "passed": true
+    },
+    {
+      "name": "random-n2-1",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "275/259",
+      "pooled_optimum": "676/875",
+      "passed": true
+    },
+    {
+      "name": "random-n2-2",
+      "n": 2,
+      "positive_crossings": 1,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "5/2",
+      "pooled_optimum": "40/9",
+      "passed": true
+    },
+    {
+      "name": "random-n2-3",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "363/47",
+      "pooled_optimum": "900/7",
+      "passed": true
+    },
+    {
+      "name": "random-n2-4",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "160/117",
+      "pooled_optimum": "5120/3159",
+      "passed": true
+    },
+    {
+      "name": "random-n2-5",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "60/19",
+      "pooled_optimum": "210/19",
+      "passed": true
+    },
+    {
+      "name": "random-n2-6",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "7/10",
+      "pooled_optimum": "693/650",
+      "passed": true
+    },
+    {
+      "name": "random-n2-7",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "22/49",
+      "pooled_optimum": "242/343",
+      "passed": true
+    },
+    {
+      "name": "random-n2-8",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "14/27",
+      "pooled_optimum": "1792/1215",
+      "passed": true
+    },
+    {
+      "name": "random-n2-9",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "5/6",
+      "pooled_optimum": "25/54",
+      "passed": true
+    },
+    {
+      "name": "random-n2-10",
+      "n": 2,
+      "positive_crossings": 1,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "534/517",
+      "pooled_optimum": "1156/99",
+      "passed": true
+    },
+    {
+      "name": "random-n2-11",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "2/3",
+      "pooled_optimum": "14/17",
+      "passed": true
+    },
+    {
+      "name": "random-n2-12",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "20/21",
+      "pooled_optimum": "32/63",
+      "passed": true
+    },
+    {
+      "name": "random-n2-13",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "1",
+      "pooled_optimum": "9/2",
+      "passed": true
+    },
+    {
+      "name": "random-n2-14",
+      "n": 2,
+      "positive_crossings": 1,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "803/1810",
+      "pooled_optimum": "175857/448880",
+      "passed": true
+    },
+    {
+      "name": "random-n2-15",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "190/23",
+      "pooled_optimum": "1805/23",
+      "passed": true
+    },
+    {
+      "name": "random-n2-16",
+      "n": 2,
+      "positive_crossings": 1,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "690/581",
+      "pooled_optimum": "264/91",
+      "passed": true
+    },
+    {
+      "name": "random-n2-17",
+      "n": 2,
+      "positive_crossings": 1,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "12/7",
+      "pooled_optimum": "6/7",
+      "passed": true
+    },
+    {
+      "name": "random-n2-18",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "63/16",
+      "pooled_optimum": "945/32",
+      "passed": true
+    },
+    {
+      "name": "random-n2-19",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "45/4",
+      "pooled_optimum": "405/8",
+      "passed": true
+    },
+    {
+      "name": "random-n2-20",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "1435/942",
+      "pooled_optimum": "2023/3456",
+      "passed": true
+    },
+    {
+      "name": "random-n2-21",
+      "n": 2,
+      "positive_crossings": 1,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "595/1188",
+      "pooled_optimum": "375/2584",
+      "passed": true
+    },
+    {
+      "name": "random-n2-22",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "8/17",
+      "pooled_optimum": "64/85",
+      "passed": true
+    },
+    {
+      "name": "random-n2-23",
+      "n": 2,
+      "positive_crossings": 1,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "33/13",
+      "pooled_optimum": "33/26",
+      "passed": true
+    },
+    {
+      "name": "identical-functions-n2",
+      "n": 2,
+      "positive_crossings": 0,
+      "candidate_subsets": 2,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "9/22",
+      "pooled_optimum": "27/22",
+      "passed": true
+    },
+    {
+      "name": "multiple-crossing-n2",
+      "n": 2,
+      "positive_crossings": 1,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "1/19",
+      "pooled_optimum": "1/20",
+      "passed": true
+    },
+    {
+      "name": "close-crossing-n2",
+      "n": 2,
+      "positive_crossings": 1,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 3,
+      "binned_optimum": "6666913666679/7000243000396",
+      "pooled_optimum": "100004000011100000000000000/11000763014421040293",
+      "passed": true
+    },
+    {
+      "name": "random-n3-0",
+      "n": 3,
+      "positive_crossings": 0,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "91/68",
+      "pooled_optimum": "7098/15725",
+      "passed": true
+    },
+    {
+      "name": "random-n3-1",
+      "n": 3,
+      "positive_crossings": 3,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "17/13",
+      "pooled_optimum": "289/273",
+      "passed": true
+    },
+    {
+      "name": "random-n3-2",
+      "n": 3,
+      "positive_crossings": 0,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "55/32",
+      "pooled_optimum": "275/16",
+      "passed": true
+    },
+    {
+      "name": "random-n3-3",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "54/37",
+      "pooled_optimum": "135/37",
+      "passed": true
+    },
+    {
+      "name": "random-n3-4",
+      "n": 3,
+      "positive_crossings": 0,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "33/32",
+      "pooled_optimum": "1089/256",
+      "passed": true
+    },
+    {
+      "name": "random-n3-5",
+      "n": 3,
+      "positive_crossings": 0,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "108/31",
+      "pooled_optimum": "972/31",
+      "passed": true
+    },
+    {
+      "name": "random-n3-6",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "99/584",
+      "pooled_optimum": "1/2",
+      "passed": true
+    },
+    {
+      "name": "random-n3-7",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "2805/791",
+      "pooled_optimum": "6237/884",
+      "passed": true
+    },
+    {
+      "name": "random-n3-8",
+      "n": 3,
+      "positive_crossings": 0,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "4/5",
+      "pooled_optimum": "64/25",
+      "passed": true
+    },
+    {
+      "name": "random-n3-9",
+      "n": 3,
+      "positive_crossings": 2,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "55/126",
+      "pooled_optimum": "35/54",
+      "passed": true
+    },
+    {
+      "name": "random-n3-10",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "48/25",
+      "pooled_optimum": "169/48",
+      "passed": true
+    },
+    {
+      "name": "random-n3-11",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "17/11",
+      "pooled_optimum": "243675/74824",
+      "passed": true
+    },
+    {
+      "name": "random-n3-12",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "6/7",
+      "pooled_optimum": "30/7",
+      "passed": true
+    },
+    {
+      "name": "random-n3-13",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "4/5",
+      "pooled_optimum": "4/5",
+      "passed": true
+    },
+    {
+      "name": "random-n3-14",
+      "n": 3,
+      "positive_crossings": 2,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "15/28",
+      "pooled_optimum": "81/64",
+      "passed": true
+    },
+    {
+      "name": "random-n3-15",
+      "n": 3,
+      "positive_crossings": 0,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "68/59",
+      "pooled_optimum": "2312/5251",
+      "passed": true
+    },
+    {
+      "name": "random-n3-16",
+      "n": 3,
+      "positive_crossings": 2,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "33/70",
+      "pooled_optimum": "343/1368",
+      "passed": true
+    },
+    {
+      "name": "random-n3-17",
+      "n": 3,
+      "positive_crossings": 2,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "708/175",
+      "pooled_optimum": "147/8",
+      "passed": true
+    },
+    {
+      "name": "random-n3-18",
+      "n": 3,
+      "positive_crossings": 3,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "200/93",
+      "pooled_optimum": "490/19",
+      "passed": true
+    },
+    {
+      "name": "random-n3-19",
+      "n": 3,
+      "positive_crossings": 3,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "7/3",
+      "pooled_optimum": "196/81",
+      "passed": true
+    },
+    {
+      "name": "random-n3-20",
+      "n": 3,
+      "positive_crossings": 0,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "55/8",
+      "pooled_optimum": "275/12",
+      "passed": true
+    },
+    {
+      "name": "random-n3-21",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "21/25",
+      "pooled_optimum": "196/625",
+      "passed": true
+    },
+    {
+      "name": "random-n3-22",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "91/17",
+      "pooled_optimum": "2366/323",
+      "passed": true
+    },
+    {
+      "name": "random-n3-23",
+      "n": 3,
+      "positive_crossings": 3,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "426/451",
+      "pooled_optimum": "33/10",
+      "passed": true
+    },
+    {
+      "name": "identical-functions-n3",
+      "n": 3,
+      "positive_crossings": 0,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "18/43",
+      "pooled_optimum": "54/43",
+      "passed": true
+    },
+    {
+      "name": "multiple-crossing-n3",
+      "n": 3,
+      "positive_crossings": 1,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "1/18",
+      "pooled_optimum": "1/20",
+      "passed": true
+    },
+    {
+      "name": "close-crossing-n3",
+      "n": 3,
+      "positive_crossings": 3,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "30001115000185/31001057001122",
+      "pooled_optimum": "100004000011100000000000000/11000763014421040293",
+      "passed": true
+    },
+    {
+      "name": "random-n4-0",
+      "n": 4,
+      "positive_crossings": 4,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "17/7",
+      "pooled_optimum": "500/57",
+      "passed": true
+    },
+    {
+      "name": "random-n4-1",
+      "n": 4,
+      "positive_crossings": 3,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "28/19",
+      "pooled_optimum": "10976/625",
+      "passed": true
+    },
+    {
+      "name": "random-n4-2",
+      "n": 4,
+      "positive_crossings": 1,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "105/26",
+      "pooled_optimum": "2535/44",
+      "passed": true
+    },
+    {
+      "name": "random-n4-3",
+      "n": 4,
+      "positive_crossings": 2,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "469/300",
+      "pooled_optimum": "31423/5400",
+      "passed": true
+    },
+    {
+      "name": "random-n4-4",
+      "n": 4,
+      "positive_crossings": 3,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "9/8",
+      "pooled_optimum": "243/56",
+      "passed": true
+    },
+    {
+      "name": "random-n4-5",
+      "n": 4,
+      "positive_crossings": 2,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "72/11",
+      "pooled_optimum": "432/11",
+      "passed": true
+    },
+    {
+      "name": "random-n4-6",
+      "n": 4,
+      "positive_crossings": 3,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "1215/1336",
+      "pooled_optimum": "20449/9472",
+      "passed": true
+    },
+    {
+      "name": "random-n4-7",
+      "n": 4,
+      "positive_crossings": 2,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "24/7",
+      "pooled_optimum": "960/7",
+      "passed": true
+    },
+    {
+      "name": "random-n4-8",
+      "n": 4,
+      "positive_crossings": 1,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "121/39",
+      "pooled_optimum": "6655/1404",
+      "passed": true
+    },
+    {
+      "name": "random-n4-9",
+      "n": 4,
+      "positive_crossings": 1,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "1",
+      "pooled_optimum": "16/27",
+      "passed": true
+    },
+    {
+      "name": "random-n4-10",
+      "n": 4,
+      "positive_crossings": 2,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "154/29",
+      "pooled_optimum": "17248/261",
+      "passed": true
+    },
+    {
+      "name": "random-n4-11",
+      "n": 4,
+      "positive_crossings": 1,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "27/80",
+      "pooled_optimum": "1701/2000",
+      "passed": true
+    },
+    {
+      "name": "random-n4-12",
+      "n": 4,
+      "positive_crossings": 1,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "91/20",
+      "pooled_optimum": "71289/2912",
+      "passed": true
+    },
+    {
+      "name": "random-n4-13",
+      "n": 4,
+      "positive_crossings": 2,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "63/8",
+      "pooled_optimum": "315/4",
+      "passed": true
+    },
+    {
+      "name": "random-n4-14",
+      "n": 4,
+      "positive_crossings": 4,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "11/36",
+      "pooled_optimum": "1344/11125",
+      "passed": true
+    },
+    {
+      "name": "random-n4-15",
+      "n": 4,
+      "positive_crossings": 4,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "251/242",
+      "pooled_optimum": "39/8",
+      "passed": true
+    },
+    {
+      "name": "random-n4-16",
+      "n": 4,
+      "positive_crossings": 2,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "68/65",
+      "pooled_optimum": "1156/585",
+      "passed": true
+    },
+    {
+      "name": "random-n4-17",
+      "n": 4,
+      "positive_crossings": 1,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "164/191",
+      "pooled_optimum": "184910/148407",
+      "passed": true
+    },
+    {
+      "name": "random-n4-18",
+      "n": 4,
+      "positive_crossings": 3,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "14/5",
+      "pooled_optimum": "1089/160",
+      "passed": true
+    },
+    {
+      "name": "random-n4-19",
+      "n": 4,
+      "positive_crossings": 1,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "36/7",
+      "pooled_optimum": "3888/133",
+      "passed": true
+    },
+    {
+      "name": "random-n4-20",
+      "n": 4,
+      "positive_crossings": 0,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "167/119",
+      "pooled_optimum": "578/13",
+      "passed": true
+    },
+    {
+      "name": "random-n4-21",
+      "n": 4,
+      "positive_crossings": 2,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "105/17",
+      "pooled_optimum": "594/19",
+      "passed": true
+    },
+    {
+      "name": "random-n4-22",
+      "n": 4,
+      "positive_crossings": 3,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "126/187",
+      "pooled_optimum": "2205/4114",
+      "passed": true
+    },
+    {
+      "name": "random-n4-23",
+      "n": 4,
+      "positive_crossings": 2,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "3888/3355",
+      "pooled_optimum": "6936/6655",
+      "passed": true
+    },
+    {
+      "name": "identical-functions-n4",
+      "n": 4,
+      "positive_crossings": 0,
+      "candidate_subsets": 4,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "30/71",
+      "pooled_optimum": "90/71",
+      "passed": true
+    },
+    {
+      "name": "multiple-crossing-n4",
+      "n": 4,
+      "positive_crossings": 1,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "1/17",
+      "pooled_optimum": "1/20",
+      "passed": true
+    },
+    {
+      "name": "close-crossing-n4",
+      "n": 4,
+      "positive_crossings": 6,
+      "candidate_subsets": 10,
+      "all_nonempty_subsets": 15,
+      "binned_optimum": "4444610444502/4555709333447",
+      "pooled_optimum": "100004000011100000000000000/11000763014421040293",
+      "passed": true
+    },
+    {
+      "name": "random-n5-0",
+      "n": 5,
+      "positive_crossings": 6,
+      "candidate_subsets": 11,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "399/215",
+      "pooled_optimum": "486/23",
+      "passed": true
+    },
+    {
+      "name": "random-n5-1",
+      "n": 5,
+      "positive_crossings": 3,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "95/58",
+      "pooled_optimum": "12635/4176",
+      "passed": true
+    },
+    {
+      "name": "random-n5-2",
+      "n": 5,
+      "positive_crossings": 4,
+      "candidate_subsets": 9,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "255/206",
+      "pooled_optimum": "539/96",
+      "passed": true
+    },
+    {
+      "name": "random-n5-3",
+      "n": 5,
+      "positive_crossings": 3,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "60/23",
+      "pooled_optimum": "325/24",
+      "passed": true
+    },
+    {
+      "name": "random-n5-4",
+      "n": 5,
+      "positive_crossings": 1,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "112/17",
+      "pooled_optimum": "21504/187",
+      "passed": true
+    },
+    {
+      "name": "random-n5-5",
+      "n": 5,
+      "positive_crossings": 2,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "171/26",
+      "pooled_optimum": "29241/442",
+      "passed": true
+    },
+    {
+      "name": "random-n5-6",
+      "n": 5,
+      "positive_crossings": 0,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "340/43",
+      "pooled_optimum": "24750/247",
+      "passed": true
+    },
+    {
+      "name": "random-n5-7",
+      "n": 5,
+      "positive_crossings": 2,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "16852/10689",
+      "pooled_optimum": "605/108",
+      "passed": true
+    },
+    {
+      "name": "random-n5-8",
+      "n": 5,
+      "positive_crossings": 3,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "385/354",
+      "pooled_optimum": "22/7",
+      "passed": true
+    },
+    {
+      "name": "random-n5-9",
+      "n": 5,
+      "positive_crossings": 5,
+      "candidate_subsets": 10,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "1530/259",
+      "pooled_optimum": "65025/3071",
+      "passed": true
+    },
+    {
+      "name": "random-n5-10",
+      "n": 5,
+      "positive_crossings": 2,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "145/98",
+      "pooled_optimum": "2240/261",
+      "passed": true
+    },
+    {
+      "name": "random-n5-11",
+      "n": 5,
+      "positive_crossings": 4,
+      "candidate_subsets": 9,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "175/47",
+      "pooled_optimum": "43687/1408",
+      "passed": true
+    },
+    {
+      "name": "random-n5-12",
+      "n": 5,
+      "positive_crossings": 3,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "56/47",
+      "pooled_optimum": "6875/3402",
+      "passed": true
+    },
+    {
+      "name": "random-n5-13",
+      "n": 5,
+      "positive_crossings": 4,
+      "candidate_subsets": 9,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "1284/209",
+      "pooled_optimum": "1188/13",
+      "passed": true
+    },
+    {
+      "name": "random-n5-14",
+      "n": 5,
+      "positive_crossings": 2,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "72/25",
+      "pooled_optimum": "1296/175",
+      "passed": true
+    },
+    {
+      "name": "random-n5-15",
+      "n": 5,
+      "positive_crossings": 5,
+      "candidate_subsets": 10,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "8/41",
+      "pooled_optimum": "648/1573",
+      "passed": true
+    },
+    {
+      "name": "random-n5-16",
+      "n": 5,
+      "positive_crossings": 2,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "1714/539",
+      "pooled_optimum": "3179/168",
+      "passed": true
+    },
+    {
+      "name": "random-n5-17",
+      "n": 5,
+      "positive_crossings": 4,
+      "candidate_subsets": 9,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "7/8",
+      "pooled_optimum": "198/49",
+      "passed": true
+    },
+    {
+      "name": "random-n5-18",
+      "n": 5,
+      "positive_crossings": 3,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "153/140",
+      "pooled_optimum": "867/280",
+      "passed": true
+    },
+    {
+      "name": "random-n5-19",
+      "n": 5,
+      "positive_crossings": 3,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "209/30",
+      "pooled_optimum": "3971/195",
+      "passed": true
+    },
+    {
+      "name": "random-n5-20",
+      "n": 5,
+      "positive_crossings": 3,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "7",
+      "pooled_optimum": "63/5",
+      "passed": true
+    },
+    {
+      "name": "random-n5-21",
+      "n": 5,
+      "positive_crossings": 2,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "756/605",
+      "pooled_optimum": "1444/765",
+      "passed": true
+    },
+    {
+      "name": "random-n5-22",
+      "n": 5,
+      "positive_crossings": 1,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "4257/3350",
+      "pooled_optimum": "12943/8375",
+      "passed": true
+    },
+    {
+      "name": "random-n5-23",
+      "n": 5,
+      "positive_crossings": 2,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "40/33",
+      "pooled_optimum": "1600/363",
+      "passed": true
+    },
+    {
+      "name": "identical-functions-n5",
+      "n": 5,
+      "positive_crossings": 0,
+      "candidate_subsets": 5,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "45/106",
+      "pooled_optimum": "135/106",
+      "passed": true
+    },
+    {
+      "name": "multiple-crossing-n5",
+      "n": 5,
+      "positive_crossings": 1,
+      "candidate_subsets": 9,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "1/16",
+      "pooled_optimum": "1/20",
+      "passed": true
+    },
+    {
+      "name": "close-crossing-n5",
+      "n": 5,
+      "positive_crossings": 10,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 31,
+      "binned_optimum": "50001880001110/51001710000891",
+      "pooled_optimum": "100004000011100000000000000/11000763014421040293",
+      "passed": true
+    },
+    {
+      "name": "random-n6-0",
+      "n": 6,
+      "positive_crossings": 9,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "45/7",
+      "pooled_optimum": "245/27",
+      "passed": true
+    },
+    {
+      "name": "random-n6-1",
+      "n": 6,
+      "positive_crossings": 3,
+      "candidate_subsets": 9,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "255/94",
+      "pooled_optimum": "81/7",
+      "passed": true
+    },
+    {
+      "name": "random-n6-2",
+      "n": 6,
+      "positive_crossings": 2,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "34/7",
+      "pooled_optimum": "5054/27",
+      "passed": true
+    },
+    {
+      "name": "random-n6-3",
+      "n": 6,
+      "positive_crossings": 10,
+      "candidate_subsets": 16,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "147/148",
+      "pooled_optimum": "33/32",
+      "passed": true
+    },
+    {
+      "name": "random-n6-4",
+      "n": 6,
+      "positive_crossings": 5,
+      "candidate_subsets": 11,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "6391/1630",
+      "pooled_optimum": "1701/110",
+      "passed": true
+    },
+    {
+      "name": "random-n6-5",
+      "n": 6,
+      "positive_crossings": 1,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "803/453",
+      "pooled_optimum": "1925/128",
+      "passed": true
+    },
+    {
+      "name": "random-n6-6",
+      "n": 6,
+      "positive_crossings": 1,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "200/51",
+      "pooled_optimum": "4000/153",
+      "passed": true
+    },
+    {
+      "name": "random-n6-7",
+      "n": 6,
+      "positive_crossings": 4,
+      "candidate_subsets": 10,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "18/7",
+      "pooled_optimum": "18",
+      "passed": true
+    },
+    {
+      "name": "random-n6-8",
+      "n": 6,
+      "positive_crossings": 7,
+      "candidate_subsets": 13,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "1494/695",
+      "pooled_optimum": "186003/27800",
+      "passed": true
+    },
+    {
+      "name": "random-n6-9",
+      "n": 6,
+      "positive_crossings": 4,
+      "candidate_subsets": 10,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "11/3",
+      "pooled_optimum": "11/3",
+      "passed": true
+    },
+    {
+      "name": "random-n6-10",
+      "n": 6,
+      "positive_crossings": 7,
+      "candidate_subsets": 13,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "671/158",
+      "pooled_optimum": "242/13",
+      "passed": true
+    },
+    {
+      "name": "random-n6-11",
+      "n": 6,
+      "positive_crossings": 6,
+      "candidate_subsets": 12,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "235/216",
+      "pooled_optimum": "1215/208",
+      "passed": true
+    },
+    {
+      "name": "random-n6-12",
+      "n": 6,
+      "positive_crossings": 5,
+      "candidate_subsets": 11,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "385/207",
+      "pooled_optimum": "22528/3087",
+      "passed": true
+    },
+    {
+      "name": "random-n6-13",
+      "n": 6,
+      "positive_crossings": 6,
+      "candidate_subsets": 12,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "2860/2709",
+      "pooled_optimum": "512/55",
+      "passed": true
+    },
+    {
+      "name": "random-n6-14",
+      "n": 6,
+      "positive_crossings": 2,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "1161/428",
+      "pooled_optimum": "131061/8320",
+      "passed": true
+    },
+    {
+      "name": "random-n6-15",
+      "n": 6,
+      "positive_crossings": 4,
+      "candidate_subsets": 10,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "4048/2775",
+      "pooled_optimum": "372416/235875",
+      "passed": true
+    },
+    {
+      "name": "random-n6-16",
+      "n": 6,
+      "positive_crossings": 3,
+      "candidate_subsets": 9,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "57/22",
+      "pooled_optimum": "2527/132",
+      "passed": true
+    },
+    {
+      "name": "random-n6-17",
+      "n": 6,
+      "positive_crossings": 2,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "134/25",
+      "pooled_optimum": "297/2",
+      "passed": true
+    },
+    {
+      "name": "random-n6-18",
+      "n": 6,
+      "positive_crossings": 3,
+      "candidate_subsets": 9,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "81/68",
+      "pooled_optimum": "361/140",
+      "passed": true
+    },
+    {
+      "name": "random-n6-19",
+      "n": 6,
+      "positive_crossings": 4,
+      "candidate_subsets": 10,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "147/23",
+      "pooled_optimum": "12005/299",
+      "passed": true
+    },
+    {
+      "name": "random-n6-20",
+      "n": 6,
+      "positive_crossings": 6,
+      "candidate_subsets": 12,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "32/15",
+      "pooled_optimum": "512/315",
+      "passed": true
+    },
+    {
+      "name": "random-n6-21",
+      "n": 6,
+      "positive_crossings": 5,
+      "candidate_subsets": 11,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "323/120",
+      "pooled_optimum": "361/32",
+      "passed": true
+    },
+    {
+      "name": "random-n6-22",
+      "n": 6,
+      "positive_crossings": 7,
+      "candidate_subsets": 13,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "1075/234",
+      "pooled_optimum": "275/8",
+      "passed": true
+    },
+    {
+      "name": "random-n6-23",
+      "n": 6,
+      "positive_crossings": 6,
+      "candidate_subsets": 12,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "8140/1967",
+      "pooled_optimum": "301180/41307",
+      "passed": true
+    },
+    {
+      "name": "identical-functions-n6",
+      "n": 6,
+      "positive_crossings": 0,
+      "candidate_subsets": 6,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "63/148",
+      "pooled_optimum": "189/148",
+      "passed": true
+    },
+    {
+      "name": "multiple-crossing-n6",
+      "n": 6,
+      "positive_crossings": 1,
+      "candidate_subsets": 11,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "1/15",
+      "pooled_optimum": "1/20",
+      "passed": true
+    },
+    {
+      "name": "close-crossing-n6",
+      "n": 6,
+      "positive_crossings": 15,
+      "candidate_subsets": 21,
+      "all_nonempty_subsets": 63,
+      "binned_optimum": "60002275002035/61002035000726",
+      "pooled_optimum": "100004000011100000000000000/11000763014421040293",
+      "passed": true
+    },
+    {
+      "name": "random-n7-0",
+      "n": 7,
+      "positive_crossings": 8,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "133/10",
+      "pooled_optimum": "266/5",
+      "passed": true
+    },
+    {
+      "name": "random-n7-1",
+      "n": 7,
+      "positive_crossings": 7,
+      "candidate_subsets": 14,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "112/15",
+      "pooled_optimum": "3584/15",
+      "passed": true
+    },
+    {
+      "name": "random-n7-2",
+      "n": 7,
+      "positive_crossings": 2,
+      "candidate_subsets": 9,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "5/2",
+      "pooled_optimum": "75/2",
+      "passed": true
+    },
+    {
+      "name": "random-n7-3",
+      "n": 7,
+      "positive_crossings": 11,
+      "candidate_subsets": 18,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "16/7",
+      "pooled_optimum": "1568/351",
+      "passed": true
+    },
+    {
+      "name": "random-n7-4",
+      "n": 7,
+      "positive_crossings": 9,
+      "candidate_subsets": 16,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "1458/745",
+      "pooled_optimum": "518616/149575",
+      "passed": true
+    },
+    {
+      "name": "random-n7-5",
+      "n": 7,
+      "positive_crossings": 8,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "6",
+      "pooled_optimum": "280/3",
+      "passed": true
+    },
+    {
+      "name": "random-n7-6",
+      "n": 7,
+      "positive_crossings": 10,
+      "candidate_subsets": 17,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "292/179",
+      "pooled_optimum": "845/16",
+      "passed": true
+    },
+    {
+      "name": "random-n7-7",
+      "n": 7,
+      "positive_crossings": 6,
+      "candidate_subsets": 13,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "12594/15169",
+      "pooled_optimum": "789507/207031",
+      "passed": true
+    },
+    {
+      "name": "random-n7-8",
+      "n": 7,
+      "positive_crossings": 8,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "1240/351",
+      "pooled_optimum": "686/117",
+      "passed": true
+    },
+    {
+      "name": "random-n7-9",
+      "n": 7,
+      "positive_crossings": 10,
+      "candidate_subsets": 17,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "28/9",
+      "pooled_optimum": "392/33",
+      "passed": true
+    },
+    {
+      "name": "random-n7-10",
+      "n": 7,
+      "positive_crossings": 11,
+      "candidate_subsets": 18,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "11/2",
+      "pooled_optimum": "867/100",
+      "passed": true
+    },
+    {
+      "name": "random-n7-11",
+      "n": 7,
+      "positive_crossings": 4,
+      "candidate_subsets": 11,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "2838/581",
+      "pooled_optimum": "5369496/166747",
+      "passed": true
+    },
+    {
+      "name": "random-n7-12",
+      "n": 7,
+      "positive_crossings": 8,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "42/19",
+      "pooled_optimum": "147/76",
+      "passed": true
+    },
+    {
+      "name": "random-n7-13",
+      "n": 7,
+      "positive_crossings": 3,
+      "candidate_subsets": 10,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "40/11",
+      "pooled_optimum": "350/11",
+      "passed": true
+    },
+    {
+      "name": "random-n7-14",
+      "n": 7,
+      "positive_crossings": 5,
+      "candidate_subsets": 12,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "20/3",
+      "pooled_optimum": "400/19",
+      "passed": true
+    },
+    {
+      "name": "random-n7-15",
+      "n": 7,
+      "positive_crossings": 8,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "791/405",
+      "pooled_optimum": "8281/972",
+      "passed": true
+    },
+    {
+      "name": "random-n7-16",
+      "n": 7,
+      "positive_crossings": 3,
+      "candidate_subsets": 10,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "339/49",
+      "pooled_optimum": "356409/3332",
+      "passed": true
+    },
+    {
+      "name": "random-n7-17",
+      "n": 7,
+      "positive_crossings": 9,
+      "candidate_subsets": 16,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "375/311",
+      "pooled_optimum": "125/84",
+      "passed": true
+    },
+    {
+      "name": "random-n7-18",
+      "n": 7,
+      "positive_crossings": 8,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "128/9",
+      "pooled_optimum": "1024/3",
+      "passed": true
+    },
+    {
+      "name": "random-n7-19",
+      "n": 7,
+      "positive_crossings": 12,
+      "candidate_subsets": 19,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "4",
+      "pooled_optimum": "10",
+      "passed": true
+    },
+    {
+      "name": "random-n7-20",
+      "n": 7,
+      "positive_crossings": 7,
+      "candidate_subsets": 14,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "70/17",
+      "pooled_optimum": "1200/19",
+      "passed": true
+    },
+    {
+      "name": "random-n7-21",
+      "n": 7,
+      "positive_crossings": 11,
+      "candidate_subsets": 18,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "52/21",
+      "pooled_optimum": "9317/384",
+      "passed": true
+    },
+    {
+      "name": "random-n7-22",
+      "n": 7,
+      "positive_crossings": 10,
+      "candidate_subsets": 17,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "2664/1085",
+      "pooled_optimum": "11/2",
+      "passed": true
+    },
+    {
+      "name": "random-n7-23",
+      "n": 7,
+      "positive_crossings": 9,
+      "candidate_subsets": 16,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "220/13",
+      "pooled_optimum": "6600/13",
+      "passed": true
+    },
+    {
+      "name": "identical-functions-n7",
+      "n": 7,
+      "positive_crossings": 0,
+      "candidate_subsets": 7,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "84/197",
+      "pooled_optimum": "252/197",
+      "passed": true
+    },
+    {
+      "name": "multiple-crossing-n7",
+      "n": 7,
+      "positive_crossings": 1,
+      "candidate_subsets": 13,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "1/14",
+      "pooled_optimum": "1/20",
+      "passed": true
+    },
+    {
+      "name": "close-crossing-n7",
+      "n": 7,
+      "positive_crossings": 21,
+      "candidate_subsets": 28,
+      "all_nonempty_subsets": 127,
+      "binned_optimum": "70002681003367/71002359000528",
+      "pooled_optimum": "100004000011100000000000000/11000763014421040293",
+      "passed": true
+    },
+    {
+      "name": "random-n8-0",
+      "n": 8,
+      "positive_crossings": 6,
+      "candidate_subsets": 14,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "95/27",
+      "pooled_optimum": "9025/243",
+      "passed": true
+    },
+    {
+      "name": "random-n8-1",
+      "n": 8,
+      "positive_crossings": 9,
+      "candidate_subsets": 17,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "695/71",
+      "pooled_optimum": "405",
+      "passed": true
+    },
+    {
+      "name": "random-n8-2",
+      "n": 8,
+      "positive_crossings": 10,
+      "candidate_subsets": 18,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "240/97",
+      "pooled_optimum": "1215/121",
+      "passed": true
+    },
+    {
+      "name": "random-n8-3",
+      "n": 8,
+      "positive_crossings": 10,
+      "candidate_subsets": 18,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "123/80",
+      "pooled_optimum": "1536/143",
+      "passed": true
+    },
+    {
+      "name": "random-n8-4",
+      "n": 8,
+      "positive_crossings": 11,
+      "candidate_subsets": 19,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "72/23",
+      "pooled_optimum": "3240/23",
+      "passed": true
+    },
+    {
+      "name": "random-n8-5",
+      "n": 8,
+      "positive_crossings": 3,
+      "candidate_subsets": 11,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "85/12",
+      "pooled_optimum": "1445/24",
+      "passed": true
+    },
+    {
+      "name": "random-n8-6",
+      "n": 8,
+      "positive_crossings": 6,
+      "candidate_subsets": 14,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "48/17",
+      "pooled_optimum": "1408/17",
+      "passed": true
+    },
+    {
+      "name": "random-n8-7",
+      "n": 8,
+      "positive_crossings": 14,
+      "candidate_subsets": 22,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "182/51",
+      "pooled_optimum": "147/19",
+      "passed": true
+    },
+    {
+      "name": "random-n8-8",
+      "n": 8,
+      "positive_crossings": 5,
+      "candidate_subsets": 13,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "35/12",
+      "pooled_optimum": "24",
+      "passed": true
+    },
+    {
+      "name": "random-n8-9",
+      "n": 8,
+      "positive_crossings": 10,
+      "candidate_subsets": 18,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "275/71",
+      "pooled_optimum": "882/5",
+      "passed": true
+    },
+    {
+      "name": "random-n8-10",
+      "n": 8,
+      "positive_crossings": 15,
+      "candidate_subsets": 23,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "605/156",
+      "pooled_optimum": "3249/112",
+      "passed": true
+    },
+    {
+      "name": "random-n8-11",
+      "n": 8,
+      "positive_crossings": 15,
+      "candidate_subsets": 23,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "369/203",
+      "pooled_optimum": "1859/125",
+      "passed": true
+    },
+    {
+      "name": "random-n8-12",
+      "n": 8,
+      "positive_crossings": 5,
+      "candidate_subsets": 13,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "3/2",
+      "pooled_optimum": "315/8",
+      "passed": true
+    },
+    {
+      "name": "random-n8-13",
+      "n": 8,
+      "positive_crossings": 5,
+      "candidate_subsets": 13,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "51/4",
+      "pooled_optimum": "867/2",
+      "passed": true
+    },
+    {
+      "name": "random-n8-14",
+      "n": 8,
+      "positive_crossings": 3,
+      "candidate_subsets": 11,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "228/25",
+      "pooled_optimum": "1050/13",
+      "passed": true
+    },
+    {
+      "name": "random-n8-15",
+      "n": 8,
+      "positive_crossings": 8,
+      "candidate_subsets": 16,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "416/63",
+      "pooled_optimum": "4312/5",
+      "passed": true
+    },
+    {
+      "name": "random-n8-16",
+      "n": 8,
+      "positive_crossings": 13,
+      "candidate_subsets": 21,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "645/176",
+      "pooled_optimum": "24/5",
+      "passed": true
+    },
+    {
+      "name": "random-n8-17",
+      "n": 8,
+      "positive_crossings": 8,
+      "candidate_subsets": 16,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "644/165",
+      "pooled_optimum": "8575/432",
+      "passed": true
+    },
+    {
+      "name": "random-n8-18",
+      "n": 8,
+      "positive_crossings": 5,
+      "candidate_subsets": 13,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "5027/4170",
+      "pooled_optimum": "121/8",
+      "passed": true
+    },
+    {
+      "name": "random-n8-19",
+      "n": 8,
+      "positive_crossings": 11,
+      "candidate_subsets": 19,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "30708/12881",
+      "pooled_optimum": "2560/351",
+      "passed": true
+    },
+    {
+      "name": "random-n8-20",
+      "n": 8,
+      "positive_crossings": 12,
+      "candidate_subsets": 20,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "80/9",
+      "pooled_optimum": "2028/5",
+      "passed": true
+    },
+    {
+      "name": "random-n8-21",
+      "n": 8,
+      "positive_crossings": 7,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "92/25",
+      "pooled_optimum": "1536/65",
+      "passed": true
+    },
+    {
+      "name": "random-n8-22",
+      "n": 8,
+      "positive_crossings": 8,
+      "candidate_subsets": 16,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "29/12",
+      "pooled_optimum": "242/5",
+      "passed": true
+    },
+    {
+      "name": "random-n8-23",
+      "n": 8,
+      "positive_crossings": 10,
+      "candidate_subsets": 18,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "1164/395",
+      "pooled_optimum": "1939248/227155",
+      "passed": true
+    },
+    {
+      "name": "identical-functions-n8",
+      "n": 8,
+      "positive_crossings": 0,
+      "candidate_subsets": 8,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "108/253",
+      "pooled_optimum": "324/253",
+      "passed": true
+    },
+    {
+      "name": "multiple-crossing-n8",
+      "n": 8,
+      "positive_crossings": 1,
+      "candidate_subsets": 15,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "1/13",
+      "pooled_optimum": "1/20",
+      "passed": true
+    },
+    {
+      "name": "close-crossing-n8",
+      "n": 8,
+      "positive_crossings": 28,
+      "candidate_subsets": 36,
+      "all_nonempty_subsets": 255,
+      "binned_optimum": "80003100005180/81002682000297",
+      "pooled_optimum": "100004000011100000000000000/11000763014421040293",
+      "passed": true
+    },
+    {
+      "name": "heterogeneous-path-three",
+      "n": 3,
+      "positive_crossings": 0,
+      "candidate_subsets": 3,
+      "all_nonempty_subsets": 7,
+      "binned_optimum": "24/77",
+      "pooled_optimum": "2/7",
+      "passed": true
+    }
+  ]
+}

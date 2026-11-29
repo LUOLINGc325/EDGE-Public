@@ -1,0 +1,165 @@
+{
+  "kind": "new_numerical_recovery_summary",
+  "implementation": "rc-numerical-recovery-new-implementation-v1",
+  "configuration": {
+    "seed": 341592,
+    "generator": "numpy.random.Generator(PCG64)",
+    "n_dynamic_nodes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paired_tree_cycle_samples_per_n": 200,
+    "port_dynamic_vertex": 1,
+    "k_B": 1.0,
+    "equilibrium_temperature": 1.0,
+    "capacitance_and_conductance_distribution": "independent uniform integers 1 through 7 inclusive",
+    "tree_sampling": "uniform labelled dynamic tree via Prufer word; one ground edge to a uniformly chosen dynamic vertex",
+    "cycle_sampling": "same capacitances and tree conductances; add one uniformly selected missing simple edge on vertices 0..n, with fresh conductance",
+    "ground_convention": "one electrical ground vertex; exactly one ground resistor in each base tree; cycle addition may add a second ground resistor",
+    "observability_test": "symmetric-eigenbasis PBH criterion: resolved simple eigenvalue gaps and all modal port couplings exceed the stated tolerances",
+    "map_definition": "column e = S_e c, where H S_e + S_e H = 2 g_e v_e v_e^T",
+    "rank_rule": "count singular values strictly greater than map_relative_singular_value times the largest singular value",
+    "covariance_solver": "scipy.linalg.eigh symmetric eigenbasis; independent scipy.linalg.solve_continuous_lyapunov total-covariance cross-check",
+    "physical_entropy_definition": "sigma = -sum_e P_e/T_e, P_e = g_e (T_e ||v_e||^2 - v_e^T S v_e); k_B=1",
+    "tolerances": {
+      "relative_eigenvalue_gap": 1e-10,
+      "normalized_modal_port_coupling": 1e-10,
+      "map_relative_singular_value": 1e-10,
+      "relative_residual": 1e-09,
+      "null_relative_residual": 1e-10,
+      "mixed_sign_component": 1e-10,
+      "positive_entropy": 1e-12
+    }
+  },
+  "summary": {
+    "tree": {
+      "sample_count": 1600,
+      "status_counts": {
+        "numerically_confirmed": 1570,
+        "numerically_unresolved": 30
+      },
+      "observability_confirmed_count": 1570,
+      "observability_unresolved_count": 30,
+      "unresolved_reason_counts": {
+        "modal_observability_not_resolved_at_declared_tolerances": 30
+      },
+      "minimum_map_singular_ratio_all_samples": 3.4297215443899294e-08,
+      "minimum_map_singular_ratio_observability_confirmed": 3.4297215443899294e-08,
+      "maximum_bath_lyapunov_relative_residual": 1.915705464672436e-13,
+      "maximum_equilibrium_scipy_crosscheck_relative_residual": 1.0139990304223267e-13,
+      "per_n": {
+        "2": {
+          "numerically_confirmed": 200
+        },
+        "3": {
+          "numerically_confirmed": 199,
+          "numerically_unresolved": 1
+        },
+        "4": {
+          "numerically_confirmed": 199,
+          "numerically_unresolved": 1
+        },
+        "5": {
+          "numerically_confirmed": 196,
+          "numerically_unresolved": 4
+        },
+        "6": {
+          "numerically_confirmed": 196,
+          "numerically_unresolved": 4
+        },
+        "7": {
+          "numerically_confirmed": 192,
+          "numerically_unresolved": 8
+        },
+        "8": {
+          "numerically_confirmed": 197,
+          "numerically_unresolved": 3
+        },
+        "9": {
+          "numerically_unresolved": 9,
+          "numerically_confirmed": 191
+        }
+      }
+    },
+    "cycle": {
+      "sample_count": 1600,
+      "status_counts": {
+        "numerically_confirmed": 1576,
+        "numerically_unresolved": 24
+      },
+      "observability_confirmed_count": 1576,
+      "observability_unresolved_count": 24,
+      "unresolved_reason_counts": {
+        "modal_observability_not_resolved_at_declared_tolerances": 24,
+        "null_direction_mixed_sign_not_resolved": 6
+      },
+      "minimum_map_singular_ratio_all_samples": 7.985168333543986e-08,
+      "minimum_map_singular_ratio_observability_confirmed": 7.985168333543986e-08,
+      "maximum_bath_lyapunov_relative_residual": 6.147940229140832e-14,
+      "maximum_equilibrium_scipy_crosscheck_relative_residual": 8.816586694525503e-14,
+      "per_n": {
+        "2": {
+          "numerically_confirmed": 200
+        },
+        "3": {
+          "numerically_confirmed": 199,
+          "numerically_unresolved": 1
+        },
+        "4": {
+          "numerically_confirmed": 198,
+          "numerically_unresolved": 2
+        },
+        "5": {
+          "numerically_confirmed": 196,
+          "numerically_unresolved": 4
+        },
+        "6": {
+          "numerically_confirmed": 198,
+          "numerically_unresolved": 2
+        },
+        "7": {
+          "numerically_confirmed": 193,
+          "numerically_unresolved": 7
+        },
+        "8": {
+          "numerically_confirmed": 198,
+          "numerically_unresolved": 2
+        },
+        "9": {
+          "numerically_confirmed": 194,
+          "numerically_unresolved": 6
+        }
+      },
+      "minimum_positive_entropy_confirmed_samples": 0.006588208539431151,
+      "maximum_same_port_covariance_vector_relative_residual": 7.757630024491145e-14,
+      "maximum_map_null_relative_residual": 3.8458624386499076e-16,
+      "maximum_sampled_port_psd_relative_residual": 1.53595246620952e-13,
+      "maximum_entropy_pairwise_relative_residual": 5.3554955028709466e-12
+    }
+  },
+  "source_sha256": "2df0d2262d6073850cc0e493210bb8cc5d9aaf851beb88446aac463cebc820e4",
+  "raw_result_byte_length": 15738989,
+  "gzip_result_byte_length": 3156820,
+  "total_sample_count": 3200,
+  "complete_result": "numerical_recovery.json.gz",
+  "compression": {
+    "method": "gzip.compress",
+    "compresslevel": 9,
+    "mtime": 0
+  },
+  "runtime": {
+    "generated_at_utc": "2026-11-28T19:16:37.932047+00:00",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "elapsed_seconds": 2.7888124429999834,
+    "script_sha256": "2df0d2262d6073850cc0e493210bb8cc5d9aaf851beb88446aac463cebc820e4"
+  }
+}

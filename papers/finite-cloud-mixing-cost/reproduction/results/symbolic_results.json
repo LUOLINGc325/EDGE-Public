@@ -1,0 +1,174 @@
+{
+  "kind": "exact_symbolic_construction_checks",
+  "scope": "Specific piecewise diagonal paths and normalization identities only.",
+  "not_a_full_proof": true,
+  "assumptions": [
+    "a > 0",
+    "0 <= b <= a",
+    "ell = 4a-b",
+    "T > 0"
+  ],
+  "sympy_version": "1.14.0",
+  "python_version": "3.12.14",
+  "script_sha256": "91e1c4077a9a42bd8401423d296aa2c6394fba00ce6f1923533d847c3a1accad",
+  "count": 28,
+  "passed": 28,
+  "checks": [
+    {
+      "name": "tolerance_U_integral",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "tolerance_V_integral",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_durations_sum_one",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "first_endpoint_minus_a",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "second_endpoint_plus_a",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "third_endpoint_b",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "exact_strain_cost",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "U_lower_bound_nonnegative_decomposition",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "V_lower_bound_nonnegative_decomposition",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "free_U_at_b_equals_a",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "free_V_at_b_equals_a",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "free_cost_9a_squared",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "free_zero_cost_limit_U",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "free_zero_cost_limit_V",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "return_U_at_b_equals_zero",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "return_V_at_b_equals_zero",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "return_cost_16a_squared",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "return_zero_cost_limit",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "fundamental_matrix_determinant",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "pulled_back_matrix_identity_00",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "pulled_back_matrix_identity_01",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "pulled_back_matrix_identity_10",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "pulled_back_matrix_identity_11",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "trace_free_control",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "physical_strain_cost_normalization",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "hyperbolic_metric_energy_identity",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "true_return_F11",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "true_return_F22",
+      "residual": "0",
+      "passed": true
+    }
+  ],
+  "formulas": {
+    "U": "(2*exp(a) - exp(b) + 1 - 2*exp(-a))/(4*a - b)",
+    "V": "(2*exp(a) - 1 + exp(-b) - 2*exp(-a))/(4*a - b)",
+    "energy": "(4*a - b)**2",
+    "durations": [
+      "a/(4*a - b)",
+      "2*a/(4*a - b)",
+      "(a - b)/(4*a - b)"
+    ],
+    "endpoints": [
+      "0",
+      "-a",
+      "a",
+      "b"
+    ]
+  }
+}

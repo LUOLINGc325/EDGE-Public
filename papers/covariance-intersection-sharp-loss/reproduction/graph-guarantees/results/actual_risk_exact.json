@@ -1,0 +1,129 @@
+{
+  "arithmetic": "fractions.Fraction",
+  "universal_proof_claim": false,
+  "decoy_instances": [
+    {
+      "n": 2,
+      "m": 3,
+      "epsilon": "1/400",
+      "c": "796/401",
+      "strict_vertex_derivative": "199/10025",
+      "actual_risk": "1592/401",
+      "minimax_risk": "2",
+      "actual_ratio": "796/401"
+    },
+    {
+      "n": 3,
+      "m": 4,
+      "epsilon": "1/900",
+      "c": "2691/902",
+      "strict_vertex_derivative": "2691/90200",
+      "actual_risk": "8073/902",
+      "minimax_risk": "3",
+      "actual_ratio": "2691/902"
+    },
+    {
+      "n": 5,
+      "m": 6,
+      "epsilon": "1/2500",
+      "c": "12475/2504",
+      "strict_vertex_derivative": "499/10016",
+      "actual_risk": "62375/2504",
+      "minimax_risk": "5",
+      "actual_ratio": "12475/2504"
+    },
+    {
+      "n": 10,
+      "m": 11,
+      "epsilon": "1/10000",
+      "c": "99900/10009",
+      "strict_vertex_derivative": "999/10009",
+      "actual_risk": "999000/10009",
+      "minimax_risk": "10",
+      "actual_ratio": "99900/10009"
+    },
+    {
+      "n": 25,
+      "m": 26,
+      "epsilon": "1/62500",
+      "c": "31875/1276",
+      "strict_vertex_derivative": "1275/5104",
+      "actual_risk": "796875/1276",
+      "minimax_risk": "25",
+      "actual_ratio": "31875/1276"
+    },
+    {
+      "n": 100,
+      "m": 101,
+      "epsilon": "1/1000000",
+      "c": "99990000/1000099",
+      "strict_vertex_derivative": "999900/1000099",
+      "actual_risk": "9999000000/1000099",
+      "minimax_risk": "100",
+      "actual_ratio": "99990000/1000099"
+    }
+  ],
+  "exact_maximizing_symmetric_instances": [
+    {
+      "n": 4,
+      "m": 4,
+      "t": "3",
+      "actual_risk": "9",
+      "minimax_risk": "4",
+      "reported_trace": "12",
+      "actual_ratio": "9/4"
+    },
+    {
+      "n": 9,
+      "m": 9,
+      "t": "4",
+      "actual_risk": "36",
+      "minimax_risk": "9",
+      "reported_trace": "54",
+      "actual_ratio": "4"
+    },
+    {
+      "n": 16,
+      "m": 16,
+      "t": "5",
+      "actual_risk": "100",
+      "minimax_risk": "16",
+      "reported_trace": "160",
+      "actual_ratio": "25/4"
+    },
+    {
+      "n": 36,
+      "m": 36,
+      "t": "7",
+      "actual_risk": "441",
+      "minimax_risk": "36",
+      "reported_trace": "756",
+      "actual_ratio": "49/4"
+    }
+  ],
+  "simplex_diagnostics": [
+    {
+      "d": 2,
+      "t": "2",
+      "denominator": 48,
+      "weights_checked": 49,
+      "equality_weights": 1
+    },
+    {
+      "d": 3,
+      "t": "3",
+      "denominator": 24,
+      "weights_checked": 325,
+      "equality_weights": 1
+    },
+    {
+      "d": 4,
+      "t": "3",
+      "denominator": 12,
+      "weights_checked": 455,
+      "equality_weights": 1
+    }
+  ],
+  "equality_diagnostics": 3,
+  "result": "PASS"
+}

@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "exact_checks": 24,
+  "checks": [
+    "general_support",
+    "general_support_derivative",
+    "equal_voltage_branch",
+    "weighted_voltage_branch",
+    "g1_strict_derivative_numerator",
+    "g2_strict_derivative",
+    "conic_discriminant",
+    "endpoint_cubic_coefficients",
+    "contrast_sum",
+    "contrast_difference",
+    "contrast_exact_ray_identity",
+    "contrast_voltage_sum_exclusion",
+    "contrast_denominator",
+    "contrast_quadratic_coefficient",
+    "contrast_voltage_positive",
+    "endpoint_positive_voltage_4/21",
+    "endpoint_supersolution_4/21",
+    "endpoint_increment_bound_4/21",
+    "endpoint_positive_voltage_1/2",
+    "endpoint_supersolution_1/2",
+    "endpoint_increment_bound_1/2",
+    "active_support_violated",
+    "extra_conic_violated",
+    "extra_conic_branch_active"
+  ],
+  "symbolic_engine": "1.14.0",
+  "rational_counterexample": {
+    "sources": [
+      "1",
+      "3/2"
+    ],
+    "source_line_conductances": [
+      "1",
+      "1"
+    ],
+    "uncertain_interval": [
+      "4/21",
+      "1/2"
+    ],
+    "baseline_z": "11/16",
+    "active_missing_g": "3/11",
+    "baseline_power": [
+      "55/256",
+      "143/256"
+    ],
+    "common_increment": "1/200000",
+    "target_power": [
+      "171879/800000",
+      "446879/800000"
+    ],
+    "endpoint_certificates": [
+      {
+        "conductance": "4/21",
+        "positive_supersolution": [
+          "14677771/21344400",
+          "14690539/21344400"
+        ],
+        "delivered_power": [
+          "13983850020433/65083344480000",
+          "84831149148677/151861137120000"
+        ],
+        "componentwise_slack": [
+          "968516357/81354180600000",
+          "2134724833/189826421400000"
+        ]
+      },
+      {
+        "conductance": "1/2",
+        "positive_supersolution": [
+          "6637/9680",
+          "6621/9680"
+        ],
+        "delivered_power": [
+          "4028659/18740480",
+          "52352247/93702400"
+        ],
+        "componentwise_slack": [
+          "357859/2928200000",
+          "318859/2928200000"
+        ]
+      }
+    ],
+    "violated_support_margin": "1/50000",
+    "violated_conic_margin": "1/200000",
+    "conic_vertex": "9379/3121"
+  },
+  "scope": "Exact finite algebraic checks and rational certificates; the manuscript supplies the universal proofs.",
+  "script_sha256": "153214c8cbad91380e8d500bbdf9ced7977c04697beb1d4a8221365435463460"
+}

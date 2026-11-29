@@ -1,0 +1,29 @@
+{
+  "noise_matrix": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      4
+    ]
+  ],
+  "drift": "pi * [[0,-1],[1,0]]",
+  "time": 1,
+  "strain_budget": 0,
+  "covariance": [
+    [
+      "5/2",
+      "0"
+    ],
+    [
+      "0",
+      "5/2"
+    ]
+  ],
+  "determinant": "25/4",
+  "baseline_determinant": "4",
+  "relative_log_volume_gain": "log(5/4)",
+  "scope": "Different model: this refutes removing isotropic-noise assumption."
+}

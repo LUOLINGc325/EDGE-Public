@@ -4,6 +4,7 @@
 
 [上级学科 / Parent](../)
 
+- [Binary diffusion design and an unbounded wave–stationary threshold gap](../../../papers/ternary-diffusion-wave-gap/)
 - [Blind first-count calibration with singular quantum jump maps](../../../papers/first-passage-ray-channel-threshold/) · 交叉 / Cross-listed ([量子信息与物理 / Quantum information and physics](../../physical-sciences/physics/quantum-physics/))
 - [Exact Geometry and Uniform Recovery of Congestion Monotonicity on AC Lines](../../../papers/ac-line-congestion-geometry/)
 - [Exact headway and gain limits for positive actuation kernels with bounded mean](../../../papers/mean-bounded-lag-headway/) · 交叉 / Cross-listed ([交通工程 / Transportation engineering](../transportation-engineering/))

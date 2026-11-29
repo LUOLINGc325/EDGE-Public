@@ -66,3 +66,10 @@ Supplementary mathematical proofs and technical notes associated with the resear
 - [Stabilizer-coded product measurements: sharp design instability and an exact parity-code tomography spectrum](stabilizer-logical-pauli-visibility/supplement.research-extension.md) · [PDF](stabilizer-logical-pauli-visibility/supplement.research-extension.pdf)
 - [Temporal fairness for chores: fixed-parameter tractability in excess and sharp ordinal robustness](temporal-ef1-nine-chores-threshold/supplement.research-extension.md) · [PDF](temporal-ef1-nine-chores-threshold/supplement.research-extension.pdf)
 - [Finite representations and complete quadratic implication rules for transitive composition lifts](transitive-composition-lift-complexity/supplement.research-extension.md) · [PDF](transitive-composition-lift-complexity/supplement.research-extension.pdf)
+
+## Research continuations / 后续研究
+
+- [Sharp graph guarantees and actual-risk failures of covariance intersection](covariance-intersection-sharp-loss/supplement.graph-guarantees.md) · [PDF](covariance-intersection-sharp-loss/supplement.graph-guarantees.pdf)
+- [Confidence Saturation and Clean-Risk Tradeoffs in Corruption-Robust Pricing](unknown-budget-robust-pricing/supplement.confidence-saturation.md) · [PDF](unknown-budget-robust-pricing/supplement.confidence-saturation.pdf)
+- [Path variation and expected switching in online convex optimization](path-drift-switch-budget/supplement.expected-switching.md) · [PDF](path-drift-switch-budget/supplement.expected-switching.pdf)
+- [Exact diagnostic costs of unknown-gap adaptation](unknown-gap-adaptation-boundary/supplement.diagnostic-costs.md) · [PDF](unknown-gap-adaptation-boundary/supplement.diagnostic-costs.pdf)

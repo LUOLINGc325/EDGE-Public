@@ -1,0 +1,100 @@
+{
+  "boundary": "pbc=0, fix_y0=0, fix_2edge=0, default three-coordinate rigid-motion gauge",
+  "methods": [
+    "unmodified author get_modes use_qr=1",
+    "exact rational rank of author compatibility matrix",
+    "exact rational rank of author three-coordinate gauge matrix"
+  ],
+  "all_agree": true,
+  "results": [
+    {
+      "tilings_each_axis": 1,
+      "cell_columns": 2,
+      "cell_rows": 2,
+      "author_input_unit": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "nodes": 21,
+      "bars": 36,
+      "author_default_rrqr_count": 4,
+      "exact_full_coordinate_rank": 35,
+      "exact_nontrivial_nullity": 4,
+      "exact_default_gauge_nullity": 4,
+      "predicted_m_plus_n": 4
+    },
+    {
+      "tilings_each_axis": 2,
+      "cell_columns": 4,
+      "cell_rows": 4,
+      "author_input_unit": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "nodes": 65,
+      "bars": 128,
+      "author_default_rrqr_count": 8,
+      "exact_full_coordinate_rank": 119,
+      "exact_nontrivial_nullity": 8,
+      "exact_default_gauge_nullity": 8,
+      "predicted_m_plus_n": 8
+    },
+    {
+      "tilings_each_axis": 3,
+      "cell_columns": 6,
+      "cell_rows": 6,
+      "author_input_unit": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "nodes": 133,
+      "bars": 276,
+      "author_default_rrqr_count": 12,
+      "exact_full_coordinate_rank": 251,
+      "exact_nontrivial_nullity": 12,
+      "exact_default_gauge_nullity": 12,
+      "predicted_m_plus_n": 12
+    },
+    {
+      "tilings_each_axis": 4,
+      "cell_columns": 8,
+      "cell_rows": 8,
+      "author_input_unit": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "nodes": 225,
+      "bars": 480,
+      "author_default_rrqr_count": 16,
+      "exact_full_coordinate_rank": 431,
+      "exact_nontrivial_nullity": 16,
+      "exact_default_gauge_nullity": 16,
+      "predicted_m_plus_n": 16
+    }
+  ],
+  "scope": "Finite exact validation; does not replace an all-size analytical proof."
+}

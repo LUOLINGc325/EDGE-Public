@@ -1,0 +1,137 @@
+{
+  "schema": "regularized-endpoint-finite-part-check-v1",
+  "status": "finite_precision_numerical_diagnostic_only",
+  "versions": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "mpmath": "1.3.0",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "dps_pair": [
+    60,
+    80
+  ],
+  "definition": "c=i*[integral_0^width (V(a-u,t(u))+A(a-u,t(u))/t(u)-b/u) du + b log(dprime*width)], b=A(a,0)/dprime, t(u)=h-d(a-u). V and A are complete velocity and density projections, including -r*w.",
+  "normal_form": "delta = -i*mu*b*Log(delta) + mu*c; Log is principal, root is selected in the upper half-plane near i*mu*b*log(1/mu)",
+  "geometry": {
+    "a": "0.17",
+    "ell": "0.03",
+    "m": "100.0",
+    "C": "1000.0",
+    "Z": "31.622776601683793319988935444327185337195551393252168268575",
+    "G": "3162.2776601683793319988935444327185337195551393252168268575",
+    "rho": "7.14285714285714285714285714285714285714285714285714285714286",
+    "width": "0.14",
+    "x": "1626.64805526007919281388520642205503565302910447540306693493",
+    "h": "0.061360272723110643601415447430639290950192013951412263826261",
+    "rg": "-0.00000998115683328558967632960070774430945531123181786678984878883",
+    "vz": "-16.2664805587252569819642838424583975298230758221283713316538",
+    "N": "531.196779534773497115755114474748116448302666861606102779072",
+    "slope": "177.98635464291338015026020083467658851983603427851444426717"
+  },
+  "b": {
+    "real": "3.5643768933805998725295681541172575388646490419546036022345",
+    "imag": "170.842647764600553490539869359445631394926314733053443804341"
+  },
+  "c": {
+    "real": "-389.430548945982820251699058498345623680275092140242495403157",
+    "imag": "-397.201623002419619907337186391228415620320090179121548675008"
+  },
+  "regular_integral": {
+    "real": "-408.6632120674013734701711865073384655141529028283508324595",
+    "imag": "-159.930049560789217274795142787903993957612140790339199272583"
+  },
+  "precision_pair_max_change": "2.36461995207077e-57",
+  "full_root_source": "full_roots_rerun.json",
+  "full_root_method": "Preserved original four-state solver re-executed; its integration is binary64. Finite-part implementation is separate and uses mpmath throughout.",
+  "limitations": [
+    "Not interval arithmetic; repeated precision is a consistency check, not a certified error bound.",
+    "Full-root comparisons inherit the binary64 quadrature precision of the preserved solver. Differences below that resolution are not evidence for or against the claimed asymptotic error order.",
+    "These are roots at an exactly tuned upper-edge wavenumber, not maxima over wavenumber."
+  ],
+  "samples": [
+    {
+      "mu": "1e-6",
+      "reduced_delta": {
+        "real": "-0.00148979868719332299883259318945325975472223299466537354524133",
+        "imag": "0.000146009902368806844112969368520686661488521838866301659032404"
+      },
+      "leading_delta": {
+        "real": "-0.00236027840394241053875323681293229799489735885467352162242503",
+        "imag": "0.0000492436866030635772934927545530554497013654188175161826783884"
+      },
+      "two_term_delta": {
+        "real": "-0.00141169293339151137393621653425676324270367500039811505833682",
+        "imag": "0.000157512577898459758228185925400451295834069812718918439508759"
+      },
+      "normalized_reduced_residual": "7.63336668597e-79",
+      "full_delta_binary64": {
+        "real": -0.0015065175812560751,
+        "imag": 0.00014884234598854329
+      },
+      "full_numerical_acceptance_passed": true,
+      "growth": "0.000148842345988543285",
+      "reduced_growth_relative_error": "0.019029823810721583149",
+      "leading_growth_relative_error": "0.66915539878111052133",
+      "two_term_growth_relative_error": "0.058251110275995242273",
+      "complex_error": "0.00001695712698367605335",
+      "complex_error_over_mu2_L2": "88842.0138009047387",
+      "comparison_resolution": "limited_by_binary64_full_integral"
+    },
+    {
+      "mu": "1e-10",
+      "reduced_delta": {
+        "real": "-0.000000294713199348829411083128480204258965458952266315143699151242",
+        "imag": "0.0000000182539859069354360467098273804375330411368091561820410886186"
+      },
+      "leading_delta": {
+        "real": "-0.000000393379733990401756458872802155382999149559809112253603737504",
+        "imag": "0.0000000082072811005105962155821257588425749502275698029193637797314"
+      },
+      "two_term_delta": {
+        "real": "-0.000000289794106724293288820691251595055443260899401128170791896081",
+        "imag": "0.0000000188520927250603914092753237626136282738751371486265638734641"
+      },
+      "normalized_reduced_residual": "2.75224949907e-78",
+      "full_delta_binary64": {
+        "real": -2.947138747410811e-07,
+        "imag": 1.8254044530079306e-08
+      },
+      "full_numerical_acceptance_passed": true,
+      "growth": "1.82540445300793064e-8",
+      "reduced_growth_relative_error": "3.2115153315088720838e-6",
+      "leading_growth_relative_error": "0.55038560977615085844",
+      "two_term_growth_relative_error": "0.032762503345251053227",
+      "complex_error": "6.7793168285383442987e-13",
+      "complex_error_over_mu2_L2": "127865.84516100096536",
+      "comparison_resolution": "limited_by_binary64_full_integral"
+    },
+    {
+      "mu": "1e-20",
+      "reduced_delta": {
+        "real": "-0.0000000000000000673972504510162125339316618608638480258226308269605714258874",
+        "imag": "0.00000000000000000265509677558731422990212790901956361357714269058338617961267"
+      },
+      "leading_delta": {
+        "real": "-0.0000000000000000786759467980803512917745604310765998299119618224507207475009",
+        "imag": "0.00000000000000000164145622010211924311642515176851499004551396058387275594628"
+      },
+      "two_term_delta": {
+        "real": "-0.0000000000000000671331930752952173605302521383212860693023694542131389892669",
+        "imag": "0.00000000000000000268123100461610096657778632998787227619530972777612538172172"
+      },
+      "normalized_reduced_residual": "1.07952106939e-77",
+      "full_delta_binary64": {
+        "real": -6.73972504510162e-17,
+        "imag": 2.655096775587129e-18
+      },
+      "full_numerical_acceptance_passed": true,
+      "growth": "2.65509677558712898e-18",
+      "reduced_growth_relative_error": "6.9772889311797565046e-14",
+      "leading_growth_relative_error": "0.38177160426134017728",
+      "two_term_growth_relative_error": "0.0098430419822241150845",
+      "complex_error": "1.8607868745729416772e-31",
+      "complex_error_over_mu2_L2": "877415.42547534931768",
+      "comparison_resolution": "limited_by_binary64_full_integral"
+    }
+  ]
+}

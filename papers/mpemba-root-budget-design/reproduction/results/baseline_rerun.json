@@ -1,0 +1,371 @@
+{
+  "verification_kind": "finite exact certificates and labelled floating-point diagnostics",
+  "universal_theorems_proved_by": "written arguments, subject to independent review",
+  "lean_executed": false,
+  "checks": [
+    {
+      "name": "exact polynomial factorization",
+      "pass": true,
+      "scope": "five-state rational example"
+    },
+    {
+      "name": "exact single-valley energy order",
+      "pass": true,
+      "scope": "five-state example"
+    },
+    {
+      "name": "positive edge conductances",
+      "pass": true,
+      "scope": "exact rational comparisons"
+    },
+    {
+      "name": "strictly increasing target eigenfunction",
+      "pass": true,
+      "scope": "exact rational comparisons"
+    },
+    {
+      "name": "zero row sums",
+      "pass": true,
+      "scope": "exact matrix identity"
+    },
+    {
+      "name": "detailed balance",
+      "pass": true,
+      "scope": "exact matrix identity"
+    },
+    {
+      "name": "stationarity",
+      "pass": true,
+      "scope": "exact matrix identity"
+    },
+    {
+      "name": "zero bath projection",
+      "pass": true,
+      "scope": "exact rational identity"
+    },
+    {
+      "name": "target eigenpair at lambda=1",
+      "pass": true,
+      "scope": "exact matrix identity"
+    },
+    {
+      "name": "all prescribed projections exactly zero",
+      "pass": true,
+      "scope": "four rational polynomial roots including the bath"
+    },
+    {
+      "name": "no multiple polynomial roots",
+      "pass": true,
+      "scope": "exact polynomial gcd"
+    },
+    {
+      "name": "characteristic polynomial",
+      "pass": true,
+      "scope": "exact rational polynomial"
+    },
+    {
+      "name": "repeated-root example eigenpair",
+      "pass": true,
+      "scope": "six-state rational example; only an algebraic diagnostic"
+    },
+    {
+      "name": "repeated-root multiplicity",
+      "pass": true,
+      "scope": "exact multiplicity two at one target; not a claim of robust multiplicity"
+    },
+    {
+      "name": "Green-coordinate identity",
+      "pass": true,
+      "scope": "exact five-state identity at gap one"
+    },
+    {
+      "name": "Green matrix positive definite",
+      "pass": true,
+      "scope": "exact Sylvester certificate for this matrix"
+    },
+    {
+      "name": "thermal constraints annihilate slopes",
+      "pass": true,
+      "scope": "exact three-target constraints"
+    },
+    {
+      "name": "thermal constraint rank",
+      "pass": true,
+      "scope": "exact rank: one-dimensional kinetic ray in this example"
+    },
+    {
+      "name": "normalized slope vector",
+      "pass": true,
+      "scope": "exact rational vector"
+    },
+    {
+      "name": "unit-ceiling optimum",
+      "pass": true,
+      "scope": "exact value on the uniquely feasible slope ray"
+    },
+    {
+      "name": "maximum base directed rate",
+      "pass": true,
+      "scope": "exact rate bound"
+    },
+    {
+      "name": "minimum base directed rate",
+      "pass": true,
+      "scope": "exact rate bound"
+    },
+    {
+      "name": "sharp rate-floor threshold",
+      "pass": true,
+      "scope": "exact endpoint ratio"
+    },
+    {
+      "name": "optimal rates fit unit ceilings",
+      "pass": true,
+      "scope": "exact inequalities at the optimum"
+    },
+    {
+      "name": "strictly excessive gap infeasible on the unique ray",
+      "pass": true,
+      "scope": "exact counter-certificate using independently checked rank three"
+    },
+    {
+      "name": "monotone-energy impossibility witness",
+      "pass": true,
+      "scope": "exact strictly negative thermal row"
+    },
+    {
+      "name": "Gibbs first derivative identity",
+      "pass": true,
+      "scope": "exact rational function identity"
+    },
+    {
+      "name": "Gibbs second derivative identity",
+      "pass": true,
+      "scope": "exact rational function identity"
+    },
+    {
+      "name": "all target derivative slopes nonzero",
+      "pass": true,
+      "scope": "exact simple-root sensitivity"
+    }
+  ],
+  "exact_checks_passed": 29,
+  "numerical_lp_diagnostics": [
+    {
+      "gap": 0.2,
+      "feasible": true,
+      "expected": true,
+      "status": 0
+    },
+    {
+      "gap": 0.34444444444444444,
+      "feasible": true,
+      "expected": true,
+      "status": 0
+    },
+    {
+      "gap": 0.35,
+      "feasible": false,
+      "expected": false,
+      "status": 2
+    },
+    {
+      "gap": 0.5,
+      "feasible": false,
+      "expected": false,
+      "status": 2
+    }
+  ],
+  "example": {
+    "bath_inverse_temperature": "2*log(2)",
+    "target_inverse_temperatures": [
+      "log(2)",
+      "3*log(2)",
+      "4*log(2)"
+    ],
+    "polynomial": "z**4 - 15*z**3/16 + 35*z**2/128 - 15*z/512 + 1/1024",
+    "energy_order": [
+      3,
+      1,
+      0,
+      2,
+      4
+    ],
+    "pi": [
+      [
+        "4/341"
+      ],
+      [
+        "64/341"
+      ],
+      [
+        "256/341"
+      ],
+      [
+        "16/341"
+      ],
+      [
+        "1/341"
+      ]
+    ],
+    "slow_function": [
+      [
+        "-15/16"
+      ],
+      [
+        "-15/512"
+      ],
+      [
+        "1/1024"
+      ],
+      [
+        "35/128"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "conductances": [
+      [
+        "128/10571"
+      ],
+      [
+        "5760/10571"
+      ],
+      [
+        "5504/95139"
+      ],
+      [
+        "128/31713"
+      ]
+    ],
+    "generator": [
+      [
+        "-32/31",
+        "32/31",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "2/31",
+        "-92/31",
+        "90/31",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "45/62",
+        "-224/279",
+        "43/558",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "344/279",
+        "-368/279",
+        "8/93"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "128/93",
+        "-128/93"
+      ]
+    ],
+    "characteristic_polynomial": "z*(z - 1)*(268119*z**3 - 1742293*z**2 + 3257728*z - 1816320)/268119",
+    "approximate_decay_rates": [
+      -6.591949208711867e-16,
+      1.0,
+      1.0630847438372961,
+      1.711166524294782,
+      3.723956617172581
+    ],
+    "floating_symmetric_residual": 0.0,
+    "Green_matrix": [
+      [
+        "1348/116281",
+        "1092/116281",
+        "68/116281",
+        "4/116281"
+      ],
+      [
+        "1092/116281",
+        "18564/116281",
+        "1156/116281",
+        "68/116281"
+      ],
+      [
+        "68/116281",
+        "1156/116281",
+        "5508/116281",
+        "324/116281"
+      ],
+      [
+        "4/116281",
+        "68/116281",
+        "324/116281",
+        "340/116281"
+      ]
+    ],
+    "thermal_constraint_matrix": [
+      [
+        "-18/341",
+        "-42/341",
+        "38/341",
+        "10/341"
+      ],
+      [
+        "516/51491",
+        "4548/51491",
+        "-1852/51491",
+        "-140/51491"
+      ],
+      [
+        "804/69905",
+        "9828/69905",
+        "-3228/69905",
+        "-204/69905"
+      ]
+    ],
+    "normalized_slopes": [
+      [
+        "15/32"
+      ],
+      [
+        "1/64"
+      ],
+      [
+        "9/64"
+      ],
+      [
+        "3/8"
+      ]
+    ],
+    "unit_rate_ceiling_optimal_gap": "31/90",
+    "largest_feasible_common_rate_floor": "1/45",
+    "unnormalized_target_derivatives": [
+      "-21/1984",
+      "-3/9362",
+      "21/69905"
+    ],
+    "bath_slow_function_variance": "381/22528",
+    "monotone_energy_infeasibility_row": [
+      [
+        "-6400/51491"
+      ],
+      [
+        "-2368/51491"
+      ],
+      [
+        "-656/51491"
+      ],
+      [
+        "-140/51491"
+      ]
+    ]
+  }
+}

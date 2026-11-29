@@ -1,0 +1,735 @@
+{
+  "nature": "independent floating-point validation of finite embeddings; not interval certification or a final/value audit",
+  "cases": [
+    {
+      "name": "four_node_internal_attachment",
+      "n": 4,
+      "active": [
+        0,
+        1
+      ],
+      "passive": [
+        0,
+        3
+      ],
+      "strong": [
+        [
+          0,
+          2
+        ]
+      ],
+      "positive_terminal": 1,
+      "negative_terminal": 2,
+      "droops": [
+        0.7,
+        2.1,
+        0.4,
+        1.6
+      ],
+      "components": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "aggregate_droops": [
+        1.1,
+        2.1,
+        1.6
+      ],
+      "passive_strength": 0.40883648759683194,
+      "passive_safe_radius": 0.06402810695819652,
+      "bad_transfer": 0.42317473536928013,
+      "good_transfer": 0.8660254037844386,
+      "tau_zero_checks": [
+        {
+          "label": "baseline",
+          "max_full_nodal_residual": 0.0,
+          "minimum_full_jacobian_singular_value": 0.35987826992702276,
+          "strong_scaled_angles": [
+            0.0
+          ]
+        },
+        {
+          "label": "bad",
+          "max_full_nodal_residual": 5.551115123125783e-17,
+          "minimum_full_jacobian_singular_value": 0.38007543909746866,
+          "strong_scaled_angles": [
+            0.5012096878925537
+          ]
+        },
+        {
+          "label": "nonzero_good",
+          "max_full_nodal_residual": 2.220446049250313e-16,
+          "minimum_full_jacobian_singular_value": 0.4008997279818655,
+          "strong_scaled_angles": [
+            0.9999999999999996
+          ]
+        }
+      ],
+      "finite_A_checks": [
+        {
+          "label": "baseline",
+          "A": 50.0,
+          "epsilon": 0,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": 0.5235987755982988,
+          "weak_y": 0.0,
+          "omega": 0.0,
+          "strong_angles": [
+            0.0
+          ],
+          "safe_slack": 0.06402810695819652,
+          "wide_slack": 0.10471975511965981,
+          "max_scaled_nodal_residual": 0.0,
+          "max_original_phase_nodal_residual": 0.0
+        },
+        {
+          "label": "baseline",
+          "A": 200.0,
+          "epsilon": 0,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": 0.5235987755982988,
+          "weak_y": 0.0,
+          "omega": 0.0,
+          "strong_angles": [
+            0.0
+          ],
+          "safe_slack": 0.06402810695819652,
+          "wide_slack": 0.10471975511965981,
+          "max_scaled_nodal_residual": 0.0,
+          "max_original_phase_nodal_residual": 0.0
+        },
+        {
+          "label": "baseline",
+          "A": 1000.0,
+          "epsilon": 0,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": 0.5235987755982988,
+          "weak_y": 0.0,
+          "omega": 0.0,
+          "strong_angles": [
+            0.0
+          ],
+          "safe_slack": 0.06402810695819652,
+          "wide_slack": 0.10471975511965981,
+          "max_scaled_nodal_residual": 0.0,
+          "max_original_phase_nodal_residual": 0.0
+        },
+        {
+          "label": "bad",
+          "A": 50.0,
+          "epsilon": 0.42317473536928013,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.0012110861920305966,
+          "weak_y": 0.12559929609097273,
+          "omega": 0.026714349404936243,
+          "strong_angles": [
+            0.010048897877399486
+          ],
+          "safe_slack": -0.061571189132776205,
+          "wide_slack": 0.13620009170817668,
+          "max_scaled_nodal_residual": 1.1102230246251565e-16,
+          "max_original_phase_nodal_residual": 1.7208456881689926e-15
+        },
+        {
+          "label": "bad",
+          "A": 200.0,
+          "epsilon": 0.42317473536928013,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.000301548050175165,
+          "weak_y": 0.1274441973085133,
+          "omega": 0.027089600278133053,
+          "strong_angles": [
+            0.0025075790283777227
+          ],
+          "safe_slack": -0.06341609035031678,
+          "wide_slack": 0.1343551904906361,
+          "max_scaled_nodal_residual": 5.551115123125783e-17,
+          "max_original_phase_nodal_residual": 7.66053886991358e-15
+        },
+        {
+          "label": "bad",
+          "A": 1000.0,
+          "epsilon": 0.42317473536928013,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -6.024503786327771e-05,
+          "weak_y": 0.12793392733512887,
+          "omega": 0.027189122354412072,
+          "strong_angles": [
+            0.0005012707695281308
+          ],
+          "safe_slack": -0.06390582037693235,
+          "wide_slack": 0.13386546046402054,
+          "max_scaled_nodal_residual": 1.1102230246251565e-16,
+          "max_original_phase_nodal_residual": 5.1958437552457326e-14
+        },
+        {
+          "label": "nonzero_good",
+          "A": 50.0,
+          "epsilon": 0.8660254037844386,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.5292755511953672,
+          "weak_y": -0.012173263494285878,
+          "omega": -0.0027032119558870896,
+          "strong_angles": [
+            0.02009292237519845
+          ],
+          "safe_slack": 0.051854843463910644,
+          "wide_slack": 0.09904297952259145,
+          "max_scaled_nodal_residual": 2.220446049250313e-16,
+          "max_original_phase_nodal_residual": 2.220446049250313e-16
+        },
+        {
+          "label": "nonzero_good",
+          "A": 200.0,
+          "epsilon": 0.8660254037844386,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.5250034949131329,
+          "weak_y": -0.0030201742780443935,
+          "omega": -0.0006689137394573107,
+          "strong_angles": [
+            0.005005709469135754
+          ],
+          "safe_slack": 0.06100793268015213,
+          "wide_slack": 0.1033150358048257,
+          "max_scaled_nodal_residual": 1.0228363295228249e-15,
+          "max_original_phase_nodal_residual": 6.328271240363392e-15
+        },
+        {
+          "label": "nonzero_good",
+          "A": 1000.0,
+          "epsilon": 0.8660254037844386,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.5238789635446528,
+          "weak_y": -0.0006028292355854253,
+          "omega": -0.00013342282985143552,
+          "strong_angles": [
+            0.0010002273477997242
+          ],
+          "safe_slack": 0.0634252777226111,
+          "wide_slack": 0.10443956717330583,
+          "max_scaled_nodal_residual": 1.1102230246251565e-16,
+          "max_original_phase_nodal_residual": 5.10702591327572e-14
+        }
+      ]
+    },
+    {
+      "name": "five_node_deep_offpath_edge",
+      "n": 5,
+      "active": [
+        1,
+        2
+      ],
+      "passive": [
+        3,
+        4
+      ],
+      "strong": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "positive_terminal": 2,
+      "negative_terminal": 0,
+      "droops": [
+        0.25,
+        1.3,
+        0.7,
+        2.4,
+        0.9
+      ],
+      "components": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "aggregate_droops": [
+        3.95,
+        0.7,
+        0.9
+      ],
+      "passive_strength": 0.20434908393924592,
+      "passive_safe_radius": 0.06310020781790905,
+      "bad_transfer": 0.3827181294016796,
+      "good_transfer": 0.8660254037844386,
+      "tau_zero_checks": [
+        {
+          "label": "baseline",
+          "max_full_nodal_residual": 0.0,
+          "minimum_full_jacobian_singular_value": 0.1840964211019961,
+          "strong_scaled_angles": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "bad",
+          "max_full_nodal_residual": 2.220446049250313e-16,
+          "minimum_full_jacobian_singular_value": 0.1832593776236165,
+          "strong_scaled_angles": [
+            0.44880879408806396,
+            0.09274486219524912
+          ]
+        },
+        {
+          "label": "nonzero_good",
+          "max_full_nodal_residual": 2.220446049250313e-16,
+          "minimum_full_jacobian_singular_value": 0.19819154576475959,
+          "strong_scaled_angles": [
+            0.9999999999999996,
+            1.3786512079281667e-16
+          ]
+        }
+      ],
+      "finite_A_checks": [
+        {
+          "label": "baseline",
+          "A": 50.0,
+          "epsilon": 0,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": 0.5235987755982988,
+          "weak_y": 0.0,
+          "omega": 0.0,
+          "strong_angles": [
+            0.0,
+            0.0
+          ],
+          "safe_slack": 0.06310020781790905,
+          "wide_slack": 0.10471975511965981,
+          "max_scaled_nodal_residual": 0.0,
+          "max_original_phase_nodal_residual": 0.0
+        },
+        {
+          "label": "baseline",
+          "A": 200.0,
+          "epsilon": 0,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": 0.5235987755982988,
+          "weak_y": 0.0,
+          "omega": 0.0,
+          "strong_angles": [
+            0.0,
+            0.0
+          ],
+          "safe_slack": 0.06310020781790905,
+          "wide_slack": 0.10471975511965981,
+          "max_scaled_nodal_residual": 0.0,
+          "max_original_phase_nodal_residual": 0.0
+        },
+        {
+          "label": "baseline",
+          "A": 1000.0,
+          "epsilon": 0,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": 0.5235987755982988,
+          "weak_y": 0.0,
+          "omega": 0.0,
+          "strong_angles": [
+            0.0,
+            0.0
+          ],
+          "safe_slack": 0.06310020781790905,
+          "wide_slack": 0.10471975511965981,
+          "max_scaled_nodal_residual": 0.0,
+          "max_original_phase_nodal_residual": 0.0
+        },
+        {
+          "label": "bad",
+          "A": 50.0,
+          "epsilon": 0.3827181294016796,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.0002992745029789931,
+          "weak_y": 0.12415374817119558,
+          "omega": 0.023476462725026,
+          "strong_angles": [
+            0.008997529112453521,
+            0.0018264355987998877
+          ],
+          "safe_slack": -0.06105354035328653,
+          "wide_slack": 0.13764563962795384,
+          "max_scaled_nodal_residual": 4.049495114233359e-17,
+          "max_original_phase_nodal_residual": 4.385380947269368e-15
+        },
+        {
+          "label": "bad",
+          "A": 200.0,
+          "epsilon": 0.3827181294016796,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -7.462380334977195e-05,
+          "weak_y": 0.12568981676955587,
+          "omega": 0.02375442587956426,
+          "strong_angles": [
+            0.0022453680038260447,
+            0.0004619512327004352
+          ],
+          "safe_slack": -0.06258960895164682,
+          "wide_slack": 0.13610957102959353,
+          "max_scaled_nodal_residual": 2.7755575615628914e-17,
+          "max_original_phase_nodal_residual": 3.608224830031759e-15
+        },
+        {
+          "label": "bad",
+          "A": 1000.0,
+          "epsilon": 0.3827181294016796,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -1.49145175715008e-05,
+          "weak_y": 0.12609835187278845,
+          "omega": 0.023828298872183722,
+          "strong_angles": [
+            0.00044886164385850405,
+            9.267399998031333e-05
+          ],
+          "safe_slack": -0.0629981440548794,
+          "wide_slack": 0.13570103592636096,
+          "max_scaled_nodal_residual": 5.551115123125783e-17,
+          "max_original_phase_nodal_residual": 2.0664026045835726e-14
+        },
+        {
+          "label": "nonzero_good",
+          "A": 50.0,
+          "epsilon": 0.8660254037844386,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.5249608236492236,
+          "weak_y": -0.009867454910484212,
+          "omega": -0.0019457823282646822,
+          "strong_angles": [
+            0.020106823715671743,
+            -0.00014805245598418837
+          ],
+          "safe_slack": 0.05323275290742484,
+          "wide_slack": 0.10335770706873504,
+          "max_scaled_nodal_residual": 1.1102230246251565e-16,
+          "max_original_phase_nodal_residual": 3.1112265541644035e-15
+        },
+        {
+          "label": "nonzero_good",
+          "A": 200.0,
+          "epsilon": 0.8660254037844386,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.5239362874815108,
+          "weak_y": -0.002450324194889063,
+          "omega": -0.000482159824005822,
+          "strong_angles": [
+            0.005006560792717822,
+            -9.182812255779778e-06
+          ],
+          "safe_slack": 0.06064988362301999,
+          "wide_slack": 0.10438224323644785,
+          "max_scaled_nodal_residual": 9.6710833785707e-17,
+          "max_original_phase_nodal_residual": 1.2212453270876722e-14
+        },
+        {
+          "label": "nonzero_good",
+          "A": 1000.0,
+          "epsilon": 0.8660254037844386,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.5236661220189716,
+          "weak_y": -0.0004892089012739974,
+          "omega": -9.620917231696353e-05,
+          "strong_angles": [
+            0.0010002612195469213,
+            -3.665779095006204e-07
+          ],
+          "safe_slack": 0.06261099891663506,
+          "wide_slack": 0.10465240869898706,
+          "max_scaled_nodal_residual": 1.0679391398982219e-17,
+          "max_original_phase_nodal_residual": 5.28203782795833e-14
+        }
+      ]
+    },
+    {
+      "name": "five_node_spine_internal_attachment_skew_droops",
+      "n": 5,
+      "active": [
+        2,
+        3
+      ],
+      "passive": [
+        1,
+        4
+      ],
+      "strong": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "positive_terminal": 3,
+      "negative_terminal": 0,
+      "droops": [
+        10.0,
+        0.01,
+        0.7,
+        1.2,
+        0.03
+      ],
+      "components": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "aggregate_droops": [
+        10.709999999999999,
+        1.2,
+        0.03
+      ],
+      "passive_strength": 0.0032493430947372883,
+      "passive_safe_radius": 0.062190426643873115,
+      "bad_transfer": 0.37948766448440063,
+      "good_transfer": 0.8660254037844386,
+      "tau_zero_checks": [
+        {
+          "label": "baseline",
+          "max_full_nodal_residual": 0.0,
+          "minimum_full_jacobian_singular_value": 0.002820391576581969,
+          "strong_scaled_angles": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "bad",
+          "max_full_nodal_residual": 2.7755575615628914e-16,
+          "minimum_full_jacobian_singular_value": 0.0025982137914257494,
+          "strong_scaled_angles": [
+            -0.5677352744721547,
+            -0.5682824227107647
+          ]
+        },
+        {
+          "label": "nonzero_good",
+          "max_full_nodal_residual": 1.1102230246251565e-16,
+          "minimum_full_jacobian_singular_value": 0.002821433703902048,
+          "strong_scaled_angles": [
+            -0.9999999999999998,
+            -0.9999999999999998
+          ]
+        }
+      ],
+      "finite_A_checks": [
+        {
+          "label": "baseline",
+          "A": 50.0,
+          "epsilon": 0,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": 0.5235987755982988,
+          "weak_y": 0.0,
+          "omega": 0.0,
+          "strong_angles": [
+            0.0,
+            0.0
+          ],
+          "safe_slack": 0.062190426643873115,
+          "wide_slack": 0.10471975511965981,
+          "max_scaled_nodal_residual": 0.0,
+          "max_original_phase_nodal_residual": 0.0
+        },
+        {
+          "label": "baseline",
+          "A": 200.0,
+          "epsilon": 0,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": 0.5235987755982988,
+          "weak_y": 0.0,
+          "omega": 0.0,
+          "strong_angles": [
+            0.0,
+            0.0
+          ],
+          "safe_slack": 0.062190426643873115,
+          "wide_slack": 0.10471975511965981,
+          "max_scaled_nodal_residual": 0.0,
+          "max_original_phase_nodal_residual": 0.0
+        },
+        {
+          "label": "baseline",
+          "A": 1000.0,
+          "epsilon": 0,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": 0.5235987755982988,
+          "weak_y": 0.0,
+          "omega": 0.0,
+          "strong_angles": [
+            0.0,
+            0.0
+          ],
+          "safe_slack": 0.062190426643873115,
+          "wide_slack": 0.10471975511965981,
+          "max_scaled_nodal_residual": 0.0,
+          "max_original_phase_nodal_residual": 0.0
+        },
+        {
+          "label": "bad",
+          "A": 50.0,
+          "epsilon": 0.37948766448440063,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.0007418356461318823,
+          "weak_y": 0.118194448888329,
+          "omega": 0.010683062219899328,
+          "strong_angles": [
+            -0.011267929797925777,
+            -0.011352180674297828
+          ],
+          "safe_slack": -0.05600402224445589,
+          "wide_slack": 0.1436049389108204,
+          "max_scaled_nodal_residual": 7.206691840511148e-16,
+          "max_original_phase_nodal_residual": 3.3861802251067274e-15
+        },
+        {
+          "label": "bad",
+          "A": 200.0,
+          "epsilon": 0.37948766448440063,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.00018671307346078303,
+          "weak_y": 0.12282132709745959,
+          "omega": 0.011083794767185726,
+          "strong_angles": [
+            -0.0028332172605269345,
+            -0.0028405647949664567
+          ],
+          "safe_slack": -0.060630900453586475,
+          "wide_slack": 0.13897806070168983,
+          "max_scaled_nodal_residual": 1.1102230246251565e-16,
+          "max_original_phase_nodal_residual": 1.8540724511240114e-14
+        },
+        {
+          "label": "bad",
+          "A": 1000.0,
+          "epsilon": 0.37948766448440063,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -3.741021057748456e-05,
+          "weak_y": 0.12406824958606787,
+          "omega": 0.011191551797806292,
+          "strong_angles": [
+            -0.0005675165248577059,
+            -0.0005682484709334242
+          ],
+          "safe_slack": -0.06187782294219475,
+          "wide_slack": 0.13773113821308153,
+          "max_scaled_nodal_residual": 2.220446049250313e-16,
+          "max_original_phase_nodal_residual": 8.365530490550555e-14
+        },
+        {
+          "label": "nonzero_good",
+          "A": 50.0,
+          "epsilon": 0.8660254037844386,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.5256787403677126,
+          "weak_y": -0.018382111392466375,
+          "omega": -0.0017333027247263867,
+          "strong_angles": [
+            -0.019713165737229647,
+            -0.019938557514044303
+          ],
+          "safe_slack": 0.04380831525140674,
+          "wide_slack": 0.10263979035024606,
+          "max_scaled_nodal_residual": 2.220446049250313e-16,
+          "max_original_phase_nodal_residual": 4.107825191113079e-15
+        },
+        {
+          "label": "nonzero_good",
+          "A": 200.0,
+          "epsilon": 0.8660254037844386,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.5241255617873197,
+          "weak_y": -0.0046737361948056355,
+          "omega": -0.0004389884705472835,
+          "strong_angles": [
+            -0.0049818401316909,
+            -0.004996109306123191
+          ],
+          "safe_slack": 0.05751669044906748,
+          "wide_slack": 0.1041929689306389,
+          "max_scaled_nodal_residual": 2.220446049250313e-16,
+          "max_original_phase_nodal_residual": 9.547918011776346e-15
+        },
+        {
+          "label": "nonzero_good",
+          "A": 1000.0,
+          "epsilon": 0.8660254037844386,
+          "solver_success": true,
+          "solver_message": "The solution converged.",
+          "weak_x": -0.5237045027266839,
+          "weak_y": -0.0009390367630196058,
+          "omega": -8.810594015689198e-05,
+          "strong_angles": [
+            -0.0009992710609479575,
+            -0.0009998438328145402
+          ],
+          "safe_slack": 0.06125138988085351,
+          "wide_slack": 0.10461402799127473,
+          "max_scaled_nodal_residual": 3.3306690738754696e-16,
+          "max_original_phase_nodal_residual": 1.1579626146840383e-13
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "fixed_tree_examples": 3,
+    "finite_network_witnesses_checked": 27,
+    "all_original_droops_preserved": true,
+    "maximum_scaled_node_residual": 1.0228363295228249e-15,
+    "maximum_original_node_residual": 1.1579626146840383e-13,
+    "minimum_good_safety_slack": 0.04380831525140674,
+    "minimum_bad_passive_violation": 0.05600402224445589,
+    "minimum_bad_wider_box_slack": 0.13386546046402054
+  }
+}

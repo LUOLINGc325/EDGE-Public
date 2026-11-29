@@ -1,0 +1,21 @@
+{
+  "kind": "finite_geometry_and_kinetics_checks",
+  "exact_rational_checks_passed": 222,
+  "exact_values": {
+    "Q_area": "21/16",
+    "attainable_one_module_area": "1",
+    "volume_fraction_upper_factor": "16/21",
+    "U_area": "1/65536",
+    "rate_box_lower": "1/32",
+    "rate_box_upper": "256",
+    "all_models_concentration_l1_contraction_rate_lower": "1/32"
+  },
+  "floating_diagnostics": {
+    "local_path_configurations": 84,
+    "max_absolute_steady_equation_residual": 1.1102230246251565e-16,
+    "observed_min_constructed_rate": 0.06058693718652419,
+    "observed_max_constructed_rate": 89.98819493601724,
+    "certificate": false
+  },
+  "scope": "Exact finite rational identities and geometry plus explicitly separated floating construction diagnostics. The all-N theorem, exponential inequalities, existence, and compactness rely on the written proof; no Lean validation or independent final review is claimed."
+}

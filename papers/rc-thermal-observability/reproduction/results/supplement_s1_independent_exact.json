@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "kind": "independent_exact_supplement_algebra",
+  "supplement_sha256": "dfe6e89178279617567397c60f83b3767bb1c945648737db6e7ce581c43f2aac",
+  "script_sha256": "ed133e10b33ebf22cda059d79a1f5343068f520f57c7dc1a28a4c1e8f6d5780f",
+  "sympy_version": "1.14.0",
+  "conductance_matrix": "Matrix([[h + 2, -1, -h], [-1, 1, 0], [-h, 0, h]])",
+  "observability_determinant": "h*(h - 1)",
+  "denominator": "2*h*s**2 + 4*h*s + h + s**3 + 3*s**2 + s",
+  "adjugate_numerators": [
+    "(h + s)*(s + 1)",
+    "s*(h + s)",
+    "s*(s + 1)"
+  ],
+  "D1": "17*h**2 + 6*h + 9",
+  "D2": "41*h**2 + 20*h + 38",
+  "sampling_map": "Matrix([[1, 0, 0], [2*(h**2 + 1)/(17*h**2 + 6*h + 9), (h**2 + 1)/(17*h**2 + 6*h + 9), 2*h/(17*h**2 + 6*h + 9)], [3*(h**2 + 2)/(41*h**2 + 20*h + 38), 2*(h**2 + 2)/(41*h**2 + 20*h + 38), 6*h/(41*h**2 + 20*h + 38)]])",
+  "sampling_determinant": "2*h*(h - 1)*(h + 1)/((17*h**2 + 6*h + 9)*(41*h**2 + 20*h + 38))",
+  "near_kernel_image": [
+    "0",
+    "(h - 1)**2/(17*h**2 + 6*h + 9)",
+    "2*(h - 2)*(h - 1)/(41*h**2 + 20*h + 38)"
+  ],
+  "rank_at_epsilon_zero": 2,
+  "special_boundary_h_two": [
+    "0",
+    "1/89",
+    "0"
+  ],
+  "limits": "Exact finite algebra only; the operator-norm implication is a separate written proof. No Lean compilation."
+}

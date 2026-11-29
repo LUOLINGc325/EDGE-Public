@@ -1,0 +1,1214 @@
+{
+  "kind": "author_exact_diagnostics_not_proof",
+  "scope": "dyadic cautious-search endpoint, runtime, clean loss, and all stopping-report branches for listed finite horizons",
+  "horizons": 75,
+  "clean_valuations_checked": 18335,
+  "arbitrary_report_terminal_histories_checked": 89376,
+  "arithmetic": "Python integers and fractions.Fraction",
+  "random_seed_for_large_grid_subsamples": 20261129,
+  "uniform_oracle_proof": false,
+  "lean_compilation": false,
+  "result": "PASS",
+  "rows": [
+    {
+      "T": 2,
+      "D": 1,
+      "J": 0,
+      "clean_valuations": 5,
+      "clean_max_regret_fraction": "1",
+      "clean_bound": 4,
+      "clean_max_rounds": 2,
+      "theoretical_max_rounds": 2,
+      "all_report_histories": {
+        "terminal_histories": 4,
+        "maximum_rounds": 2,
+        "legal_leaf_count": 2
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 3,
+      "D": 2,
+      "J": 0,
+      "clean_valuations": 9,
+      "clean_max_regret_fraction": "11/8",
+      "clean_bound": 4,
+      "clean_max_rounds": 3,
+      "theoretical_max_rounds": 3,
+      "all_report_histories": {
+        "terminal_histories": 6,
+        "maximum_rounds": 3,
+        "legal_leaf_count": 4
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 4,
+      "D": 2,
+      "J": 0,
+      "clean_valuations": 9,
+      "clean_max_regret_fraction": "11/8",
+      "clean_bound": 4,
+      "clean_max_rounds": 3,
+      "theoretical_max_rounds": 3,
+      "all_report_histories": {
+        "terminal_histories": 6,
+        "maximum_rounds": 3,
+        "legal_leaf_count": 4
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 5,
+      "D": 3,
+      "J": 1,
+      "clean_valuations": 17,
+      "clean_max_regret_fraction": "41/16",
+      "clean_bound": 6,
+      "clean_max_rounds": 5,
+      "theoretical_max_rounds": 5,
+      "all_report_histories": {
+        "terminal_histories": 14,
+        "maximum_rounds": 5,
+        "legal_leaf_count": 8
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 6,
+      "D": 3,
+      "J": 1,
+      "clean_valuations": 17,
+      "clean_max_regret_fraction": "41/16",
+      "clean_bound": 6,
+      "clean_max_rounds": 5,
+      "theoretical_max_rounds": 5,
+      "all_report_histories": {
+        "terminal_histories": 14,
+        "maximum_rounds": 5,
+        "legal_leaf_count": 8
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 7,
+      "D": 3,
+      "J": 1,
+      "clean_valuations": 17,
+      "clean_max_regret_fraction": "41/16",
+      "clean_bound": 6,
+      "clean_max_rounds": 5,
+      "theoretical_max_rounds": 5,
+      "all_report_histories": {
+        "terminal_histories": 14,
+        "maximum_rounds": 5,
+        "legal_leaf_count": 8
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 8,
+      "D": 3,
+      "J": 1,
+      "clean_valuations": 17,
+      "clean_max_regret_fraction": "41/16",
+      "clean_bound": 6,
+      "clean_max_rounds": 5,
+      "theoretical_max_rounds": 5,
+      "all_report_histories": {
+        "terminal_histories": 14,
+        "maximum_rounds": 5,
+        "legal_leaf_count": 8
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 9,
+      "D": 4,
+      "J": 1,
+      "clean_valuations": 33,
+      "clean_max_regret_fraction": "93/32",
+      "clean_bound": 6,
+      "clean_max_rounds": 7,
+      "theoretical_max_rounds": 7,
+      "all_report_histories": {
+        "terminal_histories": 22,
+        "maximum_rounds": 7,
+        "legal_leaf_count": 16
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 10,
+      "D": 4,
+      "J": 1,
+      "clean_valuations": 33,
+      "clean_max_regret_fraction": "93/32",
+      "clean_bound": 6,
+      "clean_max_rounds": 7,
+      "theoretical_max_rounds": 7,
+      "all_report_histories": {
+        "terminal_histories": 22,
+        "maximum_rounds": 7,
+        "legal_leaf_count": 16
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 11,
+      "D": 4,
+      "J": 1,
+      "clean_valuations": 33,
+      "clean_max_regret_fraction": "93/32",
+      "clean_bound": 6,
+      "clean_max_rounds": 7,
+      "theoretical_max_rounds": 7,
+      "all_report_histories": {
+        "terminal_histories": 22,
+        "maximum_rounds": 7,
+        "legal_leaf_count": 16
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 12,
+      "D": 4,
+      "J": 1,
+      "clean_valuations": 33,
+      "clean_max_regret_fraction": "93/32",
+      "clean_bound": 6,
+      "clean_max_rounds": 7,
+      "theoretical_max_rounds": 7,
+      "all_report_histories": {
+        "terminal_histories": 22,
+        "maximum_rounds": 7,
+        "legal_leaf_count": 16
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 13,
+      "D": 4,
+      "J": 1,
+      "clean_valuations": 33,
+      "clean_max_regret_fraction": "93/32",
+      "clean_bound": 6,
+      "clean_max_rounds": 7,
+      "theoretical_max_rounds": 7,
+      "all_report_histories": {
+        "terminal_histories": 22,
+        "maximum_rounds": 7,
+        "legal_leaf_count": 16
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 14,
+      "D": 4,
+      "J": 1,
+      "clean_valuations": 33,
+      "clean_max_regret_fraction": "93/32",
+      "clean_bound": 6,
+      "clean_max_rounds": 7,
+      "theoretical_max_rounds": 7,
+      "all_report_histories": {
+        "terminal_histories": 22,
+        "maximum_rounds": 7,
+        "legal_leaf_count": 16
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 15,
+      "D": 4,
+      "J": 1,
+      "clean_valuations": 33,
+      "clean_max_regret_fraction": "93/32",
+      "clean_bound": 6,
+      "clean_max_rounds": 7,
+      "theoretical_max_rounds": 7,
+      "all_report_histories": {
+        "terminal_histories": 22,
+        "maximum_rounds": 7,
+        "legal_leaf_count": 16
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 16,
+      "D": 4,
+      "J": 1,
+      "clean_valuations": 33,
+      "clean_max_regret_fraction": "93/32",
+      "clean_bound": 6,
+      "clean_max_rounds": 7,
+      "theoretical_max_rounds": 7,
+      "all_report_histories": {
+        "terminal_histories": 22,
+        "maximum_rounds": 7,
+        "legal_leaf_count": 16
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 17,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 18,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 19,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 20,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 21,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 22,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 23,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 24,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 25,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 26,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 27,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 28,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 29,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 30,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 31,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 32,
+      "D": 5,
+      "J": 2,
+      "clean_valuations": 65,
+      "clean_max_regret_fraction": "257/64",
+      "clean_bound": 8,
+      "clean_max_rounds": 9,
+      "theoretical_max_rounds": 9,
+      "all_report_histories": {
+        "terminal_histories": 54,
+        "maximum_rounds": 9,
+        "legal_leaf_count": 32
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 33,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 34,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 35,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 36,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 37,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 38,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 39,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 40,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 41,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 42,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 43,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 44,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 45,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 46,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 47,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 48,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 49,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 50,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 51,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 52,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 53,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 54,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 55,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 56,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 57,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 58,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 59,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 60,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 61,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 62,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 63,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 64,
+      "D": 6,
+      "J": 2,
+      "clean_valuations": 129,
+      "clean_max_regret_fraction": "529/128",
+      "clean_bound": 8,
+      "clean_max_rounds": 11,
+      "theoretical_max_rounds": 11,
+      "all_report_histories": {
+        "terminal_histories": 86,
+        "maximum_rounds": 11,
+        "legal_leaf_count": 64
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 127,
+      "D": 7,
+      "J": 2,
+      "clean_valuations": 257,
+      "clean_max_regret_fraction": "1097/256",
+      "clean_bound": 8,
+      "clean_max_rounds": 15,
+      "theoretical_max_rounds": 15,
+      "all_report_histories": {
+        "terminal_histories": 150,
+        "maximum_rounds": 15,
+        "legal_leaf_count": 128
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 128,
+      "D": 7,
+      "J": 2,
+      "clean_valuations": 257,
+      "clean_max_regret_fraction": "1097/256",
+      "clean_bound": 8,
+      "clean_max_rounds": 15,
+      "theoretical_max_rounds": 15,
+      "all_report_histories": {
+        "terminal_histories": 150,
+        "maximum_rounds": 15,
+        "legal_leaf_count": 128
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 129,
+      "D": 8,
+      "J": 2,
+      "clean_valuations": 513,
+      "clean_max_regret_fraction": "2329/512",
+      "clean_bound": 8,
+      "clean_max_rounds": 23,
+      "theoretical_max_rounds": 23,
+      "all_report_histories": {
+        "terminal_histories": 278,
+        "maximum_rounds": 23,
+        "legal_leaf_count": 256
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 255,
+      "D": 8,
+      "J": 2,
+      "clean_valuations": 513,
+      "clean_max_regret_fraction": "2329/512",
+      "clean_bound": 8,
+      "clean_max_rounds": 23,
+      "theoretical_max_rounds": 23,
+      "all_report_histories": {
+        "terminal_histories": 278,
+        "maximum_rounds": 23,
+        "legal_leaf_count": 256
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 256,
+      "D": 8,
+      "J": 2,
+      "clean_valuations": 513,
+      "clean_max_regret_fraction": "2329/512",
+      "clean_bound": 8,
+      "clean_max_rounds": 23,
+      "theoretical_max_rounds": 23,
+      "all_report_histories": {
+        "terminal_histories": 278,
+        "maximum_rounds": 23,
+        "legal_leaf_count": 256
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 257,
+      "D": 9,
+      "J": 3,
+      "clean_valuations": 1025,
+      "clean_max_regret_fraction": "5705/1024",
+      "clean_bound": 10,
+      "clean_max_rounds": 25,
+      "theoretical_max_rounds": 25,
+      "all_report_histories": {
+        "terminal_histories": 790,
+        "maximum_rounds": 25,
+        "legal_leaf_count": 512
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 1023,
+      "D": 10,
+      "J": 3,
+      "clean_valuations": 2049,
+      "clean_max_regret_fraction": "11441/2048",
+      "clean_bound": 10,
+      "clean_max_rounds": 27,
+      "theoretical_max_rounds": 27,
+      "all_report_histories": {
+        "terminal_histories": 1302,
+        "maximum_rounds": 27,
+        "legal_leaf_count": 1024
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 1024,
+      "D": 10,
+      "J": 3,
+      "clean_valuations": 2049,
+      "clean_max_regret_fraction": "11441/2048",
+      "clean_bound": 10,
+      "clean_max_rounds": 27,
+      "theoretical_max_rounds": 27,
+      "all_report_histories": {
+        "terminal_histories": 1302,
+        "maximum_rounds": 27,
+        "legal_leaf_count": 1024
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 1025,
+      "D": 11,
+      "J": 3,
+      "clean_valuations": 4097,
+      "clean_max_regret_fraction": "22937/4096",
+      "clean_bound": 10,
+      "clean_max_rounds": 31,
+      "theoretical_max_rounds": 31,
+      "all_report_histories": {
+        "terminal_histories": 2326,
+        "maximum_rounds": 31,
+        "legal_leaf_count": 2048
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 4096,
+      "D": 12,
+      "J": 3,
+      "clean_valuations": 505,
+      "clean_max_regret_fraction": "46025/8192",
+      "clean_bound": 10,
+      "clean_max_rounds": 39,
+      "theoretical_max_rounds": 39,
+      "all_report_histories": {
+        "terminal_histories": 4374,
+        "maximum_rounds": 39,
+        "legal_leaf_count": 4096
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 4097,
+      "D": 13,
+      "J": 3,
+      "clean_valuations": 513,
+      "clean_max_regret_fraction": "92585/16384",
+      "clean_bound": 10,
+      "clean_max_rounds": 55,
+      "theoretical_max_rounds": 55,
+      "all_report_histories": {
+        "terminal_histories": 8470,
+        "maximum_rounds": 55,
+        "legal_leaf_count": 8192
+      },
+      "checks": "PASS"
+    },
+    {
+      "T": 65536,
+      "D": 16,
+      "J": 3,
+      "clean_valuations": 521,
+      "clean_max_regret_fraction": "798185/131072",
+      "clean_bound": 10,
+      "clean_max_rounds": 279,
+      "theoretical_max_rounds": 279,
+      "all_report_histories": {
+        "terminal_histories": 65814,
+        "maximum_rounds": 279,
+        "legal_leaf_count": 65536
+      },
+      "checks": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "scope": "Exact rational finite-measurement construction only; no spectral roots computed",
+  "density_definition": "rho_eta(s)=[1+eta*(1+s^2)*(t^(-2/3)/3-P4(t))]/(a-b), t=(a-s)/(a-b)",
+  "a": "17/100",
+  "b": "3/100",
+  "eta": "1/1000",
+  "beta": "2/3",
+  "moment_correction_coefficients_shifted_legendre": [
+    "1",
+    "-3/2",
+    "25/14",
+    "-2",
+    "198/91"
+  ],
+  "P4_expanded": "1980*t**4/13 - 4480*t**3/13 + 3465*t**2/13 - 1056*t/13 + 110/13",
+  "P4_bernstein_coefficients": [
+    "110/13",
+    "-154/13",
+    "319/26",
+    "-139/26",
+    "19/13"
+  ],
+  "P4_absolute_upper_bound": "319/26",
+  "rho_over_rho0_lower_bound": "256717809/260000000",
+  "total_variation_upper_bound": "709941/104000000",
+  "predicted_fixed_density_exponent_from_theorem_6_1": "3/5",
+  "checks": [
+    {
+      "name": "power_moment_t_0",
+      "exact_residual": "0"
+    },
+    {
+      "name": "power_moment_t_1",
+      "exact_residual": "0"
+    },
+    {
+      "name": "power_moment_t_2",
+      "exact_residual": "0"
+    },
+    {
+      "name": "power_moment_t_3",
+      "exact_residual": "0"
+    },
+    {
+      "name": "power_moment_t_4",
+      "exact_residual": "0"
+    },
+    {
+      "name": "mass",
+      "exact_residual": "0"
+    },
+    {
+      "name": "mean_s",
+      "exact_residual": "0"
+    },
+    {
+      "name": "second_moment_s",
+      "exact_residual": "0"
+    },
+    {
+      "name": "equilibrium_J0",
+      "exact_residual": "0"
+    },
+    {
+      "name": "equilibrium_J1",
+      "exact_residual": "0"
+    },
+    {
+      "name": "Bernstein_reconstruction",
+      "exact_residual": "0"
+    },
+    {
+      "name": "density_positive_lower_bound_gt_one_half",
+      "passed": true
+    }
+  ],
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "script_sha256": "da46c7db80cf7225a5e5dce8a726f8476947fb4966430a8638a0a3030b8b2f8d",
+  "not_interval_spectrum_certificate": true
+}

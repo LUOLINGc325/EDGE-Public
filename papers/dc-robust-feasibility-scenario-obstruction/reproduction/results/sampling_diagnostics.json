@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "half_source_difference": 0.25,
+      "m": 2,
+      "diagnostic_false_acceptance": 2.2882499310927923e-05,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 3.767602237654321e-07,
+      "rigorous_upper_bound": 0.000244140625
+    },
+    {
+      "half_source_difference": 0.25,
+      "m": 4,
+      "diagnostic_false_acceptance": 6.801423534952101e-06,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 9.419005594135802e-08,
+      "rigorous_upper_bound": 6.103515625e-05
+    },
+    {
+      "half_source_difference": 0.25,
+      "m": 8,
+      "diagnostic_false_acceptance": 1.864582123615749e-06,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 2.3547513985339505e-08,
+      "rigorous_upper_bound": 1.52587890625e-05
+    },
+    {
+      "half_source_difference": 0.25,
+      "m": 16,
+      "diagnostic_false_acceptance": 4.889007142520812e-07,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 5.886878496334876e-09,
+      "rigorous_upper_bound": 3.814697265625e-06
+    },
+    {
+      "half_source_difference": 0.25,
+      "m": 32,
+      "diagnostic_false_acceptance": 1.2522429047093367e-07,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 1.471719624083719e-09,
+      "rigorous_upper_bound": 9.5367431640625e-07
+    },
+    {
+      "half_source_difference": 0.125,
+      "m": 2,
+      "diagnostic_false_acceptance": 2.0865029613715064e-06,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 2.3547513985339505e-08,
+      "rigorous_upper_bound": 1.52587890625e-05
+    },
+    {
+      "half_source_difference": 0.125,
+      "m": 4,
+      "diagnostic_false_acceptance": 6.354935543181543e-07,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 5.886878496334876e-09,
+      "rigorous_upper_bound": 3.814697265625e-06
+    },
+    {
+      "half_source_difference": 0.125,
+      "m": 8,
+      "diagnostic_false_acceptance": 1.7669732907578085e-07,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 1.471719624083719e-09,
+      "rigorous_upper_bound": 9.5367431640625e-07
+    },
+    {
+      "half_source_difference": 0.125,
+      "m": 16,
+      "diagnostic_false_acceptance": 4.668579927236624e-08,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 3.6792990602092976e-10,
+      "rigorous_upper_bound": 2.384185791015625e-07
+    },
+    {
+      "half_source_difference": 0.125,
+      "m": 32,
+      "diagnostic_false_acceptance": 1.2005432685106187e-08,
+      "witness_s": 1.0,
+      "rigorous_lower_bound": 9.198247650523244e-11,
+      "rigorous_upper_bound": 5.960464477539063e-08
+    }
+  ],
+  "scope": "Finite floating-point optimization diagnostics. Rigorous universal bounds are proved separately in the manuscript; numerical maxima are not certified."
+}

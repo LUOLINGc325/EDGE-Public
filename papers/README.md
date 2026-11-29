@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**481 research entries / 成果条目 · 583 manuscript versions / 论文版本**
+**508 research entries / 成果条目 · 610 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json)
 
@@ -16,6 +16,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | A nonvanishing privacy floor for Gaussian-product post-processing | [阅读](gaussian-product-privacy-floor/paper.zh.md) | [Read](gaussian-product-privacy-floor/paper.en.md) |
 | A Poisson-to-Gaussian crossover for nearly coincident threshold counts | — | [Read](high-overlap-crossover/paper.en.md) |
 | A predictive floor for hierarchical Poisson mixtures with growing support | — | [Read](poisson-universal-prior-predictive-floor/paper.en.md) |
+| A sharp cell-type coverage boundary for identifying inhibition stabilization · [正文 / Manuscript](isn-hidden-type-coverage/paper.md) | — | — |
 | A sharp privacy–communication frontier for Gaussian Fisher information | — | [Read](gaussian-ldp-information-frontier/paper.en.md) |
 | A sharp residual-moment threshold for label-aware least-squares data selection · [正文 / Manuscript](bounded-leverage-ols-limit-game/paper.md) | — | — |
 | A Sharp Reward Threshold for Faster, More Patient Jobs in a Two-Class Clearing System | — | [Read](two-class-clearing-reward-threshold/paper.en.md) |
@@ -30,10 +31,12 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | An order \(1/n\) horizon bound for record-constrained prophet inequalities | — | [Read](uniform-bin-minimum-rate/paper.en.md) |
 | Approximate Local Privacy: Blackwell Structure, Exact Pearson Information, and Minimax Estimation | — | [Read](approximate-ldp-blackwell-structure/paper.en.md) |
 | Assignment bounds and constant-factor algorithms for bounded-hop independent-set reconfiguration | [阅读](bounded-hop-independent-set-approximation/paper.zh.md) | [Read](bounded-hop-independent-set-approximation/paper.en.md) |
+| Binary diffusion design and an unbounded wave–stationary threshold gap · [正文 / Manuscript](ternary-diffusion-wave-gap/paper.md) | — | — |
 | Binary Information, Global Risk, and a Three-Symbol Transition · [正文 / Manuscript](identifiable-binary-fisher-information/paper.md) | — | — |
 | Blind first-count calibration with singular quantum jump maps · [正文 / Manuscript](first-passage-ray-channel-threshold/paper.md) | — | — |
 | Boolean Lautum Information: Exact Boundary Optimization and an Unbounded Separation from Parity · [正文 / Manuscript](boolean-lautum-boundary/paper.md) | — | — |
 | Boundary information for matroids · [正文 / Manuscript](matroid-boundary-information/paper.md) | — | — |
+| Calibration and computational limits of Gaussian source irreversibility · [正文 / Manuscript](gaussian-filter-irreversibility-frontier/paper.md) | — | — |
 | Calibration architecture and sharp recovery limits in Poisson mixtures · [正文 / Manuscript](telegraph-fast-switching-information-frontier/paper.md) | — | — |
 | Capacity and temporal order in finite-advice online conversion · [正文 / Manuscript](ocs-finite-advice-precision/paper.md) | — | — |
 | Cell distance and splitting at local minima of fixed-weight Gaussian mixtures · [正文 / Manuscript](gmm-no-unassociated-centers/paper.md) | — | — |
@@ -48,6 +51,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Critical Risk under Hard Erasure Budgets | — | [Read](hard-erasure-critical-testing/paper.en.md) |
 | Cumulative envy is weakly NP-complete with two and three identical agents | — | [Read](two-three-agent-complexity/paper.en.md) |
 | Dispersion at the Gray distortion endpoint for binary Markov sources | — | [Read](gray-critical-endpoint/paper.en.md) |
+| Distribution uncertainty in polydisperse dust settling · [正文 / Manuscript](dust-settling-size-edge/paper.md) | — | — |
 | Effective error certificates for Sibuya quantum resetting | — | [Read](sibuya-reset-error-certificates/paper.en.md) |
 | Entanglement required for optimal charging in a Clifford battery | — | [Read](optimal-charging-entanglement/paper.en.md) |
 | Entropy of independent four-letter sums: exact ray classes and unrestricted asymptotics | — | [Read](quaternary-sum-entropy/paper.en.md) |
@@ -86,6 +90,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Exact robust tuning and constant-initialization witnesses for delayed gradients · [正文 / Manuscript](delayed-gradient-switching-frontier/paper.md) | — | — |
 | Exact Simes calibration under finite-order independence · [正文 / Manuscript](pairwise-simes-sharp-calibration/paper.md) | — | — |
 | Exact spectral closure and generic indexability decisions for MAP age-of-incorrect-information control · [正文 / Manuscript](binary-map-aoii-indexability/paper.md) | — | — |
+| Exact strip classification and sharp rectangle bounds in square combinatorial metamaterials · [正文 / Manuscript](square-strip-signed-path-classification/paper.md) | — | — |
 | Exact tail phases of intermittent Kalman filtering: Jordan corrections and scalar shape classification · [正文 / Manuscript](intermittent-kalman-tail-phase/paper.md) | — | — |
 | Exact Throughput of Bernoulli Factories for Unknown Finite-Alphabet Sources · [正文 / Manuscript](bernoulli-factory-throughput-converse/paper.md) | — | — |
 | Exact Two-Sided Coverage of the Bivariate Gaffke Intervals | — | [Read](exact-coverage-and-risk-transitions/paper.en.md) |
@@ -98,15 +103,18 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Finite-load freshness in processor sharing: exact tails and sharp service-design limits · [正文 / Manuscript](processor-sharing-finite-load-transform/paper.md) | — | — |
 | Finite-resource response of reversible covalent switches | — | [Read](covalent-switch-finite-resource-response/paper.en.md) |
 | Finite-sample resolution and calibration resources for adaptive robust confidence intervals · [正文 / Manuscript](calibrated-gaussian-arci-sharp-phase/paper.md) | — | — |
+| Finite-Scenario Obstructions and Exact Certificates for Robust DC Power-Flow Feasibility · [正文 / Manuscript](dc-robust-feasibility-scenario-obstruction/paper.md) | — | — |
 | Finite-size nonmonotone submodular correlation gaps | — | [Read](finite-cardinality-profile/paper.en.md) |
 | Fixed Block Perception Budgets | — | [Read](block-fdiv-perception-frontier/paper.en.md) |
 | Fixed-Resource Limits of Phase-Engineered Josephson Diode Arrays · [正文 / Manuscript](josephson-diode-resource-frontier/paper.md) | — | — |
+| Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening · [正文 / Manuscript](stellar-jitter-positive-realization/paper.md) | — | — |
 | Fractional neural kernels: radial spectral laws, threshold interference, and inverse limits · [正文 / Manuscript](fractional-neural-threshold-spectral-transition/paper.md) | — | — |
 | Full-support unbounded service times with a quantitative feedback capacity gap · [正文 / Manuscript](unbounded-queue-feedback-separation/paper.md) | — | — |
 | Gaffke 统计量留一系数的尖锐下界 | [阅读](gaffke-delta-sharp-bound/paper.zh.md) | [Read](gaffke-delta-sharp-bound/paper.en.md) |
 | Gaussian Forecast Queries and the Statistical Cost of Limited Observation · [正文 / Manuscript](gaussian-forecast-query-depth/paper.md) | — | — |
 | Gaussian mixing recovery under response-dependent repeat measurements · [正文 / Manuscript](gaussian-mixture-finite-design-minimax/paper.md) | — | — |
 | Gaussian scale calibration with finite affine-sign and offset budgets · [正文 / Manuscript](gaussian-affine-sign-identifiability/paper.md) | — | — |
+| Geometry of jointly attainable chemical steady states · [正文 / Manuscript](chemical-probe-attainability-gap/paper.md) | — | — |
 | Glauber 退火中过量活动度的桥结构机制 | [阅读](glauber-annealing-activity-counterexample/paper.zh.md) | [Read](glauber-annealing-activity-counterexample/paper.en.md) |
 | Global allocation in sparse two-sided matching · [正文 / Manuscript](two-sided-flexibility-optimal-allocation/paper.md) | — | — |
 | Global and Stable Recovery of Compositional Lotka–Volterra Dynamics | — | [Read](compositional-glv-convex-recovery/paper.en.md) |
@@ -115,6 +123,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Global Optimality of Two-Atom Spatial Resetting for Brownian Search in a Finite Interval · [正文 / Manuscript](spatial-resetting-two-atom-globality/paper.md) | — | — |
 | Good-Turing is asymptotically minimax for missing-mass estimation · [正文 / Manuscript](iid-missing-mass-exact-minimax/paper.md) | — | — |
 | Gradual stability transitions for nonregular median estimation | — | [Read](nonregular-median-stability-frontier/paper.en.md) |
+| Graph topology and log-convex kinetic steady-state spaces · [正文 / Manuscript](kinetic-steady-state-cactus/paper.md) | — | — |
 | Gray 区间内部二元 Markov 源的操作色散 | [阅读](binary-markov-gray-dispersion/paper.zh.md) | [Read](binary-markov-gray-dispersion/paper.en.md) |
 | Hard Communication Budgets for Heavy-Tailed Mean Estimation | — | [Read](moment-hard-communication/paper.en.md) |
 | Hawkes Processes with Missed and Spurious Events | — | [Read](hawkes-missed-spurious-recovery/paper.en.md) |
@@ -146,6 +155,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Narrow corridors in critical online conformal prediction | — | [Read](narrow-corridor-expansion/paper.en.md) |
 | Noise replenishment and the approximation complexity of Kalman scheduling · [正文 / Manuscript](stable-kalman-nonindexability/paper.md) | — | — |
 | Noncommuting Markov aliases on a fixed cubic graph of girth six | — | [Read](noncommuting-pell-aliases/paper.en.md) |
+| Observation noise and startup information in the stimulation cost of hidden dissipation · [正文 / Manuscript](hidden-dissipation-stimulation-frontier/paper.md) | — | — |
 | Observation-complexity transitions in stable bimolecular networks · [正文 / Manuscript](bimolecular-equilibrium-observation-gap/paper.md) | — | — |
 | One versus two long-time queries for affine Hamiltonian encoding | — | [Read](long-time-hamiltonian-affine-state/paper.en.md) |
 | One-bit guessing at growing moment orders · [正文 / Manuscript](bec-guessing-moment-blocklength-phase/paper.md) | — | — |
@@ -155,6 +165,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Optimal half guarantees for dynamic matching with NBUE lifetimes | — | [Read](nbue-dynamic-matching-half/paper.en.md) |
 | Optimal identity testing with one hard classifier | — | [Read](original-alphabet-hard-classifier/paper.en.md) |
 | Optimal induction of bounded composite sequential tests on finite trees | [阅读](composite-sequential-test-induction/paper.zh.md) | [Read](composite-sequential-test-induction/paper.en.md) |
+| Optimal passive exceptional points with prescribed complete loss spectra · [正文 / Manuscript](passive-fragmented-ep-response/paper.md) | — | — |
 | Optimal separable gaps for perfect exclusion with a pure two-qubit probe | — | [Read](sharp-qubit-separable-gap/paper.en.md) |
 | Optimal two-sample closeness testing with one hard classifier | — | [Read](unknown-reference-hard-sign-classifier/paper.en.md) |
 | Optimizer rigidity and a sharp tree resource boundary for optimal Clifford shadows | — | [Read](optimal-shadow-cnot-rigidity/paper.en.md) |
@@ -162,6 +173,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Output constraints and exact instance frontiers in best-arm retention · [正文 / Manuscript](best-arm-retention-adaptive-regret/paper.md) | — | — |
 | Output-Dimensional Bounds and Quadratic Separations for Entanglement-Assisted Communication · [正文 / Manuscript](output-dimensional-entanglement-advantage/paper.md) | — | — |
 | p-spin Curie–Weiss 模型在驻拐点边界上的混合时间 | [阅读](pspin-curie-weiss-spinodal/paper.zh.md) | — |
+| Pairwise noise bounds for heterogeneous cyclic biochemical feedback · [正文 / Manuscript](cyclic-feedback-pairwise-noise/paper.md) | — | — |
 | Parity under anisotropic noise applied after qubit Haar conjugation | — | [Read](post-conjugation-anisotropic-parity/paper.en.md) |
 | Pauli–Lindblad 误差缓解的奇偶判据与开销渐近 | [阅读](pauli-lindblad-pec-parity/paper.zh.md) | [Read](pauli-lindblad-pec-parity/paper.en.md) |
 | Persistence exponents for ordered families of Brownian and Ornstein–Uhlenbeck walkers · [正文 / Manuscript](tasep-real-renyi-persistence/paper.md) | — | — |
@@ -171,6 +183,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Polynomial forward length for growing-round adaptive erasure feedback | — | [Read](growing-round-blocklength/paper.en.md) |
 | Precise independent e-merging beyond reordered martingales | [阅读](independent-e-merging-beyond-martingales/paper.zh.md) | [Read](independent-e-merging-beyond-martingales/paper.en.md) |
 | Precise independent e-value mergers without symmetry | — | [Read](precise-mergers-without-symmetry/paper.en.md) |
+| Predictive Placement with Additive Portfolio Complexity · [正文 / Manuscript](uniform-metric-prediction-portfolio/paper.md) | — | — |
 | Prefix constraints and optimal rank protection in online contention resolution | — | [Read](nongreedy-exchangeable-rank-optimality/paper.en.md) |
 | Private-chain silence does not reduce chained index below linear payload | — | [Read](private-slot-coalescence/paper.en.md) |
 | Product-kernel geometry and finite entanglement horizons in qubit repeater chains · [正文 / Manuscript](qubit-product-kernel-horizon/paper.md) | — | — |
@@ -182,6 +195,8 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Rare categorical boundary crossings and certified compound-p calibration · [正文 / Manuscript](compound-p-global-null-extremes/paper.md) | — | — |
 | Rare-information guessing: uniform rank laws and optimal message geometry · [正文 / Manuscript](bec-greedy-prefix-instability/paper.md) | — | — |
 | Reciprocal Haar spanning trees for arbitrary spectra | — | [Read](haar-mst-spectral-profile/paper.en.md) |
+| Reflection symmetry and sharp entanglement lifetimes in forward-reverse quantum switches · [正文 / Manuscript](reverse-order-switch-eb/paper.md) | — | — |
+| Relaxation constraints on entropy skewness in reversible-gated diffusion · [正文 / Manuscript](reversible-gate-entropy-skewness/paper.md) | — | — |
 | Reliability Boundaries and Sharp Constants for Identification over Noisy Permutation Channels · [正文 / Manuscript](noisy-permutation-identification-rank-law/paper.md) | — | — |
 | Reliability exponents for binary noisy-permutation channels | — | [Read](binary-reliability-exponents/paper.en.md) |
 | Replication instability of quantum states over time · [正文 / Manuscript](coherent-erasure-temporal-amplification/paper.md) | — | — |
@@ -189,12 +204,15 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Risk Budgets under Scenario Mixing: Exact Tail Profiles and Finite-Spectrum Complexity · [正文 / Manuscript](finite-cvar-three-value-complexity/paper.md) | — | — |
 | Robust certification hardness for complete four-XOR with near-quadratic equal-weight candidates · [正文 / Manuscript](pure-four-xor-spectral-certification/paper.md) | — | — |
 | Rényi contraction of repeated symmetric channels | — | [Read](renyi-product-order-phase/paper.en.md) |
+| Safe transfer geometry in lossy trees: a terminal topology classification and sharp weak-link margins · [正文 / Manuscript](lossy-path-transfer-margin/paper.md) | — | — |
 | Scale thresholds, weak recovery, and stopping-design limits for heterogeneous repeated measurements · [正文 / Manuscript](heterogeneous-replication-scale-minimax/paper.md) | — | — |
 | Schmidt 稳定子熵的随机极限与单项局部酉极小态 | [阅读](haar-schmidt-magic/paper.zh.md) | — |
+| Seed completeness in dephasing-limited repeater control · [正文 / Manuscript](endpoint-triggered-repeater-gap/paper.md) | — | — |
 | Self-calibration from heterogeneous convolution times · [正文 / Manuscript](heterogeneous-convolution-self-calibration/paper.md) | — | — |
 | Self-deleting paths with bounded deleters per edge | — | [Read](bounded-edge-deleters/paper.en.md) |
 | Serial service and the exact ordinal scheduling frontier | — | [Read](serial-service-frontier/paper.en.md) |
 | Several optimal Rényi orders under randomized-response composition | — | [Read](composition-multiple-orders/paper.en.md) |
+| Sharp Block Decoupling and Idle-Time Costs in Gaussian Dephasing Channels · [正文 / Manuscript](quantum-gaussian-block-forgetting/paper.md) | — | — |
 | Sharp coarse-graining bounds for Lüders order scores | — | [Read](sharp-amplification-and-pointwise-monotonicity/paper.en.md) |
 | Sharp Conditional Fidelity Laws for Entanglement Swapping in Qubit Chains · [正文 / Manuscript](certified-entanglement-swapping-frontiers/paper.md) | — | — |
 | Sharp constellation size for stretched-exponential accuracy on the amplitude-constrained Gaussian channel · [正文 / Manuscript](awgn-constellation-cardinality-frontier/paper.md) | — | — |
@@ -208,6 +226,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Sharp finite-mixture calibration in natural exponential families · [正文 / Manuscript](finite-mixture-e-calibration/paper.md) | — | — |
 | Sharp finite-size inefficiency on common-slope exponential parallel links · [正文 / Manuscript](log-convex-routing-efficiency/paper.md) | — | — |
 | Sharp fixed-statistic sensitivity envelopes for Gaffke's statistic | — | [Read](fixed-statistic-sensitivity-envelope/paper.en.md) |
+| Sharp heterogeneity thresholds for passive branches after Kron reduction · [正文 / Manuscript](kron-rl-sharp-passivity-threshold/paper.md) | — | — |
 | Sharp Information Retention and Complete Privacy Frontiers for Symmetric Experiments · [正文 / Manuscript](deletion-posterior-majorization/paper.md) | — | — |
 | Sharp Jordan-order limits for monitored qubit first-passage kernels | — | [Read](dominant-jordan-order-limit/paper.en.md) |
 | Sharp limits of repeated majority cross-validation | — | [Read](repeated-majority-cross-validation/paper.en.md) |
@@ -215,6 +234,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Sharp memory-exposure gains and multiplexing thresholds in unencoded repeater chains · [正文 / Manuscript](repeater-exposure-multiplexing-limits/paper.md) | — | — |
 | Sharp Monotone Support Paths in Finite Moment Optimization · [正文 / Manuscript](mlr-moment-support-paths/paper.md) | — | — |
 | Sharp normalization and stability for one-sided tensorization of information divergences | — | [Read](subadditive-generator-rigidity/paper.en.md) |
+| Sharp observation costs for randomly missed reaction events · [正文 / Manuscript](blackout-laplace-sensor-boundary/paper.md) | — | — |
 | Sharp ordered Gaffke intervals under bounded likelihood tilts | — | [Read](sharp-conditional-ranks-under-tilts/paper.en.md) |
 | Sharp postselected entanglement horizons of heterogeneous qubit chains · [正文 / Manuscript](qubit-chain-sharp-postselection/paper.md) | — | — |
 | Sharp randomized robustness for two weighted nonclairvoyant jobs | — | [Read](randomized-weighted-two-job-robustness/paper.en.md) |
@@ -223,6 +243,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Sharp resource laws for ancilla-assisted detector calibration | — | [Read](detector-calibration-ancilla-gap/paper.en.md) |
 | Sharp spectral boundary laws and singular realizability for thermodynamic Markov operators · [正文 / Manuscript](markov-farey-boundary-rigidity/paper.md) | — | — |
 | Sharp Spectral Dissipation and Unstable Thermodynamic Identification · [正文 / Manuscript](abelian-two-layer-reversible-sampling/paper.md) | — | — |
+| Sharp two-moment envelopes for fast neutrino flavor growth · [正文 / Manuscript](neutrino-two-moment-growth-frontier/paper.md) | — | — |
 | Sharp Universal Moment Costs for Common-Population Order Constraints · [正文 / Manuscript](arbitrary-rank-order-envelope/paper.md) | — | — |
 | Sharp weighted bivariate tails under leave-one-out mean constraints | — | [Read](weighted-bivariate-tail/paper.en.md) |
 | Sharp welfare concentration and belief-reversal instability in sequential social learning · [正文 / Manuscript](equal-tail-social-learning-candidate/paper.md) | — | — |
@@ -232,12 +253,14 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Simes 带曲率的精确变号与全零假设线性系数的反例 | [阅读](simes-band-curvature/paper.zh.md) | — |
 | Single-frequency identification of a reflected diffusion from weak Floquet response | — | [Read](single-frequency-inverse-identification/paper.en.md) |
 | Singular-value product bounds for quantum channels and the optimal qubit count | — | [Read](quantum-channel-product-bound-universality/paper.en.md) |
+| Snapshot precision, hidden fluctuations and time-average noise in nonreciprocal sensors · [正文 / Manuscript](nonreciprocal-sensor-resource-region/paper.md) | — | — |
 | Spectral control and exact attainment of nonlocal stabilizer entropy in odd Weyl systems · [正文 / Manuscript](prime-seven-schmidt-attainment/paper.md) | — | — |
 | Spectral Counts and Learning in Heterogeneously Discounted Scalar Linear–Quadratic Models · [正文 / Manuscript](heterogeneous-discount-lq-spectral-count/paper.md) | — | — |
 | Spurious Local Minima and Certified Global Optimization in Two-Sensor Switched-Linear Scheduling | — | [Read](switched-linear-scheduling-global-certificate/paper.en.md) |
 | Stability boundaries of divisive-normalization circuits: exact recurrence classifications and norm-one counterexamples · [正文 / Manuscript](divisive-normalization-stability-boundary/paper.md) | — | [Read](divisive-normalization-stability-boundary/paper.en.md) |
 | Stable FCFS queues with maximal total-variation separation | — | [Read](ergodic-queue-total-variation-separation/paper.en.md) |
 | Strict Priority in Nonpreemptive Clearing Systems with Common Exponential Patience | — | [Read](equal-patience-priority-classification/paper.en.md) |
+| Strong Mpemba design under finite kinetic resources and independent rate errors · [正文 / Manuscript](mpemba-root-budget-design/paper.md) | — | — |
 | Synchronization, relaxation gaps, and uniform planning horizons in heterogeneous restless bandits | — | [Read](heterogeneous-rmab-uniform-horizon/paper.en.md) |
 | Tail-moment thresholds for spectral-gap creation under Gaussian smoothing · [正文 / Manuscript](gaussian-smoothing-tail-threshold/paper.md) | — | — |
 | Tail-Sensitive and Robust Capacity Laws for Random-Rank Matrix Channels · [正文 / Manuscript](gamma-random-rank-capacity-transitions/paper.md) | — | — |
@@ -258,20 +281,24 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | The pointwise extension frontier of the exchangeable arithmetic prefix rule | — | [Read](three-coordinate-extension-frontier/paper.en.md) |
 | The price of anytime validity under Gaussian and Gamma inflation · [正文 / Manuscript](gaussian-anytime-occupation-minimax/paper.md) | — | — |
 | The sharp cost of online conformal coverage in subdiffusive corridors | — | [Read](online-conformal-sharp-constant/paper.en.md) |
+| The sharp dissipation cost of information mixing in arbitrary linear incompressible flows · [正文 / Manuscript](linear-flow-mixing-dissipation/paper.md) | — | — |
 | The sharp peripheral Jordan order of monitored quantum kernels | — | [Read](sharp-peripheral-jordan-order/paper.en.md) |
 | The sharp random EFX threshold for two-class nullity chores | — | [Read](random-occupancy-threshold/paper.en.md) |
 | The sharp seventh-order quantum Rényi erasure bound | — | [Read](order-seven-sharp-erasure/paper.en.md) |
 | The sharp sixth-order quantum Rényi erasure bound | — | [Read](order-six-sharp-erasure/paper.en.md) |
 | The sharp two-step activity bound for Glauber annealing on regular graphs | — | [Read](sharp-two-step-activity/paper.en.md) |
 | The statistical price of robust LQR depends on its comparator | — | [Read](robust-lqr-regret-efficiency/paper.en.md) |
+| The strain cost of forgetting a finite cloud in planar linear flows · [正文 / Manuscript](finite-cloud-mixing-cost/paper.md) | — | — |
 | The trivariate Gaussian Simes inequality uniformly near level one | — | [Read](uniform-endpoint-singular-correlations/paper.en.md) |
 | The trivariate two-sided Gaussian Simes inequality without a high-level correlation cap | — | [Read](unrestricted-correlation-boundary/paper.en.md) |
 | The weak-response frequency boundary for reversible Markov environments | — | [Read](reversible-environment-weak-response/paper.en.md) |
 | Thermodynamic boundary charge in the two-track non-Hermitian fermion chain | — | [Read](thermodynamic-boundary-charge/paper.en.md) |
+| Thermodynamic completeness and retention limits of one-species chemical memories · [正文 / Manuscript](thermodynamic-drift-noise-lattice/paper.md) | — | — |
 | Third-Order Identification and Sharp Statistical Scales for Noisy Hawkes DAGs · [正文 / Manuscript](dag-hawkes-noise-calibration/paper.md) | — | — |
 | Three Items with Additive Externalities: Oriented Obstructions and Binary Existence | — | [Read](three-item-obstructions-and-binary-existence/paper.en.md) |
 | Three Laplace samples generically identify a quantum no-jump generator | — | [Read](first-count-tomography/paper.en.md) |
 | Three Projective Measurements Witness an Exclusion Advantage for Every Pure Entangled State | [阅读](pure-entanglement-three-measurement-exclusion/paper.zh.md) | [Read](pure-entanglement-three-measurement-exclusion/paper.en.md) |
+| Topology determines thermal observability in calibrated passive RC networks · [正文 / Manuscript](rc-thermal-observability/paper.md) | — | — |
 | Transfer of monotone iid inequalities to finite exchangeability · [正文 / Manuscript](extendible-two-look-markov-frontier/paper.md) | — | — |
 | Transient learning at a common reward threshold in finite-state Markov decision processes | — | [Read](finite-worst-models-transient-learning/paper.en.md) |
 | Truthful reports break the optimal report-independent envy-ratio barrier | — | [Read](envy-ratio-truthful-report-separation/paper.en.md) |

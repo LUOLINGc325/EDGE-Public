@@ -1,0 +1,38 @@
+{
+  "kind": "finite_exact_rational_diagnostics",
+  "formal_proof": false,
+  "counts": {
+    "reward_model": 11,
+    "excursion_recursion": 480,
+    "excursion_boundary": 3,
+    "potential_bounds": 843,
+    "controlled_certificate": 802,
+    "fixed_mode_certificate": 562,
+    "exact_optima": 6,
+    "lattice_model": 39,
+    "lattice_frontier": 10374,
+    "lattice_convexity": 975
+  },
+  "total_assertions": 14095,
+  "failures": 0,
+  "integer_range_checked": [
+    -240,
+    40
+  ],
+  "excursion_distances_checked": [
+    1,
+    160
+  ],
+  "rational_p_values_checked": 39,
+  "budget_values_per_p": 133,
+  "exact_comparison": {
+    "budget": "23/16",
+    "controlled_error": "1/2",
+    "fixed_mode_error": "25/48",
+    "controlled_bandit_coefficient_over_variance": "1",
+    "fixed_mode_coefficient_over_variance": "25/24",
+    "difference_over_variance": "1/24"
+  },
+  "scope_limit": "Finite checks support transcription and algebra only; full-domain, infinite-horizon and all-policy conclusions rely on manuscript proofs.",
+  "script_sha256": "25c861297836ea9317aa806202a00b466ffb9a7cb2f12dcc51df2d4f453d2be2"
+}

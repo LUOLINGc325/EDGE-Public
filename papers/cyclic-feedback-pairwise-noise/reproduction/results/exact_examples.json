@@ -1,0 +1,240 @@
+[
+  {
+    "name": "equal_three",
+    "a": [
+      "1",
+      "1",
+      "1"
+    ],
+    "K": "1",
+    "d": [
+      "1",
+      "2",
+      "3"
+    ],
+    "pair_zero_based": [
+      0,
+      1
+    ],
+    "covariance": [
+      [
+        "17/7",
+        "6/7",
+        "-10/7"
+      ],
+      [
+        "6/7",
+        "20/7",
+        "5/7"
+      ],
+      [
+        "-10/7",
+        "5/7",
+        "26/7"
+      ]
+    ],
+    "score": "189/170",
+    "ordinary_bound": "2",
+    "compound_u": "1/7",
+    "strengthened_bound": "7/4",
+    "exact_residual_zero": true,
+    "compound_energy_identity": true,
+    "covariance_positive_definite_by_sylvester": true,
+    "covariance_leading_principal_minors": [
+      "17/7",
+      "304/49",
+      "697/49"
+    ],
+    "hurwitz_certificate": "positive definite exact covariance and positive Q imply Hurwitz",
+    "ordinary_margin": "151/170",
+    "strengthened_margin": "217/340"
+  },
+  {
+    "name": "heterogeneous_nonadjacent_four",
+    "a": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "K": "6",
+    "d": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "pair_zero_based": [
+      0,
+      2
+    ],
+    "covariance": [
+      [
+        "1559/200",
+        "11/4",
+        "41/80",
+        "-453/400"
+      ],
+      [
+        "11/4",
+        "23/8",
+        "271/400",
+        "-91/1200"
+      ],
+      [
+        "41/80",
+        "271/400",
+        "357/400",
+        "7/60"
+      ],
+      [
+        "-453/400",
+        "-91/1200",
+        "7/60",
+        "247/240"
+      ]
+    ],
+    "score": "1318600/556563",
+    "ordinary_bound": "4",
+    "compound_u": "3/100",
+    "strengthened_bound": "400/103",
+    "exact_residual_zero": true,
+    "compound_energy_identity": true,
+    "covariance_positive_definite_by_sylvester": true,
+    "covariance_leading_principal_minors": [
+      "1559/200",
+      "23757/1600",
+      "43314257/4000000",
+      "3095258333/360000000"
+    ],
+    "hurwitz_certificate": "positive definite exact covariance and positive Q imply Hurwitz",
+    "ordinary_margin": "907652/556563",
+    "strengthened_margin": "86809400/57325989"
+  },
+  {
+    "name": "heterogeneous_five",
+    "a": [
+      "1",
+      "2",
+      "1",
+      "3",
+      "2"
+    ],
+    "K": "1/10",
+    "d": [
+      "1",
+      "1/2",
+      "2",
+      "3",
+      "4"
+    ],
+    "pair_zero_based": [
+      1,
+      4
+    ],
+    "covariance": [
+      [
+        "15737404371/15643048795",
+        "10495605237/31286097590",
+        "2479093142/15643048795",
+        "102499270/3128609759",
+        "-188711152/3128609759"
+      ],
+      [
+        "10495605237/31286097590",
+        "6534663508/15643048795",
+        "600917110/3128609759",
+        "140683276/3128609759",
+        "-12006969/3128609759"
+      ],
+      [
+        "2479093142/15643048795",
+        "600917110/3128609759",
+        "6858136628/3128609759",
+        "1749704976/3128609759",
+        "579232669/3128609759"
+      ],
+      [
+        "102499270/3128609759",
+        "140683276/3128609759",
+        "1749704976/3128609759",
+        "3711844751/3128609759",
+        "858215484/3128609759"
+      ],
+      [
+        "-188711152/3128609759",
+        "-12006969/3128609759",
+        "579232669/3128609759",
+        "858215484/3128609759",
+        "6686327260/3128609759"
+      ]
+    ],
+    "score": "67037459942699612069/21846449374233814040",
+    "ordinary_bound": "4",
+    "compound_u": "12481/25856279",
+    "strengthened_bound": "25856279/6467190",
+    "exact_residual_zero": true,
+    "compound_energy_identity": true,
+    "covariance_positive_definite_by_sylvester": true,
+    "covariance_leading_principal_minors": [
+      "15737404371/15643048795",
+      "2489230073754642543/8089420681082676100",
+      "6545848432200435337/10111775851353345125",
+      "6831702899943324233/10111775851353345125",
+      "56480186190103547397/40447103405413380500"
+    ],
+    "hurwitz_certificate": "positive definite exact covariance and positive Q imply Hurwitz",
+    "ordinary_margin": "20348337554235644091/21846449374233814040",
+    "strengthened_margin": "2626477992254748057516821/2825702778571023596426952"
+  },
+  {
+    "name": "near_hopf_three",
+    "a": [
+      "1",
+      "1",
+      "1"
+    ],
+    "K": "7999/1000",
+    "d": [
+      "1",
+      "1",
+      "1"
+    ],
+    "pair_zero_based": [
+      0,
+      2
+    ],
+    "covariance": [
+      [
+        "1007691030999/8999000",
+        "251937004/8999",
+        "-125976001/8999"
+      ],
+      [
+        "251937004/8999",
+        "251946003/8999",
+        "62985001/8999"
+      ],
+      [
+        "-125976001/8999",
+        "62985001/8999",
+        "62994000/8999"
+      ]
+    ],
+    "score": "3211698197986667/21159496268917002000",
+    "ordinary_bound": "2",
+    "compound_u": "7999",
+    "strengthened_bound": "1/4000",
+    "exact_residual_zero": true,
+    "compound_energy_identity": true,
+    "covariance_positive_definite_by_sylvester": true,
+    "covariance_leading_principal_minors": [
+      "1007691030999/8999000",
+      "21159181412896003/8999000",
+      "9257472521964001/8999000"
+    ],
+    "hurwitz_certificate": "positive definite exact covariance and positive Q imply Hurwitz",
+    "ordinary_margin": "42315780839636017333/21159496268917002000",
+    "strengthened_margin": "4156351738485167/42318992537834004000"
+  }
+]

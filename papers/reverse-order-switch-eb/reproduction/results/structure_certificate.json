@@ -1,0 +1,286 @@
+{
+  "kind": "independent_exact_finite_certificate",
+  "arithmetic": "SymPy exact rational/complex algebra",
+  "general_theorem_proved_by_this_script": false,
+  "checks": [
+    {
+      "name": "input_dressing_unitary",
+      "passed": true
+    },
+    {
+      "name": "same_singular_choi_spectrum",
+      "passed": true,
+      "eigenvalues": {
+        "1/3": 3,
+        "0": 1
+      }
+    },
+    {
+      "name": "both_linear_kernels_trivial",
+      "passed": true,
+      "plus_dim": 0,
+      "minus_dim": 0
+    },
+    {
+      "name": "exact_transfer_expression",
+      "passed": true
+    },
+    {
+      "name": "exact_transfer_characteristic_polynomial",
+      "passed": true,
+      "characteristic_polynomial": "(3*z - 1)**2*(75*z**2 - 14*z - 25)/675"
+    },
+    {
+      "name": "transfer_operator_norm_one",
+      "passed": true,
+      "squared_singular_values": {
+        "1/9": 3,
+        "1": 1
+      }
+    },
+    {
+      "name": "simple_scalar_uniform_tail_certificate",
+      "passed": true,
+      "A4_frobenius_norm_squared": "29623151692/533935546875",
+      "strict_frobenius_upper": "59/250",
+      "resulting_branch_PPT_lower_bound": "13/9000 for every n>=4"
+    },
+    {
+      "name": "uniform_tail_norm_A4_at_most_23_over_100",
+      "passed": true,
+      "all_principal_minors": [
+        "3460769/65610000",
+        "648719750017/25628906250000",
+        "648719750017/25628906250000",
+        "3460769/65610000",
+        "2245069200546583073/1681512539062500000000",
+        "2245069200546583073/1681512539062500000000",
+        "11976922071361/4304672100000000",
+        "2735373375787/85429687500000000",
+        "2245069200546583073/1681512539062500000000",
+        "2245069200546583073/1681512539062500000000",
+        "9466495382349000203/5605041796875000000000000",
+        "7769665892106397754963137/110324037687890625000000000000",
+        "7769665892106397754963137/110324037687890625000000000000",
+        "9466495382349000203/5605041796875000000000000",
+        "32761353757876567083536107/367746792292968750000000000000000"
+      ]
+    },
+    {
+      "name": "tail_margin_exact",
+      "passed": true,
+      "branch_PPT_lower_bound": "1/225 for every n>=4"
+    },
+    {
+      "name": "reset_frobenius_tail_bound",
+      "passed": true,
+      "inequality": "sqrt(3)/(2*81) < 1/90"
+    },
+    {
+      "name": "n2_branch1_hermitian",
+      "passed": true
+    },
+    {
+      "name": "n2_branch-1_hermitian",
+      "passed": true
+    },
+    {
+      "name": "n2_minus_has_negative_exact_eigenvalue",
+      "passed": true,
+      "negative_eigenvalue": "-7/225",
+      "eigenvector": [
+        "0",
+        "1",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "name": "n3_branch1_hermitian",
+      "passed": true
+    },
+    {
+      "name": "n3_branch1_positive_partial_transpose",
+      "passed": true,
+      "all_principal_minors": [
+        "7/54",
+        "3223/16875",
+        "3223/16875",
+        "7/54",
+        "22561/911250",
+        "22561/911250",
+        "49/2916",
+        "13531153/379687500",
+        "22561/911250",
+        "22561/911250",
+        "94718071/20503125000",
+        "157927/49207500",
+        "157927/49207500",
+        "94718071/20503125000",
+        "663026497/1107168750000"
+      ]
+    },
+    {
+      "name": "n3_branch-1_hermitian",
+      "passed": true
+    },
+    {
+      "name": "n3_branch-1_positive_partial_transpose",
+      "passed": true,
+      "all_principal_minors": [
+        "1/9",
+        "128/1875",
+        "128/1875",
+        "1/9",
+        "128/16875",
+        "128/16875",
+        "1/81",
+        "76831/31640625",
+        "128/16875",
+        "128/16875",
+        "76831/284765625",
+        "128/151875",
+        "128/151875",
+        "76831/284765625",
+        "76831/2562890625"
+      ]
+    },
+    {
+      "name": "persistent_pauli_intertwiner_dimensions",
+      "passed": true,
+      "plus_dim": 0,
+      "minus_dim": 1
+    },
+    {
+      "name": "persistent_pauli_skew_intertwiner",
+      "passed": true
+    },
+    {
+      "name": "nonunital_example_TP",
+      "passed": true
+    },
+    {
+      "name": "nonunital_example_not_unital",
+      "passed": true
+    },
+    {
+      "name": "nonunital_example_stationary_state",
+      "passed": true,
+      "stationary_diagonal": [
+        "625/3329",
+        "2704/3329"
+      ]
+    },
+    {
+      "name": "nonunital_example_primitive_spectrum",
+      "passed": true,
+      "nontrivial_eigenvalues": [
+        "896/4225",
+        "56/65",
+        "16/65"
+      ]
+    },
+    {
+      "name": "nonunital_example_symmetric_intertwiner",
+      "passed": true
+    },
+    {
+      "name": "nonunital_example_intertwiner_dimensions",
+      "passed": true,
+      "plus_dim": 1,
+      "minus_dim": 0
+    },
+    {
+      "name": "nonunital_exact_transfer_similarity",
+      "passed": true
+    },
+    {
+      "name": "nonunital_n2_exact_filtered_cross",
+      "passed": true
+    },
+    {
+      "name": "nonunital_n2_nonzero_antisymmetric_branch",
+      "passed": true,
+      "filtered_branch_trace": "441/8450"
+    },
+    {
+      "name": "nonunital_n3_exact_filtered_cross",
+      "passed": true
+    },
+    {
+      "name": "nonunital_n3_nonzero_antisymmetric_branch",
+      "passed": true,
+      "filtered_branch_trace": "4322241/35701250"
+    },
+    {
+      "name": "nonunital_n4_exact_filtered_cross",
+      "passed": true
+    },
+    {
+      "name": "nonunital_n4_nonzero_antisymmetric_branch",
+      "passed": true,
+      "filtered_branch_trace": "28454255361/150837781250"
+    },
+    {
+      "name": "nonunital_n5_exact_filtered_cross",
+      "passed": true
+    },
+    {
+      "name": "nonunital_n5_nonzero_antisymmetric_branch",
+      "passed": true,
+      "filtered_branch_trace": "158929843230081/637289625781250"
+    },
+    {
+      "name": "qutrit_Werner_Holevo_TP_unital",
+      "passed": true
+    },
+    {
+      "name": "qutrit_Werner_Holevo_antisymmetric_gauge",
+      "passed": true,
+      "lambda_sign": -1,
+      "eta_sign": 1
+    },
+    {
+      "name": "qutrit_Werner_Holevo_primitive_spectrum",
+      "passed": true,
+      "eigenvalues": {
+        "1": 1,
+        "-1/2": 5,
+        "1/2": 3
+      }
+    },
+    {
+      "name": "qutrit_Werner_Holevo_transfer_formula",
+      "passed": true
+    },
+    {
+      "name": "qutrit_Werner_Holevo_transfer_peripheral_unique",
+      "passed": true,
+      "eigenvalues": {
+        "-1": 1,
+        "1/2": 5,
+        "-1/2": 3
+      }
+    },
+    {
+      "name": "qutrit_reset_exact_peripheral_eigenvalue",
+      "passed": true,
+      "exact_eigenvalue": "-1+4 epsilon/3",
+      "magnitude_derivative_coefficient": "4/3"
+    },
+    {
+      "name": "qutrit_Werner_Holevo_two_kernel_dimensions",
+      "passed": true,
+      "plus_dim": 0,
+      "minus_dim": 1
+    }
+  ],
+  "checks_total": 41,
+  "checks_passed": 41,
+  "script_sha256": "128eb3e9d2dfaad47ae3d1cf4504cd4773d0f2067c8f23e1ee94b3f604bc17d1",
+  "scope": [
+    "same-spectrum singular rank-three exact lifetime-three example",
+    "exact general intertwiner/filter identities on one nonunital rational primitive example",
+    "qutrit Werner-Holevo second sign sector and exact reset spectral derivative"
+  ]
+}

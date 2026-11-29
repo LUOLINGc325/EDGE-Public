@@ -1,0 +1,8378 @@
+{
+  "schema": "kron_rl_new_python_reconstruction_v1",
+  "implementation": "new_independent_Python_not_original_verify_py",
+  "manuscript_sha256": "c3212b7130371d799233c30ec46e1c21c6ce0dc2ef35d768c1396df919fc3cff",
+  "exact_arithmetic": "stdlib Fraction complex pairs; no float in exact checks",
+  "status": "passed",
+  "seed": 202611280731,
+  "fixtures": [
+    {
+      "id": "parallel_all_boundary",
+      "vertex_count": 3,
+      "boundary": [
+        0,
+        1,
+        2
+      ],
+      "internal_count": 0,
+      "time_constant_ratio": "9/4",
+      "edges": [
+        {
+          "u": 0,
+          "v": 1,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        },
+        {
+          "u": 0,
+          "v": 1,
+          "R": "2",
+          "L": "3",
+          "tau": "3/2"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "R": "3",
+          "L": "2",
+          "tau": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "chain_all_boundary",
+      "vertex_count": 4,
+      "boundary": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "internal_count": 0,
+      "time_constant_ratio": "4",
+      "edges": [
+        {
+          "u": 0,
+          "v": 1,
+          "R": "1",
+          "L": "2",
+          "tau": "2"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "R": "2",
+          "L": "1",
+          "tau": "1/2"
+        },
+        {
+          "u": 2,
+          "v": 3,
+          "R": "3",
+          "L": "4",
+          "tau": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "three_boundary_star",
+      "vertex_count": 4,
+      "boundary": [
+        0,
+        1,
+        2
+      ],
+      "internal_count": 1,
+      "time_constant_ratio": "9/4",
+      "edges": [
+        {
+          "u": 0,
+          "v": 3,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        },
+        {
+          "u": 1,
+          "v": 3,
+          "R": "2",
+          "L": "3",
+          "tau": "3/2"
+        },
+        {
+          "u": 2,
+          "v": 3,
+          "R": "3",
+          "L": "2",
+          "tau": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "diamond_with_direct_and_parallel",
+      "vertex_count": 5,
+      "boundary": [
+        0,
+        1,
+        2
+      ],
+      "internal_count": 2,
+      "time_constant_ratio": "9",
+      "edges": [
+        {
+          "u": 0,
+          "v": 3,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        },
+        {
+          "u": 3,
+          "v": 1,
+          "R": "2",
+          "L": "3",
+          "tau": "3/2"
+        },
+        {
+          "u": 0,
+          "v": 4,
+          "R": "2",
+          "L": "1",
+          "tau": "1/2"
+        },
+        {
+          "u": 4,
+          "v": 1,
+          "R": "1",
+          "L": "2",
+          "tau": "2"
+        },
+        {
+          "u": 3,
+          "v": 4,
+          "R": "2",
+          "L": "3",
+          "tau": "3/2"
+        },
+        {
+          "u": 3,
+          "v": 4,
+          "R": "3",
+          "L": "1",
+          "tau": "1/3"
+        },
+        {
+          "u": 2,
+          "v": 3,
+          "R": "1",
+          "L": "3",
+          "tau": "3"
+        },
+        {
+          "u": 0,
+          "v": 1,
+          "R": "3",
+          "L": "2",
+          "tau": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "other_boundary_blocks_path",
+      "vertex_count": 5,
+      "boundary": [
+        0,
+        1,
+        2
+      ],
+      "internal_count": 2,
+      "time_constant_ratio": "3",
+      "edges": [
+        {
+          "u": 0,
+          "v": 3,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        },
+        {
+          "u": 3,
+          "v": 2,
+          "R": "2",
+          "L": "3",
+          "tau": "3/2"
+        },
+        {
+          "u": 2,
+          "v": 4,
+          "R": "3",
+          "L": "2",
+          "tau": "2/3"
+        },
+        {
+          "u": 4,
+          "v": 1,
+          "R": "2",
+          "L": "1",
+          "tau": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "internal_triangle",
+      "vertex_count": 6,
+      "boundary": [
+        0,
+        1,
+        2
+      ],
+      "internal_count": 3,
+      "time_constant_ratio": "9",
+      "edges": [
+        {
+          "u": 0,
+          "v": 3,
+          "R": "1",
+          "L": "2",
+          "tau": "2"
+        },
+        {
+          "u": 0,
+          "v": 3,
+          "R": "3",
+          "L": "1",
+          "tau": "1/3"
+        },
+        {
+          "u": 1,
+          "v": 4,
+          "R": "2",
+          "L": "3",
+          "tau": "3/2"
+        },
+        {
+          "u": 2,
+          "v": 5,
+          "R": "3",
+          "L": "4",
+          "tau": "4/3"
+        },
+        {
+          "u": 3,
+          "v": 4,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        },
+        {
+          "u": 4,
+          "v": 5,
+          "R": "2",
+          "L": "1",
+          "tau": "1/2"
+        },
+        {
+          "u": 5,
+          "v": 3,
+          "R": "1",
+          "L": "3",
+          "tau": "3"
+        }
+      ]
+    },
+    {
+      "id": "off_path_chain",
+      "vertex_count": 7,
+      "boundary": [
+        0,
+        1,
+        2
+      ],
+      "internal_count": 4,
+      "time_constant_ratio": "2",
+      "edges": [
+        {
+          "u": 0,
+          "v": 3,
+          "R": "1",
+          "L": "2",
+          "tau": "2"
+        },
+        {
+          "u": 1,
+          "v": 3,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        },
+        {
+          "u": 3,
+          "v": 4,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        },
+        {
+          "u": 4,
+          "v": 5,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        },
+        {
+          "u": 5,
+          "v": 6,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        },
+        {
+          "u": 6,
+          "v": 2,
+          "R": "1",
+          "L": "1",
+          "tau": "1"
+        }
+      ]
+    },
+    {
+      "id": "seeded_seven_vertices",
+      "vertex_count": 7,
+      "boundary": [
+        0,
+        2,
+        5
+      ],
+      "internal_count": 4,
+      "time_constant_ratio": "7/3",
+      "edges": [
+        {
+          "u": 1,
+          "v": 0,
+          "R": "7/3",
+          "L": "7/3",
+          "tau": "1"
+        },
+        {
+          "u": 2,
+          "v": 1,
+          "R": "5/2",
+          "L": "35/6",
+          "tau": "7/3"
+        },
+        {
+          "u": 3,
+          "v": 1,
+          "R": "7/2",
+          "L": "35/6",
+          "tau": "5/3"
+        },
+        {
+          "u": 4,
+          "v": 2,
+          "R": "3",
+          "L": "4",
+          "tau": "4/3"
+        },
+        {
+          "u": 5,
+          "v": 0,
+          "R": "1/3",
+          "L": "11/18",
+          "tau": "11/6"
+        },
+        {
+          "u": 6,
+          "v": 2,
+          "R": "1",
+          "L": "3/2",
+          "tau": "3/2"
+        },
+        {
+          "u": 1,
+          "v": 6,
+          "R": "1/2",
+          "L": "5/6",
+          "tau": "5/3"
+        },
+        {
+          "u": 2,
+          "v": 3,
+          "R": "5/2",
+          "L": "35/12",
+          "tau": "7/6"
+        },
+        {
+          "u": 3,
+          "v": 6,
+          "R": "5/3",
+          "L": "5/3",
+          "tau": "1"
+        },
+        {
+          "u": 4,
+          "v": 6,
+          "R": "3/2",
+          "L": "11/4",
+          "tau": "11/6"
+        },
+        {
+          "u": 5,
+          "v": 6,
+          "R": "2",
+          "L": "13/3",
+          "tau": "13/6"
+        },
+        {
+          "u": 1,
+          "v": 0,
+          "R": "5/2",
+          "L": "15/4",
+          "tau": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "seeded_six_vertices",
+      "vertex_count": 6,
+      "boundary": [
+        0,
+        2,
+        5
+      ],
+      "internal_count": 3,
+      "time_constant_ratio": "5/2",
+      "edges": [
+        {
+          "u": 1,
+          "v": 0,
+          "R": "7/4",
+          "L": "7/4",
+          "tau": "1"
+        },
+        {
+          "u": 2,
+          "v": 1,
+          "R": "2/3",
+          "L": "5/3",
+          "tau": "5/2"
+        },
+        {
+          "u": 3,
+          "v": 1,
+          "R": "2",
+          "L": "17/4",
+          "tau": "17/8"
+        },
+        {
+          "u": 4,
+          "v": 1,
+          "R": "4/3",
+          "L": "31/12",
+          "tau": "31/16"
+        },
+        {
+          "u": 5,
+          "v": 2,
+          "R": "3",
+          "L": "15/2",
+          "tau": "5/2"
+        },
+        {
+          "u": 0,
+          "v": 4,
+          "R": "1",
+          "L": "11/8",
+          "tau": "11/8"
+        }
+      ]
+    },
+    {
+      "id": "seeded_twoport",
+      "vertex_count": 5,
+      "boundary": [
+        0,
+        1
+      ],
+      "internal_count": 3,
+      "time_constant_ratio": "11/3",
+      "edges": [
+        {
+          "u": 1,
+          "v": 0,
+          "R": "2",
+          "L": "2",
+          "tau": "1"
+        },
+        {
+          "u": 2,
+          "v": 0,
+          "R": "6",
+          "L": "22",
+          "tau": "11/3"
+        },
+        {
+          "u": 3,
+          "v": 0,
+          "R": "5/4",
+          "L": "5/3",
+          "tau": "4/3"
+        },
+        {
+          "u": 4,
+          "v": 3,
+          "R": "7/4",
+          "L": "7/3",
+          "tau": "4/3"
+        },
+        {
+          "u": 1,
+          "v": 3,
+          "R": "2/3",
+          "L": "22/9",
+          "tau": "11/3"
+        },
+        {
+          "u": 1,
+          "v": 4,
+          "R": "1/2",
+          "L": "5/6",
+          "tau": "5/3"
+        },
+        {
+          "u": 1,
+          "v": 0,
+          "R": "1",
+          "L": "11/3",
+          "tau": "11/3"
+        }
+      ]
+    }
+  ],
+  "points": [
+    {
+      "re": "0",
+      "im": "0"
+    },
+    {
+      "re": "0",
+      "im": "2"
+    },
+    {
+      "re": "1/3",
+      "im": "3/2"
+    },
+    {
+      "re": "2",
+      "im": "-1"
+    }
+  ],
+  "identity_count": 124,
+  "unique_graph_pair_path_terms": 50,
+  "evaluated_path_term_count": 200,
+  "absent_pair_evaluations": 24,
+  "certified_positive_pair_evaluations": 28,
+  "records": [
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "3/2",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3/2",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "3/2",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "3/2",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 2,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/3",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/3",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/3",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1/3",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1/4",
+            "im": "-11/20"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/4",
+            "im": "-11/20"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/4",
+        "im": "-11/20"
+      },
+      "path_sum": {
+        "re": "1/4",
+        "im": "-11/20"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "3/25",
+            "im": "-4/25"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3/25",
+            "im": "-4/25"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "3/25",
+        "im": "-4/25"
+      },
+      "path_sum": {
+        "re": "3/25",
+        "im": "-4/25"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "2452/5655",
+            "im": "-992/1885"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "2452/5655",
+            "im": "-992/1885"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "2452/5655",
+        "im": "-992/1885"
+      },
+      "path_sum": {
+        "re": "2452/5655",
+        "im": "-992/1885"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "33/202",
+            "im": "-27/202"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "33/202",
+            "im": "-27/202"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "33/202",
+        "im": "-27/202"
+      },
+      "path_sum": {
+        "re": "33/202",
+        "im": "-27/202"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "299/730",
+            "im": "103/730"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "299/730",
+            "im": "103/730"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "299/730",
+        "im": "103/730"
+      },
+      "path_sum": {
+        "re": "299/730",
+        "im": "103/730"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 2,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "parallel_all_boundary",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "7/53",
+            "im": "2/53"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "7/53",
+            "im": "2/53"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "7/53",
+        "im": "2/53"
+      },
+      "path_sum": {
+        "re": "7/53",
+        "im": "2/53"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 2,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 3,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/2",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/2",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/2",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1/2",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 1,
+      "b": 3,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 2,
+      "b": 3,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            2,
+            3
+          ],
+          "aggregate_product": {
+            "re": "1/3",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/3",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/3",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1/3",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1/17",
+            "im": "-4/17"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/17",
+            "im": "-4/17"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/17",
+        "im": "-4/17"
+      },
+      "path_sum": {
+        "re": "1/17",
+        "im": "-4/17"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 3,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/4",
+            "im": "-1/4"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/4",
+            "im": "-1/4"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/4",
+        "im": "-1/4"
+      },
+      "path_sum": {
+        "re": "1/4",
+        "im": "-1/4"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 1,
+      "b": 3,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 2,
+      "b": 3,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            2,
+            3
+          ],
+          "aggregate_product": {
+            "re": "3/73",
+            "im": "-8/73"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3/73",
+            "im": "-8/73"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "3/73",
+        "im": "-8/73"
+      },
+      "path_sum": {
+        "re": "3/73",
+        "im": "-8/73"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "15/106",
+            "im": "-27/106"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "15/106",
+            "im": "-27/106"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "15/106",
+        "im": "-27/106"
+      },
+      "path_sum": {
+        "re": "15/106",
+        "im": "-27/106"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 3,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "84/277",
+            "im": "-54/277"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "84/277",
+            "im": "-54/277"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "84/277",
+        "im": "-54/277"
+      },
+      "path_sum": {
+        "re": "84/277",
+        "im": "-54/277"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 1,
+      "b": 3,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 2,
+      "b": 3,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            2,
+            3
+          ],
+          "aggregate_product": {
+            "re": "39/493",
+            "im": "-54/493"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "39/493",
+            "im": "-54/493"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "39/493",
+        "im": "-54/493"
+      },
+      "path_sum": {
+        "re": "39/493",
+        "im": "-54/493"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "5/29",
+            "im": "2/29"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "5/29",
+            "im": "2/29"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "5/29",
+        "im": "2/29"
+      },
+      "path_sum": {
+        "re": "5/29",
+        "im": "2/29"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 2,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 3,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "4/17",
+            "im": "1/17"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "4/17",
+            "im": "1/17"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "4/17",
+        "im": "1/17"
+      },
+      "path_sum": {
+        "re": "4/17",
+        "im": "1/17"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 1,
+      "b": 3,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "chain_all_boundary",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 2,
+      "b": 3,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            2,
+            3
+          ],
+          "aggregate_product": {
+            "re": "11/137",
+            "im": "4/137"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "11/137",
+            "im": "4/137"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "11/137",
+        "im": "4/137"
+      },
+      "path_sum": {
+        "re": "11/137",
+        "im": "4/137"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1/2",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3/11",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "11/6",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "3/11",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "3/11",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/3",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "2/11",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "11/6",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "2/11",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "2/11",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/6",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/11",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "11/6",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/11",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1/11",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-1/20",
+            "im": "-1/20"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "17/641",
+            "im": "-54/641"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "37/100",
+        "im": "-71/100"
+      },
+      "direct_q": {
+        "re": "17/641",
+        "im": "-54/641"
+      },
+      "path_sum": {
+        "re": "17/641",
+        "im": "-54/641"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-1/25",
+            "im": "-2/25"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "42/641",
+            "im": "-58/641"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "37/100",
+        "im": "-71/100"
+      },
+      "direct_q": {
+        "re": "42/641",
+        "im": "-58/641"
+      },
+      "path_sum": {
+        "re": "42/641",
+        "im": "-58/641"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-9/500",
+            "im": "-13/500"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "59/3205",
+            "im": "-112/3205"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "37/100",
+        "im": "-71/100"
+      },
+      "direct_q": {
+        "re": "59/3205",
+        "im": "-112/3205"
+      },
+      "path_sum": {
+        "re": "59/3205",
+        "im": "-112/3205"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-44/1885",
+            "im": "-168/1885"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "21972/387667",
+            "im": "-33588/387667"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "681919/1142310",
+        "im": "-251279/380770"
+      },
+      "direct_q": {
+        "re": "21972/387667",
+        "im": "-33588/387667"
+      },
+      "path_sum": {
+        "re": "21972/387667",
+        "im": "-33588/387667"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "63/14645",
+            "im": "-1539/14645"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "35208/387667",
+            "im": "-29322/387667"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "681919/1142310",
+        "im": "-251279/380770"
+      },
+      "direct_q": {
+        "re": "35208/387667",
+        "im": "-29322/387667"
+      },
+      "path_sum": {
+        "re": "35208/387667",
+        "im": "-29322/387667"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-5/1313",
+            "im": "-51/1313"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "11436/387667",
+            "im": "-12582/387667"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "681919/1142310",
+        "im": "-251279/380770"
+      },
+      "direct_q": {
+        "re": "11436/387667",
+        "im": "-12582/387667"
+      },
+      "path_sum": {
+        "re": "11436/387667",
+        "im": "-12582/387667"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "21/730",
+            "im": "17/730"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "764/12589",
+            "im": "289/12589"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "20957/38690",
+        "im": "6919/38690"
+      },
+      "direct_q": {
+        "re": "764/12589",
+        "im": "289/12589"
+      },
+      "path_sum": {
+        "re": "764/12589",
+        "im": "289/12589"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "19/530",
+            "im": "13/530"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "921/12589",
+            "im": "266/12589"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "20957/38690",
+        "im": "6919/38690"
+      },
+      "direct_q": {
+        "re": "921/12589",
+        "im": "266/12589"
+      },
+      "path_sum": {
+        "re": "921/12589",
+        "im": "266/12589"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "three_boundary_star",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "50/3869",
+            "im": "37/3869"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "337/12589",
+            "im": "111/12589"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "20957/38690",
+        "im": "6919/38690"
+      },
+      "direct_q": {
+        "re": "337/12589",
+        "im": "111/12589"
+      },
+      "path_sum": {
+        "re": "337/12589",
+        "im": "111/12589"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 2,
+      "path_count": 5,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1/3",
+            "im": "0"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "85/12",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/3",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1/2",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "7/3",
+            "im": "0"
+          },
+          "term": {
+            "re": "14/85",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "5/6",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "2/17",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1/2",
+            "im": "0"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "10/3",
+            "im": "0"
+          },
+          "term": {
+            "re": "4/17",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "5/24",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/34",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "85/12",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "449/510",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "449/510",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "7/3",
+            "im": "0"
+          },
+          "term": {
+            "re": "28/85",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "5/12",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/17",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "85/12",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "33/85",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "33/85",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/2",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "7/3",
+            "im": "0"
+          },
+          "term": {
+            "re": "14/85",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            1,
+            4,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "5/6",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "2/17",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "85/12",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "24/85",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "24/85",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 2,
+      "path_count": 5,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "3/25",
+            "im": "-4/25"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-375659/817700",
+            "im": "-1420491/1635400"
+          },
+          "term": {
+            "re": "3/25",
+            "im": "-4/25"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-1/20",
+            "im": "-1/20"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1303/2210",
+            "im": "-872/1105"
+          },
+          "term": {
+            "re": "1504823/63159433",
+            "im": "-4216803/63159433"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-197/4420",
+            "im": "23/4420"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1043786/63159433",
+            "im": "-2688842/63159433"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-3/68",
+            "im": "-5/68"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "2683/4810",
+            "im": "-4887/4810"
+          },
+          "term": {
+            "re": "2768238/63159433",
+            "im": "-5757536/63159433"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-231/10400",
+            "im": "-67/10400"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "4134267/252637732",
+            "im": "-4273771/252637732"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-375659/817700",
+        "im": "-1420491/1635400"
+      },
+      "direct_q": {
+        "re": "1392954571/6315943300",
+        "im": "-2383713303/6315943300"
+      },
+      "path_sum": {
+        "re": "1392954571/6315943300",
+        "im": "-2383713303/6315943300"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-11/185",
+            "im": "-8/185"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1303/2210",
+            "im": "-872/1105"
+          },
+          "term": {
+            "re": "861688/63159433",
+            "im": "-4574796/63159433"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-459/19240",
+            "im": "-29/9620"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "888240/63159433",
+            "im": "-1264925/63159433"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-375659/817700",
+        "im": "-1420491/1635400"
+      },
+      "direct_q": {
+        "re": "1749928/63159433",
+        "im": "-5839721/63159433"
+      },
+      "path_sum": {
+        "re": "1749928/63159433",
+        "im": "-5839721/63159433"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-17/740",
+            "im": "-9/740"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1303/2210",
+            "im": "-872/1105"
+          },
+          "term": {
+            "re": "72851/63159433",
+            "im": "-1644263/63159433"
+          }
+        },
+        {
+          "path": [
+            1,
+            4,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-2469/163540",
+            "im": "1087/163540"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "76050/63159433",
+            "im": "-1057570/63159433"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-375659/817700",
+        "im": "-1420491/1635400"
+      },
+      "direct_q": {
+        "re": "148901/63159433",
+        "im": "-2701833/63159433"
+      },
+      "path_sum": {
+        "re": "148901/63159433",
+        "im": "-2701833/63159433"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 2,
+      "path_count": 5,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "33/202",
+            "im": "-27/202"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-713335791211/11620540089405",
+            "im": "-4699481205209/3873513363135"
+          },
+          "term": {
+            "re": "33/202",
+            "im": "-27/202"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-44/1885",
+            "im": "-168/1885"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "33760033/42369366",
+            "im": "-10108979/14123122"
+          },
+          "term": {
+            "re": "48228465463068/1003187897451505",
+            "im": "-65687571286686/1003187897451505"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-197268/3696485",
+            "im": "-131076/3696485"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "6294527170164/200637579490301",
+            "im": "-8506931775480/200637579490301"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-99/14681",
+            "im": "-1539/14681"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "17619128/20295795",
+            "im": "-6616018/6765265"
+          },
+          "term": {
+            "re": "14827969357992/200637579490301",
+            "im": "-17171477022690/200637579490301"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-90128/5196243",
+            "im": "-41152/1732081"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "4063801308648/200637579490301",
+            "im": "-2662771473576/200637579490301"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-713335791211/11620540089405",
+        "im": "-4699481205209/3873513363135"
+      },
+      "direct_q": {
+        "re": "68285511454611441/202643955285204010",
+        "im": "-68979554705564667/202643955285204010"
+      },
+      "path_sum": {
+        "re": "68285511454611441/202643955285204010",
+        "im": "-68979554705564667/202643955285204010"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-588/14065",
+            "im": "-1296/14065"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "33760033/42369366",
+            "im": "-10108979/14123122"
+          },
+          "term": {
+            "re": "40016624643936/1003187897451505",
+            "im": "-80054715086982/1003187897451505"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-299632/12923989",
+            "im": "-22368/994153"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3904837637976/200637579490301",
+            "im": "-3636488951352/200637579490301"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-713335791211/11620540089405",
+        "im": "-4699481205209/3873513363135"
+      },
+      "direct_q": {
+        "re": "59540812833816/1003187897451505",
+        "im": "-98237159843742/1003187897451505"
+      },
+      "path_sum": {
+        "re": "59540812833816/1003187897451505",
+        "im": "-98237159843742/1003187897451505"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-76/3783",
+            "im": "-40/1261"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "33760033/42369366",
+            "im": "-10108979/14123122"
+          },
+          "term": {
+            "re": "10601594608268/1003187897451505",
+            "im": "-31473952962426/1003187897451505"
+          }
+        },
+        {
+          "path": [
+            1,
+            4,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-62092/2472821",
+            "im": "-17724/2472821"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1391862633372/200637579490301",
+            "im": "-4082083397784/200637579490301"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-713335791211/11620540089405",
+        "im": "-4699481205209/3873513363135"
+      },
+      "direct_q": {
+        "re": "17560907775128/1003187897451505",
+        "im": "-51884369951346/1003187897451505"
+      },
+      "path_sum": {
+        "re": "17560907775128/1003187897451505",
+        "im": "-51884369951346/1003187897451505"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 2,
+      "path_count": 5,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "7/53",
+            "im": "2/53"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "76713473/170767805",
+            "im": "54268761/170767805"
+          },
+          "term": {
+            "re": "7/53",
+            "im": "2/53"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "21/730",
+            "im": "17/730"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "663987/935714",
+            "im": "194017/935714"
+          },
+          "term": {
+            "re": "140130763/2999061860",
+            "im": "51011589/2999061860"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1447/137605",
+            "im": "4133/275210"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "18811447/599812372",
+            "im": "6744067/599812372"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "18/493",
+            "im": "13/493"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "229023/275210",
+            "im": "74961/275210"
+          },
+          "term": {
+            "re": "20360367/299906186",
+            "im": "3442815/149953093"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "13597/2355418",
+            "im": "15839/2355418"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "2342533/149953093",
+            "im": "1174993/299906186"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "76713473/170767805",
+        "im": "54268761/170767805"
+      },
+      "direct_q": {
+        "re": "11669869101/39737569645",
+        "im": "7380522941/79475139290"
+      },
+      "path_sum": {
+        "re": "11669869101/39737569645",
+        "im": "7380522941/79475139290"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "9/290",
+            "im": "4/145"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "663987/935714",
+            "im": "194017/935714"
+          },
+          "term": {
+            "re": "77202283/1499530930",
+            "im": "64416303/2999061860"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "2864/467857",
+            "im": "7331/935714"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "10379459/599812372",
+            "im": "3118267/599812372"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "76713473/170767805",
+        "im": "54268761/170767805"
+      },
+      "direct_q": {
+        "re": "206301861/2999061860",
+        "im": "40003819/1499530930"
+      },
+      "path_sum": {
+        "re": "206301861/2999061860",
+        "im": "40003819/1499530930"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "diamond_with_direct_and_parallel",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "47/4234",
+            "im": "45/4234"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "663987/935714",
+            "im": "194017/935714"
+          },
+          "term": {
+            "re": "56226123/2999061860",
+            "im": "25940339/2999061860"
+          }
+        },
+        {
+          "path": [
+            1,
+            4,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "211/55042",
+            "im": "181/27521"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "7551493/599812372",
+            "im": "3439319/599812372"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "76713473/170767805",
+        "im": "54268761/170767805"
+      },
+      "direct_q": {
+        "re": "23495897/749765465",
+        "im": "21568467/1499530930"
+      },
+      "path_sum": {
+        "re": "23495897/749765465",
+        "im": "21568467/1499530930"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 1,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "5/4",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/2",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "5/6",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/3",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "5/4",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/3",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1/3",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/6",
+            "im": "0"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "3/2",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/5",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "5/4",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/5",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1/5",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "-133/1000",
+        "im": "-153/500"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-1/20",
+            "im": "-1/20"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "37/100",
+            "im": "-41/100"
+          },
+          "term": {
+            "re": "3/73",
+            "im": "-8/73"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-133/1000",
+        "im": "-153/500"
+      },
+      "direct_q": {
+        "re": "3/73",
+        "im": "-8/73"
+      },
+      "path_sum": {
+        "re": "3/73",
+        "im": "-8/73"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-1/100",
+            "im": "-7/100"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "1/4",
+            "im": "-11/20"
+          },
+          "term": {
+            "re": "5/61",
+            "im": "-6/61"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-133/1000",
+        "im": "-153/500"
+      },
+      "direct_q": {
+        "re": "5/61",
+        "im": "-6/61"
+      },
+      "path_sum": {
+        "re": "5/61",
+        "im": "-6/61"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "1549926/52736645",
+        "im": "-20464218/52736645"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-44/1885",
+            "im": "-168/1885"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "26109/55954",
+            "im": "-18387/55954"
+          },
+          "term": {
+            "re": "39/493",
+            "im": "-54/493"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1549926/52736645",
+        "im": "-20464218/52736645"
+      },
+      "direct_q": {
+        "re": "39/493",
+        "im": "-54/493"
+      },
+      "path_sum": {
+        "re": "39/493",
+        "im": "-54/493"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "657/27977",
+            "im": "-2025/27977"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "2452/5655",
+            "im": "-992/1885"
+          },
+          "term": {
+            "re": "8/75",
+            "im": "-2/25"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1549926/52736645",
+        "im": "-20464218/52736645"
+      },
+      "direct_q": {
+        "re": "8/75",
+        "im": "-2/25"
+      },
+      "path_sum": {
+        "re": "8/75",
+        "im": "-2/25"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 1,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "45004/328865",
+        "im": "30053/328865"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "21/730",
+            "im": "17/730"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "331/901",
+            "im": "87/901"
+          },
+          "term": {
+            "re": "11/137",
+            "im": "4/137"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "45004/328865",
+        "im": "30053/328865"
+      },
+      "direct_q": {
+        "re": "11/137",
+        "im": "4/137"
+      },
+      "path_sum": {
+        "re": "11/137",
+        "im": "4/137"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "other_boundary_blocks_path",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "26/901",
+            "im": "15/901"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "299/730",
+            "im": "103/730"
+          },
+          "term": {
+            "re": "11/130",
+            "im": "3/130"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "45004/328865",
+        "im": "30053/328865"
+      },
+      "direct_q": {
+        "re": "11/130",
+        "im": "3/130"
+      },
+      "path_sum": {
+        "re": "11/130",
+        "im": "3/130"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "2/3",
+            "im": "0"
+          },
+          "complement": [
+            5
+          ],
+          "complement_determinant": {
+            "re": "11/6",
+            "im": "0"
+          },
+          "term": {
+            "re": "11/59",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            5,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1/3",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3/59",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "59/9",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "14/59",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "14/59",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "2/9",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "2/59",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "4/9",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "2",
+            "im": "0"
+          },
+          "term": {
+            "re": "8/59",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "59/9",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "10/59",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "10/59",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            1,
+            4,
+            3,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/6",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3/118",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            1,
+            4,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1/12",
+            "im": "0"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "10/3",
+            "im": "0"
+          },
+          "term": {
+            "re": "5/118",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "59/9",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "4/59",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "4/59",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-15/442",
+            "im": "11/2210"
+          },
+          "complement": [
+            5
+          ],
+          "complement_determinant": {
+            "re": "3437/10804",
+            "im": "-5637/10804"
+          },
+          "term": {
+            "re": "40537/1453904",
+            "im": "-44409/726952"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            5,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-61/40885",
+            "im": "687/163540"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "7461/1453904",
+            "im": "-9689/726952"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-931272/2984605",
+        "im": "4892/596921"
+      },
+      "direct_q": {
+        "re": "23999/726952",
+        "im": "-27049/363476"
+      },
+      "path_sum": {
+        "re": "23999/726952",
+        "im": "-27049/363476"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-907/161330",
+            "im": "1129/161330"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "13517/726952",
+            "im": "-15949/726952"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-5116/596921",
+            "im": "2206/596921"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1/2",
+            "im": "-4/5"
+          },
+          "term": {
+            "re": "1813/363476",
+            "im": "-2523/90869"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-931272/2984605",
+        "im": "4892/596921"
+      },
+      "direct_q": {
+        "re": "17143/726952",
+        "im": "-36133/726952"
+      },
+      "path_sum": {
+        "re": "17143/726952",
+        "im": "-36133/726952"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            1,
+            4,
+            3,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "19/54020",
+            "im": "71/54020"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "-1477/1453904",
+            "im": "-6163/1453904"
+          }
+        },
+        {
+          "path": [
+            1,
+            4,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-19/2920",
+            "im": "1/1460"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "21122/40885",
+            "im": "-38894/40885"
+          },
+          "term": {
+            "re": "13419/1453904",
+            "im": "-30139/1453904"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-931272/2984605",
+        "im": "4892/596921"
+      },
+      "direct_q": {
+        "re": "5971/726952",
+        "im": "-18151/726952"
+      },
+      "path_sum": {
+        "re": "5971/726952",
+        "im": "-18151/726952"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-154638/3696485",
+            "im": "-97146/3696485"
+          },
+          "complement": [
+            5
+          ],
+          "complement_determinant": {
+            "re": "6157343/13246417",
+            "im": "-6491358/13246417"
+          },
+          "term": {
+            "re": "321840450276/6740190513949",
+            "im": "-402281038710/6740190513949"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            5,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-4721292/684971417",
+            "im": "1558548/684971417"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "63904017084/6740190513949",
+            "im": "-92057040648/6740190513949"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-588981024447/1688454542905",
+        "im": "-443246718339/1688454542905"
+      },
+      "direct_q": {
+        "re": "385744467360/6740190513949",
+        "im": "-494338079358/6740190513949"
+      },
+      "path_sum": {
+        "re": "385744467360/6740190513949",
+        "im": "-494338079358/6740190513949"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-226459962/17406747865",
+            "im": "-6127974/17406747865"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "163756745820/6740190513949",
+            "im": "-116435296314/6740190513949"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-17187687/1219100753",
+            "im": "-5128515/1219100753"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1154224/1566435",
+            "im": "-376574/522145"
+          },
+          "term": {
+            "re": "99960161352/6740190513949",
+            "im": "-211802105502/6740190513949"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-588981024447/1688454542905",
+        "im": "-443246718339/1688454542905"
+      },
+      "direct_q": {
+        "re": "263716907172/6740190513949",
+        "im": "-328237401816/6740190513949"
+      },
+      "path_sum": {
+        "re": "263716907172/6740190513949",
+        "im": "-328237401816/6740190513949"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            1,
+            4,
+            3,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-192/107185",
+            "im": "5544/3108365"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "5539293428/6740190513949",
+            "im": "-38631551292/6740190513949"
+          }
+        },
+        {
+          "path": [
+            1,
+            4,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-12804/1775293",
+            "im": "-9576/1775293"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "576920351/717118090",
+            "im": "-663308343/717118090"
+          },
+          "term": {
+            "re": "111477884888/6740190513949",
+            "im": "-128947374414/6740190513949"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-588981024447/1688454542905",
+        "im": "-443246718339/1688454542905"
+      },
+      "direct_q": {
+        "re": "117017178316/6740190513949",
+        "im": "-167578925706/6740190513949"
+      },
+      "path_sum": {
+        "re": "117017178316/6740190513949",
+        "im": "-167578925706/6740190513949"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "2199/275210",
+            "im": "1594/137605"
+          },
+          "complement": [
+            5
+          ],
+          "complement_determinant": {
+            "re": "58933/135082",
+            "im": "18877/135082"
+          },
+          "term": {
+            "re": "58941164/1259493881",
+            "im": "20440815/1259493881"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            5,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "361/935714",
+            "im": "22/16133"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "12873561/1259493881",
+            "im": "4727753/1259493881"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "97981361/1281928180",
+        "im": "135045367/1281928180"
+      },
+      "direct_q": {
+        "re": "71814725/1259493881",
+        "im": "25168568/1259493881"
+      },
+      "path_sum": {
+        "re": "71814725/1259493881",
+        "im": "25168568/1259493881"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "7887/8780330",
+            "im": "10202/4390165"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "23306435/1259493881",
+            "im": "6170419/1259493881"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "223/103298",
+            "im": "190/51649"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "8003/12410",
+            "im": "2481/12410"
+          },
+          "term": {
+            "re": "25694123/1259493881",
+            "im": "10790382/1259493881"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "97981361/1281928180",
+        "im": "135045367/1281928180"
+      },
+      "direct_q": {
+        "re": "49000558/1259493881",
+        "im": "16960801/1259493881"
+      },
+      "path_sum": {
+        "re": "49000558/1259493881",
+        "im": "16960801/1259493881"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "internal_triangle",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 3,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            1,
+            4,
+            3,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "82/1450145",
+            "im": "1193/2900290"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3543207/1259493881",
+            "im": "1894697/1259493881"
+          }
+        },
+        {
+          "path": [
+            1,
+            4,
+            5,
+            2
+          ],
+          "aggregate_product": {
+            "re": "239/170017",
+            "im": "336/170017"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "2961/3770",
+            "im": "977/3770"
+          },
+          "term": {
+            "re": "18375032/1259493881",
+            "im": "6254854/1259493881"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "97981361/1281928180",
+        "im": "135045367/1281928180"
+      },
+      "direct_q": {
+        "re": "21918239/1259493881",
+        "im": "8149551/1259493881"
+      },
+      "path_sum": {
+        "re": "21918239/1259493881",
+        "im": "8149551/1259493881"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1",
+            "im": "0"
+          },
+          "complement": [
+            4,
+            5,
+            6
+          ],
+          "complement_determinant": {
+            "re": "4",
+            "im": "0"
+          },
+          "term": {
+            "re": "4/9",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "9",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "4/9",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "4/9",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 4,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/9",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "9",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/9",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1/9",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 4,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "1",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/9",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "9",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/9",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1/9",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-7/85",
+            "im": "-6/85"
+          },
+          "complement": [
+            4,
+            5,
+            6
+          ],
+          "complement_determinant": {
+            "re": "-44/125",
+            "im": "8/125"
+          },
+          "term": {
+            "re": "36/865",
+            "im": "-112/865"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-131/2125",
+        "im": "592/2125"
+      },
+      "direct_q": {
+        "re": "36/865",
+        "im": "-112/865"
+      },
+      "path_sum": {
+        "re": "36/865",
+        "im": "-112/865"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 4,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "89/10625",
+            "im": "52/10625"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "9/865",
+            "im": "-28/865"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-131/2125",
+        "im": "592/2125"
+      },
+      "direct_q": {
+        "re": "9/865",
+        "im": "-28/865"
+      },
+      "path_sum": {
+        "re": "9/865",
+        "im": "-28/865"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 4,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "41/3125",
+            "im": "38/3125"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "137/4325",
+            "im": "-234/4325"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-131/2125",
+        "im": "592/2125"
+      },
+      "direct_q": {
+        "re": "137/4325",
+        "im": "-234/4325"
+      },
+      "path_sum": {
+        "re": "137/4325",
+        "im": "-234/4325"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-369/7685",
+            "im": "-1053/7685"
+          },
+          "complement": [
+            4,
+            5,
+            6
+          ],
+          "complement_determinant": {
+            "re": "-1237248/3048625",
+            "im": "-863136/3048625"
+          },
+          "term": {
+            "re": "246/2825",
+            "im": "-378/2825"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-402296544/937147325",
+        "im": "126589392/937147325"
+      },
+      "direct_q": {
+        "re": "246/2825",
+        "im": "-378/2825"
+      },
+      "path_sum": {
+        "re": "246/2825",
+        "im": "-378/2825"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 4,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-113084424/23428683125",
+            "im": "405329832/23428683125"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "123/5650",
+            "im": "-189/5650"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-402296544/937147325",
+        "im": "126589392/937147325"
+      },
+      "direct_q": {
+        "re": "123/5650",
+        "im": "-189/5650"
+      },
+      "path_sum": {
+        "re": "123/5650",
+        "im": "-189/5650"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 4,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-929325312/64097340625",
+            "im": "1735533216/64097340625"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "19986/409625",
+            "im": "-19548/409625"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-402296544/937147325",
+        "im": "126589392/937147325"
+      },
+      "direct_q": {
+        "re": "19986/409625",
+        "im": "-19548/409625"
+      },
+      "path_sum": {
+        "re": "19986/409625",
+        "im": "-19548/409625"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 1,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "13/290",
+            "im": "11/290"
+          },
+          "complement": [
+            4,
+            5,
+            6
+          ],
+          "complement_determinant": {
+            "re": "9/125",
+            "im": "13/125"
+          },
+          "term": {
+            "re": "148/1565",
+            "im": "56/1565"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "279/14500",
+        "im": "257/3625"
+      },
+      "direct_q": {
+        "re": "148/1565",
+        "im": "56/1565"
+      },
+      "path_sum": {
+        "re": "148/1565",
+        "im": "56/1565"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 4,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-13/72500",
+            "im": "67/36250"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "37/1565",
+            "im": "14/1565"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "279/14500",
+        "im": "257/3625"
+      },
+      "direct_q": {
+        "re": "37/1565",
+        "im": "14/1565"
+      },
+      "path_sum": {
+        "re": "37/1565",
+        "im": "14/1565"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "off_path_chain",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 1,
+      "b": 2,
+      "h": 4,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-3/25000",
+            "im": "79/25000"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "643/15650",
+            "im": "201/15650"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "279/14500",
+        "im": "257/3625"
+      },
+      "direct_q": {
+        "re": "643/15650",
+        "im": "201/15650"
+      },
+      "path_sum": {
+        "re": "643/15650",
+        "im": "201/15650"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 4,
+      "path_count": 7,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "58/175",
+            "im": "0"
+          },
+          "complement": [
+            3,
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "1819/350",
+            "im": "0"
+          },
+          "term": {
+            "re": "949518/6660665",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "116/1225",
+            "im": "0"
+          },
+          "complement": [
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "389/90",
+            "im": "0"
+          },
+          "term": {
+            "re": "45124/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "174/1225",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "15660/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "116/3675",
+            "im": "0"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3480/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "58/35",
+            "im": "0"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "9/7",
+            "im": "0"
+          },
+          "term": {
+            "re": "234900/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "348/875",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "43848/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "116/315",
+            "im": "0"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "9/7",
+            "im": "0"
+          },
+          "term": {
+            "re": "52200/1332133",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1332133/110250",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "2925578/6660665",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "2925578/6660665",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 5,
+      "h": 3,
+      "path_count": 3,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "87/1225",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "7830/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "29/35",
+            "im": "0"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "9/7",
+            "im": "0"
+          },
+          "term": {
+            "re": "117450/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            5
+          ],
+          "aggregate_product": {
+            "re": "3",
+            "im": "0"
+          },
+          "complement": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "1332133/110250",
+            "im": "0"
+          },
+          "term": {
+            "re": "3",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1332133/110250",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "4121679/1332133",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "4121679/1332133",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 2,
+      "b": 5,
+      "h": 3,
+      "path_count": 6,
+      "terms": [
+        {
+          "path": [
+            2,
+            1,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "6/175",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "3780/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            2,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "2/5",
+            "im": "0"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "9/7",
+            "im": "0"
+          },
+          "term": {
+            "re": "56700/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            2,
+            3,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "4/35",
+            "im": "0"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "12600/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            2,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "3/25",
+            "im": "0"
+          },
+          "complement": [
+            1,
+            4
+          ],
+          "complement_determinant": {
+            "re": "123/35",
+            "im": "0"
+          },
+          "term": {
+            "re": "46494/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            2,
+            4,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "1/9",
+            "im": "0"
+          },
+          "complement": [
+            1,
+            3
+          ],
+          "complement_determinant": {
+            "re": "1087/245",
+            "im": "0"
+          },
+          "term": {
+            "re": "54350/1332133",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            2,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "1/2",
+            "im": "0"
+          },
+          "complement": [
+            1,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "1087/245",
+            "im": "0"
+          },
+          "term": {
+            "re": "244575/1332133",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "1332133/110250",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "418499/1332133",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "418499/1332133",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 4,
+      "path_count": 7,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-3888/179375",
+            "im": "-2766/179375"
+          },
+          "complement": [
+            3,
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "-1061572570053/6976255877500",
+            "im": "639249018771/6976255877500"
+          },
+          "term": {
+            "re": "17716260079526382/1753260549556231475",
+            "im": "-61872947188118472/1753260549556231475"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-70974/19361125",
+            "im": "35802/19361125"
+          },
+          "complement": [
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "-1451947709/4603124500",
+            "im": "-1063993587/4603124500"
+          },
+          "term": {
+            "re": "1572483489731394/350652109911246295",
+            "im": "-86839081343994/7460683189600985"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "639/3338125",
+            "im": "7353/3338125"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "414/4745",
+            "im": "-1323/4745"
+          },
+          "term": {
+            "re": "143225980315848/70130421982249259",
+            "im": "-321479016115500/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "444114/3167880625",
+            "im": "97722/3167880625"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "31827995625744/70130421982249259",
+            "im": "-71439781359000/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-4689/95375",
+            "im": "411/13625"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-292087647/2624815375",
+            "im": "-256652496/2624815375"
+          },
+          "term": {
+            "re": "1696949888592924/70130421982249259",
+            "im": "-4335007625833464/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "54/1975625",
+            "im": "4266/553175"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "414/4745",
+            "im": "-1323/4745"
+          },
+          "term": {
+            "re": "2954759060553048/350652109911246295",
+            "im": "-5379652860308496/350652109911246295"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "16578/18102175",
+            "im": "1878/517205"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "113766/553175",
+            "im": "-256377/553175"
+          },
+          "term": {
+            "re": "377099975242872/70130421982249259",
+            "im": "-963335027962992/70130421982249259"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "3784428983908149/146159536889502500",
+        "im": "18428912468592027/146159536889502500"
+      },
+      "direct_q": {
+        "re": "96580068825383292/1753260549556231475",
+        "im": "-251459931887273442/1753260549556231475"
+      },
+      "path_sum": {
+        "re": "96580068825383292/1753260549556231475",
+        "im": "-251459931887273442/1753260549556231475"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 5,
+      "h": 3,
+      "path_count": 3,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "135/950698",
+            "im": "91881/118837250"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "414/4745",
+            "im": "-1323/4745"
+          },
+          "term": {
+            "re": "39855970018008/70130421982249259",
+            "im": "-118609740995346/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-7947/485050",
+            "im": "41877/3395350"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-292087647/2624815375",
+            "im": "-256652496/2624815375"
+          },
+          "term": {
+            "re": "454482006889626/70130421982249259",
+            "im": "-1591501009882392/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            0,
+            5
+          ],
+          "aggregate_product": {
+            "re": "27/130",
+            "im": "-99/130"
+          },
+          "complement": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "3784428983908149/146159536889502500",
+            "im": "18428912468592027/146159536889502500"
+          },
+          "term": {
+            "re": "27/130",
+            "im": "-99/130"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "3784428983908149/146159536889502500",
+        "im": "18428912468592027/146159536889502500"
+      },
+      "direct_q": {
+        "re": "1957785330518722413/9116954857692403670",
+        "im": "-7165226173856782581/9116954857692403670"
+      },
+      "path_sum": {
+        "re": "1957785330518722413/9116954857692403670",
+        "im": "-7165226173856782581/9116954857692403670"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 2,
+      "b": 5,
+      "h": 3,
+      "path_count": 6,
+      "terms": [
+        {
+          "path": [
+            2,
+            1,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "3807/49717625",
+            "im": "67149/348023375"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "414/4745",
+            "im": "-1323/4745"
+          },
+          "term": {
+            "re": "4218145739892/70130421982249259",
+            "im": "-32771613075264/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            2,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-35883/9943525",
+            "im": "40149/9943525"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-292087647/2624815375",
+            "im": "-256652496/2624815375"
+          },
+          "term": {
+            "re": "35799968149344/70130421982249259",
+            "im": "-435595137356988/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            2,
+            3,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "312822/1073270135",
+            "im": "168156/214654027"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "414/4745",
+            "im": "-1323/4745"
+          },
+          "term": {
+            "re": "19831729875300/70130421982249259",
+            "im": "-131559249068100/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            2,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-2727/645250",
+            "im": "702/322625"
+          },
+          "complement": [
+            1,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-7438005/29687567",
+            "im": "-26724006/148437835"
+          },
+          "term": {
+            "re": "274109758863885/70130421982249259",
+            "im": "-750539589823863/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            2,
+            4,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-1467/844610",
+            "im": "642/422305"
+          },
+          "complement": [
+            1,
+            3
+          ],
+          "complement_determinant": {
+            "re": "-33805668243/86524867625",
+            "im": "-30831489246/86524867625"
+          },
+          "term": {
+            "re": "147057970534677/70130421982249259",
+            "im": "-648546593975031/70130421982249259"
+          }
+        },
+        {
+          "path": [
+            2,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-27/890",
+            "im": "-33/1780"
+          },
+          "complement": [
+            1,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-10957121385012/82112099376125",
+            "im": "6392132507529/82112099376125"
+          },
+          "term": {
+            "re": "1323521734812093/140260843964498518",
+            "im": "-5836919345775279/140260843964498518"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "3784428983908149/146159536889502500",
+        "im": "18428912468592027/146159536889502500"
+      },
+      "direct_q": {
+        "re": "2285556881138289/140260843964498518",
+        "im": "-9834943712373771/140260843964498518"
+      },
+      "path_sum": {
+        "re": "2285556881138289/140260843964498518",
+        "im": "-9834943712373771/140260843964498518"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 4,
+      "path_count": 7,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-5055864/329413175",
+            "im": "-10998144/329413175"
+          },
+          "complement": [
+            3,
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "-1370126109757225757583636/5082445122896293257231875",
+            "im": "-349072826426852928153552/5082445122896293257231875"
+          },
+          "term": {
+            "re": "1567819098944268222875519092608/70081731410244681905124513290297",
+            "im": "-13112722489000544366454322928964/350408657051223409525622566451485"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-1991917440/335680660133",
+            "im": "-16867393344/8392016503325"
+          },
+          "complement": [
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "-1716572161648476/7991269246199125",
+            "im": "-3935396579968332/7991269246199125"
+          },
+          "term": {
+            "re": "597225306359890397393201231712/70081731410244681905124513290297",
+            "im": "-809679548011667117549533338528/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-7805797056/2445347211125",
+            "im": "5345059968/2445347211125"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1199691/6490345",
+            "im": "-1882278/6490345"
+          },
+          "term": {
+            "re": "252299479570516422920060065440/70081731410244681905124513290297",
+            "im": "-307404260796356370097780458600/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "410459363712/42098533275833125",
+            "im": "12440377488384/42098533275833125"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "56066551015670316204457792320/70081731410244681905124513290297",
+            "im": "-68312057954745860021728990800/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-6051008/68834545",
+            "im": "-10533216/481841815"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-1292117826809196/20639288500292875",
+            "im": "-3863702686159422/20639288500292875"
+          },
+          "term": {
+            "re": "3197012729799852144235372753440/70081731410244681905124513290297",
+            "im": "-4282793244267671777988594584520/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-9903420505728/869173137844375",
+            "im": "5638360990464/869173137844375"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1199691/6490345",
+            "im": "-1882278/6490345"
+          },
+          "term": {
+            "re": "938335792276608442175305796544/70081731410244681905124513290297",
+            "im": "-967463143584845805951180953616/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-41639740416/8295277492775",
+            "im": "39546802368/8295277492775"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "4758346224/13174280225",
+            "im": "-41136980274/92219961575"
+          },
+          "term": {
+            "re": "710447273288856032052305056320/70081731410244681905124513290297",
+            "im": "-951731832059482617330798796560/70081731410244681905124513290297"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-59011812263282143276423904073696/334844876939306631519168730990625",
+        "im": "51782754088386506219193130715928/334844876939306631519168730990625"
+      },
+      "direct_q": {
+        "re": "7319206231255661977856221788384/70081731410244681905124513290297",
+        "im": "-50049642922374392111152408542084/350408657051223409525622566451485"
+      },
+      "path_sum": {
+        "re": "7319206231255661977856221788384/70081731410244681905124513290297",
+        "im": "-50049642922374392111152408542084/350408657051223409525622566451485"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 5,
+      "h": 3,
+      "path_count": 3,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-3583928827872/3298020973281125",
+            "im": "3025642579776/3298020973281125"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1199691/6490345",
+            "im": "-1882278/6490345"
+          },
+          "term": {
+            "re": "80914415773107718824589256400/70081731410244681905124513290297",
+            "im": "-121754399424988870433138431140/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-21418472736/649856349415",
+            "im": "-3084375024/649856349415"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-1292117826809196/20639288500292875",
+            "im": "-3863702686159422/20639288500292875"
+          },
+          "term": {
+            "re": "1010984663637489337978253492880/70081731410244681905124513290297",
+            "im": "-1684542059418054495284114773140/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            0,
+            5
+          ],
+          "aggregate_product": {
+            "re": "6264/13165",
+            "im": "-10692/13165"
+          },
+          "complement": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "-59011812263282143276423904073696/334844876939306631519168730990625",
+            "im": "51782754088386506219193130715928/334844876939306631519168730990625"
+          },
+          "term": {
+            "re": "6264/13165",
+            "im": "-10692/13165"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-59011812263282143276423904073696/334844876939306631519168730990625",
+        "im": "51782754088386506219193130715928/334844876939306631519168730990625"
+      },
+      "direct_q": {
+        "re": "453366816934213197706509376044691608/922625994015871237280964217466760005",
+        "im": "-773093765119004804839258934534201724/922625994015871237280964217466760005"
+      },
+      "path_sum": {
+        "re": "453366816934213197706509376044691608/922625994015871237280964217466760005",
+        "im": "-773093765119004804839258934534201724/922625994015871237280964217466760005"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 2,
+      "b": 5,
+      "h": 3,
+      "path_count": 6,
+      "terms": [
+        {
+          "path": [
+            2,
+            1,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-1556480411712/6239870678132875",
+            "im": "1965778056576/6239870678132875"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1199691/6490345",
+            "im": "-1882278/6490345"
+          },
+          "term": {
+            "re": "15573939906028879270649083680/70081731410244681905124513290297",
+            "im": "-38257178098079972203138862280/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            2,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-11549366208/1229531168105",
+            "im": "131639904/245906233621"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-1292117826809196/20639288500292875",
+            "im": "-3863702686159422/20639288500292875"
+          },
+          "term": {
+            "re": "185425040761657099426395822240/70081731410244681905124513290297",
+            "im": "-523220272345373107706104254120/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            2,
+            3,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-32391073753344/31323112240697795",
+            "im": "38413012755456/31323112240697795"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "1199691/6490345",
+            "im": "-1882278/6490345"
+          },
+          "term": {
+            "re": "66852002927410367895209419200/70081731410244681905124513290297",
+            "im": "-150736526920508472487271498400/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            2,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-2845362816/411151041625",
+            "im": "-923998752/411151041625"
+          },
+          "complement": [
+            1,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-553575158255268/3186024655494275",
+            "im": "-1236606895215666/3186024655494275"
+          },
+          "term": {
+            "re": "532345224475955191754281936464/70081731410244681905124513290297",
+            "im": "-756285355303247968927933841784/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            2,
+            4,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-436056048/113795218885",
+            "im": "-31422816/113795218885"
+          },
+          "complement": [
+            1,
+            3
+          ],
+          "complement_determinant": {
+            "re": "-3597695141964541783068/17066624637460738101125",
+            "im": "-11399400230539366966176/17066624637460738101125"
+          },
+          "term": {
+            "re": "376017288611976379425948866640/70081731410244681905124513290297",
+            "im": "-710992617584987463668906200920/70081731410244681905124513290297"
+          }
+        },
+        {
+          "path": [
+            2,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "-5448/227929",
+            "im": "-10080/227929"
+          },
+          "complement": [
+            1,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-68363296418296450054722708/293815071306684653132483125",
+            "im": "-18312720014719548850580856/293815071306684653132483125"
+          },
+          "term": {
+            "re": "1692077798753893707416769899880/70081731410244681905124513290297",
+            "im": "-3199466779132443586510077904140/70081731410244681905124513290297"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-59011812263282143276423904073696/334844876939306631519168730990625",
+        "im": "51782754088386506219193130715928/334844876939306631519168730990625"
+      },
+      "direct_q": {
+        "re": "2868291295436921625189255028104/70081731410244681905124513290297",
+        "im": "-5378958729384640571503432561644/70081731410244681905124513290297"
+      },
+      "path_sum": {
+        "re": "2868291295436921625189255028104/70081731410244681905124513290297",
+        "im": "-5378958729384640571503432561644/70081731410244681905124513290297"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 4,
+      "path_count": 7,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "24114/2158975",
+            "im": "21471/2158975"
+          },
+          "complement": [
+            3,
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "37973551951820031/1093546986807283750",
+            "im": "67988904613646067/1093546986807283750"
+          },
+          "term": {
+            "re": "121879228206481709915649/4696381091032942161196705",
+            "im": "47569113823085854879551/4696381091032942161196705"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "3144744/3894727025",
+            "im": "153324/111277915"
+          },
+          "complement": [
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "116780655837/717383409250",
+            "im": "102848774609/717383409250"
+          },
+          "term": {
+            "re": "8007095529582275099940/939276218206588432239341",
+            "im": "2886339450246525175644/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "52443/452298875",
+            "im": "1948437/3166092125"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "25299/123985",
+            "im": "9648/123985"
+          },
+          "term": {
+            "re": "3176538253797877173990/939276218206588432239341",
+            "im": "1095519467326471274790/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-28953522/5377368933125",
+            "im": "160838046/5377368933125"
+          },
+          "complement": [],
+          "complement_determinant": {
+            "re": "1",
+            "im": "0"
+          },
+          "term": {
+            "re": "705897389732861594220/939276218206588432239341",
+            "im": "243448770516993616620/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            2
+          ],
+          "aggregate_product": {
+            "re": "203316/18091955",
+            "im": "365214/18091955"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "115218189207/1889971546750",
+            "im": "96730016049/1889971546750"
+          },
+          "term": {
+            "re": "42531158554458238749510/939276218206588432239341",
+            "im": "15256159889582751825870/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            3,
+            2
+          ],
+          "aggregate_product": {
+            "re": "6101838/13909739375",
+            "im": "28865646/13909739375"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "25299/123985",
+            "im": "9648/123985"
+          },
+          "term": {
+            "re": "10838347917987665679660/939276218206588432239341",
+            "im": "3471928981727301231948/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            4,
+            2
+          ],
+          "aggregate_product": {
+            "re": "4931832/30727822475",
+            "im": "34097844/30727822475"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "5248989/15243550",
+            "im": "1821723/15243550"
+          },
+          "term": {
+            "re": "9451368567657386388780/939276218206588432239341",
+            "im": "3390257753240611516860/939276218206588432239341"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "2768844295878551851521/472188121168451086831250",
+        "im": "1274116960726697305098/33727722940603649059375"
+      },
+      "direct_q": {
+        "re": "495431259272563233346149/4696381091032942161196705",
+        "im": "179287385386289128088211/4696381091032942161196705"
+      },
+      "path_sum": {
+        "re": "495431259272563233346149/4696381091032942161196705",
+        "im": "179287385386289128088211/4696381091032942161196705"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 5,
+      "h": 3,
+      "path_count": 3,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "3809889/103483504250",
+            "im": "23742153/103483504250"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "25299/123985",
+            "im": "9648/123985"
+          },
+          "term": {
+            "re": "1167201964541192786415/939276218206588432239341",
+            "im": "438294906401959819935/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            0,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "1172394/295667155",
+            "im": "2247219/295667155"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "115218189207/1889971546750",
+            "im": "96730016049/1889971546750"
+          },
+          "term": {
+            "re": "15621931049180869760895/939276218206588432239341",
+            "im": "6086525275602570450915/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            0,
+            5
+          ],
+          "aggregate_product": {
+            "re": "504/905",
+            "im": "198/905"
+          },
+          "complement": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "complement_determinant": {
+            "re": "2768844295878551851521/472188121168451086831250",
+            "im": "1274116960726697305098/33727722940603649059375"
+          },
+          "term": {
+            "re": "504/905",
+            "im": "198/905"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "2768844295878551851521/472188121168451086831250",
+        "im": "1274116960726697305098/33727722940603649059375"
+      },
+      "direct_q": {
+        "re": "488589379353539036453943414/850044977476962531176603605",
+        "im": "191881653469618609478508768/850044977476962531176603605"
+      },
+      "path_sum": {
+        "re": "488589379353539036453943414/850044977476962531176603605",
+        "im": "191881653469618609478508768/850044977476962531176603605"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_seven_vertices",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 2,
+      "b": 5,
+      "h": 3,
+      "path_count": 6,
+      "terms": [
+        {
+          "path": [
+            2,
+            1,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "119151/17112242875",
+            "im": "1126467/17112242875"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "25299/123985",
+            "im": "9648/123985"
+          },
+          "term": {
+            "re": "325323775206541191150/939276218206588432239341",
+            "im": "142537389513146889030/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            2,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "98928/97784245",
+            "im": "43470/19556849"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "115218189207/1889971546750",
+            "im": "96730016049/1889971546750"
+          },
+          "term": {
+            "re": "4350790089751533430590/939276218206588432239341",
+            "im": "1970414363717676312030/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            2,
+            3,
+            1,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "5228064/176399884955",
+            "im": "45705384/176399884955"
+          },
+          "complement": [
+            4
+          ],
+          "complement_determinant": {
+            "re": "25299/123985",
+            "im": "9648/123985"
+          },
+          "term": {
+            "re": "1286413288146110073600/939276218206588432239341",
+            "im": "550630096224466582800/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            2,
+            3,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "62802/66957125",
+            "im": "108054/66957125"
+          },
+          "complement": [
+            1,
+            4
+          ],
+          "complement_determinant": {
+            "re": "18299305377/142274027350",
+            "im": "16200191979/142274027350"
+          },
+          "term": {
+            "re": "7394590143988014884112/939276218206588432239341",
+            "im": "2717148667360052655828/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            2,
+            4,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "65028/147914105",
+            "im": "130656/147914105"
+          },
+          "complement": [
+            1,
+            3
+          ],
+          "complement_determinant": {
+            "re": "69438021048639/319231300604125",
+            "im": "16501811508453/91208943029750"
+          },
+          "term": {
+            "re": "6354152962334598630120/939276218206588432239341",
+            "im": "2582248547706734370540/939276218206588432239341"
+          }
+        },
+        {
+          "path": [
+            2,
+            6,
+            5
+          ],
+          "aggregate_product": {
+            "re": "1302/87089",
+            "im": "1200/87089"
+          },
+          "complement": [
+            1,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "16431223609480509/542190312402773125",
+            "im": "58386730953712401/1084380624805546250"
+          },
+          "term": {
+            "re": "28593688330505693835540/939276218206588432239341",
+            "im": "11620118464680304667430/939276218206588432239341"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "2768844295878551851521/472188121168451086831250",
+        "im": "1274116960726697305098/33727722940603649059375"
+      },
+      "direct_q": {
+        "re": "48304958589932492045112/939276218206588432239341",
+        "im": "19583097529202381477658/939276218206588432239341"
+      },
+      "path_sum": {
+        "re": "48304958589932492045112/939276218206588432239341",
+        "im": "19583097529202381477658/939276218206588432239341"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "6/7",
+            "im": "0"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "7/8",
+            "im": "0"
+          },
+          "term": {
+            "re": "12/35",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "9/8",
+            "im": "0"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "1/2",
+            "im": "0"
+          },
+          "term": {
+            "re": "9/35",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "35/16",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "3/5",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "3/5",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 5,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "35/16",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 2,
+      "b": 5,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            2,
+            5
+          ],
+          "aggregate_product": {
+            "re": "1/3",
+            "im": "0"
+          },
+          "complement": [
+            1,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "35/16",
+            "im": "0"
+          },
+          "term": {
+            "re": "1/3",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "35/16",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1/3",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1/3",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-27/455",
+            "im": "-3/65"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-443196/8565925",
+            "im": "-269168/8565925"
+          },
+          "term": {
+            "re": "4246140/110855629",
+            "im": "-11770872/110855629"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-24642/1825525",
+            "im": "23994/1825525"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "8/305",
+            "im": "-34/305"
+          },
+          "term": {
+            "re": "998928/110855629",
+            "im": "-5848164/110855629"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-119142979/3897495875",
+        "im": "102440503/3897495875"
+      },
+      "direct_q": {
+        "re": "5245068/110855629",
+        "im": "-17619036/110855629"
+      },
+      "path_sum": {
+        "re": "5245068/110855629",
+        "im": "-17619036/110855629"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 5,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "-119142979/3897495875",
+        "im": "102440503/3897495875"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 2,
+      "b": 5,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            2,
+            5
+          ],
+          "aggregate_product": {
+            "re": "1/78",
+            "im": "-5/78"
+          },
+          "complement": [
+            1,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-119142979/3897495875",
+            "im": "102440503/3897495875"
+          },
+          "term": {
+            "re": "1/78",
+            "im": "-5/78"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-119142979/3897495875",
+        "im": "102440503/3897495875"
+      },
+      "direct_q": {
+        "re": "1/78",
+        "im": "-5/78"
+      },
+      "path_sum": {
+        "re": "1/78",
+        "im": "-5/78"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-98928/2546635",
+            "im": "-241056/2546635"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-1869350148288/45541096878565",
+            "im": "-3425103035136/45541096878565"
+          },
+          "term": {
+            "re": "22887813888/304860446245",
+            "im": "-32691209256/304860446245"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "-121124077056/3791942789245",
+            "im": "-1775354112/3791942789245"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "1968/30133",
+            "im": "-3672/30133"
+          },
+          "term": {
+            "re": "8485265376/304860446245",
+            "im": "-18227290032/304860446245"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-267157955126691072/3999191422391185475",
+        "im": "-18988679420383104/3999191422391185475"
+      },
+      "direct_q": {
+        "re": "31373079264/304860446245",
+        "im": "-50918499288/304860446245"
+      },
+      "path_sum": {
+        "re": "31373079264/304860446245",
+        "im": "-50918499288/304860446245"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 5,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "-267157955126691072/3999191422391185475",
+        "im": "-18988679420383104/3999191422391185475"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 2,
+      "b": 5,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            2,
+            5
+          ],
+          "aggregate_product": {
+            "re": "88/2509",
+            "im": "-180/2509"
+          },
+          "complement": [
+            1,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-267157955126691072/3999191422391185475",
+            "im": "-18988679420383104/3999191422391185475"
+          },
+          "term": {
+            "re": "88/2509",
+            "im": "-180/2509"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-267157955126691072/3999191422391185475",
+        "im": "-18988679420383104/3999191422391185475"
+      },
+      "direct_q": {
+        "re": "88/2509",
+        "im": "-180/2509"
+      },
+      "path_sum": {
+        "re": "88/2509",
+        "im": "-180/2509"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 2,
+      "h": 2,
+      "path_count": 2,
+      "terms": [
+        {
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "186/5915",
+            "im": "162/5915"
+          },
+          "complement": [
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "376620112/14767116085",
+            "im": "347920704/14767116085"
+          },
+          "term": {
+            "re": "56586834/726212525",
+            "im": "20833662/726212525"
+          }
+        },
+        {
+          "path": [
+            0,
+            4,
+            1,
+            2
+          ],
+          "aggregate_product": {
+            "re": "4333824/1215607705",
+            "im": "9057888/1215607705"
+          },
+          "complement": [
+            3
+          ],
+          "complement_determinant": {
+            "re": "168/2053",
+            "im": "68/2053"
+          },
+          "term": {
+            "re": "27978048/726212525",
+            "im": "11814264/726212525"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "677837151456/87347491642775",
+        "im": "1363952514992/87347491642775"
+      },
+      "direct_q": {
+        "re": "84564882/726212525",
+        "im": "32647926/726212525"
+      },
+      "path_sum": {
+        "re": "84564882/726212525",
+        "im": "32647926/726212525"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 5,
+      "h": null,
+      "path_count": 0,
+      "terms": [],
+      "internal_determinant": {
+        "re": "677837151456/87347491642775",
+        "im": "1363952514992/87347491642775"
+      },
+      "direct_q": {
+        "re": "0",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "0",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_six_vertices",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 2,
+      "b": 5,
+      "h": 0,
+      "path_count": 1,
+      "terms": [
+        {
+          "path": [
+            2,
+            5
+          ],
+          "aggregate_product": {
+            "re": "8/169",
+            "im": "10/507"
+          },
+          "complement": [
+            1,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "677837151456/87347491642775",
+            "im": "1363952514992/87347491642775"
+          },
+          "term": {
+            "re": "8/169",
+            "im": "10/507"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "677837151456/87347491642775",
+        "im": "1363952514992/87347491642775"
+      },
+      "direct_q": {
+        "re": "8/169",
+        "im": "10/507"
+      },
+      "path_sum": {
+        "re": "8/169",
+        "im": "10/507"
+      },
+      "equal": true,
+      "path_certificate_applies": true
+    },
+    {
+      "graph_id": "seeded_twoport",
+      "s": {
+        "re": "0",
+        "im": "0"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 2,
+      "path_count": 3,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "3/2",
+            "im": "0"
+          },
+          "complement": [
+            2,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "247/210",
+            "im": "0"
+          },
+          "term": {
+            "re": "3/2",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "6/5",
+            "im": "0"
+          },
+          "complement": [
+            2,
+            4
+          ],
+          "complement_determinant": {
+            "re": "3/7",
+            "im": "0"
+          },
+          "term": {
+            "re": "108/247",
+            "im": "0"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "32/35",
+            "im": "0"
+          },
+          "complement": [
+            2
+          ],
+          "complement_determinant": {
+            "re": "1/6",
+            "im": "0"
+          },
+          "term": {
+            "re": "32/247",
+            "im": "0"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "247/210",
+        "im": "0"
+      },
+      "direct_q": {
+        "re": "1021/494",
+        "im": "0"
+      },
+      "path_sum": {
+        "re": "1021/494",
+        "im": "0"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_twoport",
+      "s": {
+        "re": "0",
+        "im": "2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 2,
+      "path_count": 3,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "583/4930",
+            "im": "-823/2465"
+          },
+          "complement": [
+            2,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-10309336857/1411776851890",
+            "im": "40510294389/4941218981615"
+          },
+          "term": {
+            "re": "583/4930",
+            "im": "-823/2465"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-9018/179945",
+            "im": "-972/35989"
+          },
+          "complement": [
+            2,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-432681/27459607",
+            "im": "-206028/27459607"
+          },
+          "term": {
+            "re": "3903012/205890173",
+            "im": "-18218592/205890173"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-111456/4066027",
+            "im": "50112/2904305"
+          },
+          "complement": [
+            2
+          ],
+          "complement_determinant": {
+            "re": "3/986",
+            "im": "-11/493"
+          },
+          "term": {
+            "re": "27691488/1029450865",
+            "im": "-62533824/1029450865"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-10309336857/1411776851890",
+        "im": "40510294389/4941218981615"
+      },
+      "direct_q": {
+        "re": "166579627187/1015038552890",
+        "im": "-245185616891/507519276445"
+      },
+      "path_sum": {
+        "re": "166579627187/1015038552890",
+        "im": "-245185616891/507519276445"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_twoport",
+      "s": {
+        "re": "1/3",
+        "im": "3/2"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 2,
+      "path_count": 3,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "378024/1653145",
+            "im": "-566217/1653145"
+          },
+          "complement": [
+            2,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-59059408116018852/3105986140211480435",
+            "im": "4290708828975732/3105986140211480435"
+          },
+          "term": {
+            "re": "378024/1653145",
+            "im": "-566217/1653145"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-1226664/28103465",
+            "im": "-1950804/28103465"
+          },
+          "complement": [
+            2,
+            4
+          ],
+          "complement_determinant": {
+            "re": "-1625836644/110519686459",
+            "im": "-2312888580/110519686459"
+          },
+          "term": {
+            "re": "1040476860/20910788981",
+            "im": "-2051915328/20910788981"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "-237012480/4779072487",
+            "im": "-285954624/23895362435"
+          },
+          "complement": [
+            2
+          ],
+          "complement_determinant": {
+            "re": "120/11401",
+            "im": "-297/11401"
+          },
+          "term": {
+            "re": "1004728392/20910788981",
+            "im": "-1209252888/20910788981"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "-59059408116018852/3105986140211480435",
+        "im": "4290708828975732/3105986140211480435"
+      },
+      "direct_q": {
+        "re": "389165549312796/1192019525861905",
+        "im": "-594180280513593/1192019525861905"
+      },
+      "path_sum": {
+        "re": "389165549312796/1192019525861905",
+        "im": "-594180280513593/1192019525861905"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    },
+    {
+      "graph_id": "seeded_twoport",
+      "s": {
+        "re": "2",
+        "im": "-1"
+      },
+      "a": 0,
+      "b": 1,
+      "h": 2,
+      "path_count": 3,
+      "terms": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "aggregate_product": {
+            "re": "1869/7460",
+            "im": "703/7460"
+          },
+          "complement": [
+            2,
+            3,
+            4
+          ],
+          "complement_determinant": {
+            "re": "146781099693/70923239379160",
+            "im": "327498839487/70923239379160"
+          },
+          "term": {
+            "re": "1869/7460",
+            "im": "703/7460"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            1
+          ],
+          "aggregate_product": {
+            "re": "6237/255505",
+            "im": "5967/255505"
+          },
+          "complement": [
+            2,
+            4
+          ],
+          "complement_determinant": {
+            "re": "74691/9913594",
+            "im": "257070/34697579"
+          },
+          "term": {
+            "re": "204731460/3138852637",
+            "im": "84356784/3138852637"
+          }
+        },
+        {
+          "path": [
+            0,
+            3,
+            4,
+            1
+          ],
+          "aggregate_product": {
+            "re": "79920/12744151",
+            "im": "721008/63720755"
+          },
+          "complement": [
+            2
+          ],
+          "complement_determinant": {
+            "re": "25/1492",
+            "im": "11/1492"
+          },
+          "term": {
+            "re": "138985824/3138852637",
+            "im": "47570784/3138852637"
+          }
+        }
+      ],
+      "internal_determinant": {
+        "re": "146781099693/70923239379160",
+        "im": "327498839487/70923239379160"
+      },
+      "direct_q": {
+        "re": "8430646517193/23415840672020",
+        "im": "3190793061091/23415840672020"
+      },
+      "path_sum": {
+        "re": "8430646517193/23415840672020",
+        "im": "3190793061091/23415840672020"
+      },
+      "equal": true,
+      "path_certificate_applies": false
+    }
+  ]
+}

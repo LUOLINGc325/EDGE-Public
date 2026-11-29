@@ -1,0 +1,53 @@
+{
+  "status": "finite_precision_diagnostic_not_interval_proof",
+  "geometry_reuse": "baseline code/finite_sound_verify.py make_geometry",
+  "quadrature": "separate mpmath panel Gauss-Legendre implementation; direct modal density/velocity response",
+  "precision": 80,
+  "samples": [
+    {
+      "mu": "1e-20",
+      "reduced_delta": {
+        "real": "-6.73972504510162125339316618608638480258226308e-17",
+        "imag": "2.65509677558731422990212790901956361357714269e-18"
+      },
+      "full_delta": {
+        "real": "-6.73972504510162489697257984641824900547490257e-17",
+        "imag": "2.65509677558731563932921773201220275979640694e-18"
+      },
+      "growth_relative_error": "5.308383117264051502281619e-16",
+      "complex_error": "3.646304401838200458522083e-32",
+      "complex_error_over_mu2_L2": "171933.9152629052072863522",
+      "scaled_residual_order_n": "6.380054376356847820736907e-64",
+      "scaled_residual_order_2n": "2.487015330594116779893235e-32",
+      "scaled_matrix_order_difference": "3.695983486764053962150004e-29",
+      "quadrature_n": {
+        "order": 80,
+        "panels": 41,
+        "upper_q": "130.450746111938249"
+      },
+      "quadrature_2n": {
+        "order": 160,
+        "panels": 41,
+        "upper_q": "130.450746111938249"
+      },
+      "root_steps": [
+        {
+          "i": 0,
+          "scaled_residual": "8.1184104196561456562e-14",
+          "scaled_step": "7.9178494052893392705e-14"
+        },
+        {
+          "i": 1,
+          "scaled_residual": "1.2743316874582202508e-30",
+          "scaled_step": "1.2428500004450118552e-30"
+        },
+        {
+          "i": 2,
+          "scaled_residual": "2.8513690500350841553e-47",
+          "scaled_step": "2.7809274931972401623e-47"
+        }
+      ],
+      "seconds": 27.401226753000174
+    }
+  ]
+}
