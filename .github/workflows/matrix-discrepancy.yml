@@ -1,0 +1,71 @@
+name: Matrix discrepancy Lean verification
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'papers/kadison-singer-sharp-constant/**'
+      - '.github/workflows/matrix-discrepancy.yml'
+      - '.github/ci/*matrix-discrepancy*'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'papers/kadison-singer-sharp-constant/**'
+      - '.github/workflows/matrix-discrepancy.yml'
+      - '.github/ci/*matrix-discrepancy*'
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  verify:
+    name: Lean build and axiom check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      LEAN_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: Verify published checksums and dependency locks
+        run: python3 .github/ci/verify-matrix-discrepancy.py
+
+      - name: Install Elan and the locked Lean toolchain
+        working-directory: papers/kadison-singer-sharp-constant/formalization
+        run: |
+          archive="$RUNNER_TEMP/elan.tar.gz"
+          curl --fail --silent --show-error --location --retry 3 --proto '=https' \
+            https://github.com/leanprover/elan/releases/download/v4.4.0/elan-x86_64-unknown-linux-gnu.tar.gz \
+            --output "$archive"
+          echo "0e8250aa2be86c7af929ade68db617af9edc8b9ccf6eaf5ece228250d0d032e2  $archive" | sha256sum --check
+          tar --extract --gzip --file "$archive" --directory "$RUNNER_TEMP" elan-init
+          "$RUNNER_TEMP/elan-init" --no-modify-path --default-toolchain none -y
+          "$HOME/.elan/bin/lean" --version
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Fetch public Mathlib dependency cache
+        working-directory: papers/kadison-singer-sharp-constant/formalization
+        run: |
+          mapfile -t imports < <(awk '$1 == "import" && $2 ~ /^Mathlib\./ {print $2}' ./*.lean | sort -u)
+          test "${#imports[@]}" -gt 0
+          lake exe cache get "${imports[@]}"
+
+      - name: Build all Lean proof modules
+        working-directory: papers/kadison-singer-sharp-constant/formalization
+        run: |
+          test ! -e .lake/build
+          lake --no-cache build
+
+      - name: Check all project declarations and their axioms
+        working-directory: papers/kadison-singer-sharp-constant/formalization
+        run: |
+          export MATRIX_DISCREPANCY_AUDIT_JSON="$RUNNER_TEMP/matrix-discrepancy-axioms.json"
+          lake env lean "$GITHUB_WORKSPACE/.github/ci/matrix-discrepancy-axioms.lean"
+          python3 "$GITHUB_WORKSPACE/.github/ci/verify-matrix-discrepancy.py" "$MATRIX_DISCREPANCY_AUDIT_JSON"
