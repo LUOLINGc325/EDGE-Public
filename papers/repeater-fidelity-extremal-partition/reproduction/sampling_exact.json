@@ -1,0 +1,15 @@
+{
+  "status": "PASS_FINITE_EXACT_DIAGNOSTICS",
+  "parameter_cases": 234,
+  "rational_assertions": 1158,
+  "covered": [
+    "positive moment-matching states",
+    "all lower factorial moments",
+    "return separation",
+    "hypergeometric perturbation attenuation",
+    "unbiased ideal and noisy estimators",
+    "noisy generating function",
+    "binomial-score orthogonality"
+  ],
+  "not_covered": "Universal proofs, arbitrary quantum protocol simulation, or asymptotic limits are not established by these finite checks."
+}

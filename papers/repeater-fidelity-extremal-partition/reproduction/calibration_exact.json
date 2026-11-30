@@ -1,0 +1,98 @@
+{
+  "status": "PASS_FINITE_EXACT_DIAGNOSTICS",
+  "count_distribution_cases": 1040,
+  "exact_assertions": 25272,
+  "sizes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    24,
+    32,
+    48,
+    64,
+    100
+  ],
+  "orders": "1..min(n,12), plus full n",
+  "loadings_np": [
+    "0",
+    "1/8",
+    "1/3",
+    "2/3",
+    "1"
+  ],
+  "coverage": [
+    "minorant and exact contact set",
+    "normalized remainder strict monotonicity",
+    "attaining law positivity and normalization",
+    "all calibrated factorial moments",
+    "primal=dual=closed form",
+    "full calibration equals binomial law",
+    "constant-margin triple-calibration identity"
+  ],
+  "triple_examples": [
+    {
+      "n": 3,
+      "r": 3,
+      "p": "2/9",
+      "fidelity": "3355/6561",
+      "negativity": "149/13122"
+    },
+    {
+      "n": 4,
+      "r": 3,
+      "p": "1/6",
+      "fidelity": "127/243",
+      "negativity": "11/486"
+    },
+    {
+      "n": 8,
+      "r": 3,
+      "p": "1/12",
+      "fidelity": "130/243",
+      "negativity": "17/486"
+    },
+    {
+      "n": 16,
+      "r": 3,
+      "p": "1/24",
+      "fidelity": "131/243",
+      "negativity": "19/486"
+    },
+    {
+      "n": 32,
+      "r": 3,
+      "p": "1/48",
+      "fidelity": "1051/1944",
+      "negativity": "79/1944"
+    },
+    {
+      "n": 64,
+      "r": 3,
+      "p": "1/96",
+      "fidelity": "1403/2592",
+      "negativity": "107/2592"
+    },
+    {
+      "n": 100,
+      "r": 3,
+      "p": "1/150",
+      "fidelity": "27413/50625",
+      "negativity": "4201/101250"
+    }
+  ],
+  "not_proved_by_this_script": "Universal parameter theorem, newness, scholarly value, Lean kernel proof or outside-scope control optimality."
+}

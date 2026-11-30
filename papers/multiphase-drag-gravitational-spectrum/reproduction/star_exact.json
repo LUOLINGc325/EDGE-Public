@@ -1,0 +1,40 @@
+{
+  "schema": "multiphase-drag-star-exact-v1",
+  "arithmetic": "SymPy exact integers and rational functions",
+  "sympy_version": "1.14.0",
+  "parameters": {
+    "kappa": "1",
+    "gamma": "1/2",
+    "m": [
+      "1",
+      "1",
+      "2"
+    ],
+    "a": [
+      "4",
+      "1",
+      "1/4"
+    ]
+  },
+  "checks": {
+    "matrix_to_rational_threshold": true,
+    "comparison_polynomial": true,
+    "positive_f2_square_completion": true,
+    "positive_f1_square_completion": true,
+    "denominator_nonnegative_coefficients": true,
+    "denominator_positive_constant": true,
+    "boundary_attainment": true,
+    "global_graph_reference": true,
+    "exact_separation": true
+  },
+  "G_star": "183/368",
+  "positive_star_infimum": "207/416",
+  "exact_gap": "3/9568",
+  "boundary_sequence": {
+    "d1": "approaches 0 from above",
+    "d2": "1/6"
+  },
+  "equality_scope": "For nonnegative rates equality occurs only at d1=0 and d2=1/6; all positive rates give a strict inequality.",
+  "sign_argument": "N>0 on the nonnegative quadrant. f1 and f2 are strictly positive completed squares; p>0 makes the comparison numerator positive.",
+  "scope": "Exact symbolic identities for the stated example; no Lean compilation or independent mathematical audit is claimed."
+}

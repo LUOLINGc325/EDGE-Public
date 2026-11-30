@@ -1,0 +1,10 @@
+EXACT SYMBOLIC CHECKS: PASS (64 checks)
+Python 3.12.14; SymPy 1.14.0
+Mixed-source stationarity, logR potential derivatives, Hessian reciprocity: zero residuals.
+Three-node Q identity and local-coordinate electrical curl: zero residuals.
+Hopf equilibrium, J_mu, trace, determinant, bath expressions: zero residuals.
+All 14 second/third derivatives: exact agreement.
+Quadratic combination = 0
+Original-time radial cubic coefficient ell = -(2*a**2 + a*b + 2*b**2)/72
+Fixed kappa, nu resource identities and strictly positive bath factorization: PASS.
+Scope: symbolic finite consistency checks; no Lean or interval certification.

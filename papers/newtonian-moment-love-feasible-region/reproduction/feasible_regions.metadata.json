@@ -1,0 +1,30 @@
+{
+  "status": "generated",
+  "purpose": "Supplemental reading figure; not inserted into frozen manuscript V2",
+  "source": "plot_feasible_regions.py",
+  "source_sha256": "2ea26fcbb2c5bdd7b823980c0246775faf922453223ae19f5650dee513ab7bb1",
+  "matplotlib": "3.10.8",
+  "numpy": "2.3.5",
+  "size_inches": [
+    13.8,
+    6.5
+  ],
+  "png_dpi": 400,
+  "b_star_exact": "35/39",
+  "C_for_rendering": 1.0014007339957787,
+  "higher_bounds": [
+    "b^(n/(n-3))",
+    "(n-3)*b/(n-3*b)"
+  ],
+  "quadrupole_bounds": [
+    "b^(5/2)/C",
+    "2*b/(5-3*b)"
+  ],
+  "quadrupole_complete_region": "0<b<=35/39 only",
+  "quadrupole_beyond_threshold": "Unfilled; necessary bounds shown, exact envelope not determined here",
+  "data_origin": "Exact analytic boundaries evaluated on a display grid; no fitted data or physical-model sampling",
+  "artifacts": {
+    "feasible_regions.png": "5fb4932843c4efda09647474d7d93645f11a83f6918189e5d0930c4bcd81c24c",
+    "feasible_regions.pdf": "a5ca8b90999a9b4831996733aebdd8985c04ad8237541411be7e1cb807d7d8f7"
+  }
+}

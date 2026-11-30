@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "seed": 20261129,
+  "arithmetic": "Python Fraction; exact for all asserted inequalities and solver comparisons",
+  "random_plus_explicit_density_profiles": 142,
+  "multipoles": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "potential_vs_riccati_exact_comparisons": 2133,
+  "fixed_moment_two_layer_cases": 855,
+  "diagnostic_max_gamma_by_ell": {
+    "2": 1.0013602554898535,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0
+  },
+  "quadrupole_counterexample": {
+    "radii": [
+      "1/2",
+      "1"
+    ],
+    "densities": [
+      "2",
+      "1"
+    ],
+    "b": "11/12",
+    "k2": "1861/1544",
+    "gamma2": "5998988699/5984618688",
+    "gamma2_minus_one": "14370011/5984618688"
+  },
+  "limits": [
+    "Finite diagnostics do not prove universal statements.",
+    "The density class has no independent dynamical-stability check.",
+    "One-multipole scalar realization is not simultaneous spectrum realization."
+  ]
+}

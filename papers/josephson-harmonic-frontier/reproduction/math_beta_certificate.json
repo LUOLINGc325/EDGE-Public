@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "arithmetic": "Python unbounded integers; directed fixed-point intervals",
+  "coefficient_recurrence": "c_1=1/4; c_(n+1)/c_n=(4n^2-1)/(4(n+1)^2)",
+  "truncation_degree": 2048,
+  "fixed_point_denominator": "1000000000000000000000000000000000000000000000000000000000000",
+  "polynomial": "P_N(t)=t-sum(n=1..N)c_n*t^n",
+  "upper_bound_reason": "All omitted coefficients are positive; beta(t)<=P_N(t) on [0,1].",
+  "concavity_reason": "P_N second derivative is strictly negative on [0,1] for N>=2.",
+  "maximizer_bracket_numerators": [
+    995885,
+    995886
+  ],
+  "maximizer_bracket_denominator": 1000000,
+  "derivative_at_a_interval": [
+    "0.000024987431176181870190215732805743659437378754583810798074",
+    "0.000024987431176181870190215732805743659437378754583820073944"
+  ],
+  "derivative_at_b_interval": [
+    "-0.000013132043694184135025542545694727041479409690148533398896",
+    "-0.000013132043694184135025542545694727041479409690148524116375"
+  ],
+  "global_upper_interval_endpoint": "0.637269427613220300960940967256531826094385323658642641789619",
+  "certified_beta_upper_numerator": 63726943,
+  "certified_beta_upper_denominator": 100000000,
+  "bound": "beta_max < 63726943/100000000",
+  "universal_cost_lower_bound": "liminf r*C_mix(r) > 100000000/(254907772*pi)",
+  "depends_on_written_inequality": "I prime <= beta_max*B + pi*m/2; not proved by this script"
+}

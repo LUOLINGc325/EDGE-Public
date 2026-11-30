@@ -5,4 +5,5 @@
 [上级学科 / Parent](../)
 
 - [A sharp cell-type coverage boundary for identifying inhibition stabilization](../../../../papers/isn-hidden-type-coverage/)
+- [Feedback cycles determine the statistical cost of identifying inhibitory stabilization](../../../../papers/hidden-inhibition-response-equivalence/)
 - [Stability boundaries of divisive-normalization circuits: exact recurrence classifications and norm-one counterexamples](../../../../papers/divisive-normalization-stability-boundary/) · 交叉 / Cross-listed ([控制与动力系统 / Control and dynamical systems](../../../engineering-systems/control-dynamics/))

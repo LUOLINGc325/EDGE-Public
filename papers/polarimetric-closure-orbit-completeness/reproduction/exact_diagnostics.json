@@ -1,0 +1,75 @@
+{
+  "status": "all_exact_diagnostics_passed",
+  "method": "SymPy exact arithmetic, algebraic identities, and exhaustive finite closed walks",
+  "scope_limit": "Finite diagnostics corroborate the handwritten proofs; no Lean build or universal numerical proof is claimed.",
+  "sympy_version": "1.14.0",
+  "python_version": "3.12.14",
+  "pauli_determinant_identity": true,
+  "witness_advariant_determinants": [
+    "2",
+    "3",
+    "1"
+  ],
+  "witness_real_rank": 4,
+  "witness_basis_determinant": "2",
+  "gram_fiber_component_witnesses": [
+    {
+      "determinant_sign": 1,
+      "cone_sign": 1,
+      "basis_determinant": "2"
+    },
+    {
+      "determinant_sign": -1,
+      "cone_sign": 1,
+      "basis_determinant": "-2"
+    },
+    {
+      "determinant_sign": 1,
+      "cone_sign": -1,
+      "basis_determinant": "2"
+    },
+    {
+      "determinant_sign": -1,
+      "cone_sign": -1,
+      "basis_determinant": "-2"
+    }
+  ],
+  "all_even_walk_matrix_checks": {
+    "2": 12,
+    "4": 84,
+    "6": 732
+  },
+  "gain_lorentz_identity": true,
+  "nonclosed_orbit_identity": true,
+  "anchor_whitening_identity": true,
+  "oriented_triple_trace_identity": true,
+  "integer_array_baselines": [
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      -3,
+      -5
+    ],
+    [
+      1,
+      -2
+    ],
+    [
+      -2,
+      -5
+    ],
+    [
+      -3,
+      -3
+    ]
+  ],
+  "common_visibility_scale": "1/100",
+  "positive_bracket_eigenvalue_lower_bound": "19/25",
+  "source_sha256": "7d78b8cc38fbbb6288f0d05b02cd5c75e9858cbe6bf96d0c2332cb2035f82d62"
+}

@@ -1,0 +1,47 @@
+{
+  "arithmetic": "Python fractions.Fraction; every acceptance comparison is exact",
+  "parameters": {
+    "A": "1",
+    "C": "21/10",
+    "epsilon": "1/10000",
+    "q": "9999/10000",
+    "alpha": "9999/10000",
+    "beta": "99979/1000000000",
+    "kappa_squared": "999900021/10000000000000"
+  },
+  "strict_bounds": {
+    "delta_endpoint": [
+      "5009/10000000000000",
+      "501/1000000000000"
+    ],
+    "delta_midpoint": [
+      "507/2000000000000",
+      "317/1250000000000"
+    ],
+    "negativity_endpoint": [
+      "9823/10000000000000",
+      "307/312500000000"
+    ],
+    "negativity_midpoint": [
+      "5071/10000000000000",
+      "317/625000000000"
+    ]
+  },
+  "checks": {
+    "physical_CPTP": true,
+    "forward_endpoint_non_EB": true,
+    "delta_endpoint_lower": true,
+    "delta_endpoint_upper": true,
+    "delta_midpoint_upper_branch0": true,
+    "delta_midpoint_upper_branch1": true,
+    "delta_midpoint_lower": true,
+    "delta_ratio_exceeds_1_97": true,
+    "negativity_endpoint_lower": true,
+    "negativity_endpoint_upper": true,
+    "negativity_midpoint_lower": true,
+    "negativity_midpoint_upper": true,
+    "negativity_ratio_exceeds_1_93": true,
+    "raw_midpoint_below_classical_floor": true
+  },
+  "scope": "Exact finite-instance certificate conditional on the written all-source optimization theorems; not Lean kernel verification."
+}

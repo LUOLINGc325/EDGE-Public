@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "runtime": "hosted V8 via functions.exec",
+  "native_node_executed": false,
+  "lean_executed": false,
+  "source_path": "cases/adaptive-flow-rank-rigidity/code/verify_numeric.mjs",
+  "seed": 20261129,
+  "cases": 48,
+  "checks": 424,
+  "max_similarity_error": 7.771561172376096e-16,
+  "max_derivative_error": 1.1028973262495395e-08,
+  "max_projection_error": 1.4432899320127035e-15,
+  "max_trace_error": 2.220446049250313e-15,
+  "max_derivative_error_definition": "max over entries and tested cases of abs(FD-J)/(1+abs(J)); normalized, not absolute"
+}

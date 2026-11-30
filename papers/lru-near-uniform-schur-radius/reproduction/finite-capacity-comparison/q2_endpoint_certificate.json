@@ -1,0 +1,43 @@
+{
+  "method": "exact symbolic rational-function identity and positive-coefficient certificate",
+  "parameter_domain": "ell >= 0; q = 2 for the polynomial identities",
+  "sympy_version": "1.14.0",
+  "checks": [
+    {
+      "identity": "q2_g_second_at_3ell_plus_8",
+      "residual_numerator": "0",
+      "passed": true
+    },
+    {
+      "identity": "q2_J_at_3ell_plus_8",
+      "residual_numerator": "0",
+      "passed": true
+    },
+    {
+      "identity": "q_ge_3_negative_endpoint_margin",
+      "residual_numerator": "0",
+      "passed": true
+    }
+  ],
+  "coefficient_lists": {
+    "q2_g_second_positive_cubic_descending": [
+      32,
+      208,
+      447,
+      317
+    ],
+    "q2_J_positive_sextic_descending": [
+      1392,
+      18660,
+      104551,
+      313812,
+      532951,
+      486314,
+      186552
+    ]
+  },
+  "all_passed": true,
+  "finite_sampling_used": false,
+  "scope": "Algebraic endpoint identities; the general theorem uses the accompanying analytic proof.",
+  "script_sha256": "66044d52c9573bc10e6425017083a3d41b3e459060baae12cc97b25c9b3341cc"
+}

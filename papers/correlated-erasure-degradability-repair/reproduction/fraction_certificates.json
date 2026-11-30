@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "arithmetic": "Python standard-library Fraction",
+  "examples": [
+    {
+      "p": [
+        "3/20",
+        "3/10",
+        "3/20",
+        "2/5"
+      ],
+      "free_distance": "1/10",
+      "fixed_flag_distance": "9/80",
+      "erasure_family_distance": "1/5",
+      "free_flag_law": [
+        "3/20",
+        "7/20",
+        "3/20",
+        "7/20"
+      ],
+      "free_bell_scores": [
+        "3/20",
+        "3/10",
+        "3/20",
+        "3/10"
+      ],
+      "dual_y": [
+        "1/2",
+        "1",
+        "1/2",
+        "1"
+      ],
+      "dual_t": "3/4",
+      "transport_potential": [
+        "-3/16",
+        "1/16",
+        "-1/16",
+        "3/16"
+      ]
+    },
+    {
+      "p": [
+        "0",
+        "1/4",
+        "0",
+        "3/4"
+      ],
+      "free_distance": "9/32",
+      "fixed_flag_distance": "5/16",
+      "erasure_family_distance": "1/2",
+      "cross_weight": "7/8",
+      "full_self_weight": "1/8",
+      "clone_alpha": "1",
+      "clone_beta": "2",
+      "clone_fidelities": [
+        "4/7",
+        "25/28"
+      ],
+      "scores": [
+        "0",
+        "1/4",
+        "0",
+        "15/32"
+      ],
+      "dual_y": [
+        "0",
+        "5/8",
+        "0",
+        "1"
+      ],
+      "dual_t": "5/8",
+      "transport_potential": [
+        "-3/16",
+        "1/16",
+        "-1/16",
+        "3/16"
+      ]
+    }
+  ],
+  "scope": "Exact finite certificate algebra conditional on the structural reductions; not a Lean proof or independent channel SDP."
+}

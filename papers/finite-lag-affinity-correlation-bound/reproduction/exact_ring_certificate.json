@@ -1,0 +1,81 @@
+{
+  "schema": "exact-ring-uniformization-certificate/v1",
+  "status": "PASS_EXACT_RATIONAL",
+  "scope": "one specified finite-parameter counterexample, not a numerical proof of the main theorem",
+  "python": "3.12.14",
+  "source_sha256": "222042457789d2a540a679cf15e049ec3ae995474f9a9fe5149093532aec85a3",
+  "inputs": {
+    "states": 7,
+    "forward_rate": {
+      "numerator": "2",
+      "denominator": "1"
+    },
+    "backward_rate": {
+      "numerator": "1",
+      "denominator": "1"
+    },
+    "time": {
+      "numerator": "1",
+      "denominator": "100"
+    },
+    "cutoff": 8,
+    "skip": 3,
+    "orientation": "row generator Q[i,(i+1)%n]=p; Q[i,(i-1)%n]=q"
+  },
+  "uniformization": {
+    "exit_rate": {
+      "numerator": "3",
+      "denominator": "1"
+    },
+    "poisson_parameter": {
+      "numerator": "3",
+      "denominator": "100"
+    },
+    "series": "exp((p+q)*t) P = sum(k>=0) x^k R^k/k!; R=(Q+(p+q)I)/(p+q)",
+    "tail_justification": "For k>=L+1, successive Poisson terms have ratio <= x/(L+2)<1; each stochastic matrix entry is between zero and one.",
+    "first_omitted_term": {
+      "numerator": "243",
+      "denominator": "4480000000000000000000"
+    },
+    "entrywise_tail_upper": {
+      "numerator": "243",
+      "denominator": "4466560000000000000000"
+    },
+    "truncated_forward_entry": {
+      "numerator": "4801740064801",
+      "denominator": "3600000000000000000"
+    },
+    "truncated_reverse_entry": {
+      "numerator": "78003870077",
+      "denominator": "450000000000000000"
+    }
+  },
+  "certified_ratio": {
+    "lower": {
+      "numerator": "268090751297969432",
+      "denominator": "34840896593123447"
+    },
+    "upper": {
+      "numerator": "268090751297980367",
+      "denominator": "34840896593112512"
+    },
+    "lower_decimal_for_display_only": "7.6947144738773038320570772939937370",
+    "upper_decimal_for_display_only": "7.6947144738800327142635886918908366",
+    "strict_lower_threshold": 4,
+    "cross_multiplied_positive_gap": {
+      "numerator": "10727263743789637",
+      "denominator": "16749600000000000000000"
+    }
+  },
+  "deductions_without_floating_logs": [
+    "The original bidirectional ring has only simple cycles of length >=3 going once around the seven vertices; their absolute affinity is F=7 log(2).",
+    "The sampled skip-three cycle 0,3,6,2,5,1,4,0 uses seven distinct states and the same forward/reverse transition ratio at every edge by circulant symmetry.",
+    "Its sampled affinity is 7 log(ratio)>7 log(4)=2F.",
+    "Its affinity-based coefficient divided by the original coefficient is >[(4-1)/(4+1)]/[(2-1)/(2+1)]=9/5; the common cot(pi/7) cancels.",
+    "This does not contradict the original-generator finite-lag correlation bound: a bound obtained from sampled-cycle affinities can be substantially looser."
+  ],
+  "formalization": {
+    "lean_runs": 0,
+    "lean_claim": false
+  }
+}

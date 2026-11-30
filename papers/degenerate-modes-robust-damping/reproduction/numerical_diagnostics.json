@@ -1,0 +1,3631 @@
+{
+  "purpose": "Finite-precision reproduction and figure data. Numerical agreement and sampled damping errors do not replace exact certificates.",
+  "model": {
+    "equation": "x'' + diag(b) x' + L x = 0",
+    "first_order_matrix": "[[0,I],[-L,-diag(b)]]",
+    "laplacian_convention": "L_ii=sum_j w_ij; L_ij=-w_ij for i!=j",
+    "edge_rules": {
+      "A_i--B_i": "5/4",
+      "A_i--H_j": "3/(8m), all i,j",
+      "B_i--H_j": "9/(4m), all i,j",
+      "H_i--H_j": "5/m, i<j"
+    },
+    "damping_by_class": {
+      "A": "47/32",
+      "B": "199/64",
+      "H": "15/2"
+    },
+    "exact_laplacian_spectrum": "0, 9/4, 11/2 once each; 1, 33/8, 61/8 each m-1 times",
+    "structural_root_handling": "Remove exactly one root nearest zero.",
+    "homogeneous_optimum": {
+      "beta": "2",
+      "transverse_abscissa": "-1"
+    },
+    "certified_strict_rate_threshold": "9/8"
+  },
+  "runtime_versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "diagnostic_settings": {
+    "m_values": [
+      2,
+      3,
+      8
+    ],
+    "spectrum_matching_absolute_tolerance": 1e-08,
+    "structural_zero_absolute_tolerance": 1e-08,
+    "seed": 20261129,
+    "random_generator": "numpy.random.Generator(PCG64(seed))",
+    "draw_order": "ascending m, then trial, then position_order",
+    "samples_per_m": 12,
+    "node_damping_error_distribution": "independent uniform[-epsilon,+epsilon]",
+    "epsilon_exact": "1/1048576",
+    "sampling_scope": "Only the listed finite samples are checked; no universal perturbation statement is inferred from these samples."
+  },
+  "low_dimensional_blocks": {
+    "cell": {
+      "nonstructural_eigenvalues_real_imag": [
+        [
+          -1.1451484534551337,
+          -0.059040551158726355
+        ],
+        [
+          -1.1451484534551337,
+          0.059040551158726355
+        ],
+        [
+          -1.143914046544865,
+          -1.3522939078061786
+        ],
+        [
+          -1.143914046544865,
+          1.3522939078061786
+        ]
+      ],
+      "transverse_spectral_abscissa": -1.143914046544865
+    },
+    "mean": {
+      "nonstructural_eigenvalues_real_imag": [
+        [
+          -7.155661869841138,
+          0.0
+        ],
+        [
+          -1.3000250768267234,
+          -1.2473365343230083
+        ],
+        [
+          -1.3000250768267234,
+          1.2473365343230083
+        ],
+        [
+          -1.1612064882527162,
+          -0.8925502507243919
+        ],
+        [
+          -1.1612064882527162,
+          0.8925502507243919
+        ]
+      ],
+      "transverse_spectral_abscissa": -1.1612064882527162
+    },
+    "hub": {
+      "nonstructural_eigenvalues_real_imag": [
+        [
+          -6.287222891273055,
+          0.0
+        ],
+        [
+          -1.2127771087269448,
+          0.0
+        ]
+      ],
+      "transverse_spectral_abscissa": -1.2127771087269448
+    }
+  },
+  "cases": [
+    {
+      "exact_model": {
+        "m": 2,
+        "number_of_nodes": 6,
+        "position_order": [
+          "A1",
+          "A2",
+          "B1",
+          "B2",
+          "H1",
+          "H2"
+        ],
+        "state_order": "all positions in position_order, then all velocities",
+        "edge_count": 11,
+        "edges": [
+          {
+            "endpoints": [
+              "A1",
+              "B1"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H1"
+            ],
+            "weight": "3/16"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H1"
+            ],
+            "weight": "9/8"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H2"
+            ],
+            "weight": "3/16"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H2"
+            ],
+            "weight": "9/8"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "B2"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H1"
+            ],
+            "weight": "3/16"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H1"
+            ],
+            "weight": "9/8"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H2"
+            ],
+            "weight": "3/16"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H2"
+            ],
+            "weight": "9/8"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H2"
+            ],
+            "weight": "5/2"
+          }
+        ],
+        "laplacian": [
+          [
+            "13/8",
+            "0",
+            "-5/4",
+            "0",
+            "-3/16",
+            "-3/16"
+          ],
+          [
+            "0",
+            "13/8",
+            "0",
+            "-5/4",
+            "-3/16",
+            "-3/16"
+          ],
+          [
+            "-5/4",
+            "0",
+            "7/2",
+            "0",
+            "-9/8",
+            "-9/8"
+          ],
+          [
+            "0",
+            "-5/4",
+            "0",
+            "7/2",
+            "-9/8",
+            "-9/8"
+          ],
+          [
+            "-3/16",
+            "-3/16",
+            "-9/8",
+            "-9/8",
+            "41/8",
+            "-5/2"
+          ],
+          [
+            "-3/16",
+            "-3/16",
+            "-9/8",
+            "-9/8",
+            "-5/2",
+            "41/8"
+          ]
+        ],
+        "damping_diagonal": [
+          "47/32",
+          "47/32",
+          "199/64",
+          "199/64",
+          "15/2",
+          "15/2"
+        ]
+      },
+      "laplacian_eigenvalues": [
+        -9.372541849682642e-17,
+        0.9999999999999989,
+        2.2500000000000004,
+        4.125,
+        5.500000000000001,
+        7.625
+      ],
+      "laplacian_predicted_multiset_max_error": 1.1102230246251565e-15,
+      "laplacian_slow_eigenvalue_multiplicity_observed": 1,
+      "laplacian_row_sum_infinity_norm": 0.0,
+      "laplacian_symmetry_error": 0.0,
+      "full_j_order": 12,
+      "full_j_transverse_eigenvalues_real_imag": [
+        [
+          -7.155661869841117,
+          0.0
+        ],
+        [
+          -6.287222891273055,
+          0.0
+        ],
+        [
+          -1.3000250768267196,
+          -1.247336534323006
+        ],
+        [
+          -1.3000250768267196,
+          1.247336534323006
+        ],
+        [
+          -1.2127771087269454,
+          0.0
+        ],
+        [
+          -1.1612064882527169,
+          -0.8925502507243924
+        ],
+        [
+          -1.1612064882527169,
+          0.8925502507243924
+        ],
+        [
+          -1.145148453455135,
+          -0.05904055115873949
+        ],
+        [
+          -1.145148453455135,
+          0.05904055115873949
+        ],
+        [
+          -1.1439140465448654,
+          -1.3522939078061786
+        ],
+        [
+          -1.1439140465448654,
+          1.3522939078061786
+        ]
+      ],
+      "structural_zero_modulus": 8.423967976476012e-16,
+      "other_zero_roots_observed": 0,
+      "block_prediction_multiset_max_error": 2.1316282072803006e-14,
+      "transverse_spectral_abscissa": -1.1439140465448654,
+      "spectral_decay_rate": 1.1439140465448654,
+      "relative_rate_improvement_over_homogeneous": 0.1439140465448654,
+      "independent_node_damping_error_trials": [
+        {
+          "trial": 0,
+          "node_damping_errors": [
+            -5.325700778322403e-07,
+            -6.486315236628007e-07,
+            -4.3318489266476604e-07,
+            6.71028697153425e-07,
+            3.766681728105293e-07,
+            2.1686530827532333e-07
+          ],
+          "error_infinity_norm": 6.71028697153425e-07,
+          "minimum_damping": 1.4687493513684764,
+          "structural_zero_modulus": 9.487636955026073e-16,
+          "transverse_spectral_abscissa": -1.143913789082505,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 1,
+          "node_damping_errors": [
+            -7.8824725954384e-08,
+            3.6196927474857195e-08,
+            4.780967687915536e-07,
+            -8.799623255666926e-07,
+            8.287807992432479e-08,
+            4.165335761681087e-07
+          ],
+          "error_infinity_norm": 8.799623255666926e-07,
+          "minimum_damping": 1.4687499211752741,
+          "structural_zero_modulus": 4.2129714718231894e-16,
+          "transverse_spectral_abscissa": -1.1439140577511013,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 2,
+          "node_damping_errors": [
+            -6.871899249276576e-07,
+            8.983164759002394e-07,
+            -7.441556359705576e-07,
+            4.863608198362061e-07,
+            -7.779963746895507e-07,
+            -2.69365350126152e-07
+          ],
+          "error_infinity_norm": 8.983164759002394e-07,
+          "minimum_damping": 1.468749312810075,
+          "structural_zero_modulus": 4.3701359784951643e-16,
+          "transverse_spectral_abscissa": -1.1439141033138176,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 3,
+          "node_damping_errors": [
+            4.3909614125950404e-07,
+            -2.6948800770515062e-08,
+            -7.253057856508057e-08,
+            -6.892890323742879e-07,
+            -6.291178183445858e-07,
+            -4.716113305709903e-07
+          ],
+          "error_infinity_norm": 6.892890323742879e-07,
+          "minimum_damping": 1.4687499730511993,
+          "structural_zero_modulus": 3.7883634848867984e-16,
+          "transverse_spectral_abscissa": -1.1439141702784035,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 4,
+          "node_damping_errors": [
+            -5.887978876489984e-07,
+            6.913582089551585e-07,
+            -7.894364928337494e-07,
+            1.6608502150855622e-07,
+            7.585144309511664e-07,
+            2.6538791019013477e-07
+          ],
+          "error_infinity_norm": 7.894364928337494e-07,
+          "minimum_damping": 1.4687494112021124,
+          "structural_zero_modulus": 1.3404274039153863e-15,
+          "transverse_spectral_abscissa": -1.143914098996749,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 5,
+          "node_damping_errors": [
+            -5.850865435589817e-07,
+            5.814102728720738e-07,
+            8.609706443783168e-07,
+            6.742109639540724e-07,
+            5.198441867446566e-07,
+            -7.780595792601238e-07
+          ],
+          "error_infinity_norm": 8.609706443783168e-07,
+          "minimum_damping": 1.4687494149134563,
+          "structural_zero_modulus": 1.0835667676718367e-16,
+          "transverse_spectral_abscissa": -1.1439139691173557,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 6,
+          "node_damping_errors": [
+            -1.8065420158856827e-07,
+            1.3999049447933993e-07,
+            4.788574628692913e-07,
+            -8.85954294217832e-07,
+            -4.0732251536846626e-07,
+            -5.83383230299836e-07
+          ],
+          "error_infinity_norm": 8.85954294217832e-07,
+          "minimum_damping": 1.4687498193457984,
+          "structural_zero_modulus": 3.527382585927756e-16,
+          "transverse_spectral_abscissa": -1.1439140584208924,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 7,
+          "node_damping_errors": [
+            -4.503890451296529e-07,
+            3.305830362041908e-07,
+            9.383279330479183e-07,
+            9.249729894436322e-07,
+            -7.428890323263043e-07,
+            4.2091401247487555e-07
+          ],
+          "error_infinity_norm": 9.383279330479183e-07,
+          "minimum_damping": 1.4687495496109548,
+          "structural_zero_modulus": 3.798040987024671e-16,
+          "transverse_spectral_abscissa": -1.1439139285867967,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 8,
+          "node_damping_errors": [
+            3.6805571231726465e-07,
+            -4.237430288689462e-07,
+            -3.236031504721014e-07,
+            1.0663020483733341e-07,
+            -3.736422617102327e-07,
+            -7.252594710241662e-07
+          ],
+          "error_infinity_norm": 7.252594710241662e-07,
+          "minimum_damping": 1.4687495762569711,
+          "structural_zero_modulus": 5.301185474029199e-16,
+          "transverse_spectral_abscissa": -1.1439140458022918,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 9,
+          "node_damping_errors": [
+            3.7122220347352774e-07,
+            -2.2521917211447678e-07,
+            -4.088949767740147e-07,
+            -6.098278242615e-07,
+            6.066295073219363e-07,
+            7.465393660148261e-07
+          ],
+          "error_infinity_norm": 7.465393660148261e-07,
+          "minimum_damping": 1.4687497747808278,
+          "structural_zero_modulus": 1.564483140468148e-15,
+          "transverse_spectral_abscissa": -1.1439141277730132,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 10,
+          "node_damping_errors": [
+            5.189907348901324e-07,
+            -6.384662739571153e-07,
+            6.309594390312607e-07,
+            -2.696658108252443e-07,
+            -4.440072641925943e-07,
+            4.988855314319827e-07
+          ],
+          "error_infinity_norm": 6.384662739571153e-07,
+          "minimum_damping": 1.4687493615337261,
+          "structural_zero_modulus": 3.870116345461199e-16,
+          "transverse_spectral_abscissa": -1.1439140036621847,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 11,
+          "node_damping_errors": [
+            -6.591051742708162e-07,
+            6.381596673015228e-07,
+            -7.712905330403114e-07,
+            -8.399401407609637e-07,
+            -4.9778693622097455e-08,
+            4.393379319906078e-07
+          ],
+          "error_infinity_norm": 8.399401407609637e-07,
+          "minimum_damping": 1.4687493408948258,
+          "structural_zero_modulus": 1.0161762981818688e-15,
+          "transverse_spectral_abscissa": -1.1439141226510454,
+          "observed_below_minus_9_over_8": true
+        }
+      ],
+      "sampled_abscissa_min": -1.1439141702784035,
+      "sampled_abscissa_max": -1.143913789082505
+    },
+    {
+      "exact_model": {
+        "m": 3,
+        "number_of_nodes": 9,
+        "position_order": [
+          "A1",
+          "A2",
+          "A3",
+          "B1",
+          "B2",
+          "B3",
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "state_order": "all positions in position_order, then all velocities",
+        "edge_count": 24,
+        "edges": [
+          {
+            "endpoints": [
+              "A1",
+              "B1"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H1"
+            ],
+            "weight": "1/8"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H1"
+            ],
+            "weight": "3/4"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H2"
+            ],
+            "weight": "1/8"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H2"
+            ],
+            "weight": "3/4"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H3"
+            ],
+            "weight": "1/8"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H3"
+            ],
+            "weight": "3/4"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "B2"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H1"
+            ],
+            "weight": "1/8"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H1"
+            ],
+            "weight": "3/4"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H2"
+            ],
+            "weight": "1/8"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H2"
+            ],
+            "weight": "3/4"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H3"
+            ],
+            "weight": "1/8"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H3"
+            ],
+            "weight": "3/4"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "B3"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H1"
+            ],
+            "weight": "1/8"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H1"
+            ],
+            "weight": "3/4"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H2"
+            ],
+            "weight": "1/8"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H2"
+            ],
+            "weight": "3/4"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H3"
+            ],
+            "weight": "1/8"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H3"
+            ],
+            "weight": "3/4"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H2"
+            ],
+            "weight": "5/3"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H3"
+            ],
+            "weight": "5/3"
+          },
+          {
+            "endpoints": [
+              "H2",
+              "H3"
+            ],
+            "weight": "5/3"
+          }
+        ],
+        "laplacian": [
+          [
+            "13/8",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "-1/8",
+            "-1/8",
+            "-1/8"
+          ],
+          [
+            "0",
+            "13/8",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "-1/8",
+            "-1/8",
+            "-1/8"
+          ],
+          [
+            "0",
+            "0",
+            "13/8",
+            "0",
+            "0",
+            "-5/4",
+            "-1/8",
+            "-1/8",
+            "-1/8"
+          ],
+          [
+            "-5/4",
+            "0",
+            "0",
+            "7/2",
+            "0",
+            "0",
+            "-3/4",
+            "-3/4",
+            "-3/4"
+          ],
+          [
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "7/2",
+            "0",
+            "-3/4",
+            "-3/4",
+            "-3/4"
+          ],
+          [
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "7/2",
+            "-3/4",
+            "-3/4",
+            "-3/4"
+          ],
+          [
+            "-1/8",
+            "-1/8",
+            "-1/8",
+            "-3/4",
+            "-3/4",
+            "-3/4",
+            "143/24",
+            "-5/3",
+            "-5/3"
+          ],
+          [
+            "-1/8",
+            "-1/8",
+            "-1/8",
+            "-3/4",
+            "-3/4",
+            "-3/4",
+            "-5/3",
+            "143/24",
+            "-5/3"
+          ],
+          [
+            "-1/8",
+            "-1/8",
+            "-1/8",
+            "-3/4",
+            "-3/4",
+            "-3/4",
+            "-5/3",
+            "-5/3",
+            "143/24"
+          ]
+        ],
+        "damping_diagonal": [
+          "47/32",
+          "47/32",
+          "47/32",
+          "199/64",
+          "199/64",
+          "199/64",
+          "15/2",
+          "15/2",
+          "15/2"
+        ]
+      },
+      "laplacian_eigenvalues": [
+        2.78236135151551e-16,
+        1.0000000000000007,
+        1.0000000000000024,
+        2.250000000000001,
+        4.124999999999997,
+        4.125000000000002,
+        5.499999999999999,
+        7.6249999999999964,
+        7.625
+      ],
+      "laplacian_predicted_multiset_max_error": 3.552713678800501e-15,
+      "laplacian_slow_eigenvalue_multiplicity_observed": 2,
+      "laplacian_row_sum_infinity_norm": 8.881784197001252e-16,
+      "laplacian_symmetry_error": 0.0,
+      "full_j_order": 18,
+      "full_j_transverse_eigenvalues_real_imag": [
+        [
+          -7.155661869841134,
+          0.0
+        ],
+        [
+          -6.287222891273061,
+          0.0
+        ],
+        [
+          -6.287222891273059,
+          0.0
+        ],
+        [
+          -1.300025076826721,
+          -1.2473365343230045
+        ],
+        [
+          -1.300025076826721,
+          1.2473365343230045
+        ],
+        [
+          -1.2127771087269459,
+          0.0
+        ],
+        [
+          -1.2127771087269428,
+          0.0
+        ],
+        [
+          -1.1612064882527213,
+          -0.8925502507243936
+        ],
+        [
+          -1.1612064882527213,
+          0.8925502507243936
+        ],
+        [
+          -1.1451484534551346,
+          -0.05904055115876311
+        ],
+        [
+          -1.1451484534551346,
+          0.05904055115876311
+        ],
+        [
+          -1.1451484534551342,
+          -0.05904055115873417
+        ],
+        [
+          -1.1451484534551342,
+          0.05904055115873417
+        ],
+        [
+          -1.143914046544868,
+          -1.3522939078061802
+        ],
+        [
+          -1.143914046544868,
+          1.3522939078061802
+        ],
+        [
+          -1.1439140465448663,
+          -1.3522939078061795
+        ],
+        [
+          -1.1439140465448663,
+          1.3522939078061795
+        ]
+      ],
+      "structural_zero_modulus": 7.494040010980975e-16,
+      "other_zero_roots_observed": 0,
+      "block_prediction_multiset_max_error": 3.6766050690543405e-14,
+      "transverse_spectral_abscissa": -1.1439140465448663,
+      "spectral_decay_rate": 1.1439140465448663,
+      "relative_rate_improvement_over_homogeneous": 0.14391404654486628,
+      "independent_node_damping_error_trials": [
+        {
+          "trial": 0,
+          "node_damping_errors": [
+            -1.4051440870450095e-07,
+            -3.2427269105124777e-07,
+            -6.114225650670721e-07,
+            -1.8915274018263016e-07,
+            5.524062848227645e-07,
+            -2.582472077003613e-07,
+            7.848103034718794e-07,
+            2.7102660721031223e-07,
+            8.235774557397356e-07
+          ],
+          "error_infinity_norm": 8.235774557397356e-07,
+          "minimum_damping": 1.468749388577435,
+          "structural_zero_modulus": 4.4042965108479656e-16,
+          "transverse_spectral_abscissa": -1.143913865215466,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 1,
+          "node_damping_errors": [
+            2.1930967665572898e-07,
+            -8.177532983518901e-07,
+            -1.0147659613767294e-07,
+            -8.021768537261483e-07,
+            -8.007957154926924e-07,
+            -3.765630576327544e-08,
+            4.467751348272415e-07,
+            1.1070261819926982e-07,
+            -2.8651173778498656e-07
+          ],
+          "error_infinity_norm": 8.177532983518901e-07,
+          "minimum_damping": 1.4687491822467016,
+          "structural_zero_modulus": 4.270134826800456e-17,
+          "transverse_spectral_abscissa": -1.1439139159177896,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 2,
+          "node_damping_errors": [
+            -8.46456170542149e-07,
+            -6.228351941282543e-07,
+            -2.734590925833781e-07,
+            8.038275871283122e-07,
+            1.451093191272969e-07,
+            2.2671034780702952e-07,
+            -3.5225579158171855e-07,
+            -4.943682574684721e-07,
+            2.2737224782721953e-07
+          ],
+          "error_infinity_norm": 8.46456170542149e-07,
+          "minimum_damping": 1.4687491535438295,
+          "structural_zero_modulus": 1.3409654667981632e-16,
+          "transverse_spectral_abscissa": -1.1439136851996543,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 3,
+          "node_damping_errors": [
+            4.855732004150521e-07,
+            -7.992841939849268e-07,
+            6.686102562917141e-07,
+            -8.708200115483035e-07,
+            -1.3576678277232255e-07,
+            3.487720292137475e-07,
+            2.647614330335321e-07,
+            -7.725209824420219e-07,
+            -4.6289445290239845e-07
+          ],
+          "error_infinity_norm": 8.708200115483035e-07,
+          "minimum_damping": 1.468749200715806,
+          "structural_zero_modulus": 1.0554220503952394e-15,
+          "transverse_spectral_abscissa": -1.1439139594227261,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 4,
+          "node_damping_errors": [
+            8.380687431003553e-07,
+            -8.753395406967741e-07,
+            8.682936231508943e-08,
+            -3.774267458478693e-07,
+            5.726122034369789e-07,
+            -6.036703171722402e-07,
+            7.459425099064617e-07,
+            3.202194497443326e-07,
+            -7.321727244570006e-07
+          ],
+          "error_infinity_norm": 8.753395406967741e-07,
+          "minimum_damping": 1.4687491246604594,
+          "structural_zero_modulus": 2.987371602899679e-16,
+          "transverse_spectral_abscissa": -1.1439138370295914,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 5,
+          "node_damping_errors": [
+            6.452934603995573e-08,
+            -7.925624961641374e-07,
+            5.105558336477824e-07,
+            -3.8392836624670494e-07,
+            -2.933333728537719e-07,
+            7.767142202018365e-07,
+            -6.612155887046219e-07,
+            5.975159681002528e-07,
+            -6.326826304588151e-08
+          ],
+          "error_infinity_norm": 7.925624961641374e-07,
+          "minimum_damping": 1.468749207437504,
+          "structural_zero_modulus": 4.246841271449196e-16,
+          "transverse_spectral_abscissa": -1.1439139397724283,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 6,
+          "node_damping_errors": [
+            8.058799418862539e-07,
+            9.484337938777698e-07,
+            -6.250461707987812e-08,
+            -5.432103878905567e-07,
+            -3.7635522638138623e-07,
+            7.47665302249797e-07,
+            7.899698358194447e-07,
+            2.642604861919493e-07,
+            -6.876232531788975e-07
+          ],
+          "error_infinity_norm": 9.484337938777698e-07,
+          "minimum_damping": 1.468749937495383,
+          "structural_zero_modulus": 1.6311828123805244e-15,
+          "transverse_spectral_abscissa": -1.1439141168582003,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 7,
+          "node_damping_errors": [
+            1.0066405718383633e-07,
+            3.6906325561330416e-07,
+            -4.5306264704161714e-07,
+            -1.1005228886847024e-07,
+            5.95130501691764e-07,
+            -6.433232307393781e-07,
+            3.5451876456192297e-07,
+            1.5611233375683816e-07,
+            7.215189948414631e-07
+          ],
+          "error_infinity_norm": 7.215189948414631e-07,
+          "minimum_damping": 1.468749546937353,
+          "structural_zero_modulus": 7.006996437153065e-16,
+          "transverse_spectral_abscissa": -1.1439139941374135,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 8,
+          "node_damping_errors": [
+            -8.979599600171106e-07,
+            3.463934911701225e-07,
+            7.759872822640732e-07,
+            -7.821355877242404e-07,
+            -4.925075780402617e-07,
+            2.7176581799392145e-07,
+            6.515348328553722e-07,
+            -5.753388790038967e-07,
+            -7.297231360219232e-07
+          ],
+          "error_infinity_norm": 8.979599600171106e-07,
+          "minimum_damping": 1.46874910204004,
+          "structural_zero_modulus": 8.116922579715051e-16,
+          "transverse_spectral_abscissa": -1.143913943091802,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 9,
+          "node_damping_errors": [
+            -5.589477510617942e-07,
+            6.90785564705423e-08,
+            -7.930978099054241e-07,
+            8.383105887849585e-07,
+            -8.374531386897089e-07,
+            8.828257806068499e-07,
+            4.411136775520523e-08,
+            8.957863189139616e-07,
+            3.344832077049327e-08
+          ],
+          "error_infinity_norm": 8.957863189139616e-07,
+          "minimum_damping": 1.4687492069021901,
+          "structural_zero_modulus": 5.124930268253598e-16,
+          "transverse_spectral_abscissa": -1.1439136777423449,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 10,
+          "node_damping_errors": [
+            7.476618556850401e-07,
+            4.4401513424879746e-07,
+            2.868646784346913e-07,
+            1.261880034994919e-07,
+            5.638506378656427e-07,
+            -7.735809983729958e-07,
+            4.11593594650461e-07,
+            5.469791459644962e-07,
+            -9.213731732301719e-07
+          ],
+          "error_infinity_norm": 9.213731732301719e-07,
+          "minimum_damping": 1.4687502868646785,
+          "structural_zero_modulus": 6.415018940295601e-16,
+          "transverse_spectral_abscissa": -1.1439142372682611,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 11,
+          "node_damping_errors": [
+            7.975178777402019e-07,
+            5.470754875403578e-07,
+            -1.875450952937863e-08,
+            2.3219897532867469e-07,
+            7.812026639093528e-07,
+            6.181193964223483e-07,
+            -6.013973155229361e-07,
+            -9.324523274953022e-07,
+            -3.4616719549465673e-07
+          ],
+          "error_infinity_norm": 9.324523274953022e-07,
+          "minimum_damping": 1.4687499812454905,
+          "structural_zero_modulus": 1.3949098487213644e-15,
+          "transverse_spectral_abscissa": -1.1439140736810653,
+          "observed_below_minus_9_over_8": true
+        }
+      ],
+      "sampled_abscissa_min": -1.1439142372682611,
+      "sampled_abscissa_max": -1.1439136777423449
+    },
+    {
+      "exact_model": {
+        "m": 8,
+        "number_of_nodes": 24,
+        "position_order": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7",
+          "A8",
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "B5",
+          "B6",
+          "B7",
+          "B8",
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "H5",
+          "H6",
+          "H7",
+          "H8"
+        ],
+        "state_order": "all positions in position_order, then all velocities",
+        "edge_count": 164,
+        "edges": [
+          {
+            "endpoints": [
+              "A1",
+              "B1"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H1"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H1"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H2"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H2"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H3"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H3"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H4"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H4"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H5"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H5"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H6"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H6"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H7"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H7"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A1",
+              "H8"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B1",
+              "H8"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "B2"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H1"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H1"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H2"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H2"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H3"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H3"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H4"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H4"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H5"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H5"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H6"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H6"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H7"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H7"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A2",
+              "H8"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B2",
+              "H8"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "B3"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H1"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H1"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H2"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H2"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H3"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H3"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H4"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H4"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H5"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H5"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H6"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H6"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H7"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H7"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A3",
+              "H8"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B3",
+              "H8"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A4",
+              "B4"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A4",
+              "H1"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B4",
+              "H1"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A4",
+              "H2"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B4",
+              "H2"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A4",
+              "H3"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B4",
+              "H3"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A4",
+              "H4"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B4",
+              "H4"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A4",
+              "H5"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B4",
+              "H5"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A4",
+              "H6"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B4",
+              "H6"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A4",
+              "H7"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B4",
+              "H7"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A4",
+              "H8"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B4",
+              "H8"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A5",
+              "B5"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A5",
+              "H1"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B5",
+              "H1"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A5",
+              "H2"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B5",
+              "H2"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A5",
+              "H3"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B5",
+              "H3"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A5",
+              "H4"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B5",
+              "H4"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A5",
+              "H5"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B5",
+              "H5"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A5",
+              "H6"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B5",
+              "H6"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A5",
+              "H7"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B5",
+              "H7"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A5",
+              "H8"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B5",
+              "H8"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A6",
+              "B6"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A6",
+              "H1"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B6",
+              "H1"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A6",
+              "H2"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B6",
+              "H2"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A6",
+              "H3"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B6",
+              "H3"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A6",
+              "H4"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B6",
+              "H4"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A6",
+              "H5"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B6",
+              "H5"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A6",
+              "H6"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B6",
+              "H6"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A6",
+              "H7"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B6",
+              "H7"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A6",
+              "H8"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B6",
+              "H8"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A7",
+              "B7"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A7",
+              "H1"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B7",
+              "H1"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A7",
+              "H2"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B7",
+              "H2"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A7",
+              "H3"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B7",
+              "H3"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A7",
+              "H4"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B7",
+              "H4"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A7",
+              "H5"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B7",
+              "H5"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A7",
+              "H6"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B7",
+              "H6"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A7",
+              "H7"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B7",
+              "H7"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A7",
+              "H8"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B7",
+              "H8"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A8",
+              "B8"
+            ],
+            "weight": "5/4"
+          },
+          {
+            "endpoints": [
+              "A8",
+              "H1"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B8",
+              "H1"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A8",
+              "H2"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B8",
+              "H2"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A8",
+              "H3"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B8",
+              "H3"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A8",
+              "H4"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B8",
+              "H4"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A8",
+              "H5"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B8",
+              "H5"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A8",
+              "H6"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B8",
+              "H6"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A8",
+              "H7"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B8",
+              "H7"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "A8",
+              "H8"
+            ],
+            "weight": "3/64"
+          },
+          {
+            "endpoints": [
+              "B8",
+              "H8"
+            ],
+            "weight": "9/32"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H2"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H3"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H4"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H5"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H6"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H7"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H1",
+              "H8"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H2",
+              "H3"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H2",
+              "H4"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H2",
+              "H5"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H2",
+              "H6"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H2",
+              "H7"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H2",
+              "H8"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H3",
+              "H4"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H3",
+              "H5"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H3",
+              "H6"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H3",
+              "H7"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H3",
+              "H8"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H4",
+              "H5"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H4",
+              "H6"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H4",
+              "H7"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H4",
+              "H8"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H5",
+              "H6"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H5",
+              "H7"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H5",
+              "H8"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H6",
+              "H7"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H6",
+              "H8"
+            ],
+            "weight": "5/8"
+          },
+          {
+            "endpoints": [
+              "H7",
+              "H8"
+            ],
+            "weight": "5/8"
+          }
+        ],
+        "laplacian": [
+          [
+            "13/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64"
+          ],
+          [
+            "0",
+            "13/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64"
+          ],
+          [
+            "0",
+            "0",
+            "13/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "13/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "13/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "13/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "13/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "13/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64"
+          ],
+          [
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "7/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32"
+          ],
+          [
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "7/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32"
+          ],
+          [
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "7/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "7/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "7/2",
+            "0",
+            "0",
+            "0",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "7/2",
+            "0",
+            "0",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "7/2",
+            "0",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-5/4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "7/2",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32"
+          ],
+          [
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "7",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8"
+          ],
+          [
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-5/8",
+            "7",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8"
+          ],
+          [
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-5/8",
+            "-5/8",
+            "7",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8"
+          ],
+          [
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "7",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8"
+          ],
+          [
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "7",
+            "-5/8",
+            "-5/8",
+            "-5/8"
+          ],
+          [
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "7",
+            "-5/8",
+            "-5/8"
+          ],
+          [
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "7",
+            "-5/8"
+          ],
+          [
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-3/64",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-9/32",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "-5/8",
+            "7"
+          ]
+        ],
+        "damping_diagonal": [
+          "47/32",
+          "47/32",
+          "47/32",
+          "47/32",
+          "47/32",
+          "47/32",
+          "47/32",
+          "47/32",
+          "199/64",
+          "199/64",
+          "199/64",
+          "199/64",
+          "199/64",
+          "199/64",
+          "199/64",
+          "199/64",
+          "15/2",
+          "15/2",
+          "15/2",
+          "15/2",
+          "15/2",
+          "15/2",
+          "15/2",
+          "15/2"
+        ]
+      },
+      "laplacian_eigenvalues": [
+        -1.2742553252325714e-15,
+        0.9999999999999976,
+        0.9999999999999991,
+        1.0,
+        1.0000000000000009,
+        1.000000000000001,
+        1.0000000000000027,
+        1.0000000000000029,
+        2.2499999999999996,
+        4.124999999999999,
+        4.125,
+        4.125000000000001,
+        4.125000000000002,
+        4.125000000000003,
+        4.125000000000004,
+        4.125000000000005,
+        5.500000000000002,
+        7.6249999999999964,
+        7.624999999999998,
+        7.624999999999998,
+        7.625,
+        7.625000000000003,
+        7.625000000000004,
+        7.625000000000005
+      ],
+      "laplacian_predicted_multiset_max_error": 5.329070518200751e-15,
+      "laplacian_slow_eigenvalue_multiplicity_observed": 7,
+      "laplacian_row_sum_infinity_norm": 0.0,
+      "laplacian_symmetry_error": 0.0,
+      "full_j_order": 48,
+      "full_j_transverse_eigenvalues_real_imag": [
+        [
+          -7.155661869841121,
+          0.0
+        ],
+        [
+          -6.287222891273068,
+          0.0
+        ],
+        [
+          -6.287222891273067,
+          0.0
+        ],
+        [
+          -6.287222891273058,
+          0.0
+        ],
+        [
+          -6.287222891273056,
+          0.0
+        ],
+        [
+          -6.287222891273054,
+          0.0
+        ],
+        [
+          -6.2872228912730534,
+          0.0
+        ],
+        [
+          -6.28722289127305,
+          0.0
+        ],
+        [
+          -1.3000250768267176,
+          -1.247336534323006
+        ],
+        [
+          -1.3000250768267176,
+          1.247336534323006
+        ],
+        [
+          -1.212777108726948,
+          0.0
+        ],
+        [
+          -1.2127771087269459,
+          0.0
+        ],
+        [
+          -1.2127771087269452,
+          0.0
+        ],
+        [
+          -1.2127771087269452,
+          0.0
+        ],
+        [
+          -1.212777108726945,
+          0.0
+        ],
+        [
+          -1.2127771087269448,
+          0.0
+        ],
+        [
+          -1.212777108726944,
+          0.0
+        ],
+        [
+          -1.1612064882527173,
+          -0.8925502507243922
+        ],
+        [
+          -1.1612064882527173,
+          0.8925502507243922
+        ],
+        [
+          -1.1451484534551457,
+          -0.059040551158746214
+        ],
+        [
+          -1.1451484534551457,
+          0.059040551158746214
+        ],
+        [
+          -1.1451484534551384,
+          -0.05904055115874092
+        ],
+        [
+          -1.1451484534551384,
+          0.05904055115874092
+        ],
+        [
+          -1.1451484534551342,
+          -0.0590405511587551
+        ],
+        [
+          -1.1451484534551342,
+          0.0590405511587551
+        ],
+        [
+          -1.145148453455134,
+          -0.05904055115871653
+        ],
+        [
+          -1.145148453455134,
+          0.05904055115871653
+        ],
+        [
+          -1.1451484534551315,
+          -0.059040551158727146
+        ],
+        [
+          -1.1451484534551315,
+          0.059040551158727146
+        ],
+        [
+          -1.1451484534551288,
+          -0.05904055115874043
+        ],
+        [
+          -1.1451484534551288,
+          0.05904055115874043
+        ],
+        [
+          -1.1451484534551217,
+          -0.05904055115874564
+        ],
+        [
+          -1.1451484534551217,
+          0.05904055115874564
+        ],
+        [
+          -1.1439140465448685,
+          -1.352293907806179
+        ],
+        [
+          -1.1439140465448685,
+          1.352293907806179
+        ],
+        [
+          -1.1439140465448672,
+          -1.3522939078061786
+        ],
+        [
+          -1.1439140465448672,
+          1.3522939078061786
+        ],
+        [
+          -1.1439140465448667,
+          -1.3522939078061798
+        ],
+        [
+          -1.1439140465448667,
+          1.3522939078061798
+        ],
+        [
+          -1.1439140465448663,
+          -1.3522939078061793
+        ],
+        [
+          -1.1439140465448663,
+          1.3522939078061793
+        ],
+        [
+          -1.1439140465448658,
+          -1.3522939078061804
+        ],
+        [
+          -1.1439140465448658,
+          1.3522939078061804
+        ],
+        [
+          -1.1439140465448654,
+          -1.3522939078061764
+        ],
+        [
+          -1.1439140465448654,
+          1.3522939078061764
+        ],
+        [
+          -1.1439140465448643,
+          -1.3522939078061786
+        ],
+        [
+          -1.1439140465448643,
+          1.3522939078061786
+        ]
+      ],
+      "structural_zero_modulus": 1.1665269220990486e-15,
+      "other_zero_roots_observed": 0,
+      "block_prediction_multiset_max_error": 2.8751267327310875e-14,
+      "transverse_spectral_abscissa": -1.1439140465448643,
+      "spectral_decay_rate": 1.1439140465448643,
+      "relative_rate_improvement_over_homogeneous": 0.14391404654486428,
+      "independent_node_damping_error_trials": [
+        {
+          "trial": 0,
+          "node_damping_errors": [
+            -8.418352337730035e-07,
+            -2.3727876323077305e-07,
+            -5.143578867915053e-07,
+            4.836594432957505e-07,
+            7.834252324299218e-07,
+            3.5659299684572736e-07,
+            -7.231625138175536e-07,
+            -4.4980407301578803e-07,
+            4.5718526133572134e-07,
+            -2.274109529985348e-07,
+            -4.573358040773226e-07,
+            -7.058789226276653e-07,
+            -6.090456745490752e-07,
+            -7.422762378259397e-07,
+            -7.567947096102685e-07,
+            1.7062754220883774e-07,
+            3.3609149526937216e-07,
+            2.3699584982030344e-07,
+            2.406601934718827e-07,
+            4.736859219103483e-07,
+            -5.379481976678029e-07,
+            4.805833900428639e-07,
+            4.571315208193941e-07,
+            -7.087465907373434e-08
+          ],
+          "error_infinity_norm": 8.418352337730035e-07,
+          "minimum_damping": 1.4687491581647663,
+          "structural_zero_modulus": 9.043472321201091e-16,
+          "transverse_spectral_abscissa": -1.1439136932334584,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 1,
+          "node_damping_errors": [
+            -1.6382567316665106e-07,
+            -2.456245295339329e-08,
+            8.049693155704016e-07,
+            -1.7531383295219953e-07,
+            -4.773303060770331e-08,
+            -1.343951677147608e-07,
+            2.579794244429779e-07,
+            4.137767805793352e-08,
+            9.459816356343357e-07,
+            -6.227677261174371e-07,
+            5.6444086189242665e-08,
+            6.309808486260681e-07,
+            -5.930158543591083e-07,
+            -5.652319026432061e-07,
+            5.482902992785459e-07,
+            9.254242662869445e-09,
+            8.342521851879385e-07,
+            6.117151629368809e-07,
+            1.8094441054844006e-07,
+            3.6676670703823175e-07,
+            -7.451989612425805e-07,
+            -6.777741172220623e-07,
+            9.036642046057019e-07,
+            3.9152594386239533e-07
+          ],
+          "error_infinity_norm": 9.459816356343357e-07,
+          "minimum_damping": 1.468749824686167,
+          "structural_zero_modulus": 1.458475444806079e-16,
+          "transverse_spectral_abscissa": -1.1439138985133654,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 2,
+          "node_damping_errors": [
+            5.558961689572039e-07,
+            2.97664696955714e-07,
+            -9.512374605201204e-07,
+            2.733567720471555e-07,
+            2.6499147346659476e-07,
+            3.444998504726784e-07,
+            -8.887031607301692e-07,
+            -8.286578080337386e-07,
+            -4.945465242388498e-07,
+            -7.811520727166939e-07,
+            -7.43724361237037e-08,
+            2.925284336012124e-07,
+            -4.659850347787604e-07,
+            -1.3706214845211214e-07,
+            -8.484825321546991e-07,
+            9.273542101036255e-07,
+            -1.85607083479608e-07,
+            4.338434092428683e-07,
+            6.283589574880628e-07,
+            -7.864920392339514e-07,
+            -5.028097971764651e-07,
+            8.347187632871637e-07,
+            5.656675117676661e-07,
+            9.159767253745501e-07
+          ],
+          "error_infinity_norm": 9.512374605201204e-07,
+          "minimum_damping": 1.4687490487625394,
+          "structural_zero_modulus": 4.078839332476732e-16,
+          "transverse_spectral_abscissa": -1.1439136539648058,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 3,
+          "node_damping_errors": [
+            7.431453493707741e-07,
+            5.608834822065507e-07,
+            -1.6463805554429486e-07,
+            -5.549209375784032e-07,
+            2.0634235638019747e-07,
+            -3.321700350908718e-07,
+            -5.783973006958276e-07,
+            -7.429512259441952e-07,
+            -2.767770836190547e-07,
+            7.147946919469094e-07,
+            9.150028566875552e-07,
+            8.057249339454089e-07,
+            7.305822986779078e-07,
+            -2.1796502771556893e-07,
+            3.706765228493128e-07,
+            -4.822875580192071e-07,
+            -9.152213686765379e-07,
+            -2.5107781610173015e-07,
+            -8.709020452082173e-08,
+            -6.513918853619142e-08,
+            1.4620843389119488e-07,
+            -9.246799161916781e-07,
+            5.511809304116571e-07,
+            5.565707718570765e-07
+          ],
+          "error_infinity_norm": 9.246799161916781e-07,
+          "minimum_damping": 1.4687492570487741,
+          "structural_zero_modulus": 1.6733204653598926e-15,
+          "transverse_spectral_abscissa": -1.1439137750240493,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 4,
+          "node_damping_errors": [
+            -7.748448300562326e-07,
+            -8.774035454018516e-07,
+            4.5163328842870105e-07,
+            -4.366317672769653e-07,
+            1.5454385021253814e-07,
+            -1.3401238981254585e-07,
+            -7.554455868861413e-07,
+            -4.805389533700736e-07,
+            -2.855779137791139e-07,
+            -3.298995303224684e-07,
+            -2.7465972588209334e-07,
+            3.745849194770132e-07,
+            -5.495322140780941e-07,
+            4.898147611745754e-07,
+            7.839878449151742e-07,
+            -5.682728469482577e-07,
+            -1.7320772175530314e-07,
+            6.192692906151197e-07,
+            -9.521634219668057e-07,
+            -7.675462939824282e-08,
+            -7.044539260708318e-07,
+            4.86056830251781e-07,
+            -3.02405426850484e-07,
+            8.916322331230245e-07
+          ],
+          "error_infinity_norm": 9.521634219668057e-07,
+          "minimum_damping": 1.4687491225964546,
+          "structural_zero_modulus": 3.0653346061498654e-16,
+          "transverse_spectral_abscissa": -1.1439136866885748,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 5,
+          "node_damping_errors": [
+            -7.587875218471574e-07,
+            -9.041584243794417e-07,
+            5.270569503196437e-07,
+            -7.013159217742544e-07,
+            -9.241065891129477e-07,
+            -2.8712567602940553e-07,
+            -7.198993268061318e-07,
+            6.194913026238848e-07,
+            5.535854699486568e-07,
+            -9.115197768515305e-07,
+            4.1930217887778386e-07,
+            -2.6788923340581817e-07,
+            -2.3849194553024668e-08,
+            -3.623425876202584e-07,
+            -8.45515103452712e-07,
+            -6.726378834987855e-07,
+            -2.0963027018264823e-07,
+            4.7115971108245093e-07,
+            -2.114268980936837e-07,
+            5.25620525058031e-07,
+            3.079924853650835e-07,
+            6.933631067717851e-07,
+            -8.929632307539362e-07,
+            9.326023572205756e-08
+          ],
+          "error_infinity_norm": 9.241065891129477e-07,
+          "minimum_damping": 1.468749075893411,
+          "structural_zero_modulus": 6.569120647027196e-16,
+          "transverse_spectral_abscissa": -1.1439136912509809,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 6,
+          "node_damping_errors": [
+            4.0263765216086634e-07,
+            4.3789578140456445e-07,
+            -5.338498110508095e-07,
+            3.048880277170201e-07,
+            -7.95942882396793e-07,
+            2.0270577690785454e-07,
+            -1.7636022089826428e-08,
+            2.0122651247658934e-07,
+            -6.496879717812998e-07,
+            -3.481354532178057e-07,
+            7.196819746408964e-07,
+            3.586641470462839e-07,
+            3.082697266173125e-07,
+            2.7000198894537873e-07,
+            4.804590072421897e-07,
+            8.674333424066141e-07,
+            4.8640761946964834e-08,
+            7.565518990390128e-07,
+            -4.0248912319989384e-08,
+            6.755898912807533e-07,
+            -2.4486079209782897e-09,
+            -2.513215770101956e-07,
+            -6.234718625666414e-07,
+            -8.232117964263316e-07
+          ],
+          "error_infinity_norm": 8.674333424066141e-07,
+          "minimum_damping": 1.4687492040571175,
+          "structural_zero_modulus": 9.642437605598494e-16,
+          "transverse_spectral_abscissa": -1.1439137557027708,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 7,
+          "node_damping_errors": [
+            1.9971121841646747e-07,
+            7.68994315579477e-07,
+            3.089534891291887e-07,
+            -3.583977968906957e-07,
+            -2.5730213119708663e-07,
+            1.5559166446172982e-07,
+            1.6757089456731045e-07,
+            2.2038535109927539e-07,
+            6.538144874503383e-07,
+            -6.331458475150415e-07,
+            3.9210521341685835e-07,
+            8.094579922128286e-08,
+            4.205653324342131e-07,
+            -7.327057405722572e-07,
+            6.619849946222465e-07,
+            -8.353369750557886e-07,
+            -6.678402266744813e-07,
+            -7.469910258550801e-07,
+            -1.1913944593832393e-07,
+            -2.2733101083336032e-07,
+            -6.611955342855418e-08,
+            4.941416805907213e-09,
+            9.408448117387362e-07,
+            -1.582262742050269e-07
+          ],
+          "error_infinity_norm": 9.408448117387362e-07,
+          "minimum_damping": 1.468749641602203,
+          "structural_zero_modulus": 7.584791455957949e-16,
+          "transverse_spectral_abscissa": -1.1439139273152321,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 8,
+          "node_damping_errors": [
+            4.006545335641258e-07,
+            -1.235154369330492e-07,
+            -3.8022242639093325e-07,
+            -4.800939805620737e-07,
+            4.678740943827647e-07,
+            4.505704114691327e-07,
+            9.058875665772723e-07,
+            -4.4357963708916505e-07,
+            -7.453882908719766e-07,
+            -1.9553220048657828e-07,
+            7.800776072503261e-07,
+            -1.6671200419260508e-07,
+            -8.62194804200366e-07,
+            9.096294843994412e-07,
+            2.9877393427669146e-07,
+            -5.041017498299323e-07,
+            1.196351743664942e-07,
+            1.7284748248416587e-07,
+            5.891517553368841e-07,
+            -5.816484006716708e-07,
+            -6.137361335793829e-07,
+            5.578939729713735e-07,
+            -7.641041886419654e-07,
+            6.198652526064438e-07
+          ],
+          "error_infinity_norm": 9.096294843994412e-07,
+          "minimum_damping": 1.4687495199060194,
+          "structural_zero_modulus": 6.487105826753785e-16,
+          "transverse_spectral_abscissa": -1.1439138561145343,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 9,
+          "node_damping_errors": [
+            -3.2243185980377045e-08,
+            -3.9368150276645487e-07,
+            -1.073419243061618e-07,
+            7.883075156248259e-07,
+            3.6142240310769696e-08,
+            -3.588217515641831e-07,
+            -1.5464303663659356e-07,
+            -3.6094210670378344e-07,
+            -8.302247158409863e-07,
+            3.163058147660161e-07,
+            -4.214836881848027e-07,
+            -5.812421989770172e-07,
+            -9.217753605989802e-07,
+            1.767458633437253e-07,
+            -8.467493538102097e-07,
+            -2.6508906800544066e-07,
+            -6.717587597444919e-07,
+            -6.726348912985003e-07,
+            7.148904917844913e-07,
+            -9.385117997788306e-07,
+            -4.3489104051999306e-08,
+            9.65179552069353e-08,
+            8.731940508983616e-07,
+            -7.334148515714023e-07
+          ],
+          "error_infinity_norm": 9.385117997788306e-07,
+          "minimum_damping": 1.4687496063184973,
+          "structural_zero_modulus": 2.677985622040056e-16,
+          "transverse_spectral_abscissa": -1.1439138624143173,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 10,
+          "node_damping_errors": [
+            -1.3402676997524697e-07,
+            -1.1308166470120628e-07,
+            -7.869577456528233e-07,
+            -8.39551227293441e-07,
+            -1.5628376419602403e-07,
+            -6.601576397732039e-07,
+            -3.434609642541006e-07,
+            4.924365839820665e-07,
+            -4.629285279818828e-07,
+            -2.728428905323239e-07,
+            -1.0649419100413051e-07,
+            3.576310996382472e-07,
+            -3.693305027158126e-07,
+            5.418136024928339e-07,
+            9.375130253956e-09,
+            -4.601127001604784e-07,
+            6.294207472409229e-07,
+            8.58916326969488e-07,
+            -1.9108527584975193e-07,
+            7.705698710635516e-08,
+            2.91486234482929e-07,
+            6.951726019688398e-07,
+            -4.89536678781818e-07,
+            9.118803799498206e-07
+          ],
+          "error_infinity_norm": 9.118803799498206e-07,
+          "minimum_damping": 1.4687491604487728,
+          "structural_zero_modulus": 7.774854060989952e-17,
+          "transverse_spectral_abscissa": -1.1439136982409066,
+          "observed_below_minus_9_over_8": true
+        },
+        {
+          "trial": 11,
+          "node_damping_errors": [
+            5.779649380017952e-07,
+            7.836866881193944e-07,
+            8.944729902144545e-07,
+            -6.746244843931071e-07,
+            3.2790820089575297e-07,
+            -4.543476293598174e-07,
+            -5.174834919439501e-07,
+            4.805846572269708e-07,
+            8.76518642048308e-07,
+            -5.187206441510297e-07,
+            7.226141807347179e-08,
+            8.940303351236999e-07,
+            -2.10248069541197e-07,
+            -7.199226175724468e-07,
+            -8.999977222248276e-07,
+            8.945738442637964e-07,
+            -4.140945452389971e-07,
+            -9.46165701272771e-07,
+            5.532848683273738e-07,
+            -8.380150653870989e-07,
+            -7.829830053420074e-07,
+            1.635357288099416e-07,
+            2.3963303842602855e-07,
+            -1.6242250220440431e-09
+          ],
+          "error_infinity_norm": 9.46165701272771e-07,
+          "minimum_damping": 1.4687493253755155,
+          "structural_zero_modulus": 2.572581518603613e-16,
+          "transverse_spectral_abscissa": -1.1439137520545266,
+          "observed_below_minus_9_over_8": true
+        }
+      ],
+      "sampled_abscissa_min": -1.1439139273152321,
+      "sampled_abscissa_max": -1.1439136539648058
+    }
+  ],
+  "figures": [
+    "figures/network_m3.png",
+    "figures/network_m3.svg",
+    "figures/spectrum_and_bound.png",
+    "figures/spectrum_and_bound.svg"
+  ]
+}

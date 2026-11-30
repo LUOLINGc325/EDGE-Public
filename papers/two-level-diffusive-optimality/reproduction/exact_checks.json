@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "status": "all_exact_checks_passed",
+  "arithmetic": "Python integers and fractions.Fraction; no tolerance-based acceptance",
+  "scope_note": "Finite checks and enumerations support the mathematical proof; they do not establish the all-dimensional or all-protocol theorem by themselves.",
+  "script_sha256": "a000cc2b3d1df8e5a674d61ac7bf5348d87fc38d979a7d99c13966e6578bb5c1",
+  "python_version": "3.12.14",
+  "elapsed_seconds": 1.052218,
+  "checks": {
+    "structural": {
+      "maximum_cells": 9,
+      "leftmost_rightmost_comparisons": 1022,
+      "reverse_coefficient_checks": 1022,
+      "adjacent_tie_checks": 7172,
+      "passed": true
+    },
+    "partial_averages": {
+      "seed": 20261129,
+      "exact_trials": 3000,
+      "cells": [
+        2,
+        10
+      ],
+      "initial_values": "rational; includes negative values and ties",
+      "alpha_values": [
+        "0",
+        "1/7",
+        "1/3",
+        "1/2"
+      ],
+      "strict_value_increase": 1737,
+      "value_unchanged": 1263,
+      "same_group": 1252,
+      "cross_group": 1748,
+      "energy_increasing": 653,
+      "full_average": 755,
+      "strictly_partial": 1514,
+      "identity": 731,
+      "passed": true
+    },
+    "repeated_pair_search": {
+      "N": 2,
+      "maximum_depth": 6,
+      "operations": "all distinct-cell pairs; repeated, same-group and energy-increasing steps allowed",
+      "symmetry": "permutations within A and within B only",
+      "levels": [
+        {
+          "depth": 0,
+          "states_up_to_depth": 1,
+          "minimum_B_total": "2"
+        },
+        {
+          "depth": 1,
+          "states_up_to_depth": 2,
+          "minimum_B_total": "3/2"
+        },
+        {
+          "depth": 2,
+          "states_up_to_depth": 7,
+          "minimum_B_total": "1"
+        },
+        {
+          "depth": 3,
+          "states_up_to_depth": 19,
+          "minimum_B_total": "7/8"
+        },
+        {
+          "depth": 4,
+          "states_up_to_depth": 51,
+          "minimum_B_total": "3/4"
+        },
+        {
+          "depth": 5,
+          "states_up_to_depth": 120,
+          "minimum_B_total": "3/4"
+        },
+        {
+          "depth": 6,
+          "states_up_to_depth": 259,
+          "minimum_B_total": "3/4"
+        }
+      ],
+      "grid_B_total": "3/4",
+      "passed": true,
+      "limit": "Finite-depth enumeration is not an all-protocol proof."
+    },
+    "reduced_word_searches": [
+      {
+        "initial_vector": [
+          0,
+          1,
+          3,
+          7
+        ],
+        "maximum_depth": 6,
+        "layer_nodes": [
+          1,
+          3,
+          5,
+          8,
+          9,
+          9,
+          8
+        ],
+        "total_nodes": 43,
+        "binary_targets": 16,
+        "minimum_values_by_Bmask": [
+          "0",
+          "0",
+          "1/2",
+          "1",
+          "1",
+          "2",
+          "9/4",
+          "4",
+          "3/2",
+          "3",
+          "13/4",
+          "6",
+          "15/4",
+          "13/2",
+          "53/8",
+          "11"
+        ],
+        "passed": true,
+        "limit": "This compares the stated finite family of reduced-word endpoints, not all protocols by itself."
+      },
+      {
+        "initial_vector": [
+          0,
+          1,
+          3,
+          7,
+          11
+        ],
+        "maximum_depth": 10,
+        "layer_nodes": [
+          1,
+          4,
+          9,
+          18,
+          30,
+          46,
+          66,
+          76,
+          84,
+          80,
+          62
+        ],
+        "total_nodes": 476,
+        "binary_targets": 32,
+        "minimum_values_by_Bmask": [
+          "0",
+          "0",
+          "1/2",
+          "1",
+          "1",
+          "2",
+          "9/4",
+          "4",
+          "3/2",
+          "3",
+          "13/4",
+          "6",
+          "15/4",
+          "13/2",
+          "53/8",
+          "11",
+          "7/4",
+          "7/2",
+          "15/4",
+          "7",
+          "17/4",
+          "15/2",
+          "61/8",
+          "13",
+          "5",
+          "17/2",
+          "69/8",
+          "14",
+          "9",
+          "57/4",
+          "229/16",
+          "22"
+        ],
+        "passed": true,
+        "limit": "This compares the stated finite family of reduced-word endpoints, not all protocols by itself."
+      },
+      {
+        "initial_vector": [
+          0,
+          1,
+          3,
+          7,
+          11,
+          17
+        ],
+        "maximum_depth": 15,
+        "layer_nodes": [
+          1,
+          5,
+          14,
+          33,
+          67,
+          125,
+          222,
+          357,
+          546,
+          786,
+          1052,
+          1269,
+          1428,
+          1508,
+          1340,
+          908
+        ],
+        "total_nodes": 9661,
+        "binary_targets": 64,
+        "minimum_values_by_Bmask": [
+          "0",
+          "0",
+          "1/2",
+          "1",
+          "1",
+          "2",
+          "9/4",
+          "4",
+          "3/2",
+          "3",
+          "13/4",
+          "6",
+          "15/4",
+          "13/2",
+          "53/8",
+          "11",
+          "7/4",
+          "7/2",
+          "15/4",
+          "7",
+          "17/4",
+          "15/2",
+          "61/8",
+          "13",
+          "5",
+          "17/2",
+          "69/8",
+          "14",
+          "9",
+          "57/4",
+          "229/16",
+          "22",
+          "31/16",
+          "31/8",
+          "33/8",
+          "31/4",
+          "37/8",
+          "33/4",
+          "67/8",
+          "29/2",
+          "43/8",
+          "37/4",
+          "75/8",
+          "31/2",
+          "39/4",
+          "63/4",
+          "253/16",
+          "25",
+          "47/8",
+          "10",
+          "81/8",
+          "33/2",
+          "21/2",
+          "67/4",
+          "269/16",
+          "26",
+          "45/4",
+          "35/2",
+          "281/16",
+          "53/2",
+          "285/16",
+          "213/8",
+          "853/32",
+          "39"
+        ],
+        "passed": true,
+        "limit": "This compares the stated finite family of reduced-word endpoints, not all protocols by itself."
+      },
+      {
+        "initial_vector": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "maximum_depth": 15,
+        "layer_nodes": [
+          1,
+          5,
+          14,
+          31,
+          61,
+          113,
+          199,
+          320,
+          488,
+          705,
+          952,
+          1145,
+          1287,
+          1378,
+          1233,
+          820
+        ],
+        "total_nodes": 8752,
+        "binary_targets": 64,
+        "minimum_values_by_Bmask": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/8",
+          "1/4",
+          "1/4",
+          "1/2",
+          "1/4",
+          "1/2",
+          "1/2",
+          "1",
+          "1/8",
+          "1/4",
+          "1/4",
+          "1/2",
+          "1/4",
+          "1/2",
+          "1/2",
+          "1",
+          "7/16",
+          "3/4",
+          "3/4",
+          "5/4",
+          "3/4",
+          "5/4",
+          "5/4",
+          "2",
+          "1/8",
+          "1/4",
+          "1/4",
+          "1/2",
+          "1/4",
+          "1/2",
+          "1/2",
+          "1",
+          "7/16",
+          "3/4",
+          "3/4",
+          "5/4",
+          "3/4",
+          "5/4",
+          "5/4",
+          "2",
+          "7/16",
+          "3/4",
+          "3/4",
+          "5/4",
+          "3/4",
+          "5/4",
+          "5/4",
+          "2",
+          "15/16",
+          "23/16",
+          "23/16",
+          "17/8",
+          "23/16",
+          "17/8",
+          "17/8",
+          "3"
+        ],
+        "passed": true,
+        "limit": "This compares the stated finite family of reduced-word endpoints, not all protocols by itself."
+      }
+    ],
+    "rectangle_and_balanced": {
+      "rectangle_range": {
+        "m": [
+          0,
+          30
+        ],
+        "n": [
+          0,
+          30
+        ]
+      },
+      "rectangle_cases": 961,
+      "rectangle_examples": [
+        {
+          "m": 0,
+          "n": 0,
+          "B_total": "0"
+        },
+        {
+          "m": 0,
+          "n": 5,
+          "B_total": "5"
+        },
+        {
+          "m": 1,
+          "n": 3,
+          "B_total": "17/8"
+        },
+        {
+          "m": 2,
+          "n": 3,
+          "B_total": "23/16"
+        },
+        {
+          "m": 3,
+          "n": 2,
+          "B_total": "7/16"
+        },
+        {
+          "m": 5,
+          "n": 0,
+          "B_total": "0"
+        },
+        {
+          "m": 30,
+          "n": 30,
+          "B_total": "110873045217057585/36028797018963968"
+        }
+      ],
+      "rectangle_formula": "2/2^(m+n) * sum_{k=0}^{n-1} (n-k)*binom(m+n,k)",
+      "balanced_range": [
+        1,
+        200
+      ],
+      "balanced_cases": 200,
+      "balanced_examples": [
+        {
+          "N": 1,
+          "B_total": "1/2",
+          "residual_fraction": "1/2"
+        },
+        {
+          "N": 2,
+          "B_total": "3/4",
+          "residual_fraction": "3/8"
+        },
+        {
+          "N": 3,
+          "B_total": "15/16",
+          "residual_fraction": "5/16"
+        },
+        {
+          "N": 10,
+          "B_total": "230945/131072",
+          "residual_fraction": "46189/262144"
+        },
+        {
+          "N": 50,
+          "B_total": "315285451704888104171289053925/79228162514264337593543950336",
+          "residual_fraction": "12611418068195524166851562157/158456325028528675187087900672"
+        },
+        {
+          "N": 100,
+          "B_total": "282964108300322753641888053367138012107826842735666677629125/50216813883093446110686315385661331328818843555712276103168",
+          "residual_fraction": "11318564332012910145675522134685520484313073709426667105165/200867255532373784442745261542645325315275374222849104412672"
+        },
+        {
+          "N": 200,
+          "B_total": "321726562923170103040549626001256208616284141815867650733903311174760413664537370619801860996801540473637651867208669125/40347654345107946713373737062547060536401653012956617387979052445947619094013143666088208645002153616185987062074179584",
+          "residual_fraction": "12869062516926804121621985040050248344651365672634706029356132446990416546581494824792074439872061618945506074688346765/322781234760863573706989896500376484291213224103652939103832419567580952752105149328705669160017228929487896496593436672"
+        }
+      ],
+      "passed": true
+    },
+    "residual_thresholds": {
+      "definition": "c_N=binom(2N,N)/4^N",
+      "recurrence": "c_0=1; c_N=c_(N-1)*(2N-1)/(2N)",
+      "strict_decrease_checks": 3183,
+      "results": [
+        {
+          "target": "1/10",
+          "minimum_N": 32,
+          "predecessor_exact_comparison": "10*binom(62,31) > 4^31",
+          "selected_exact_comparison": "10*binom(64,32) <= 4^32",
+          "predecessor_decimal_reference": "0.1009236863471409742509798946",
+          "selected_decimal_reference": "0.09934675374796689652830833372",
+          "exact_checks_passed": true
+        },
+        {
+          "target": "1/20",
+          "minimum_N": 128,
+          "predecessor_exact_comparison": "20*binom(254,127) > 4^127",
+          "selected_exact_comparison": "20*binom(256,128) <= 4^128",
+          "predecessor_decimal_reference": "0.05001447899471324987058669640",
+          "selected_decimal_reference": "0.04981910993614015123827971712",
+          "exact_checks_passed": true
+        },
+        {
+          "target": "1/50",
+          "minimum_N": 796,
+          "predecessor_exact_comparison": "50*binom(1590,795) > 4^795",
+          "selected_exact_comparison": "50*binom(1592,796) <= 4^796",
+          "predecessor_decimal_reference": "0.02000659653726331612815419616",
+          "selected_decimal_reference": "0.01999402957963940700998324503",
+          "exact_checks_passed": true
+        },
+        {
+          "target": "1/100",
+          "minimum_N": 3183,
+          "predecessor_exact_comparison": "100*binom(6364,3182) > 4^3182",
+          "selected_exact_comparison": "100*binom(6366,3183) <= 4^3183",
+          "predecessor_decimal_reference": "0.01000133364037363463649849687",
+          "selected_decimal_reference": "0.009999762585764716377837406940",
+          "exact_checks_passed": true
+        }
+      ],
+      "passed": true
+    }
+  }
+}

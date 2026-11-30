@@ -1,0 +1,423 @@
+{
+  "status": "PASS",
+  "check_count": 64,
+  "checks": [
+    {
+      "name": "mixed_source_stationarity",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "mixed_source_logR_derivative_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "mixed_source_logR_derivative_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "mixed_source_logR_derivative_3",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "mixed_source_H_symmetric_1_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "mixed_source_H_symmetric_1_3",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "mixed_source_H_symmetric_2_3",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "fixed_voltage_limit_E_minus_power",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "fixed_current_limit_E_plus_power",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_node_Q_1_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_node_Q_1_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_node_Q_1_3",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_node_Q_2_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_node_Q_2_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_node_Q_2_3",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_node_Q_3_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_node_Q_3_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "three_node_Q_3_3",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "state_local_coordinate_electrical_curl_1_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "state_local_coordinate_electrical_curl_1_3",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "state_local_coordinate_electrical_curl_2_3",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_equilibrium_component_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_Jmu_1_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_Jmu_1_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_equilibrium_component_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_Jmu_2_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_Jmu_2_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_trace",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_determinant",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "bath_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "bath_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "positive_matrix_determinant_decomposition",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "positive_equilibrium_temperature_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "positive_equilibrium_temperature_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_f_uu",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_f_uv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_f_vv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_g_uu",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_g_uv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_g_vv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_f_uuu",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_f_uuv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_f_uvv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_f_vvv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_g_uuu",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_g_uuv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_g_uvv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "derivative_g_vvv",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_quadratic_combination",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "Hopf_original_time_radial_cubic",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_a_ratio",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_mutual_k",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_omega",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_period_frontier",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_Kdiag_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_Kdiag_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_bath_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_bath_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_W_norm_square_1_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_W_norm_square_1_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_W_norm_square_2_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "resource_W_norm_square_2_2",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "positive_bath_factorization_1",
+      "passed": true,
+      "positive_expression": "eps*nu/((eps + 1)*(gap + 1))"
+    },
+    {
+      "name": "positive_bath_factorization_2",
+      "passed": true,
+      "positive_expression": "nu*(eps*gap**2 + 2*eps*gap + eps + gap**2 + 2*gap)/((eps + 1)*(gap + 1))"
+    }
+  ],
+  "details": {
+    "mixed_source": {
+      "topology": "r1:v-ground; r2:v-V; r3:V-ground; I injected at v; V clamped",
+      "variational_function": "-I*v + V**2/(2*r3) + (-V + v)**2/(2*r2) + v**2/(2*r1)",
+      "internal_voltage": "r1*(I*r2 + V)/(r1 + r2)",
+      "log_resistance_potential": "(I**2*r1*r2*r3 + 2*I*V*r1*r3 - V**2*r1 - V**2*r2 - V**2*r3)/(r3*(r1 + r2))",
+      "sign_convention": "E=-2 min_v phi; dE/d(log ri)=pi",
+      "powers": [
+        "r1*(I*r2 + V)**2/(r1 + r2)**2",
+        "(-V + r1*(I*r2 + V)/(r1 + r2))**2/r2",
+        "V**2/r3"
+      ],
+      "H": [
+        [
+          "-r1*(r1 - r2)*(I*r2 + V)**2/(r1 + r2)**3",
+          "2*r1*r2*(I*r1 - V)*(I*r2 + V)/(r1 + r2)**3",
+          "0"
+        ],
+        [
+          "2*r1*r2*(I*r1 - V)*(I*r2 + V)/(r1 + r2)**3",
+          "r2*(r1 - r2)*(I*r1 - V)**2/(r1 + r2)**3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-V**2/r3"
+        ]
+      ]
+    },
+    "Q_identity": {
+      "Q_ij": "K_ij*(a_j-a_i)/(2*sqrt(a_i*a_j*c_i*c_j))",
+      "state_dependent_scope": "a_i(T_i), c_i(T_i)>0; z_i'=sqrt(a_i*c_i); fixed symmetric K; local self-derivatives only change the diagonal"
+    },
+    "Hopf": {
+      "coordinates": "u=sqrt(a)*(T1-T1star), v=sqrt(b)*(T2-T2star)",
+      "time": "original nondimensional time; no rescaling by omega",
+      "omega": "sqrt(a)*sqrt(b)*(-a + b)/(3*a + 3*b)",
+      "Jmu": [
+        [
+          "mu",
+          "2*a**(3/2)*sqrt(b)/(3*a + 3*b) - sqrt(a)*sqrt(b)/3"
+        ],
+        [
+          "2*sqrt(a)*b**(3/2)/(3*a + 3*b) - sqrt(a)*sqrt(b)/3",
+          "mu"
+        ]
+      ],
+      "derivatives": {
+        "f_uu": "a**(3/2)/6",
+        "f_uv": "-a*sqrt(b)/6",
+        "f_vv": "-sqrt(a)*b/6",
+        "f_uuu": "-4*a**2/9",
+        "f_uuv": "a**(3/2)*sqrt(b)/18",
+        "f_uvv": "-a*b/9",
+        "f_vvv": "sqrt(a)*b**(3/2)/18",
+        "g_uu": "-a*sqrt(b)/6",
+        "g_uv": "-sqrt(a)*b/6",
+        "g_vv": "b**(3/2)/6",
+        "g_uuu": "a**(3/2)*sqrt(b)/18",
+        "g_uuv": "-a*b/9",
+        "g_uvv": "sqrt(a)*b**(3/2)/18",
+        "g_vvv": "-4*b**2/9"
+      },
+      "quadratic_combination": "0",
+      "ell": "-(2*a**2 + a*b + 2*b**2)/72",
+      "normalization": "ell=(f_uuu+f_uvv+g_uuv+g_vvv)/16 + [f_uv(f_uu+f_vv)-g_uv(g_uu+g_vv)-f_uu*g_uu+f_vv*g_vv]/(16*omega); radial cubic coefficient in original time",
+      "sign": "ell<0 for all 0<a<b; omega>0; Re(lambda)=mu"
+    },
+    "resources": {
+      "assumptions": "kappa>1, nu>0, 0<mu<nu/kappa; C=I; W=[[0,nu],[nu,0]]",
+      "a": "3*nu*(1 + 1/kappa)/2",
+      "b": "3*kappa*nu*(1 + 1/kappa)/2",
+      "omega": "nu*(kappa - 1)/(2*sqrt(kappa))",
+      "Pstar": "4*pi*sqrt(kappa)/(nu*(kappa - 1))",
+      "W_norm": "nu (eigenvalues +-nu)",
+      "positive_parameterization": "kappa=1+gap; mu=nu/((1+gap)*(1+eps)); gap,eps,nu>0",
+      "positive_baths": [
+        "eps*nu/((eps + 1)*(gap + 1))",
+        "nu*(eps*gap**2 + 2*eps*gap + eps + gap**2 + 2*gap)/((eps + 1)*(gap + 1))"
+      ],
+      "numerical_instance": {
+        "kappa": "4",
+        "nu": "1",
+        "a": "15/8",
+        "b": "15/2",
+        "omega": "3/4",
+        "Pstar": "8*pi/3"
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "sympy": "1.14.0"
+  },
+  "script_sha256": "b8006434fbb2ec9919a54ffc119a03935869d256f30a94c8a458504cfab29ec5",
+  "scope": "finite symbolic identities only; not Lean, interval arithmetic, or theorem certification"
+}

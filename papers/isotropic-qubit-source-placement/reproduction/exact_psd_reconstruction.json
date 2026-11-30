@@ -1,0 +1,196 @@
+{
+  "channel_reconstruction_matches_H": true,
+  "positivity_method": "exact rational Sylvester leading minors on independently found blocks",
+  "midpoint_upper": "3/125",
+  "endpoint_input_excited_probability": "11/72",
+  "endpoint_negative_eigenvalue": "-97/3840",
+  "strict_gap_over_certificate": "121/96000",
+  "endpoint_pt_block": [
+    [
+      "61/11520",
+      "sqrt(671)/360"
+    ],
+    [
+      "sqrt(671)/360",
+      "1661/11520"
+    ]
+  ],
+  "blocks": {
+    "P": [
+      {
+        "indices": [
+          0,
+          10
+        ],
+        "leading_principal_minors": [
+          "904051/1250000",
+          "3657998223/4000000000000"
+        ]
+      },
+      {
+        "indices": [
+          1,
+          4,
+          11,
+          14
+        ],
+        "leading_principal_minors": [
+          "9347/400000",
+          "15773310661/4000000000000",
+          "63975403718769/25000000000000000000",
+          "4377557067778216647/80000000000000000000000000"
+        ]
+      },
+      {
+        "indices": [
+          2
+        ],
+        "leading_principal_minors": [
+          "253/400000"
+        ]
+      },
+      {
+        "indices": [
+          3,
+          6
+        ],
+        "leading_principal_minors": [
+          "26749/10000000",
+          "636502543/12500000000000"
+        ]
+      },
+      {
+        "indices": [
+          5,
+          15
+        ],
+        "leading_principal_minors": [
+          "161779/5000000",
+          "126636519/3125000000000"
+        ]
+      },
+      {
+        "indices": [
+          7
+        ],
+        "leading_principal_minors": [
+          "253/400000"
+        ]
+      },
+      {
+        "indices": [
+          8
+        ],
+        "leading_principal_minors": [
+          "253/400000"
+        ]
+      },
+      {
+        "indices": [
+          9,
+          12
+        ],
+        "leading_principal_minors": [
+          "26749/10000000",
+          "636502543/12500000000000"
+        ]
+      },
+      {
+        "indices": [
+          13
+        ],
+        "leading_principal_minors": [
+          "253/400000"
+        ]
+      }
+    ],
+    "Q": [
+      {
+        "indices": [
+          0,
+          5
+        ],
+        "leading_principal_minors": [
+          "250949/1250000",
+          "490189877/3125000000000"
+        ]
+      },
+      {
+        "indices": [
+          1
+        ],
+        "leading_principal_minors": [
+          "253/400000"
+        ]
+      },
+      {
+        "indices": [
+          2,
+          7,
+          8,
+          13
+        ],
+        "leading_principal_minors": [
+          "49347/400000",
+          "55984437119/25000000000000",
+          "450240976244929/62500000000000000000",
+          "3514025055499636827/625000000000000000000000000"
+        ]
+      },
+      {
+        "indices": [
+          3,
+          9
+        ],
+        "leading_principal_minors": [
+          "213251/10000000",
+          "106304781/4000000000000"
+        ]
+      },
+      {
+        "indices": [
+          4
+        ],
+        "leading_principal_minors": [
+          "253/400000"
+        ]
+      },
+      {
+        "indices": [
+          6,
+          12
+        ],
+        "leading_principal_minors": [
+          "392743/10000000",
+          "615927561/12500000000000"
+        ]
+      },
+      {
+        "indices": [
+          10,
+          15
+        ],
+        "leading_principal_minors": [
+          "250949/1250000",
+          "490189877/3125000000000"
+        ]
+      },
+      {
+        "indices": [
+          11
+        ],
+        "leading_principal_minors": [
+          "253/400000"
+        ]
+      },
+      {
+        "indices": [
+          14
+        ],
+        "leading_principal_minors": [
+          "253/400000"
+        ]
+      }
+    ]
+  }
+}

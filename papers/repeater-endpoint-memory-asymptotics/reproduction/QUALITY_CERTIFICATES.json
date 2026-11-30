@@ -1,0 +1,754 @@
+{
+  "status": "PASS",
+  "checks": {
+    "assertions": 555,
+    "threshold_equality_cases": 26,
+    "status": "PASS"
+  },
+  "inputs": {
+    "a": {
+      "numerator": "49",
+      "denominator": "50"
+    },
+    "l": {
+      "numerator": "1",
+      "denominator": "5"
+    },
+    "r": {
+      "numerator": "99",
+      "denominator": "100"
+    },
+    "z": {
+      "numerator": "4",
+      "denominator": "5"
+    }
+  },
+  "quality_claim": "every accepted pair has Bell fidelity at least 9/10 in the stated phase-noise model",
+  "finite_global_optimality": false,
+  "cases": [
+    {
+      "n": 4096,
+      "theta": 2,
+      "q0": {
+        "numerator": "1",
+        "denominator": "2"
+      },
+      "modes_per_link": 11,
+      "installed_budget": 45056,
+      "four_schedules": [
+        {
+          "n": 4096,
+          "q": {
+            "numerator": "1",
+            "denominator": "2048"
+          },
+          "endpoint_delays": [
+            0,
+            0
+          ],
+          "accepted_quality_index": 0,
+          "bad_event_bound": {
+            "numerator": "12287",
+            "denominator": "4194304"
+          },
+          "binomial_cdf": {
+            "lower": {
+              "numerator": "849098506070799816693267095815094892880257823900253359437",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "upper": {
+              "numerator": "849098506070799816693267095815094892880257823900253359475",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.1352691961776040611825224640036990",
+            "decimal_upper": "0.1352691961776040611825224640036991",
+            "width": {
+              "numerator": "19",
+              "denominator": "3138550867693340381917894711603833208051177722232017256448"
+            }
+          },
+          "accepted_probability": {
+            "lower": {
+              "numerator": "830710056158085777237555172062559884150645082108974140749",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "upper": {
+              "numerator": "867486955983513856148979019567629901609870565691532578163",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.1323397470961831627450224640036990",
+            "decimal_upper": "0.1381986452590249596200224640036991",
+            "width": {
+              "numerator": "18388449912714039455711923752535008729612741791279218707",
+              "denominator": "3138550867693340381917894711603833208051177722232017256448"
+            }
+          },
+          "duration": {
+            "lower": {
+              "numerator": "11705104964702561710978311750600237939324453065027815666317",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "upper": {
+              "numerator": "23972904066216917183900275732325102394629360135000866738054477",
+              "denominator": "12849227252336535523571860949306093153761521594817878647898112"
+            },
+            "decimal_lower": "1.864730803822395938817477535996300",
+            "decimal_upper": "1.865707843392498527972338307857562",
+            "width": {
+              "numerator": "6277101735386680763835789423207666416102355444464034551789",
+              "denominator": "6424613626168267761785930474653046576880760797408939323949056"
+            }
+          },
+          "accepted_pair_rate": {
+            "lower": {
+              "numerator": "1700463484955601586005275437212060082856370483077070066113203",
+              "denominator": "23972904066216917183900275732325102394629360135000866738054477"
+            },
+            "upper": {
+              "numerator": "867486955983513856148979019567629901609870565691532578163",
+              "denominator": "11705104964702561710978311750600237939324453065027815666317"
+            },
+            "decimal_lower": "0.07093272806075788758750092141176437",
+            "decimal_upper": "0.07411184765958718229342103484082977",
+            "width": {
+              "numerator": "892077994438083199200191931199934856302916741748998591125092704287078688697469796296173146942132771705680478758502400",
+              "denominator": "280605358403813866527928302667048888155273631147111605487600516633088521863371202296829935069427636381313512577999951209"
+            }
+          },
+          "per_accepted_pair_fidelity_at_least": {
+            "numerator": "9",
+            "denominator": "10"
+          },
+          "method": "Q17 exact good-event identity, dyadic binomial CDF, and S6 duration bounds",
+          "global_finite_optimum_claimed": false
+        },
+        {
+          "n": 4096,
+          "q": {
+            "numerator": "1",
+            "denominator": "2048"
+          },
+          "endpoint_delays": [
+            1,
+            0
+          ],
+          "accepted_quality_index": 4,
+          "bad_event_bound": {
+            "numerator": "14335",
+            "denominator": "4194304"
+          },
+          "binomial_cdf": {
+            "lower": {
+              "numerator": "5946869990654644079898990567673862232218758564115272068793",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "upper": {
+              "numerator": "5946869990654644079898990567673862232218758564115272069069",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.9473910478668235549728043870236693",
+            "decimal_upper": "0.9473910478668235549728043870236694",
+            "width": {
+              "numerator": "69",
+              "denominator": "1569275433846670190958947355801916604025588861116008628224"
+            }
+          },
+          "accepted_probability": {
+            "lower": {
+              "numerator": "5925416549660198262726561949867026605121908344079625645753",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "upper": {
+              "numerator": "5968323431649089897071419185480697859315608784150918492109",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.9439733175354026565353043870236693",
+            "decimal_upper": "0.9508087781982444534103043870236694",
+            "width": {
+              "numerator": "10726720497222908586214308903417813548425110017823211589",
+              "denominator": "1569275433846670190958947355801916604025588861116008628224"
+            }
+          },
+          "duration": {
+            "lower": {
+              "numerator": "4097",
+              "denominator": "2048"
+            },
+            "upper": {
+              "numerator": "8390655",
+              "denominator": "4192256"
+            },
+            "decimal_lower": "2.00048828125",
+            "decimal_upper": "2.001465320820102589154860771861261",
+            "width": {
+              "numerator": "2",
+              "denominator": "2047"
+            }
+          },
+          "accepted_pair_rate": {
+            "lower": {
+              "numerator": "103669467326106203793173267618613704792175610088299091426123",
+              "denominator": "219805835426394438954337714104168846206435752294794060103680"
+            },
+            "upper": {
+              "numerator": "5968323431649089897071419185480697859315608784150918492109",
+              "denominator": "12557268461855093305388295540469633450571948367172436230144"
+            },
+            "decimal_lower": "0.4716411060015811637203614054357258",
+            "decimal_upper": "0.4752883519038332049266056589271357",
+            "width": {
+              "numerator": "821126816414341256961487363321974611818852355905435522192751",
+              "denominator": "225136126935484504098980403671194940726941819287942816061194240"
+            }
+          },
+          "per_accepted_pair_fidelity_at_least": {
+            "numerator": "9",
+            "denominator": "10"
+          },
+          "method": "Q17 exact good-event identity, dyadic binomial CDF, and S6 duration bounds",
+          "global_finite_optimum_claimed": false
+        },
+        {
+          "n": 4096,
+          "q": {
+            "numerator": "1",
+            "denominator": "2048"
+          },
+          "endpoint_delays": [
+            0,
+            1
+          ],
+          "accepted_quality_index": -1,
+          "bad_event_bound": {
+            "numerator": "14335",
+            "denominator": "4194304"
+          },
+          "binomial_cdf": {
+            "lower": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "upper": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "decimal_lower": "0",
+            "decimal_upper": "0",
+            "width": {
+              "numerator": "0",
+              "denominator": "1"
+            }
+          },
+          "accepted_probability": {
+            "lower": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "upper": {
+              "numerator": "14335",
+              "denominator": "4194304"
+            },
+            "decimal_lower": "0",
+            "decimal_upper": "0.0034177303314208984375",
+            "width": {
+              "numerator": "14335",
+              "denominator": "4194304"
+            }
+          },
+          "duration": {
+            "lower": {
+              "numerator": "4097",
+              "denominator": "2048"
+            },
+            "upper": {
+              "numerator": "8390655",
+              "denominator": "4192256"
+            },
+            "decimal_lower": "2.00048828125",
+            "decimal_upper": "2.001465320820102589154860771861261",
+            "width": {
+              "numerator": "2",
+              "denominator": "2047"
+            }
+          },
+          "accepted_pair_rate": {
+            "lower": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "upper": {
+              "numerator": "14335",
+              "denominator": "8390656"
+            },
+            "decimal_lower": "0",
+            "decimal_upper": "0.001708448064132291920917744691237491",
+            "width": {
+              "numerator": "14335",
+              "denominator": "8390656"
+            }
+          },
+          "per_accepted_pair_fidelity_at_least": {
+            "numerator": "9",
+            "denominator": "10"
+          },
+          "method": "Q17 exact good-event identity, dyadic binomial CDF, and S6 duration bounds",
+          "global_finite_optimum_claimed": false
+        },
+        {
+          "n": 4096,
+          "q": {
+            "numerator": "1",
+            "denominator": "2048"
+          },
+          "endpoint_delays": [
+            1,
+            1
+          ],
+          "accepted_quality_index": 4,
+          "bad_event_bound": {
+            "numerator": "16383",
+            "denominator": "4194304"
+          },
+          "binomial_cdf": {
+            "lower": {
+              "numerator": "5946869990654644079898990567673862232218758564115272068793",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "upper": {
+              "numerator": "5946869990654644079898990567673862232218758564115272069069",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.9473910478668235549728043870236693",
+            "decimal_upper": "0.9473910478668235549728043870236694",
+            "width": {
+              "numerator": "69",
+              "denominator": "1569275433846670190958947355801916604025588861116008628224"
+            }
+          },
+          "accepted_probability": {
+            "lower": {
+              "numerator": "5922351558578466485009845255812725986754670865835258441401",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "upper": {
+              "numerator": "5971388422730821674788135879534998477682846262395285696461",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.9434850362854026565353043870236693",
+            "decimal_upper": "0.9512970594482444534103043870236694",
+            "width": {
+              "numerator": "12259216038088797444572655930568122732043849140006813765",
+              "denominator": "1569275433846670190958947355801916604025588861116008628224"
+            }
+          },
+          "duration": {
+            "lower": {
+              "numerator": "8392703",
+              "denominator": "4194304"
+            },
+            "upper": {
+              "numerator": "17188251649",
+              "denominator": "8585740288"
+            },
+            "decimal_lower": "2.0009763240814208984375",
+            "decimal_upper": "2.001953363651523487592360771861261",
+            "width": {
+              "numerator": "2",
+              "denominator": "2047"
+            }
+          },
+          "accepted_pair_rate": {
+            "lower": {
+              "numerator": "12123053640410120894815153238648650094886811262364774029547847",
+              "denominator": "25723553718137950251492759494463427340033824711106555256242176"
+            },
+            "upper": {
+              "numerator": "5971388422730821674788135879534998477682846262395285696461",
+              "denominator": "12560331956359148456260423993950665367465373717741879427072"
+            },
+            "decimal_lower": "0.4712822253583892390751550701835004",
+            "decimal_upper": "0.4754164494599665332988255788046980",
+            "width": {
+              "numerator": "223134561697902967631074306396815334984461606636657492478398138437",
+              "denominator": "53972536615219382372388509271865422506745975188594529904682369810432"
+            }
+          },
+          "per_accepted_pair_fidelity_at_least": {
+            "numerator": "9",
+            "denominator": "10"
+          },
+          "method": "Q17 exact good-event identity, dyadic binomial CDF, and S6 duration bounds",
+          "global_finite_optimum_claimed": false
+        }
+      ],
+      "left_over_simultaneous_gain_lower": {
+        "numerator": "17586405749085155523934889918215553048451998215266275692661644347758054182576363873050065242508693548553598739492739",
+        "denominator": "2763459349006610482343374845505671496885988921380371702441753850531765890829923607153443275901342900954147963535360"
+      },
+      "strict_sixfold_improvement_certified": true
+    },
+    {
+      "n": 65536,
+      "theta": 2,
+      "q0": {
+        "numerator": "1",
+        "denominator": "2"
+      },
+      "modes_per_link": 15,
+      "installed_budget": 983040,
+      "four_schedules": [
+        {
+          "n": 65536,
+          "q": {
+            "numerator": "1",
+            "denominator": "32768"
+          },
+          "endpoint_delays": [
+            0,
+            0
+          ],
+          "accepted_quality_index": 0,
+          "bad_event_bound": {
+            "numerator": "196607",
+            "denominator": "1073741824"
+          },
+          "binomial_cdf": {
+            "lower": {
+              "numerator": "212371854010491856947827225263465904477982917420959976601",
+              "denominator": "1569275433846670190958947355801916604025588861116008628224"
+            },
+            "upper": {
+              "numerator": "849487416041967427791308901053863617911931669683839907513",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.1353311531105266488301949254215959",
+            "decimal_upper": "0.1353311531105266488301949254215960",
+            "width": {
+              "numerator": "1109",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            }
+          },
+          "accepted_probability": {
+            "lower": {
+              "numerator": "212084512558081140117787953399560054222337423491483094169",
+              "denominator": "1569275433846670190958947355801916604025588861116008628224"
+            },
+            "upper": {
+              "numerator": "850636781851610295111465988509487018934513645401747437241",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.1351480485730992234456734410465959",
+            "decimal_upper": "0.1355142576479540742147164097965960",
+            "width": {
+              "numerator": "2298731619285734640314174911246802045163951435815060565",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            }
+          },
+          "duration": {
+            "lower": {
+              "numerator": "11704716054731394099880269945361469214292779219244229118279",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "upper": {
+              "numerator": "95885246292213590958076119219626419269390925346966145906003097",
+              "denominator": "51420448140853842147151828007561401364106470212188254721015808"
+            },
+            "decimal_lower": "1.864668846889473351169805074578404",
+            "decimal_upper": "1.864729883908425345554399330994921",
+            "width": {
+              "numerator": "12554203470773361527671578846415332832204710888928105364395",
+              "denominator": "205681792563415368588607312030245605456425880848753018884063232"
+            }
+          },
+          "accepted_pair_rate": {
+            "lower": {
+              "numerator": "6949373222990644718239557869043384296703330355545426546635623",
+              "denominator": "95885246292213590958076119219626419269390925346966145906003097"
+            },
+            "upper": {
+              "numerator": "850636781851610295111465988509487018934513645401747437241",
+              "denominator": "11704716054731394099880269945361469214292779219244229118279"
+            },
+            "decimal_lower": "0.07247593860073311426517372575074224",
+            "decimal_upper": "0.07267470461257004406330819469522396",
+            "width": {
+              "numerator": "223076999598565570226039492130506613060345226916046013149998012667007981999821809043229551906843527747978217977282560",
+              "denominator": "1122309581688346296687674344172933807775464394110164765180526803514161508995598726069981295642808846113527244993353310063"
+            }
+          },
+          "per_accepted_pair_fidelity_at_least": {
+            "numerator": "9",
+            "denominator": "10"
+          },
+          "method": "Q17 exact good-event identity, dyadic binomial CDF, and S6 duration bounds",
+          "global_finite_optimum_claimed": false
+        },
+        {
+          "n": 65536,
+          "q": {
+            "numerator": "1",
+            "denominator": "32768"
+          },
+          "endpoint_delays": [
+            1,
+            0
+          ],
+          "accepted_quality_index": 4,
+          "bad_event_bound": {
+            "numerator": "229375",
+            "denominator": "1073741824"
+          },
+          "binomial_cdf": {
+            "lower": {
+              "numerator": "2973305336251012473888678058279577349466789119738972830357",
+              "denominator": "3138550867693340381917894711603833208051177722232017256448"
+            },
+            "upper": {
+              "numerator": "5946610672502024947777356116559154698933578239477945668485",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.9473497361016888199601438431292258",
+            "decimal_upper": "0.9473497361016888199601438431292259",
+            "width": {
+              "numerator": "7771",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            }
+          },
+          "accepted_probability": {
+            "lower": {
+              "numerator": "2972634872374886922174952117862568754631521960684882590357",
+              "denominator": "3138550867693340381917894711603833208051177722232017256448"
+            },
+            "upper": {
+              "numerator": "5947951600254276051204807997393171888604112557586126148485",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.9471361139861363945756223587542258",
+            "decimal_upper": "0.9475633582172412453446653275042259",
+            "width": {
+              "numerator": "2681855504502206854903761668034379341068636216360967771",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            }
+          },
+          "duration": {
+            "lower": {
+              "numerator": "65537",
+              "denominator": "32768"
+            },
+            "upper": {
+              "numerator": "2147516415",
+              "denominator": "1073709056"
+            },
+            "decimal_lower": "2.000030517578125",
+            "decimal_upper": "2.000091554597076994384594256416517",
+            "width": {
+              "numerator": "2",
+              "denominator": "32767"
+            }
+          },
+          "accepted_pair_rate": {
+            "lower": {
+              "numerator": "32468108954369306592968885348667596794337026695253849279409273",
+              "denominator": "68563736040079159101878337355661242586385236801916173266452480"
+            },
+            "upper": {
+              "numerator": "5947951600254276051204807997393171888604112557586126148485",
+              "denominator": "12554395032715969763778873639793726620852663231318341976064"
+            },
+            "decimal_lower": "0.4735463793190902828591580304313963",
+            "decimal_upper": "0.4737744498842266372805284564697572",
+            "width": {
+              "numerator": "2049652638856172267764888917114697677029614254243186261463911223",
+              "denominator": "8986923137717335700119601190555941710767858528574360494726992363520"
+            }
+          },
+          "per_accepted_pair_fidelity_at_least": {
+            "numerator": "9",
+            "denominator": "10"
+          },
+          "method": "Q17 exact good-event identity, dyadic binomial CDF, and S6 duration bounds",
+          "global_finite_optimum_claimed": false
+        },
+        {
+          "n": 65536,
+          "q": {
+            "numerator": "1",
+            "denominator": "32768"
+          },
+          "endpoint_delays": [
+            0,
+            1
+          ],
+          "accepted_quality_index": -1,
+          "bad_event_bound": {
+            "numerator": "229375",
+            "denominator": "1073741824"
+          },
+          "binomial_cdf": {
+            "lower": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "upper": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "decimal_lower": "0",
+            "decimal_upper": "0",
+            "width": {
+              "numerator": "0",
+              "denominator": "1"
+            }
+          },
+          "accepted_probability": {
+            "lower": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "upper": {
+              "numerator": "229375",
+              "denominator": "1073741824"
+            },
+            "decimal_lower": "0",
+            "decimal_upper": "0.000213622115552425384521484375",
+            "width": {
+              "numerator": "229375",
+              "denominator": "1073741824"
+            }
+          },
+          "duration": {
+            "lower": {
+              "numerator": "65537",
+              "denominator": "32768"
+            },
+            "upper": {
+              "numerator": "2147516415",
+              "denominator": "1073709056"
+            },
+            "decimal_lower": "2.000030517578125",
+            "decimal_upper": "2.000091554597076994384594256416517",
+            "width": {
+              "numerator": "2",
+              "denominator": "32767"
+            }
+          },
+          "accepted_pair_rate": {
+            "lower": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "upper": {
+              "numerator": "229375",
+              "denominator": "2147516416"
+            },
+            "decimal_lower": "0",
+            "decimal_upper": "0.0001068094279936810503990112455559455",
+            "width": {
+              "numerator": "229375",
+              "denominator": "2147516416"
+            }
+          },
+          "per_accepted_pair_fidelity_at_least": {
+            "numerator": "9",
+            "denominator": "10"
+          },
+          "method": "Q17 exact good-event identity, dyadic binomial CDF, and S6 duration bounds",
+          "global_finite_optimum_claimed": false
+        },
+        {
+          "n": 65536,
+          "q": {
+            "numerator": "1",
+            "denominator": "32768"
+          },
+          "endpoint_delays": [
+            1,
+            1
+          ],
+          "accepted_quality_index": 4,
+          "bad_event_bound": {
+            "numerator": "262143",
+            "denominator": "1073741824"
+          },
+          "binomial_cdf": {
+            "lower": {
+              "numerator": "2973305336251012473888678058279577349466789119738972830357",
+              "denominator": "3138550867693340381917894711603833208051177722232017256448"
+            },
+            "upper": {
+              "numerator": "5946610672502024947777356116559154698933578239477945668485",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.9473497361016888199601438431292258",
+            "decimal_upper": "0.9473497361016888199601438431292259",
+            "width": {
+              "numerator": "7771",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            }
+          },
+          "accepted_probability": {
+            "lower": {
+              "numerator": "2972539091403582804121304721173371860307545789489746115221",
+              "denominator": "3138550867693340381917894711603833208051177722232017256448"
+            },
+            "upper": {
+              "numerator": "5948143162196884287312102790771565677252064899976399098757",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            },
+            "decimal_lower": "0.9471055964080113945756223587542258",
+            "decimal_upper": "0.9475938757953662453446653275042259",
+            "width": {
+              "numerator": "3064979389718679069493348424821956636973320996906868315",
+              "denominator": "6277101735386680763835789423207666416102355444464034512896"
+            }
+          },
+          "duration": {
+            "lower": {
+              "numerator": "2147549183",
+              "denominator": "1073741824"
+            },
+            "upper": {
+              "numerator": "70370891563009",
+              "denominator": "35183298347008"
+            },
+            "decimal_lower": "2.000061034224927425384521484375",
+            "decimal_upper": "2.000122071243879419769115740791517",
+            "width": {
+              "numerator": "2",
+              "denominator": "32767"
+            }
+          },
+          "accepted_pair_rate": {
+            "lower": {
+              "numerator": "97401188408021197742642791798687875746697352884210510957446507",
+              "denominator": "205694346479546151041055484472738360568240546197167673408749568"
+            },
+            "upper": {
+              "numerator": "5948143162196884287312102790771565677252064899976399098757",
+              "denominator": "12554586588812571450562556760357381078635483495084884754432"
+            },
+            "decimal_lower": "0.4735238963784869216015096319935193",
+            "decimal_upper": "0.4737824794244751893183591211023477",
+            "width": {
+              "numerator": "228452290460410609570350609258838239103828715674938008585974930972251",
+              "denominator": "883477451459736525758026610274196904022168801466402387885941919620005888"
+            }
+          },
+          "per_accepted_pair_fidelity_at_least": {
+            "numerator": "9",
+            "denominator": "10"
+          },
+          "method": "Q17 exact good-event identity, dyadic binomial CDF, and S6 duration bounds",
+          "global_finite_optimum_claimed": false
+        }
+      ],
+      "left_over_simultaneous_gain_lower": {
+        "numerator": "126676665381658186549022142489035714733495883752306311739652503496000500974857923585619971074844971524629557751588800389",
+        "denominator": "19440945258952068788881703020521747333093303557083329718224160883455242932227025570574379660238481557332199893169602560"
+      },
+      "strict_sixfold_improvement_certified": true
+    }
+  ],
+  "script_sha256": "4916bda0c68e079d6ece558acdaae3f52831f02b937a839c27e6f89554f2029a",
+  "interval_helper_sha256": "3922ca992ca4ea78e10fac35ee83fbd02720b2cc2d53027d281f9effcba9c9ca"
+}

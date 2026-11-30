@@ -1,0 +1,842 @@
+{
+  "title": "Three orthogonal PTA directions; exact positive tensor mimic of a breathing admixture",
+  "measure": "uniform probability measure on S^2",
+  "low_degree": 2,
+  "directions": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "kernel_convention": "K_T as in manuscript; target B-A=(log 2)/2 on each pair",
+  "gram_dimension": 12,
+  "gram": [
+    [
+      "232/105",
+      "20/21",
+      "20/21",
+      "20/21",
+      "232/315",
+      "232/315",
+      "32/105",
+      "32/105",
+      "32/105",
+      "-4/35",
+      "-4/35",
+      "-4/35"
+    ],
+    [
+      "20/21",
+      "232/315",
+      "32/105",
+      "32/105",
+      "164/315",
+      "68/315",
+      "68/315",
+      "68/315",
+      "8/105",
+      "-1/63",
+      "-1/63",
+      "-2/21"
+    ],
+    [
+      "20/21",
+      "32/105",
+      "232/315",
+      "32/105",
+      "68/315",
+      "164/315",
+      "68/315",
+      "8/105",
+      "68/315",
+      "-1/63",
+      "-2/21",
+      "-1/63"
+    ],
+    [
+      "20/21",
+      "32/105",
+      "32/105",
+      "232/315",
+      "68/315",
+      "68/315",
+      "8/105",
+      "68/315",
+      "68/315",
+      "-2/21",
+      "-1/63",
+      "-1/63"
+    ],
+    [
+      "232/315",
+      "164/315",
+      "68/315",
+      "68/315",
+      "24/55",
+      "104/693",
+      "8/63",
+      "8/63",
+      "16/315",
+      "-1/63",
+      "-1/63",
+      "-26/315"
+    ],
+    [
+      "232/315",
+      "68/315",
+      "164/315",
+      "68/315",
+      "104/693",
+      "24/55",
+      "8/63",
+      "16/315",
+      "8/63",
+      "-1/63",
+      "-26/315",
+      "-1/63"
+    ],
+    [
+      "32/105",
+      "68/315",
+      "68/315",
+      "8/105",
+      "8/63",
+      "8/63",
+      "104/693",
+      "16/315",
+      "16/315",
+      "-2/3465",
+      "-4/315",
+      "-4/315"
+    ],
+    [
+      "32/105",
+      "68/315",
+      "8/105",
+      "68/315",
+      "8/63",
+      "16/315",
+      "16/315",
+      "104/693",
+      "16/315",
+      "-4/315",
+      "-2/3465",
+      "-4/315"
+    ],
+    [
+      "32/105",
+      "8/105",
+      "68/315",
+      "68/315",
+      "16/315",
+      "8/63",
+      "16/315",
+      "16/315",
+      "104/693",
+      "-4/315",
+      "-4/315",
+      "-2/3465"
+    ],
+    [
+      "-4/35",
+      "-1/63",
+      "-1/63",
+      "-2/21",
+      "-1/63",
+      "-1/63",
+      "-2/3465",
+      "-4/315",
+      "-4/315",
+      "71/3465",
+      "1/1260",
+      "1/1260"
+    ],
+    [
+      "-4/35",
+      "-1/63",
+      "-2/21",
+      "-1/63",
+      "-1/63",
+      "-26/315",
+      "-4/315",
+      "-2/3465",
+      "-4/315",
+      "1/1260",
+      "71/3465",
+      "1/1260"
+    ],
+    [
+      "-4/35",
+      "-2/21",
+      "-1/63",
+      "-1/63",
+      "-26/315",
+      "-1/63",
+      "-4/315",
+      "-4/315",
+      "-2/3465",
+      "1/1260",
+      "1/1260",
+      "71/3465"
+    ]
+  ],
+  "rhs": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1/2",
+    "1/2",
+    "1/2"
+  ],
+  "solution": [
+    "30429/94",
+    "-22995/188",
+    "-22995/188",
+    "-22995/188",
+    "0",
+    "0",
+    "-36351/752",
+    "-36351/752",
+    "-36351/752",
+    "176337/188",
+    "176337/188",
+    "176337/188"
+  ],
+  "polynomial_H": [
+    {
+      "exponents": [
+        0,
+        0,
+        0
+      ],
+      "coefficient": "-285579/752"
+    },
+    {
+      "exponents": [
+        0,
+        0,
+        1
+      ],
+      "coefficient": "-19404/47"
+    },
+    {
+      "exponents": [
+        0,
+        0,
+        2
+      ],
+      "coefficient": "235809/752"
+    },
+    {
+      "exponents": [
+        0,
+        0,
+        3
+      ],
+      "coefficient": "130347/376"
+    },
+    {
+      "exponents": [
+        0,
+        1,
+        0
+      ],
+      "coefficient": "-19404/47"
+    },
+    {
+      "exponents": [
+        0,
+        1,
+        1
+      ],
+      "coefficient": "-78057/188"
+    },
+    {
+      "exponents": [
+        0,
+        1,
+        2
+      ],
+      "coefficient": "38367/94"
+    },
+    {
+      "exponents": [
+        0,
+        1,
+        3
+      ],
+      "coefficient": "77175/188"
+    },
+    {
+      "exponents": [
+        0,
+        2,
+        0
+      ],
+      "coefficient": "235809/752"
+    },
+    {
+      "exponents": [
+        0,
+        2,
+        1
+      ],
+      "coefficient": "38367/94"
+    },
+    {
+      "exponents": [
+        0,
+        2,
+        2
+      ],
+      "coefficient": "259119/752"
+    },
+    {
+      "exponents": [
+        0,
+        2,
+        3
+      ],
+      "coefficient": "23499/94"
+    },
+    {
+      "exponents": [
+        0,
+        3,
+        0
+      ],
+      "coefficient": "130347/376"
+    },
+    {
+      "exponents": [
+        0,
+        3,
+        1
+      ],
+      "coefficient": "77175/188"
+    },
+    {
+      "exponents": [
+        0,
+        3,
+        2
+      ],
+      "coefficient": "23499/94"
+    },
+    {
+      "exponents": [
+        0,
+        3,
+        3
+      ],
+      "coefficient": "69993/376"
+    },
+    {
+      "exponents": [
+        1,
+        0,
+        0
+      ],
+      "coefficient": "-19404/47"
+    },
+    {
+      "exponents": [
+        1,
+        0,
+        1
+      ],
+      "coefficient": "-78057/188"
+    },
+    {
+      "exponents": [
+        1,
+        0,
+        2
+      ],
+      "coefficient": "38367/94"
+    },
+    {
+      "exponents": [
+        1,
+        0,
+        3
+      ],
+      "coefficient": "77175/188"
+    },
+    {
+      "exponents": [
+        1,
+        1,
+        0
+      ],
+      "coefficient": "-78057/188"
+    },
+    {
+      "exponents": [
+        1,
+        1,
+        1
+      ],
+      "coefficient": "-27027/47"
+    },
+    {
+      "exponents": [
+        1,
+        1,
+        2
+      ],
+      "coefficient": "17955/188"
+    },
+    {
+      "exponents": [
+        1,
+        1,
+        3
+      ],
+      "coefficient": "24003/94"
+    },
+    {
+      "exponents": [
+        1,
+        2,
+        0
+      ],
+      "coefficient": "38367/94"
+    },
+    {
+      "exponents": [
+        1,
+        2,
+        1
+      ],
+      "coefficient": "17955/188"
+    },
+    {
+      "exponents": [
+        1,
+        2,
+        2
+      ],
+      "coefficient": "-17955/188"
+    },
+    {
+      "exponents": [
+        1,
+        2,
+        3
+      ],
+      "coefficient": "10206/47"
+    },
+    {
+      "exponents": [
+        1,
+        3,
+        0
+      ],
+      "coefficient": "77175/188"
+    },
+    {
+      "exponents": [
+        1,
+        3,
+        1
+      ],
+      "coefficient": "24003/94"
+    },
+    {
+      "exponents": [
+        1,
+        3,
+        2
+      ],
+      "coefficient": "10206/47"
+    },
+    {
+      "exponents": [
+        1,
+        3,
+        3
+      ],
+      "coefficient": "69993/188"
+    },
+    {
+      "exponents": [
+        2,
+        0,
+        0
+      ],
+      "coefficient": "235809/752"
+    },
+    {
+      "exponents": [
+        2,
+        0,
+        1
+      ],
+      "coefficient": "38367/94"
+    },
+    {
+      "exponents": [
+        2,
+        0,
+        2
+      ],
+      "coefficient": "259119/752"
+    },
+    {
+      "exponents": [
+        2,
+        0,
+        3
+      ],
+      "coefficient": "23499/94"
+    },
+    {
+      "exponents": [
+        2,
+        1,
+        0
+      ],
+      "coefficient": "38367/94"
+    },
+    {
+      "exponents": [
+        2,
+        1,
+        1
+      ],
+      "coefficient": "17955/188"
+    },
+    {
+      "exponents": [
+        2,
+        1,
+        2
+      ],
+      "coefficient": "-17955/188"
+    },
+    {
+      "exponents": [
+        2,
+        1,
+        3
+      ],
+      "coefficient": "10206/47"
+    },
+    {
+      "exponents": [
+        2,
+        2,
+        0
+      ],
+      "coefficient": "259119/752"
+    },
+    {
+      "exponents": [
+        2,
+        2,
+        1
+      ],
+      "coefficient": "-17955/188"
+    },
+    {
+      "exponents": [
+        2,
+        2,
+        2
+      ],
+      "coefficient": "-215649/752"
+    },
+    {
+      "exponents": [
+        2,
+        2,
+        3
+      ],
+      "coefficient": "57645/376"
+    },
+    {
+      "exponents": [
+        2,
+        3,
+        0
+      ],
+      "coefficient": "23499/94"
+    },
+    {
+      "exponents": [
+        2,
+        3,
+        1
+      ],
+      "coefficient": "10206/47"
+    },
+    {
+      "exponents": [
+        2,
+        3,
+        2
+      ],
+      "coefficient": "57645/376"
+    },
+    {
+      "exponents": [
+        2,
+        3,
+        3
+      ],
+      "coefficient": "69993/376"
+    },
+    {
+      "exponents": [
+        3,
+        0,
+        0
+      ],
+      "coefficient": "130347/376"
+    },
+    {
+      "exponents": [
+        3,
+        0,
+        1
+      ],
+      "coefficient": "77175/188"
+    },
+    {
+      "exponents": [
+        3,
+        0,
+        2
+      ],
+      "coefficient": "23499/94"
+    },
+    {
+      "exponents": [
+        3,
+        0,
+        3
+      ],
+      "coefficient": "69993/376"
+    },
+    {
+      "exponents": [
+        3,
+        1,
+        0
+      ],
+      "coefficient": "77175/188"
+    },
+    {
+      "exponents": [
+        3,
+        1,
+        1
+      ],
+      "coefficient": "24003/94"
+    },
+    {
+      "exponents": [
+        3,
+        1,
+        2
+      ],
+      "coefficient": "10206/47"
+    },
+    {
+      "exponents": [
+        3,
+        1,
+        3
+      ],
+      "coefficient": "69993/188"
+    },
+    {
+      "exponents": [
+        3,
+        2,
+        0
+      ],
+      "coefficient": "23499/94"
+    },
+    {
+      "exponents": [
+        3,
+        2,
+        1
+      ],
+      "coefficient": "10206/47"
+    },
+    {
+      "exponents": [
+        3,
+        2,
+        2
+      ],
+      "coefficient": "57645/376"
+    },
+    {
+      "exponents": [
+        3,
+        2,
+        3
+      ],
+      "coefficient": "69993/376"
+    },
+    {
+      "exponents": [
+        3,
+        3,
+        0
+      ],
+      "coefficient": "69993/376"
+    },
+    {
+      "exponents": [
+        3,
+        3,
+        1
+      ],
+      "coefficient": "69993/188"
+    },
+    {
+      "exponents": [
+        3,
+        3,
+        2
+      ],
+      "coefficient": "69993/376"
+    }
+  ],
+  "sky": "w=1+epsilon*(log 2)*H; H is the rational polynomial listed",
+  "degree": 8,
+  "coefficient_l1": "1737855/94",
+  "coefficient_l1_ceiling": "18488",
+  "certified_epsilon": "1/36976",
+  "positivity_reason": "0 < log 2 < 1 and epsilon*sum(abs(coefficients(H))) <= 1/2, hence w > 1/2 pointwise",
+  "moment_statement": "integral(H*q)=0 for all q of degree <=2; integral(H*K_T_ab)=1/2 for a<b",
+  "assertion_count": 26,
+  "checks": [
+    {
+      "label": "Gram solve row 0",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 1",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 2",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 3",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 4",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 5",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 6",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 7",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 8",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 9",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 10",
+      "passed": true
+    },
+    {
+      "label": "Gram solve row 11",
+      "passed": true
+    },
+    {
+      "label": "low moment 0",
+      "passed": true
+    },
+    {
+      "label": "low moment 1",
+      "passed": true
+    },
+    {
+      "label": "low moment 2",
+      "passed": true
+    },
+    {
+      "label": "low moment 3",
+      "passed": true
+    },
+    {
+      "label": "low moment 4",
+      "passed": true
+    },
+    {
+      "label": "low moment 5",
+      "passed": true
+    },
+    {
+      "label": "low moment 6",
+      "passed": true
+    },
+    {
+      "label": "low moment 7",
+      "passed": true
+    },
+    {
+      "label": "low moment 8",
+      "passed": true
+    },
+    {
+      "label": "pair moment 0",
+      "passed": true
+    },
+    {
+      "label": "pair moment 1",
+      "passed": true
+    },
+    {
+      "label": "pair moment 2",
+      "passed": true
+    },
+    {
+      "label": "epsilon*coefficient_l1 <= 1/2",
+      "passed": true
+    },
+    {
+      "label": "degree <= 8",
+      "passed": true
+    }
+  ]
+}

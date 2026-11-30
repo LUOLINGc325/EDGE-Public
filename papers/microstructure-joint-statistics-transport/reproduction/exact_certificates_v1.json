@@ -1,0 +1,130 @@
+{
+  "schema": "microstructure_joint_statistics_certificate_v1",
+  "arithmetic": "integer counts and exact rational segment-distance comparisons; no PDE solve",
+  "low_mask": 887,
+  "high_mask": 64648,
+  "labels_low": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    0,
+    2,
+    2,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+  ],
+  "labels_high": [
+    0,
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "color_counts": [
+    4,
+    4,
+    8
+  ],
+  "directed_pair_lag_equalities": 144,
+  "balanced_masks_checked": 4900,
+  "balanced_pair_lag_equalities": 705600,
+  "low_components": [
+    {
+      "port_count": 56,
+      "winding_rank": 0,
+      "winding": []
+    },
+    {
+      "port_count": 8,
+      "winding_rank": 0,
+      "winding": []
+    }
+  ],
+  "high_components": [
+    {
+      "port_count": 8,
+      "winding_rank": 0,
+      "winding": []
+    },
+    {
+      "port_count": 56,
+      "winding_rank": 2,
+      "winding": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "low_component_table_port_coverage": 64,
+  "lift_edge_checks": 144,
+  "low_segment_counts": [
+    68,
+    12
+  ],
+  "low_bounding_boxes": [
+    [
+      -4,
+      12,
+      -4,
+      12
+    ],
+    [
+      8,
+      12,
+      8,
+      12
+    ]
+  ],
+  "minimum_component_distance_squared": {
+    "numerator": 2,
+    "denominator": 1
+  },
+  "distance_comparisons": 155232,
+  "far_translation_exclusion": "For |u| or |v| >= 3, the listed component bounding boxes are separated by at least 32 in that coordinate; the finite range [-2,2]^2 suffices.",
+  "high_straight_bands": true,
+  "proof_constants": {
+    "r_min": "1/16",
+    "r_max": "1/8",
+    "eta_max": "1/1024",
+    "window_halfwidth_max": "1/2",
+    "cell_side": 16,
+    "low_energy_constant": 2401,
+    "high_conductivity_factor": "1/128",
+    "grid_factor": "eta/2",
+    "risk_additive_constant": ".5*log(3*128*2401)"
+  },
+  "all_checks_passed": true
+}

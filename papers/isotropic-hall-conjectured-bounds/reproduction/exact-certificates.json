@@ -1,0 +1,380 @@
+{
+  "status": "all exact algebraic checks passed",
+  "arithmetic": "BigInt rational and sparse integer polynomials",
+  "polynomial_identities": [
+    "upper SOS identity, all coefficients",
+    "lower four-square identity, all coefficients",
+    "divergence-free mode defect identity",
+    "fixed-fraction lower matches source Eq50",
+    "fixed-fraction upper matches source Eq49",
+    "U-L factors into the two HS endpoints",
+    "upper exact field-defect elimination"
+  ],
+  "laminate_samples": 20,
+  "samples": [
+    {
+      "a": "3/2",
+      "b": "1",
+      "theta": "1/10",
+      "s": "13/9",
+      "h": "71/81",
+      "gain": "639/676",
+      "fractions": [
+        "7/10",
+        "4/7",
+        "1/4"
+      ]
+    },
+    {
+      "a": "3/2",
+      "b": "1",
+      "theta": "3/7",
+      "s": "75/59",
+      "h": "1780/3481",
+      "gain": "89/125",
+      "fractions": [
+        "17/21",
+        "13/17",
+        "9/13"
+      ]
+    },
+    {
+      "a": "3/2",
+      "b": "1",
+      "theta": "3/5",
+      "s": "51/43",
+      "h": "634/1849",
+      "gain": "317/578",
+      "fractions": [
+        "13/15",
+        "11/13",
+        "9/11"
+      ]
+    },
+    {
+      "a": "3/2",
+      "b": "1",
+      "theta": "9/10",
+      "s": "93/89",
+      "h": "631/7921",
+      "gain": "631/3844",
+      "fractions": [
+        "29/30",
+        "28/29",
+        "27/28"
+      ]
+    },
+    {
+      "a": "2",
+      "b": "1",
+      "theta": "1/10",
+      "s": "32/17",
+      "h": "249/289",
+      "gain": "249/256",
+      "fractions": [
+        "7/10",
+        "4/7",
+        "1/4"
+      ]
+    },
+    {
+      "a": "2",
+      "b": "1",
+      "theta": "3/7",
+      "s": "29/19",
+      "h": "172/361",
+      "gain": "688/841",
+      "fractions": [
+        "17/21",
+        "13/17",
+        "9/13"
+      ]
+    },
+    {
+      "a": "2",
+      "b": "1",
+      "theta": "3/5",
+      "s": "19/14",
+      "h": "61/196",
+      "gain": "244/361",
+      "fractions": [
+        "13/15",
+        "11/13",
+        "9/11"
+      ]
+    },
+    {
+      "a": "2",
+      "b": "1",
+      "theta": "9/10",
+      "s": "64/59",
+      "h": "241/3481",
+      "gain": "241/1024",
+      "fractions": [
+        "29/30",
+        "28/29",
+        "27/28"
+      ]
+    },
+    {
+      "a": "4",
+      "b": "1",
+      "theta": "1/10",
+      "s": "112/31",
+      "h": "801/961",
+      "gain": "801/784",
+      "fractions": [
+        "7/10",
+        "4/7",
+        "1/4"
+      ]
+    },
+    {
+      "a": "4",
+      "b": "1",
+      "theta": "3/7",
+      "s": "5/2",
+      "h": "5/12",
+      "gain": "16/15",
+      "fractions": [
+        "17/21",
+        "13/17",
+        "9/13"
+      ]
+    },
+    {
+      "a": "4",
+      "b": "1",
+      "theta": "3/5",
+      "s": "2",
+      "h": "7/27",
+      "gain": "28/27",
+      "fractions": [
+        "13/15",
+        "11/13",
+        "9/11"
+      ]
+    },
+    {
+      "a": "4",
+      "b": "1",
+      "theta": "9/10",
+      "s": "16/13",
+      "h": "9/169",
+      "gain": "9/16",
+      "fractions": [
+        "29/30",
+        "28/29",
+        "27/28"
+      ]
+    },
+    {
+      "a": "20",
+      "b": "1",
+      "theta": "1/10",
+      "s": "2480/143",
+      "h": "16449/20449",
+      "gain": "16449/15376",
+      "fractions": [
+        "7/10",
+        "4/7",
+        "1/4"
+      ]
+    },
+    {
+      "a": "20",
+      "b": "1",
+      "theta": "3/7",
+      "s": "865/86",
+      "h": "2671/7396",
+      "gain": "42736/29929",
+      "fractions": [
+        "17/21",
+        "13/17",
+        "9/13"
+      ]
+    },
+    {
+      "a": "20",
+      "b": "1",
+      "theta": "3/5",
+      "s": "910/131",
+      "h": "3661/17161",
+      "gain": "2092/1183",
+      "fractions": [
+        "13/15",
+        "11/13",
+        "9/11"
+      ]
+    },
+    {
+      "a": "20",
+      "b": "1",
+      "theta": "9/10",
+      "s": "1360/581",
+      "h": "13561/337561",
+      "gain": "13561/4624",
+      "fractions": [
+        "29/30",
+        "28/29",
+        "27/28"
+      ]
+    },
+    {
+      "a": "200",
+      "b": "1",
+      "theta": "1/10",
+      "s": "240800/1403",
+      "h": "1568409/1968409",
+      "gain": "1568409/1449616",
+      "fractions": [
+        "7/10",
+        "4/7",
+        "1/4"
+      ]
+    },
+    {
+      "a": "200",
+      "b": "1",
+      "theta": "3/7",
+      "s": "80650/851",
+      "h": "251701/724201",
+      "gain": "4027216/2601769",
+      "fractions": [
+        "17/21",
+        "13/17",
+        "9/13"
+      ]
+    },
+    {
+      "a": "200",
+      "b": "1",
+      "theta": "3/5",
+      "s": "81100/1301",
+      "h": "342601/1692601",
+      "gain": "1370404/657721",
+      "fractions": [
+        "13/15",
+        "11/13",
+        "9/11"
+      ]
+    },
+    {
+      "a": "200",
+      "b": "1",
+      "theta": "9/10",
+      "s": "85600/5801",
+      "h": "1251601/33651601",
+      "gain": "1251601/183184",
+      "fractions": [
+        "29/30",
+        "28/29",
+        "27/28"
+      ]
+    }
+  ],
+  "sphere_boundary_checks": {
+    "samples": 18,
+    "checks": [
+      "outer and inner potential continuity",
+      "inner and outer normal flux",
+      "shell full cofactor average",
+      "inverse sphere parameter",
+      "reversed sphere lower curve"
+    ],
+    "scope": "Rational algebra; does not replace the H1/measure/PDE proofs.",
+    "parameters": [
+      {
+        "a": "3/2",
+        "b": "1/2",
+        "theta": "1/10"
+      },
+      {
+        "a": "3/2",
+        "b": "1/2",
+        "theta": "3/7"
+      },
+      {
+        "a": "3/2",
+        "b": "1/2",
+        "theta": "9/10"
+      },
+      {
+        "a": "3/2",
+        "b": "1",
+        "theta": "1/10"
+      },
+      {
+        "a": "3/2",
+        "b": "1",
+        "theta": "3/7"
+      },
+      {
+        "a": "3/2",
+        "b": "1",
+        "theta": "9/10"
+      },
+      {
+        "a": "4",
+        "b": "1/2",
+        "theta": "1/10"
+      },
+      {
+        "a": "4",
+        "b": "1/2",
+        "theta": "3/7"
+      },
+      {
+        "a": "4",
+        "b": "1/2",
+        "theta": "9/10"
+      },
+      {
+        "a": "4",
+        "b": "1",
+        "theta": "1/10"
+      },
+      {
+        "a": "4",
+        "b": "1",
+        "theta": "3/7"
+      },
+      {
+        "a": "4",
+        "b": "1",
+        "theta": "9/10"
+      },
+      {
+        "a": "20",
+        "b": "1/2",
+        "theta": "1/10"
+      },
+      {
+        "a": "20",
+        "b": "1/2",
+        "theta": "3/7"
+      },
+      {
+        "a": "20",
+        "b": "1/2",
+        "theta": "9/10"
+      },
+      {
+        "a": "20",
+        "b": "1",
+        "theta": "1/10"
+      },
+      {
+        "a": "20",
+        "b": "1",
+        "theta": "3/7"
+      },
+      {
+        "a": "20",
+        "b": "1",
+        "theta": "9/10"
+      }
+    ]
+  },
+  "scope": "Algebraic verification only. Continuum existence, Fourier completeness, sphere packing and H1 gluing require the manuscript proofs; no Lean compiler was run."
+}

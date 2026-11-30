@@ -1,0 +1,65 @@
+{
+  "schema": "multiphase-drag-critical-exact-v1",
+  "arithmetic": "SymPy exact polynomial and rational algebra",
+  "sympy_version": "1.14.0",
+  "checks": {
+    "weak_substitution_from_original_F": true,
+    "weak_exact_polynomial": true,
+    "weak_root_nondegeneracy_identity": true,
+    "weak_window_next_order": true,
+    "weak_critical_next_order": true,
+    "weak_fixed_cubic_correction": true,
+    "strong_substitution_from_original_F": true,
+    "strong_exact_polynomial": true,
+    "strong_root_nondegeneracy_identity": true,
+    "strong_window_next_order": true,
+    "strong_critical_constant_coefficient": true,
+    "strong_critical_first_coefficient": true,
+    "strong_critical_second_coefficient": true,
+    "strong_fixed_exact_rescaling": true,
+    "strong_fixed_cubic_correction": true,
+    "locked_exact_rescaling": true,
+    "locked_nondegenerate_derivative": true,
+    "locked_first_correction": true,
+    "example_gc": true,
+    "example_g0": true,
+    "example_ginf": true,
+    "example_weak_cubic": true,
+    "example_strong_cubic": true,
+    "example_weak_linear_correction": true,
+    "example_strong_linear_correction": true,
+    "example_fixed_strong_leading": true,
+    "example_fixed_strong_cubic": true,
+    "example_locked_first_correction": true
+  },
+  "weak_scaling": "t=d^(2/3), lambda=t^(1/2)y, g=g0+z t",
+  "strong_scaling": "t=d^(-2/3), lambda=t^(1/2)y, g=ginf+z t",
+  "strong_cubic": "Y^3-M z Y-b^2=0; Y>0",
+  "strong_window_next_order": "-c*(Y^2-M*z)/(3*Y^2-M*z) times d^(-1)",
+  "strong_critical_coefficients": [
+    "|b|^(2/3)",
+    "-c/3",
+    "c^2/(9*|b|^(2/3))-|b|^(4/3)/3"
+  ],
+  "example": {
+    "m": [
+      1,
+      1
+    ],
+    "species_a": [
+      "4",
+      "1/4"
+    ],
+    "kappa": 1,
+    "gc": "25/34",
+    "g0": "1",
+    "ginf": "25/16",
+    "weak_cubic": "34*y^3-50*z*y-9",
+    "strong_cubic": "64*y^3-128*z*y-225",
+    "weak_critical_linear_correction": "-631/1734",
+    "strong_critical_linear_correction": "-17/24",
+    "fixed_g1_strong_cubic_correction": "-43/9",
+    "locked_g2_first_correction": "225/112"
+  },
+  "scope": "Algebra only. Positivity, uniqueness, branch selection and compact-uniform remainders require the written proofs. No Lean or independent audit is claimed."
+}
