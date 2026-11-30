@@ -1,7 +1,7 @@
 # Independent notes: the all-mechanism converse
 
 
-Status: an independently derived written proof. This file proves the converse only. It does not assert that a matching construction, the complete paper, formalization, or final novelty/value review has passed.
+This appendix gives a written proof of the converse.
 
 ## 1. Setup and the statement proved
 
