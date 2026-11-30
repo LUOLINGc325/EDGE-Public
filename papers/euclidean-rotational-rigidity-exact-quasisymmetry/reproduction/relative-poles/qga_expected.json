@@ -1,0 +1,641 @@
+{
+  "euler_divisor": {
+    "p2FiniteYRegularAngle": [
+      {
+        "d": "1",
+        "terms": [
+          [
+            {},
+            "231"
+          ],
+          [
+            {
+              "B": 1
+            },
+            "-252"
+          ],
+          [
+            {
+              "B": 2
+            },
+            "64"
+          ]
+        ]
+      },
+      {
+        "d": "1",
+        "terms": [
+          [
+            {},
+            "-1817"
+          ],
+          [
+            {
+              "B": 1
+            },
+            "3168"
+          ],
+          [
+            {
+              "B": 2
+            },
+            "-1872"
+          ],
+          [
+            {
+              "B": 3
+            },
+            "384"
+          ]
+        ]
+      },
+      {
+        "d": "8",
+        "terms": [
+          [
+            {},
+            "-4141"
+          ],
+          [
+            {
+              "B": 1
+            },
+            "2916"
+          ]
+        ]
+      },
+      {
+        "d": "1",
+        "terms": [
+          [
+            {},
+            "1"
+          ]
+        ]
+      }
+    ],
+    "finiteYExponents": [
+      {
+        "d": "1",
+        "terms": [
+          [
+            {
+              "K": 1
+            },
+            "524288"
+          ],
+          [
+            {
+              "K": 2
+            },
+            "786432"
+          ],
+          [
+            {
+              "K": 3
+            },
+            "262144"
+          ]
+        ]
+      },
+      {
+        "d": "1",
+        "terms": [
+          [
+            {},
+            "4123168604160"
+          ],
+          [
+            {
+              "N": 1
+            },
+            "-412316860416"
+          ]
+        ]
+      },
+      {
+        "d": "1",
+        "terms": [
+          [
+            {
+              "s": 6
+            },
+            "786432"
+          ],
+          [
+            {
+              "s": 5
+            },
+            "786432"
+          ]
+        ]
+      },
+      {
+        "d": "1",
+        "terms": [
+          [
+            {
+              "a": 1
+            },
+            "393216"
+          ],
+          [
+            {
+              "a": 2
+            },
+            "327680"
+          ],
+          [
+            {
+              "a": 3
+            },
+            "65536"
+          ]
+        ]
+      }
+    ],
+    "effectiveProfile": true,
+    "rawTerms": [
+      25,
+      2,
+      195,
+      4,
+      1271,
+      1
+    ],
+    "oldEulerResidualTerms": 13,
+    "exactEulerResidualTerms": 0,
+    "negativeAlphaFactor": "(r-1)^6 (9+14r-16r^2)",
+    "finiteAtInfinityGcd": {
+      "d": "1",
+      "terms": [
+        [
+          {},
+          "2"
+        ],
+        [
+          {
+            "t": 1
+          },
+          "1"
+        ]
+      ]
+    },
+    "angularResonance": "(4r-9)(2r^2-7r+1)",
+    "radialAtInfinity": [
+      {
+        "d": "94",
+        "terms": [
+          [
+            {},
+            "143"
+          ]
+        ]
+      },
+      {
+        "d": "35344",
+        "terms": [
+          [
+            {},
+            "50105"
+          ]
+        ]
+      },
+      {
+        "d": "3841451",
+        "terms": [
+          [
+            {},
+            "-21257011844874240000"
+          ]
+        ]
+      }
+    ],
+    "p2FiniteYHighAngle": [
+      {
+        "d": "1",
+        "terms": [
+          [
+            {},
+            "-896"
+          ],
+          [
+            {
+              "B": 1
+            },
+            "1536"
+          ]
+        ]
+      },
+      {
+        "d": "1",
+        "terms": [
+          [
+            {},
+            "1095"
+          ],
+          [
+            {
+              "B": 1
+            },
+            "644"
+          ],
+          [
+            {
+              "B": 2
+            },
+            "-3216"
+          ],
+          [
+            {
+              "B": 3
+            },
+            "2240"
+          ],
+          [
+            {
+              "B": 4
+            },
+            "-512"
+          ]
+        ]
+      },
+      {
+        "d": "1",
+        "terms": [
+          [
+            {},
+            "3185851"
+          ],
+          [
+            {
+              "B": 1
+            },
+            "-37204560"
+          ],
+          [
+            {
+              "B": 2
+            },
+            "16302272"
+          ],
+          [
+            {
+              "B": 3
+            },
+            "158669568"
+          ],
+          [
+            {
+              "B": 4
+            },
+            "-311165952"
+          ],
+          [
+            {
+              "B": 5
+            },
+            "257519616"
+          ],
+          [
+            {
+              "B": 6
+            },
+            "-109412352"
+          ],
+          [
+            {
+              "B": 7
+            },
+            "23003136"
+          ],
+          [
+            {
+              "B": 8
+            },
+            "-1769472"
+          ]
+        ]
+      },
+      {
+        "d": "1",
+        "terms": [
+          [
+            {},
+            "203393795"
+          ],
+          [
+            {
+              "B": 1
+            },
+            "-838282456"
+          ],
+          [
+            {
+              "B": 2
+            },
+            "-559387584"
+          ],
+          [
+            {
+              "B": 3
+            },
+            "5027379136"
+          ],
+          [
+            {
+              "B": 4
+            },
+            "-7405618176"
+          ],
+          [
+            {
+              "B": 5
+            },
+            "4835279872"
+          ],
+          [
+            {
+              "B": 6
+            },
+            "-1256718336"
+          ],
+          [
+            {
+              "B": 7
+            },
+            "-152158208"
+          ],
+          [
+            {
+              "B": 8
+            },
+            "157089792"
+          ],
+          [
+            {
+              "B": 9
+            },
+            "-25952256"
+          ]
+        ]
+      },
+      {
+        "d": "1",
+        "terms": [
+          [
+            {},
+            "1"
+          ]
+        ]
+      }
+    ]
+  },
+  "large_slope": [
+    "Indicial eliminant degree 17; 429 numerator divisors, 24 denominator divisors, 896 coprime negative candidates, no root.",
+    "First-order sextic modulo 11: 2,9,3,6,8,9,4,10,3,7,5.",
+    "Finite nonzero y, p>2: terminal coefficient 412316860416*(10-N).",
+    "U=0, finite angle: H3/X=(1+e)(3T^2-8)/2 at the frozen centre.",
+    "U=0, e small: 4T^2 a^2+(4T-8T^2)a+3T^2-8=0; terminal linear y coefficient is nonzero.",
+    "U=0, e infinite: all three X coefficients have e degree <=4; normalized y coefficient is nonzero."
+  ],
+  "high_p": [
+    [
+      "large P exponent bounds",
+      [
+        9,
+        6,
+        3,
+        0
+      ]
+    ],
+    [
+      "P=3R unit in F1009",
+      18,
+      304
+    ],
+    [
+      "three open-band residues mod1009",
+      [
+        [
+          0,
+          0
+        ],
+        [
+          512,
+          16
+        ],
+        [
+          1024,
+          32
+        ]
+      ]
+    ],
+    [
+      "simple center minor",
+      0,
+      [
+        112,
+        112
+      ]
+    ],
+    [
+      "simple center minor",
+      2,
+      [
+        924,
+        119
+      ]
+    ],
+    [
+      "second minor at rho",
+      589,
+      "rank four"
+    ],
+    [
+      "last center",
+      18,
+      549,
+      26,
+      256,
+      "normal order seven"
+    ],
+    "All finite-rho normal centers are excluded, including the entire open band and its finite nonzero-rho endpoint on Q=0."
+  ],
+  "low_boundary": {
+    "saturateHSteps": 332,
+    "initialCharts": {
+      "qSteps": 98,
+      "gSteps": 9,
+      "nil": [
+        3,
+        3
+      ]
+    },
+    "curveMinors": {
+      "g": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "count": 21
+    },
+    "qIsolated": {
+      "P2": [
+        532,
+        545,
+        307
+      ],
+      "P4": [
+        [
+          664,
+          620,
+          564,
+          236,
+          415
+        ],
+        [
+          237,
+          130,
+          676,
+          426,
+          501
+        ],
+        [
+          439,
+          909,
+          520,
+          480,
+          315
+        ]
+      ]
+    },
+    "gIsolatedOverQ": [
+      {
+        "j": 0,
+        "lambda": "0/1",
+        "r": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ]
+      },
+      {
+        "j": 1,
+        "lambda": "1057/512",
+        "r": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ]
+      },
+      {
+        "j": 2,
+        "lambda": "350175/170816",
+        "r": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "-6549215447202398208000000/157",
+          "-54564320697263409070080000000/157",
+          "1759811165662494889743482880000000/157"
+        ]
+      }
+    ],
+    "gIsolatedMod1009": [
+      {
+        "j": 0,
+        "lambda": "0",
+        "r": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "j": 1,
+        "lambda": "410",
+        "r": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "j": 2,
+        "lambda": "845",
+        "r": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "217",
+          "801",
+          "96"
+        ]
+      }
+    ]
+  },
+  "zero_euler": {
+    "discovery": {
+      "digits": 2816,
+      "denominatorDigits": 6658,
+      "nonzeroTerms": 1593,
+      "rank": 1599,
+      "termCounts": [
+        27,
+        103,
+        144,
+        194,
+        255,
+        327,
+        412
+      ]
+    },
+    "coefficientCheck": {
+      "orders": 6,
+      "firstCoefficientZero": true,
+      "secondCoefficientIdentity": "4 E[2]=4 P-32 c-8 d-64 Q-9 G+G d, E=16 x t y*",
+      "cofactorVerified": true
+    },
+    "directVerification": {
+      "nonzeroMultipliers": 1593,
+      "denominatorDigits": 6658,
+      "supportChecked": 1660,
+      "integerRemainder": "zero"
+    },
+    "ambientColumns": 1661
+  }
+}

@@ -170,7 +170,10 @@
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/mathematics/geometric-analysis/)
 
 - [A square-to-clipped-square transition in high-privacy noise](additive-privacy-bv-minimax/) · 交叉 / Cross-listed
+- [Euclidean Rotational Rigidity of Exact Quasisymmetry in Toroidal Equilibria with Pressure and Magnetic Shear](euclidean-rotational-rigidity-exact-quasisymmetry/) · 交叉 / Cross-listed
+- [How Prescribed Toroidal Foliations Constrain Pressure, Magnetic Energy, and Magnetic Shear](equilibria-on-prescribed-toroidal-foliations/) · 交叉 / Cross-listed
 - [Joint local and cluster statistics do not determine effective conductivity](microstructure-joint-statistics-transport/) · 交叉 / Cross-listed
+- [Quasisymmetry Spectra, Rotational Rigidity, and Vacuum Cores in Toroidal Magnetic Fields](quasisymmetry-spectra-and-vacuum-cores/) · 交叉 / Cross-listed
 - [任意多障碍势流的 Appellian 环量严格凸性与定量误差界](appellian-multibody-convexity/) · 交叉 / Cross-listed
 
 #### 矩阵差异理论 / Matrix discrepancy
@@ -552,6 +555,7 @@
 - [Conservative drag spectra and growth limits in multicomponent self-gravitating discs](multiphase-drag-gravitational-spectrum/)
 - [Distribution uncertainty in polydisperse dust settling](dust-settling-size-edge/)
 - [Driving rank and self-stress control stability in adaptive flow networks](adaptive-flow-rank-rigidity/) · 交叉 / Cross-listed
+- [Euclidean Rotational Rigidity of Exact Quasisymmetry in Toroidal Equilibria with Pressure and Magnetic Shear](euclidean-rotational-rigidity-exact-quasisymmetry/)
 - [Exact optimal diffusive energy extraction for two energy levels](two-level-diffusive-optimality/)
 - [Exact orbital identifiability from multiband stellar photometry and astrometry](multiband-stellar-orbit-identifiability/)
 - [Exact pressure-constrained growth frontier for Vlasov–Poisson modes](vlasov-pressure-growth-frontier/)
@@ -563,6 +567,7 @@
 - [Fixed-Resource Limits of Phase-Engineered Josephson Diode Arrays](josephson-diode-resource-frontier/)
 - [Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening](stellar-jitter-positive-realization/)
 - [Global completeness and physical ambiguity of polarimetric interferometric invariants](polarimetric-closure-orbit-completeness/)
+- [How Prescribed Toroidal Foliations Constrain Pressure, Magnetic Energy, and Magnetic Shear](equilibria-on-prescribed-toroidal-foliations/)
 - [Joint local and cluster statistics do not determine effective conductivity](microstructure-joint-statistics-transport/)
 - [Mixed-sign Hall optimality: an exact counterexample and a contrast theorem](mixed-sign-hall-laminate-optimality/)
 - [Observation noise and startup information in the stimulation cost of hidden dissipation](hidden-dissipation-stimulation-frontier/)
@@ -571,6 +576,7 @@
 - [Persistence exponents for ordered families of Brownian and Ornstein–Uhlenbeck walkers](tasep-real-renyi-persistence/) · 交叉 / Cross-listed
 - [Physical resource and fabrication-tolerance limits for phase-averaged Josephson rectification](phase-averaged-josephson-spectral-cost/)
 - [Positive-sky polarization ambiguity in finite pulsar timing arrays](pta-positive-sky-polarization/)
+- [Quasisymmetry Spectra, Rotational Rigidity, and Vacuum Cores in Toroidal Magnetic Fields](quasisymmetry-spectra-and-vacuum-cores/)
 - [Relaxation constraints on entropy skewness in reversible-gated diffusion](reversible-gate-entropy-skewness/)
 - [Sharp coupling-budget boundary and rigidity in fully stable Josephson arrays](josephson-array-stable-envelope/)
 - [Sharp energy costs for nearly ideal Josephson diodes with arbitrary transparency mixtures](josephson-harmonic-frontier/)

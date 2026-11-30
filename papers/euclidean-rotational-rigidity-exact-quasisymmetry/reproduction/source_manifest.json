@@ -1,0 +1,2367 @@
+{
+  "algorithm": "SHA-256",
+  "path_base": "reproduction",
+  "description": "The list covers every accompanying source and data file. Digests apply to the distributed UTF-8 contents.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4131,
+      "sha256": "11c2a6c4da70fce088331f3d49f37f0528d8b727ddd706899ded47848cb88241"
+    },
+    {
+      "path": "proofs/axis_coefficients.py",
+      "bytes": 24812,
+      "sha256": "97e174332b3714687bdaaa4f2514b15afae915bb5099588b4044ed0eee8a1963"
+    },
+    {
+      "path": "proofs/axis_profile_at_zero_curvature.py",
+      "bytes": 6302,
+      "sha256": "78d29a667e9895576d55e2c11c2795b328ae9825e9358955d997db29bffefb5e"
+    },
+    {
+      "path": "proofs/axis_profile_certificate.py",
+      "bytes": 13361,
+      "sha256": "08b1b45c7d71c580de3897c148c3dcb5d2355003e24d3b84c47ec49b48c04ad7"
+    },
+    {
+      "path": "proofs/certificate_singular.py",
+      "bytes": 801,
+      "sha256": "bc7ed84b554d86d2c7ffab4faf4cc58b7f9239cc1654d9317d5f6b8e3b09972c"
+    },
+    {
+      "path": "proofs/characteristic_certificate.py",
+      "bytes": 15218,
+      "sha256": "f4e4e7bf0692f21d893d0882706d6d531de6a1c13b7ccf34e1d412e49f39ade8"
+    },
+    {
+      "path": "proofs/common_kernel_algebraic.py",
+      "bytes": 9447,
+      "sha256": "91ef6493fa402783fb04aa39647f8bb149b09ef228836efc555e90b670f44817"
+    },
+    {
+      "path": "proofs/common_kernel_angular_infinity.py",
+      "bytes": 8693,
+      "sha256": "1ecf6d8d0624511afd96435f3771c54fd7b268c79a5a362df1c8ea2ba8e85b10"
+    },
+    {
+      "path": "proofs/common_kernel_cone.py",
+      "bytes": 10382,
+      "sha256": "6bd62ed7804ca452e120a086c78aeb4493e7e6bd76816a23b54b990ab8769377"
+    },
+    {
+      "path": "proofs/common_kernel_curvature.py",
+      "bytes": 3433,
+      "sha256": "986a4f1eb402a0bac2e1acf78c40832154ab1027df72c18f04b8374b0bdba581"
+    },
+    {
+      "path": "proofs/common_kernel_curvature_projection.py",
+      "bytes": 3848,
+      "sha256": "a9eb46bda7662e809a73323b8afce5cea34727e726211155346fe3dcf86cacf7"
+    },
+    {
+      "path": "proofs/common_kernel_intermediate.py",
+      "bytes": 6407,
+      "sha256": "54eea073ff2a1f5141423a878d8368cbc89ab6f11cac83c35009c5c3e694335c"
+    },
+    {
+      "path": "proofs/common_kernel_joint_boundary.py",
+      "bytes": 9081,
+      "sha256": "ddf58160aba2b2265fb0d0a9eeeea9def5621a5525cdcb0e2da5a6b1e679568f"
+    },
+    {
+      "path": "proofs/common_kernel_phase.py",
+      "bytes": 13368,
+      "sha256": "d9fc883522b35540dbc8d7a41d8efe95627bbeb50ce7db93189f8c585c8b6cb1"
+    },
+    {
+      "path": "proofs/common_kernel_shape.py",
+      "bytes": 15901,
+      "sha256": "e562b3f7100512eba875d4c83f3599f443de89faa3cdcba473135b0598426363"
+    },
+    {
+      "path": "proofs/common_kernel_torsion_boundary.py",
+      "bytes": 7699,
+      "sha256": "ec34eed2ea80e35ecbe5e2014cacb8ff0aa78cc19cb901bb8a18284fdb7ee38c"
+    },
+    {
+      "path": "proofs/constant_curvature_phase.py",
+      "bytes": 4690,
+      "sha256": "35ec72f8f7022cca307bd8f3e1b3215ae23cea051c3abef5ebe55e802c52cc41"
+    },
+    {
+      "path": "proofs/constant_curvature_poles.py",
+      "bytes": 8196,
+      "sha256": "e956200857eed7ddb7e81baf4417a43279cb3c3429679469eecd93bab503308a"
+    },
+    {
+      "path": "proofs/constant_torsion_rigidity.py",
+      "bytes": 6493,
+      "sha256": "d9a77569461bf5281d2b4618bcb3cb59f12cf11e3645e2d961d26199c15cd2eb"
+    },
+    {
+      "path": "proofs/cubic-shear/cofactor-1.json",
+      "bytes": 174740,
+      "sha256": "efc5b049d394b7b72f7a123d2903c1e456c234a657bde2bf75848383aa974fe2"
+    },
+    {
+      "path": "proofs/cubic-shear/cofactor-2.json",
+      "bytes": 108369,
+      "sha256": "8bc7b2539c8e743aafb4032c8b3d3a7c1060957df08d11a4102f3f19af236549"
+    },
+    {
+      "path": "proofs/cubic-shear/cofactor-3.json",
+      "bytes": 72937,
+      "sha256": "49f1a0171cae13ef9e9dfdf79eee6332fb5d8d1c8816d2b5c2327ef32e993a4c"
+    },
+    {
+      "path": "proofs/cubic-shear/cofactor-4.json",
+      "bytes": 48844,
+      "sha256": "798d9d9f3da50eaf3f611bfdc91eb6db8f3f4c14df63011613c133db429ee582"
+    },
+    {
+      "path": "proofs/cubic-shear/cofactor-5.json",
+      "bytes": 32949,
+      "sha256": "77a4092d5a308e9fbde2dd07640324a9ee634d324f19fe56bed0e398fd1ba528"
+    },
+    {
+      "path": "proofs/cubic-shear/cofactor-6.json",
+      "bytes": 6199,
+      "sha256": "ad0c2d80744ad285e0c264fdf16ab738fdc300f90aa4319b16e8e38f40d4e0ef"
+    },
+    {
+      "path": "proofs/cubic-shear/index.json",
+      "bytes": 696,
+      "sha256": "951fc3fa0a76f6b6307bd26f337901de57819530597656cc21d47645e4aafd1b"
+    },
+    {
+      "path": "proofs/current_check.py",
+      "bytes": 2045,
+      "sha256": "e080602175d09fc3585749a41c12be08aacd649020687a21d68f1fdde3085b44"
+    },
+    {
+      "path": "proofs/curve_degree_two_real_certificate.py",
+      "bytes": 4807,
+      "sha256": "c066075a885f890018cd09709e04f83cf4068b75a0aac4b20630891b7a1ad740"
+    },
+    {
+      "path": "proofs/curve_degree_two_reduction.py",
+      "bytes": 2182,
+      "sha256": "b3c500002b9ef0b4522a5a3e1ffd727d1378c77432e8ddca40f04b17a10004e5"
+    },
+    {
+      "path": "proofs/curve_degree_two_sign_certificate.py",
+      "bytes": 2633,
+      "sha256": "de1ff1eaf9f162476e36d1f03686a36f3f90abab214d87e42b023676f8793ede"
+    },
+    {
+      "path": "proofs/curve_double_resonant_certificate.py",
+      "bytes": 375,
+      "sha256": "08028acecd2067a0b2c11dab8f7a74534a99c4f072dd5893b815133c582a4d94"
+    },
+    {
+      "path": "proofs/curve_double_resonant_shape.py",
+      "bytes": 1438,
+      "sha256": "7d9aae4cb5f6ff27e854500b2de1bc73235fe52d7b175430eab28229cefd3ed7"
+    },
+    {
+      "path": "proofs/curve_elliptic_degree4_certificate.py",
+      "bytes": 1760,
+      "sha256": "da5ac9cf4e6cc6d7d0634232e40a9880d072981cf34bdd8bb511aa0811ac0ca4"
+    },
+    {
+      "path": "proofs/curve_elliptic_double_infinity.py",
+      "bytes": 1188,
+      "sha256": "3b4c6f392251cd9d129e5c92f3e404090f5b5385f749a51be88e8d11c1b9726c"
+    },
+    {
+      "path": "proofs/curve_elliptic_nonsquare.py",
+      "bytes": 801,
+      "sha256": "24acbf52fe2e0a84f6db866e0e5dda9dfa56079281fbbcea7b2f70586a573cd6"
+    },
+    {
+      "path": "proofs/curve_elliptic_quartic_global.py",
+      "bytes": 2162,
+      "sha256": "a812fb63058a4213f3c57fc662d53a04b7d8b690e9031128dd2e1a1239710509"
+    },
+    {
+      "path": "proofs/curve_elliptic_two_certificate.py",
+      "bytes": 2773,
+      "sha256": "18dbdf4464aced7591660627c5627c03f6ed5eb30bc67feae133236c0c4d94c0"
+    },
+    {
+      "path": "proofs/curve_elliptic_zero_pole.py",
+      "bytes": 1959,
+      "sha256": "510061923cd64a1d7b8f4c9f81afda592207eb6451224b2ac35ae414a05f4bd2"
+    },
+    {
+      "path": "proofs/elliptic_axis_certificate.py",
+      "bytes": 9094,
+      "sha256": "8e102b055a104f1b2bcec93a1ab722bd6fa23961881f3188d52c2e268a38a246"
+    },
+    {
+      "path": "proofs/independent_arclength/curve_relative_pivot_audit.py",
+      "bytes": 1497,
+      "sha256": "3eb4b448515544c3adfcf825123baad8c9dd6078a14454bcead7df4b3492aae1"
+    },
+    {
+      "path": "proofs/independent_arclength/curve_stationary_time_variation.py",
+      "bytes": 5145,
+      "sha256": "15f0239d312f90f4dee9a2b8e8f8b7cb8d7963e250db25df6e48bb28b159b248"
+    },
+    {
+      "path": "proofs/jet_certificate.py",
+      "bytes": 5449,
+      "sha256": "84b4a8fda56724ef4578c54db6485daddc0b927043519469d1f710b113e319d8"
+    },
+    {
+      "path": "proofs/morse_axis_certificate.py",
+      "bytes": 7181,
+      "sha256": "819e0806fde481ba7911a9d4b219d4d52d28341deab4c0cd928c431ca71d8a49"
+    },
+    {
+      "path": "proofs/orthogonal_axis_certificate.py",
+      "bytes": 11767,
+      "sha256": "e3bc832f4dcdf7c9c4158b07f30ca900ce63540c44db0e01f1d18f2fa631b3d8"
+    },
+    {
+      "path": "proofs/parabolic_certificate.py",
+      "bytes": 7905,
+      "sha256": "178442b6acd600bc8202dd0a53b3d5c2344eced0f812e3cc85500649b9d699ce"
+    },
+    {
+      "path": "proofs/planar_axis_certificate.py",
+      "bytes": 14053,
+      "sha256": "803ce892a9c7796c26f415373df5a048e07e1ed7a0b1133d905f4c8dd1cf1a94"
+    },
+    {
+      "path": "proofs/planar_orbit_certificate.py",
+      "bytes": 13633,
+      "sha256": "4cffc4d09526ca1591f0948b1fcbb0ae76492d646019bab2c0903e909f8c87a7"
+    },
+    {
+      "path": "proofs/planar_zero_fiber_certificate.py",
+      "bytes": 9620,
+      "sha256": "7e06bde59d134c0704c21343f2fbd85e18f2045fea96f50d3174b22209b3ad7a"
+    },
+    {
+      "path": "proofs/quartic_certificate.py",
+      "bytes": 4270,
+      "sha256": "98621d9a031eece5552b360b73794454b65c6d959f26ca4966083fa5eb641f49"
+    },
+    {
+      "path": "proofs/quartic_plane_curve.py",
+      "bytes": 5400,
+      "sha256": "78ca63c6ba4bbfdf4d2a0fa3b341da6dd422d140a3ee428ba05b00180e1594ab"
+    },
+    {
+      "path": "proofs/radial_certificate.py",
+      "bytes": 11821,
+      "sha256": "1bf0792d2b0900369c9cd9286748131bf02c30f56dc7c7b003a4395b5080590a"
+    },
+    {
+      "path": "proofs/rankone_drift_certificate.py",
+      "bytes": 17661,
+      "sha256": "00164eb64b34436406804f70d05fe5809f9ab8bdf300eb49b57190d5b576aac8"
+    },
+    {
+      "path": "proofs/semicircle_axis_certificate.py",
+      "bytes": 9706,
+      "sha256": "e901861c5cfdba7c1a1c5f3515e6e443590b6e346a4efcccb4d0711bd58a33a7"
+    },
+    {
+      "path": "proofs/spatial_algebraic_strain_projection.py",
+      "bytes": 8435,
+      "sha256": "502298b6a30e82330d44693ebc2727ff5f229cb9c6679dfbf1272418a6a2b06c"
+    },
+    {
+      "path": "proofs/spatial_algebraic_strains.py",
+      "bytes": 2416,
+      "sha256": "a221b3eee26ccc8005a66cf53104ef2ac49dc39ffc9c2c791a4776cfcabbb86f"
+    },
+    {
+      "path": "proofs/spatial_algebraic_torsion_curve.py",
+      "bytes": 5999,
+      "sha256": "646acdaeeb299c67da5874487398f4cdac3b403c379034cfc522208a4f246285"
+    },
+    {
+      "path": "proofs/spatial_algebraic_torsion_pole.py",
+      "bytes": 3247,
+      "sha256": "ffbef5e622f7a44e06a46d20e4d4bb93bf916515982aa6cabe8105f640afac48"
+    },
+    {
+      "path": "proofs/spatial_arclength_certificate.py",
+      "bytes": 15701,
+      "sha256": "4ff7e0959a1e69279d73fb05c9674654a182daee00c1a7816b9d0b1a106b5475"
+    },
+    {
+      "path": "proofs/spatial_axis_strain_graph.py",
+      "bytes": 3516,
+      "sha256": "84d592cb25adcdd6ad9fc4cc3a624e02442af2fe10e7ebe9260130c2efcd216e"
+    },
+    {
+      "path": "proofs/spatial_certificate.py",
+      "bytes": 3123,
+      "sha256": "b62c564e473136ef8cacbe036ffb23c7e8d23503f302303fb063fd6e8238e01c"
+    },
+    {
+      "path": "proofs/spatial_characteristic_shear_chart.py",
+      "bytes": 2827,
+      "sha256": "2d198dc7b764a7b7a2bce3a5b71736f2db346bc1a3e8cdd92de30c52ceac8f91"
+    },
+    {
+      "path": "proofs/spatial_characteristic_shear_residues.py",
+      "bytes": 3153,
+      "sha256": "cd86fd06e4701303283417dd7458db4aaa15c14834293d12ad20be9cc9ab0019"
+    },
+    {
+      "path": "proofs/spatial_characteristic_shear_transverse.py",
+      "bytes": 4639,
+      "sha256": "6c3f52d6337ae14105138c00710955825e78f52c7f43ff313190e7840b66d32b"
+    },
+    {
+      "path": "proofs/spatial_closed_strain_graph.py",
+      "bytes": 9580,
+      "sha256": "37962857be32650b02aadb3d46643ab61c9366ab48dadea29772405afb91c40b"
+    },
+    {
+      "path": "proofs/spatial_contact_certificate.py",
+      "bytes": 5622,
+      "sha256": "55315e92640b699ab131a3dfb669a3e3313b653949c97d3450490f246717085c"
+    },
+    {
+      "path": "proofs/spatial_cubic_shear.py",
+      "bytes": 10072,
+      "sha256": "b36e4686e20c348f5c8b8f262eb652d01c255b055b9e7905585bb6b8fe02e7b5"
+    },
+    {
+      "path": "proofs/spatial_curve_bounded_norm.py",
+      "bytes": 6765,
+      "sha256": "04579d084ebc0be574592ea87d26abfa33c7b9fa7219dd988b829f37914b784d"
+    },
+    {
+      "path": "proofs/spatial_curve_bounded_stationary_fourth.py",
+      "bytes": 4398,
+      "sha256": "0292f82ce2bbb8d1396921380a529ce848d2c830a5d1149e5f3769037f7bdd75"
+    },
+    {
+      "path": "proofs/spatial_curve_constant_trace.py",
+      "bytes": 4930,
+      "sha256": "552a10036a037f168c5a895499b9d61ffe409549ea84061292d462f4bd8f579e"
+    },
+    {
+      "path": "proofs/spatial_curve_constant_trace_rigidity.py",
+      "bytes": 7068,
+      "sha256": "9c2d917ffee77f5487766ab23a8704cfdabd7e4d53c252ed456d835a0f03a87c"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_clock/central_physical.py",
+      "bytes": 2399,
+      "sha256": "a80669fe5c20d70f345e52a235609d77f654f360b470674b5ad9330c09825a8e"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_clock/coupled_center.py",
+      "bytes": 1014,
+      "sha256": "e928a94114a368ae4c3346e9e58f0292cbf82c4310e92deb04fbea6a5873151b"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_clock/lower_normal.py",
+      "bytes": 3088,
+      "sha256": "bd6dcb85c3d0c64971853c24448e6a1211757c6542a1041ecb949081a258cfd2"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_clock/raw_fourth.py",
+      "bytes": 1872,
+      "sha256": "d2a138a90667cf9385ba45f7a48ee9f143bff8c8f55d25ab5536983b404e84a3"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_clock/verify.py",
+      "bytes": 1394,
+      "sha256": "4d005a54a6b50e6d9fc8c91a7d83410b047940d3315f51266bc5aa3f25b430ff"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/check.py",
+      "bytes": 812,
+      "sha256": "1dfb287c3efa3286567db08dffe580174c15a9261528f7093c51eefbd029654b"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/corners.py",
+      "bytes": 1595,
+      "sha256": "5aed16bc4d212bc38464c86264ba0a3645330edb46950f2b7d5d5701beff5757"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/coupled_next.py",
+      "bytes": 2602,
+      "sha256": "a380f2980b7989bca0e4598b7a441f1493f54c80dffc57626897246341105ea3"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/coupled_roots.py",
+      "bytes": 1011,
+      "sha256": "6fff84e443615406dc4c424dc1dca0c447b79dc8f825449c940d86f55a68f068"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/critical_coefficients.py",
+      "bytes": 4740,
+      "sha256": "06ba33a7ca2ee41a92bf249a1da4d1ec6135e1b838b409973e777d9adb66d99c"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/critical_next.py",
+      "bytes": 2017,
+      "sha256": "7c613321cd1f172aa92ecdd13c5116c4b6456fcbcb70166aa853c5f7f0a1e66f"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/exact_reduce.py",
+      "bytes": 1617,
+      "sha256": "3f1a2295ea55e6d8dfdce5b1b6bee1243925183221f38bc11ada5d1cf2f91c29"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/lower_normal.py",
+      "bytes": 2984,
+      "sha256": "f42160abaa758dd0ca7ef3b26067b02402179d9ef6a208f39f8bc77d010d5f6c"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/project.py",
+      "bytes": 1898,
+      "sha256": "6dbe9722b23172783c134e9e4b3426dfd81d0b052b42043076ff966a206f7395"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_coupled_fourth/raw_fourth.py",
+      "bytes": 1872,
+      "sha256": "d2a138a90667cf9385ba45f7a48ee9f143bff8c8f55d25ab5536983b404e84a3"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_involution/weak_involution.py",
+      "bytes": 1026,
+      "sha256": "c1f6acf93c863e602f0126054f9a9cd5c55c4e24bed8004f82ad566e4d437a21"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_seventh/check.py",
+      "bytes": 859,
+      "sha256": "0baf9c1005893a138228ec1c86d0b7b5eb6a3ab3ad9c1df2e37958d9b5f8a96b"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_seventh/corners.py",
+      "bytes": 1595,
+      "sha256": "5aed16bc4d212bc38464c86264ba0a3645330edb46950f2b7d5d5701beff5757"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_seventh/coupled_next.py",
+      "bytes": 2602,
+      "sha256": "a380f2980b7989bca0e4598b7a441f1493f54c80dffc57626897246341105ea3"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_seventh/coupled_roots.py",
+      "bytes": 1011,
+      "sha256": "6fff84e443615406dc4c424dc1dca0c447b79dc8f825449c940d86f55a68f068"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_seventh/critical_next.py",
+      "bytes": 2017,
+      "sha256": "7c613321cd1f172aa92ecdd13c5116c4b6456fcbcb70166aa853c5f7f0a1e66f"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_seventh/exact_reduce.py",
+      "bytes": 1617,
+      "sha256": "3f1a2295ea55e6d8dfdce5b1b6bee1243925183221f38bc11ada5d1cf2f91c29"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_seventh/lower_normal.py",
+      "bytes": 2984,
+      "sha256": "f42160abaa758dd0ca7ef3b26067b02402179d9ef6a208f39f8bc77d010d5f6c"
+    },
+    {
+      "path": "proofs/spatial_curve_critical_seventh/raw_fourth.py",
+      "bytes": 1872,
+      "sha256": "d2a138a90667cf9385ba45f7a48ee9f143bff8c8f55d25ab5536983b404e84a3"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_mixed/coupled_mixed_integer.py",
+      "bytes": 708,
+      "sha256": "f5bdd242cefc9341a35f85e5cf973a0039a4b4df8036a1b52f8bea24dc2c4992"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_mixed/critical_eighth.py",
+      "bytes": 4740,
+      "sha256": "06ba33a7ca2ee41a92bf249a1da4d1ec6135e1b838b409973e777d9adb66d99c"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_mixed/mixed_elliptic_count.py",
+      "bytes": 2221,
+      "sha256": "18235ef7b00a3fe8c9967f16910735233c7c4272e0af24fdc344f9f588d6ec14"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_mixed/mixed_elliptic_series.py",
+      "bytes": 3762,
+      "sha256": "a5727f07f31bf3ff090e3249fddc1f551796e4b929b9f805d3d2d618be9debdd"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_mixed/mixed_profiles.py",
+      "bytes": 1886,
+      "sha256": "966409cd02c8888dbb1c3106c84e493ee85646b87e177164d978bbd620e1646d"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_mixed/physical_eighth.py",
+      "bytes": 1632,
+      "sha256": "449c7e7acaf0bec6367f02fc0a467e8c7a2d07bebca9c5c1356c649dc60874b3"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_mixed/verify.py",
+      "bytes": 1207,
+      "sha256": "ab85d24d4eec6ebc84c7ce775cbb7cd66c11d870c8dba7e2acc2509bd0234f3c"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_zero/pure_coupled_d.py",
+      "bytes": 2719,
+      "sha256": "71260fd17dbc1aa3c5ff9adbad7d682050746b734f207834d1e74c22d434f5d3"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_zero/pure_coupled_quartic.py",
+      "bytes": 1302,
+      "sha256": "3019769967cb03f90f5bf5c34f1bba0dfe508d4c633021ec51c6805346bcab6b"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_zero/pure_coupled_reduce.py",
+      "bytes": 1610,
+      "sha256": "9108773f0f8b97e8e3720a25d920794a9a78716ad3ce5cc11a80ec7f18952483"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_zero/pure_coupled_univariate.py",
+      "bytes": 2493,
+      "sha256": "f4e10c30d0e8bbca7ee976a9f16b45d7389be45da292f1c01d735e766ea00584"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_zero/rankone_elliptic_mixed.py",
+      "bytes": 930,
+      "sha256": "96e8b96e57b69304696980238f66568c747b5505c0c557efd41c292392f2a435"
+    },
+    {
+      "path": "proofs/spatial_curve_elliptic_zero/verify.py",
+      "bytes": 795,
+      "sha256": "4033bb54b656d516c8e2cd1911a1dabe77f0dd82fb5ace7a985bb4e2229f60b7"
+    },
+    {
+      "path": "proofs/spatial_curve_finite0_indices.py",
+      "bytes": 1474,
+      "sha256": "fe25cd3f286fc09d33ac82ddde64528db3e06a4e6f63934219ebb57cde890441"
+    },
+    {
+      "path": "proofs/spatial_curve_finite0_strongM_indices.py",
+      "bytes": 2120,
+      "sha256": "81ba3a630fe30569ffd57c3fa8f6ed3ac4d8fc6506818fdd2fb5fc429beda74f"
+    },
+    {
+      "path": "proofs/spatial_curve_finite0_strongM_primary.py",
+      "bytes": 4410,
+      "sha256": "ed701d494f87ed7c75667d038a434c24507fe92ae7d909e079e97bd18efbd0be"
+    },
+    {
+      "path": "proofs/spatial_curve_finite0_time.py",
+      "bytes": 1225,
+      "sha256": "a41035e07a134c3bae8735e9c0dd80388cbac974bc3c3d1e9dbf9d79a1d7183a"
+    },
+    {
+      "path": "proofs/spatial_curve_finite0_zero_h03.py",
+      "bytes": 2014,
+      "sha256": "9c7aeca53b37b41a2d4b768a0fe380d16f9698fa569bbc714f0849dfccae6f6b"
+    },
+    {
+      "path": "proofs/spatial_curve_finite_null_pole.py",
+      "bytes": 1505,
+      "sha256": "ce2e940d11318e423ed45231389e579c26b8baf1c18f7de551528fb1540bd1fe"
+    },
+    {
+      "path": "proofs/spatial_curve_finite_null_pole_indices.py",
+      "bytes": 2740,
+      "sha256": "7e7e5370e7b0958ed3086ac87b0e30360a8258111661c637e1a48a8907026105"
+    },
+    {
+      "path": "proofs/spatial_curve_finite_shear.py",
+      "bytes": 10625,
+      "sha256": "e9e419b07da5b4a725355380e4e0f6c754a5100b19eede6ea74e8b5a7368c7ae"
+    },
+    {
+      "path": "proofs/spatial_curve_finite_time_equilibria.py",
+      "bytes": 1152,
+      "sha256": "29469c7c25563a2fb15662466cbb82b51b2c1db6feaec8c3d496a2c4de5368a5"
+    },
+    {
+      "path": "proofs/spatial_curve_finite_time_modes.py",
+      "bytes": 2823,
+      "sha256": "ecda43c09e50d172f4ff0f91a70e9e73d11994e53c59be6079e15292467d959e"
+    },
+    {
+      "path": "proofs/spatial_curve_fourth_fast_zero.py",
+      "bytes": 3598,
+      "sha256": "8c3f4b2114072290155b39dc14484ab2440b51d83c609ee3bcb60b776b204683"
+    },
+    {
+      "path": "proofs/spatial_curve_fourth_finite_shear.py",
+      "bytes": 6961,
+      "sha256": "7f6ecb4f880ef5b3eb6d09cff57b9d26aa6964664441c7f955fddefd277f24f1"
+    },
+    {
+      "path": "proofs/spatial_curve_fourth_joint_pole.py",
+      "bytes": 2638,
+      "sha256": "1899f74c9c6a0b06bca732f3f75cb941b35c85122df4cde8da1c499cc6a02b82"
+    },
+    {
+      "path": "proofs/spatial_curve_fourth_strong_zero.py",
+      "bytes": 5157,
+      "sha256": "8cd204967c379ac6d2a3e4a4f9fc30470061e96999ab32de87a92f3f81d2eafc"
+    },
+    {
+      "path": "proofs/spatial_curve_hill_geometry.py",
+      "bytes": 1797,
+      "sha256": "e21bfac059f88e6c9d616800eee06d641b525e84afe9fe16c36af1353180cc03"
+    },
+    {
+      "path": "proofs/spatial_curve_hill_shear.py",
+      "bytes": 667,
+      "sha256": "bdaf70b1fa874a09e556ece1a4ba66d2ca158eab8f54ea47ba8f4132333f316e"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity.py",
+      "bytes": 8331,
+      "sha256": "fabdd917ebe9fff98c2f7d604aebd7aea09cbd51f8598e04456e9e4a2f27418b"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_clock/angular_clock.py",
+      "bytes": 2499,
+      "sha256": "f86ab033a95cd8723a053453bb28652b1e9d927d18e9484d01eca460bb8c6a19"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_clock/euler_chart.py",
+      "bytes": 5194,
+      "sha256": "623074616369a2ad4e74081607340542791a6e14c1db8bb0e7403b3cb6304732"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_clock/fourth_rows.py",
+      "bytes": 1881,
+      "sha256": "4b8de396e44b41c5ab174c7aa6f6ad609faea722f7ab8cc440c3c258dd2e0110"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_clock/slow_clock.py",
+      "bytes": 1896,
+      "sha256": "1803d90ac5f1d07d601fed37f7fccc07ae88761e2e638f53ce7686786c078e6e"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_clock/slow_curl.py",
+      "bytes": 3658,
+      "sha256": "0eb2a5a99b6fddf731cbb36ca4c317d7140e008acad0eff847bdb4b6e26f5074"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_clock/slow_rates.py",
+      "bytes": 2036,
+      "sha256": "8e875c6dcc04e71609218911162358aeee88a5465bdaa876100d14da11844891"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_clock/verify.py",
+      "bytes": 1388,
+      "sha256": "dc63333523f236f6901ffa79762aa042c05eadd6bb1a0d656670547638c63777"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_clock/zero_angle.py",
+      "bytes": 3922,
+      "sha256": "1291598b86a550a26eb1bb1d865df271aef3ab6d8acf2d121abe7f29db16c975"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_offset.py",
+      "bytes": 6268,
+      "sha256": "f921fc1aa5d362ea2258e636113f9320a60f679871bd4fc76dbefc6b09666fe0"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_offset_resonance.py",
+      "bytes": 7734,
+      "sha256": "467086c862370431af7492b2ce87300185f310adbf5cfb835db4d3521eef289d"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_polar_time.py",
+      "bytes": 5735,
+      "sha256": "d3c222f05fcf7feca41aafb886dc9f60e70081bcca620f3eab77432f703d47a1"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_ratio.py",
+      "bytes": 2708,
+      "sha256": "68d80e535c16b192cf3fdbca2d6830cda9e615f322a9af8f900a8b16344fd024"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_resonance.py",
+      "bytes": 6609,
+      "sha256": "94815fe8891acf28cb27e78a664a53089540c40b1e10c2c1a360e40a5ebb9e80"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_resonant_time.py",
+      "bytes": 4262,
+      "sha256": "76c9cc094265f3cdb1d5aa7ccd28629978f7ef419aaa5f4afa89b204933b7e21"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_resonant_zero.py",
+      "bytes": 4331,
+      "sha256": "9fbe1c73fc02ae3b7543e936de953a549c1ea263d062af8c1739b1d6baee92aa"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_slow_offset.py",
+      "bytes": 5733,
+      "sha256": "4ce1b13428ee50b4e555143958483cbcaf532c17bc4d7379bdc71630396acc0a"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_slow_time.py",
+      "bytes": 5331,
+      "sha256": "7e85533aba480d00a9a0f0cacdfc6487bf47bd1a0ee8f499c279db23bae3b60f"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_time_chart.py",
+      "bytes": 4428,
+      "sha256": "7a2ad856ac53fa4c8b5cd42f310b67faa6b8d1912668b8461025cae46e989e02"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_time_profiles.py",
+      "bytes": 2499,
+      "sha256": "3980bf6ee0af93a0f0c96e5ad4df8e6dfa081bb6e2d365cb8f73e98ed24a2899"
+    },
+    {
+      "path": "proofs/spatial_curve_infinity_time_slopes.py",
+      "bytes": 3930,
+      "sha256": "9be7145bfe8c298a70f6978109fd8684b68f9bd7fc3b65b62db9735e257a2b3a"
+    },
+    {
+      "path": "proofs/spatial_curve_mixed_stationary/check.py",
+      "bytes": 524,
+      "sha256": "fe79d65f6b0b3fa0c8047b893637338f1e4215058d5f2203fa8e303c9a0bd065"
+    },
+    {
+      "path": "proofs/spatial_curve_mixed_stationary/first_order.py",
+      "bytes": 5414,
+      "sha256": "6db5240aa69ad4dcca5f0230ac7378bcbe1e631b59ac6ad8af98e63fecf75497"
+    },
+    {
+      "path": "proofs/spatial_curve_mixed_stationary/strong_contact.py",
+      "bytes": 2491,
+      "sha256": "414ea1cf9817224f9673acc12ce39088ffaff0f39c0bb4b9a52c294ec858a701"
+    },
+    {
+      "path": "proofs/spatial_curve_mixed_stationary/third_series.py",
+      "bytes": 3987,
+      "sha256": "e5dce4384a12a0876427c55ea603eaab98b77a377e366644a9e4c1bd4177bcdd"
+    },
+    {
+      "path": "proofs/spatial_curve_ordinary_clock/actual_series.py",
+      "bytes": 3591,
+      "sha256": "2f1283fc36579e361d0db50691db082ab8da3c365a5b034af6816ccdaf068fb0"
+    },
+    {
+      "path": "proofs/spatial_curve_ordinary_clock/differential_weight.py",
+      "bytes": 1516,
+      "sha256": "108fdd6960029bf2a6505e67b69d58844fdc1bf872d3fdebaeab329f51444dd5"
+    },
+    {
+      "path": "proofs/spatial_curve_ordinary_clock/linear_series.py",
+      "bytes": 4326,
+      "sha256": "09c04cc024bfba12f74c972f19237beec1ed05f6f1ec784d1836c84adf54e248"
+    },
+    {
+      "path": "proofs/spatial_curve_ordinary_clock/verify.py",
+      "bytes": 3724,
+      "sha256": "e03a9613539188147b8814ae3765bb8421d1605d3414d42801e2e73877fc8e8f"
+    },
+    {
+      "path": "proofs/spatial_curve_period_rows.py",
+      "bytes": 3389,
+      "sha256": "cc06a65258abdbe5a0139fe4be59e6a1b945eb7209260de191e805d561cceac7"
+    },
+    {
+      "path": "proofs/spatial_curve_polar_faces.py",
+      "bytes": 2805,
+      "sha256": "7590c0e77c023434a00242654c020ac33f969599979d0ce7647b2d93c93d0d68"
+    },
+    {
+      "path": "proofs/spatial_curve_primary_fixed/check.py",
+      "bytes": 2367,
+      "sha256": "beb2fc2ce479ea5b1ca78d553ca8a40f8d95c30a8b42654c71e5aeabab01de8f"
+    },
+    {
+      "path": "proofs/spatial_curve_primary_fixed/fractional.py",
+      "bytes": 2312,
+      "sha256": "bdb7f4fa737152f3a27413e31bbea785da831e0581b4e61a8f20a7b412c489f2"
+    },
+    {
+      "path": "proofs/spatial_curve_projection_fibers.py",
+      "bytes": 1159,
+      "sha256": "d9c9c84aa29182bd935efdd37200035bb3c8285a56dfa5cfbd5886f605f0c1c6"
+    },
+    {
+      "path": "proofs/spatial_curve_projection_number_field.py",
+      "bytes": 1947,
+      "sha256": "3de0ede124cbf23ebc87dbde510d37055cd75060630d3ce2bd567d53e95850cd"
+    },
+    {
+      "path": "proofs/spatial_curve_projection_scale.py",
+      "bytes": 1485,
+      "sha256": "92a46e50786f00a4aa81425ec2155dfb36049c410df30251c6c90fdf2d1bbbe6"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_bounded.py",
+      "bytes": 5782,
+      "sha256": "0d25506b747cf1358096ab4c95028c42c7f7030835d6177a6cc72f260b59de01"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_example.py",
+      "bytes": 1009,
+      "sha256": "3c303af294a44cdbbf0168c68872bb3c26ff5fd67dc0fdf092d6ed2cd7d0f66d"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/asym_reduce.py",
+      "bytes": 2164,
+      "sha256": "91b618730e9c3f80c8fd5480fc1af79675fcd10b0b9e0c6361b6a0e25c9594a7"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/asymmetric.py",
+      "bytes": 2442,
+      "sha256": "be23dbed047940b208a0cd78c3326ce3a956f136aa6f2dc41f0d095bcb4b09fe"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/asymmetric_checks.py",
+      "bytes": 460,
+      "sha256": "7287d2d75ad777075b4d5e033b1cc057746d2fc396c31daa55829d7682a2a139"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/fourth_zero.py",
+      "bytes": 4341,
+      "sha256": "908262adf95ce14e1987b2ce17e6116ffecf86f0e39e212843bd05015d8a692b"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/inspect_cur.py",
+      "bytes": 577,
+      "sha256": "e5e36e9c3826208ebfc8e5445f6729aa711101cdca5ce51fb7f6b4acf30d345a"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/odd_d.py",
+      "bytes": 290,
+      "sha256": "9fbaa63f307aeb66591323ebf1f48526f4ad11ae627c11001c0d5233eccc0104"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/reduce_sy.py",
+      "bytes": 1724,
+      "sha256": "7c10246dc331b9c089fe0305b0d2a416e0503a3dfc9e767a7e92f0e8d51e22af"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/shape_base.py",
+      "bytes": 1044,
+      "sha256": "9b486d31fe99ab3ce33015940a5fedb5463f443061f582fe5c439cef3b372d66"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_b2.py",
+      "bytes": 461,
+      "sha256": "7114b5dd3cf2bcab58ad333ea29240ccb3a0dfa28d42167a40bc9cc45497941a"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_candidates.py",
+      "bytes": 631,
+      "sha256": "18411d21166df6786c5c301e4b0a176cb966097c3ce7ce93c50ff8bea7014597"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_chart.py",
+      "bytes": 1588,
+      "sha256": "8fdc4316d85c64a46cb5da508ae5ace6b6ba560d062d1524a2ffb0de08c39ea9"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_checks.py",
+      "bytes": 1422,
+      "sha256": "179cbd7014a75716ef284647c9dc3d764eede1b9f1f43ccd9b87cdbd64f97a1e"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_cleanup_t.py",
+      "bytes": 1019,
+      "sha256": "3a416270edf780911caef3d530797a5b773c3b9430d2741ad81ec768f47e08cf"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_corner.py",
+      "bytes": 558,
+      "sha256": "0cc6748928beed275e3ee2a19b6086c8854ad511addfd512fb5da2f63657dc22"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_exact_principal.py",
+      "bytes": 798,
+      "sha256": "258277ee804c43c4f1d0e6ff1ef6cc0624f3a99ab8c95113073ea058ea435113"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_fastfiber.py",
+      "bytes": 2801,
+      "sha256": "90ef5a8f5bcbefeaf953e8a20162923f27126bd409954982f3da1d399d714f0c"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_fibres.py",
+      "bytes": 1765,
+      "sha256": "0317767f8d7462bc916aaafae6580ab307ca17564724646fefc1ef92ffe9f3ba"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_gcd.py",
+      "bytes": 1232,
+      "sha256": "9530f6f146e8877c8e0cfc2af8471e0ff46305bd82f9f2b0503faa8968343cf7"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_high.py",
+      "bytes": 563,
+      "sha256": "40d6f27a52645af122c1cd1fba21bdc17902662079aaa756fbe2c93a56c87454"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_linear.py",
+      "bytes": 1095,
+      "sha256": "75a312a306aa1d190ee3fc1c6c6b18243411efe5890d8e690fb15f63f053a431"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_phase.py",
+      "bytes": 2228,
+      "sha256": "acc9006caefa598166f8d5edde55023ad133429b1aa30a5fabddc6e26e9985b5"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/strong_project.py",
+      "bytes": 1288,
+      "sha256": "e9c47f44adfd084f0bb62ce8bad77344209e69216df14c78cc959dc3dbe089d8"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/sy_pivot.py",
+      "bytes": 669,
+      "sha256": "0f234d54ec5481e9e519ac6a4386aee4aceed644cefca090b6c2d914b0f56b46"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/sy_shapes.py",
+      "bytes": 608,
+      "sha256": "56b1abd0e68806a4be568906c5e2d8a76ea9112435a2afae9d7b5d7cd5b61706"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/symmetric_rows.py",
+      "bytes": 2873,
+      "sha256": "c831e6a6796abf7c5288b851a471e3b19f8221a8e0a1a38c41967a1e08462c41"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/weak_base_elim.py",
+      "bytes": 821,
+      "sha256": "49c97f4fff79fefc503161b6a625bee914313369b0ddfa2d958b3e9dc9a2c207"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/weak_certificate.py",
+      "bytes": 5028,
+      "sha256": "05fc1c46d3e1aca7c0d5e2acd8614d13343b1f486bfc0bf7bb4246b3e353bcb3"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/weak_chart.py",
+      "bytes": 1928,
+      "sha256": "96cee23d5af0669414c3bac58400ab034ff4450012052b7dc2958dc9c45d34bb"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/weak_det.py",
+      "bytes": 1249,
+      "sha256": "9090d8327ae154f72883e11f56f2ecf7faf825734a7840ce626211d467690e6e"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_four_simple/weak_shape.py",
+      "bytes": 1784,
+      "sha256": "dbb265bbdaac919c76fc7ef982041217405b2523be694c4ccbb6984e9733181a"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_period.py",
+      "bytes": 4662,
+      "sha256": "753aa9b9d28d92e6aaefb02d74f4f5c592d84f665fd67042cf121b3b2040b8a5"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_slow_geometry/curve_quartic_slow_double.py",
+      "bytes": 2194,
+      "sha256": "42149190d1a15092c2802fbbcd9142917f847d821fb4419572c6bb6f4ea3a0ef"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_slow_geometry/curve_quartic_slow_double_certificate.py",
+      "bytes": 1486,
+      "sha256": "fe75a8d6985d33caa345b755f98980b552724e7e52e753a29881efc48fa44ca7"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_slow_geometry/curve_quartic_slow_double_reduce.py",
+      "bytes": 1396,
+      "sha256": "ac5e5db170c1490b675c851c158ce0f6248e1eb3672c9f3d4ed7222701aeb9c8"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_slow_geometry/curve_quartic_slow_half.py",
+      "bytes": 2548,
+      "sha256": "3cf8f438ab5e0e52c4fd3f1af9ad595078fb40330b9b2287fde264e55916b188"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_slow_geometry/curve_quartic_slow_half_certificate.py",
+      "bytes": 718,
+      "sha256": "6650331dc13cfd84816b0cf53567aa86d34da32fa33a44d703a2a249d3369770"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_slow_geometry/curve_quartic_slow_half_reduced.py",
+      "bytes": 1961,
+      "sha256": "77991396d1db50ff0b3c5bca9d4639b047c057d2117c4b74d3af3bcfd6309814"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_slow_geometry/curve_quartic_slow_simple.py",
+      "bytes": 2644,
+      "sha256": "543bab1d8b98bdba29a9a9e8fb37ce6d31538a729a439570f86399c0d867df79"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_slow_geometry/curve_quartic_slow_simple_certificate.py",
+      "bytes": 2459,
+      "sha256": "cced45926e2ba8b90f35e842bd3d6a8e4caf4fd3642aef43d122efe1a4e0e277"
+    },
+    {
+      "path": "proofs/spatial_curve_quartic_slow_geometry/curve_quartic_slow_simple_elim.py",
+      "bytes": 2023,
+      "sha256": "bf8724473ff3d422c2eed7f54f3284d2c10492a902d65da4e6b63a57c62a2396"
+    },
+    {
+      "path": "proofs/spatial_curve_rankone_fourth_stationary.py",
+      "bytes": 1142,
+      "sha256": "405f51504cc24f54951b6fd68f316a591d6f1ef8555e904498d7201db6d64947"
+    },
+    {
+      "path": "proofs/spatial_curve_rankone_zero_centers.py",
+      "bytes": 1639,
+      "sha256": "64e20e4cd80ed0390fb72701b3ab4fadf50f3e0b0e5a9941d5760bff90064e66"
+    },
+    {
+      "path": "proofs/spatial_curve_rankone_zero_contact.py",
+      "bytes": 3359,
+      "sha256": "9d8fc179f5e8b3a5b56a5ddcd1f731a82a87eb3320fc833d0817a29cfe1d5f3c"
+    },
+    {
+      "path": "proofs/spatial_curve_rankone_zero_degree.py",
+      "bytes": 750,
+      "sha256": "651c8c02cc2a8d0a382e56fc9680b682dba01d7c05ac25b0836223e78f0d4ff2"
+    },
+    {
+      "path": "proofs/spatial_curve_rankone_zero_finite_parameter.py",
+      "bytes": 1568,
+      "sha256": "c41d52763966fb1237b6cad7c750ccafad11a5b8b8591a367a31a1081fae0273"
+    },
+    {
+      "path": "proofs/spatial_curve_rankone_zero_slow.py",
+      "bytes": 2824,
+      "sha256": "d56ecd6220958831521ebac8190e3e522d95faf61b17b58b53cf10a573315f6c"
+    },
+    {
+      "path": "proofs/spatial_curve_rational_bounded_strain/curve_rational_bounded_norm.py",
+      "bytes": 1159,
+      "sha256": "088b56f841a3f0e822840b3ebe97c775f1e0b24aa231a6784e82002ac43a3c5b"
+    },
+    {
+      "path": "proofs/spatial_curve_rational_bounded_strain/curve_rational_bounded_six.py",
+      "bytes": 2619,
+      "sha256": "6f4c2e7f032aa1a767f0bbd81ad161b323e6b7d8a62de93554f65858e46aa9f3"
+    },
+    {
+      "path": "proofs/spatial_curve_rational_cayley/curve_cayley_endpoint_indices.py",
+      "bytes": 2118,
+      "sha256": "e52e9733336f5d65531003bb78b27dafa5577a7ceab24dd4f6e6a85cc839d871"
+    },
+    {
+      "path": "proofs/spatial_curve_rational_cayley/curve_mixed_strong_count.py",
+      "bytes": 4086,
+      "sha256": "a3a4e58338880987ea59c4f597d74c23bcdcd6860a4b3a64104b43c7a3005803"
+    },
+    {
+      "path": "proofs/spatial_curve_regular_trace/cold.py",
+      "bytes": 1122,
+      "sha256": "6d1d9c1ed8b3e92d24b39abed9e41ff29715f4d555a3c43a127e8b0871a616f3"
+    },
+    {
+      "path": "proofs/spatial_curve_regular_trace/common_strong.py",
+      "bytes": 1304,
+      "sha256": "3789659a448fc9de53b933763d00db3068d4b5530793efb4ce11a9cdbfa12601"
+    },
+    {
+      "path": "proofs/spatial_curve_regular_trace/fixed_unconditional.py",
+      "bytes": 4848,
+      "sha256": "53eee2b3ba1d07e01f81e6164fd9c77e52c18ab863ffd44777a259e0de9b2039"
+    },
+    {
+      "path": "proofs/spatial_curve_regular_trace/half_ideal.py",
+      "bytes": 2523,
+      "sha256": "03094b9d9d9c8f97fd74ef97e5b0963ceb9e36d3aa22857ae0b8bb04d77e4e0c"
+    },
+    {
+      "path": "proofs/spatial_curve_regular_trace/half_short.py",
+      "bytes": 1780,
+      "sha256": "e03465e1f38e1fd6f92c75ceb944271456f6acdcf12910f276780b2fd66277b8"
+    },
+    {
+      "path": "proofs/spatial_curve_regular_trace/physical_rows.py",
+      "bytes": 4366,
+      "sha256": "207686111f48dc380463092875c66d3438dbbfeb41faa0397237e5aa6ea5fbc5"
+    },
+    {
+      "path": "proofs/spatial_curve_regular_trace/short_cold.py",
+      "bytes": 886,
+      "sha256": "75930839263dacd5c0dcbee95ea6db78b239b9469c2d1b22c4580fcff4053c38"
+    },
+    {
+      "path": "proofs/spatial_curve_regular_trace/strong_quartic.py",
+      "bytes": 3573,
+      "sha256": "2a1f6cd5b5cae0aa228991b1be2e180efd969a2321211fc6cef89c8c89f77203"
+    },
+    {
+      "path": "proofs/spatial_curve_regular_trace/verify.py",
+      "bytes": 1701,
+      "sha256": "d802866fa19d1149f2bb4934f081e843beaf02a8fb9ffb9a2d75ffcf97a3fbbd"
+    },
+    {
+      "path": "proofs/spatial_curve_stationary_polar_fourth.py",
+      "bytes": 3677,
+      "sha256": "437e270782e289eb4f02acf9efa7ad8ca87cea97cb118209079c3849b73e841e"
+    },
+    {
+      "path": "proofs/spatial_curve_strict_slow_fourth/check.py",
+      "bytes": 933,
+      "sha256": "6210202da3b22e9132570e5f8d7d17dd12c762d1c3a2ceb2f5c12950909ec47f"
+    },
+    {
+      "path": "proofs/spatial_curve_strict_slow_fourth/corners.py",
+      "bytes": 1595,
+      "sha256": "5aed16bc4d212bc38464c86264ba0a3645330edb46950f2b7d5d5701beff5757"
+    },
+    {
+      "path": "proofs/spatial_curve_strict_slow_fourth/exact_reduce.py",
+      "bytes": 1617,
+      "sha256": "3f1a2295ea55e6d8dfdce5b1b6bee1243925183221f38bc11ada5d1cf2f91c29"
+    },
+    {
+      "path": "proofs/spatial_curve_strict_slow_fourth/lower_normal.py",
+      "bytes": 2984,
+      "sha256": "f42160abaa758dd0ca7ef3b26067b02402179d9ef6a208f39f8bc77d010d5f6c"
+    },
+    {
+      "path": "proofs/spatial_curve_strict_slow_fourth/raw_fourth.py",
+      "bytes": 1872,
+      "sha256": "d2a138a90667cf9385ba45f7a48ee9f143bff8c8f55d25ab5536983b404e84a3"
+    },
+    {
+      "path": "proofs/spatial_curve_strict_slow_fourth/strong_recenter.py",
+      "bytes": 1676,
+      "sha256": "4417845d177ae5f866ed11d0d024054b34927c4c674cd4339c8adb7db809c98b"
+    },
+    {
+      "path": "proofs/spatial_curve_strict_slow_fourth/weak_recenter.py",
+      "bytes": 2027,
+      "sha256": "3e8b7ff50945f3dbe3aa11906758690ee8227fc3de440fdb1a5f08ef02484129"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_center_values.py",
+      "bytes": 1467,
+      "sha256": "91a01d7eb141ccd5de679a9b3f1684297a6325a9947ace8f4568bdd6b6cde121"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_chart.py",
+      "bytes": 1637,
+      "sha256": "fba2313d3e55e9fde1af7c43813121ca1fd4cdf41da6e3159b5d272d07b0f85e"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_codimension.py",
+      "bytes": 3559,
+      "sha256": "8e185cefb7691f67d9a449688f492c68a78b502c9b28e57334e298667f00b1f6"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_contact.py",
+      "bytes": 2343,
+      "sha256": "51bb2cff5aa93baadbe8e8ac8ec523fb23009884d18c6ae2e4de540896a332ae"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_finiteness.py",
+      "bytes": 3683,
+      "sha256": "6e77468ce80e353c5d5c9c25e8b2ae8cd5ea7be4a15eea1fecaed3018712589c"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_high_shape.py",
+      "bytes": 932,
+      "sha256": "2f143592092545e2c89a0a06c362204899e7c0329976fcdb2e435bb4fa0d0c5d"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_real_exception.py",
+      "bytes": 1731,
+      "sha256": "7983e9c14669ac8d0b5373b3ee05655c3a9f2d85aac21abae4a627a7ecf267fc"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_resonances.py",
+      "bytes": 1086,
+      "sha256": "3a978775140aec14474b2e51815a1252ef0b13e5b1a35accbf32cf6524fd265b"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_series.py",
+      "bytes": 1749,
+      "sha256": "9ee83af4e36510a4fb978136a22b105fdde3d06eefd615e103a4fd8af515c26f"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_shear_fiber.py",
+      "bytes": 2223,
+      "sha256": "cf3f3f9d915d7633e0c688cd397225cb5f594a0926d106c2e237f60ef7a9fe1e"
+    },
+    {
+      "path": "proofs/spatial_curve_strong_zero_witness.py",
+      "bytes": 2460,
+      "sha256": "d2c1c844bf6bd0e7a5800de16fd999f9ad6cfe4314faeae6f03a2909cd90b68a"
+    },
+    {
+      "path": "proofs/spatial_curve_trace_pole_frequency/curve_mixed_trace_frequency.py",
+      "bytes": 1890,
+      "sha256": "2d61561f70ed893ab34b285d593fa372ac6d191398736d0059ad059110a51da0"
+    },
+    {
+      "path": "proofs/spatial_curve_weak_stationary_strain/curve_weak_strain_quartic.py",
+      "bytes": 6520,
+      "sha256": "6f40da0020e80f1727b3bdba7aa1ffee9835ab1f5734d7313bf9d610556d25fe"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_degree.py",
+      "bytes": 642,
+      "sha256": "ad1c9b011245d1a296888635b0a1891b15a9227ec9b024268ebef0f148eb4e3d"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_fast_chart.py",
+      "bytes": 2312,
+      "sha256": "098eaf4b94d9641f54b2d97713a06f541a7fd92c55557094490e8e5f7d04f7b9"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_fast_place.py",
+      "bytes": 3551,
+      "sha256": "0c0e54ca3a875a439e7615ad6bd29feceed15a9c5abfa0bfe289080ee955b5cc"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_fast_projection.py",
+      "bytes": 4144,
+      "sha256": "59e3e403aec6056398771593b173484c1ffee31af7e1e451af8a98401b110336"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_fast_projection_rows.py",
+      "bytes": 3080,
+      "sha256": "186493b4f7498fd9b518f690003238c2b6f98b415103de558b44ab45424bfab6"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_fast_rank.py",
+      "bytes": 5985,
+      "sha256": "cc60c635d09c2b054621f0e932d626f4015f3b88a838eaaa027e95becf6382c3"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_fast_series.py",
+      "bytes": 2382,
+      "sha256": "2a0e2079c91b6b38edc3ff4e9dca1aa58cafda0a24fcb95a37177771d2fe35af"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_finite_polar.py",
+      "bytes": 1351,
+      "sha256": "dff4d76550d22f6355cb55b318f49d0e724de9ed71749b8c134bd300557c4500"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_norm.py",
+      "bytes": 8311,
+      "sha256": "4135b132f1b86a1418fd4114af50194d1a6332e92b97774605bfb0865b7a5a3d"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_resonance.py",
+      "bytes": 7274,
+      "sha256": "1e2eb9e21f7d1710a5985206689232ebd878051633b1a48fdfae2b73b3826e2e"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_shear.py",
+      "bytes": 3803,
+      "sha256": "de79555ae7948e416f6807cbbefb1d6648ed236555843273bf58ac0196e60127"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_slow_bounded_degree.py",
+      "bytes": 3411,
+      "sha256": "f84a5cbaaa880c0f4584a1ecff55c912a051e8b32a342c7d4eac382fc6bbe9fe"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_slow_critical_bounded_ratio.py",
+      "bytes": 2560,
+      "sha256": "ef2a48259700bf8b8cad21a0e81c4610f18ec2fbf51d4c3df1d254284a823e02"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_slow_critical_coupled.py",
+      "bytes": 1814,
+      "sha256": "e6240a62b6a46c8b7512a60aee2e859188696c413ffe945deface1a69f12d89e"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_slow_polar.py",
+      "bytes": 1500,
+      "sha256": "76a7e179751fbbd2c5af3fda82bcf729aa04792ee2b5e3b6fdc9312b5a6f82cb"
+    },
+    {
+      "path": "proofs/spatial_curve_zero_slow_unbounded_degree.py",
+      "bytes": 2755,
+      "sha256": "a81f7b58360c0f37a32e7575256b540528ba78041838609d8c2e5a877f6a83fa"
+    },
+    {
+      "path": "proofs/spatial_dependent_phase.py",
+      "bytes": 1878,
+      "sha256": "66bc0e32f3e8df151ba953adb044efd31f97a3bef392b3f9ad5beda0067a691d"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_H_inner_frobenius.py",
+      "bytes": 3746,
+      "sha256": "533c4399a2f65c66860e4b6e476ecf6e11ba52582564af494b876929136cfa83"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_H_inner_spectrum.py",
+      "bytes": 1341,
+      "sha256": "3c3bf4d9b198229e1f1fa49b92d8ef66df821ef60ce9d4312b4a867f0e6cc960"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_H_unit.py",
+      "bytes": 2287,
+      "sha256": "e51ada7b937434c0f58dd90a8baabf409ac0a75821b734690f14db41800f67b8"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_conic_normal.py",
+      "bytes": 2790,
+      "sha256": "1774e5919888f9dd1376cb9fa611ebd5f58eb552c086e51bfc022de61aa6b79a"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_full_profile_reduction.py",
+      "bytes": 942,
+      "sha256": "841b7357ad36f25a3a0eb7dc650ec691853b266bbf10af3822cd84ae92ba0ecf"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_mixed_axis_normal.py",
+      "bytes": 3956,
+      "sha256": "fac65ab4bcbf8d05a4e7732f10abd0040ed2f9e5c35a5cb6a530222fea100ea7"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_primary_ideals.py",
+      "bytes": 3118,
+      "sha256": "3cb49b980703ddf9d739613e6572063ebf45dd45cba47031e5ae673b5f25f89f"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_qa_physical.py",
+      "bytes": 377,
+      "sha256": "d077391ab2bfa39410027bcd4ac31f32b502818c56072106e822ab002cd89eb1"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_qb_graph.py",
+      "bytes": 731,
+      "sha256": "e02dc9f77a910cb2c4f68d23c6ef280cedac5b93573edc6e50c7ac36565fc6a2"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_qg_normal.py",
+      "bytes": 2314,
+      "sha256": "4832500cbbf3991929c90cb0e5fbcbcc8d3c73632d507c7afdffea5d797bf72f"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_relative_t_primary.py",
+      "bytes": 1361,
+      "sha256": "8d772fa3605fb29d0d7ba0a2b02b82535825325c3bcf842829ac9b8d9aa7e240"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_universal_physical.py",
+      "bytes": 1752,
+      "sha256": "609e4760854b67b667988f263727c19c7ef07da2551b67510341419ee26074cd"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/fast_wall_frobenius.py",
+      "bytes": 5049,
+      "sha256": "edfa74477fc6104b0ca6fa438f99b517a6419dd7914048e673714826cabcb45f"
+    },
+    {
+      "path": "proofs/spatial_fast_characteristic/verify.py",
+      "bytes": 1691,
+      "sha256": "eb524e5fe0b181c137c33d903cfa8351966cc3d4ee9002bf29daf643d519684f"
+    },
+    {
+      "path": "proofs/spatial_fast_contact_balance.py",
+      "bytes": 6725,
+      "sha256": "348199ef02ba923acb3a10b739d308c6a79df863cf12ff595da0642d18f4609d"
+    },
+    {
+      "path": "proofs/spatial_fast_critical_sections.py",
+      "bytes": 3111,
+      "sha256": "d4dd8d7fb69f43e6d53126fd5d98f54e96a2ebb0171596896a931b7a15a647d2"
+    },
+    {
+      "path": "proofs/spatial_fast_critical_transport.py",
+      "bytes": 5604,
+      "sha256": "145e47ddccdb8e72c9b735a708317561855104146d6370a6367a16ed61803d18"
+    },
+    {
+      "path": "proofs/spatial_fast_double_translation.py",
+      "bytes": 3787,
+      "sha256": "bf029997b1f66a7b5d5d51c6a81f89f4076b305d114da222b48f330b2bf71235"
+    },
+    {
+      "path": "proofs/spatial_fast_full_jets.py",
+      "bytes": 6677,
+      "sha256": "d170e4707f4f40a05ebea86621d6acdf164ed0eb1a22b42ba4ae78a880502e23"
+    },
+    {
+      "path": "proofs/spatial_fast_mixed_translation.py",
+      "bytes": 9858,
+      "sha256": "03ffeead0bf1c0b67fb3f1cb071e3dbafae7e20a255693565f4243dc26f92ee3"
+    },
+    {
+      "path": "proofs/spatial_fast_sixth_jets.py",
+      "bytes": 6199,
+      "sha256": "8cb9e03c46f6fb2f4bdc4003b800d1ba47bc4987cebee590fd0f6e391a279e0c"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Haxis_checks.py",
+      "bytes": 1214,
+      "sha256": "c92c0d5fc68fcc38512d786fd4920347211cd92f70c8a336ed8664fd5e8164da"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hblow_linear.py",
+      "bytes": 1785,
+      "sha256": "4d75cf36bee534b17a74ca0a701e921387f59013b72638b28303e7660398dad3"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hbounded.py",
+      "bytes": 443,
+      "sha256": "3b83e7bb1bce7b8194dd3ea4cc46414a8e49f391c8313efe4f87a89e69c4b786"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hgeneric.py",
+      "bytes": 4132,
+      "sha256": "e3ebe0173c5bd5c45706a34929a80c7fa1b85bb9f5a14b0c0943fd45516fe23a"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hnormal.py",
+      "bytes": 3694,
+      "sha256": "c48c394639b4d0be47f5103aeaa27e253ac7033c6bc8b00ef3e7f42d49ff2b50"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hone_terminal.py",
+      "bytes": 5116,
+      "sha256": "2dcdcc8db4540f74c53dd59494992c3c9e9bc2fa7a2f65defcb67b8edbd9c1e3"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hone_unit.py",
+      "bytes": 687,
+      "sha256": "f69de51b016d66f8cd121b53f9dc96342379dd183df8543f33a7196e3e5c44e8"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Houter_certificate.py",
+      "bytes": 524,
+      "sha256": "755bf6478d2e2784e1b98daba5ffb07f5b04d34032ad4e0c581d8c165f87f431"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hpure.py",
+      "bytes": 1507,
+      "sha256": "44c30b04527927628974d90f5877a9ff052a0d2a6ab8f6c5ca58315408defe5c"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hunit_half.py",
+      "bytes": 1840,
+      "sha256": "600bd02456845d207fb935628a14803c6c819b52484c5a4f5467c6e8ca298258"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hunit_residue.py",
+      "bytes": 3692,
+      "sha256": "2f3a64947970a20d0d4ea45d23acd4e4474464f0a6b53e7e305f797bf939e3e6"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hvanish.py",
+      "bytes": 1008,
+      "sha256": "f57cb7676f4e1dfdd6ee3cf000f706d02058a1dcdf88cacf0574a93f5764457e"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hzero_all_certificate.py",
+      "bytes": 239,
+      "sha256": "632dd6404d9e81b2c7ea2b53a5b6bec4cd9bda8f7a198063abe049e90d8f0aef"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hzero_certificate.py",
+      "bytes": 402,
+      "sha256": "b15f491cc19b73c86ee3966f14d3c00a1d63f3c9403484dc13cf5b59c9b7a527"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hzero_cubic.py",
+      "bytes": 2207,
+      "sha256": "bf4e5e4537e6b3c6a202ac12c8e9721c2d3112c4dcffa97d3658a8da1598ab59"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hzero_end.py",
+      "bytes": 886,
+      "sha256": "5ed03759ced8a7446de10ba8aa8e8f2aa5e68eb572cf5fc5ccb00653b4f3788b"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_Hzero_frobenius.py",
+      "bytes": 2666,
+      "sha256": "79d81e4fbb0d4ce7ce51e77cacb79a4d2a900e09366ded3a7c9890392d37f2c9"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_band.py",
+      "bytes": 6578,
+      "sha256": "94d04589a0d6d61b873b3711f9fae5f62a53b13a59d738136d304d87427c00a1"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_central.py",
+      "bytes": 1766,
+      "sha256": "7032728666ad5204bffc57cdde7ee772ee529e154fc9b81bf60453a64b91e2f5"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_characteristic_certificate.py",
+      "bytes": 1238,
+      "sha256": "019aed764cf3bda29a39e4ae9f63ad0141bfdbf296d0181b816fdc5404a68f24"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_conic_normal.py",
+      "bytes": 5827,
+      "sha256": "10ffa14d9ef64298f7cbde2b93e5150ee3cdfd80ffd7aabd4d1ab16ca9af10a4"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_corner_system.py",
+      "bytes": 2191,
+      "sha256": "ab91d5d4ee153639edbd41d3fd747d0a324796b7103fc5ea3885c1f744978db4"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_critical_abel.py",
+      "bytes": 1603,
+      "sha256": "563c54a7f0cb04a83e009234417a3d45b5977e9e2798a735f236f9785e0146bc"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_critical_certificate.py",
+      "bytes": 751,
+      "sha256": "b51edb586f83ebd112a46ca4b3821edcc765b900bbe861d5147160f93df7b269"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_critical_jet.py",
+      "bytes": 851,
+      "sha256": "49083554eb525c0c463bf5b06ab9524fe13069aaaebb45e7d14bd76c0d22bdf0"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_exceptional.py",
+      "bytes": 1648,
+      "sha256": "1cc9b02822fddd13bb23dc60dd5ac0ac6ad73f54f7249839bca97f9474724023"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_exceptional_roots.py",
+      "bytes": 1007,
+      "sha256": "9c9bced227488783a432d6864226a91a70c9a96392aa7d72a12d988e51beafa6"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_far_linear_gate.py",
+      "bytes": 1254,
+      "sha256": "a33bdb80ffece675293cdbba7b1f62e596e0d649a4b5059a520ef268dd91509f"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_h40_terminal.py",
+      "bytes": 4705,
+      "sha256": "841df07de265d7da736e276b94214ae2b31982712eff3c7933abd72170943006"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_h40source.py",
+      "bytes": 819,
+      "sha256": "107ebb6b9df37d41536492436f6866c56a16d4151882db953114e225bcd522f9"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_inner_end_fast.py",
+      "bytes": 3145,
+      "sha256": "b18fbcaf4e289f388eff01685ee065d430cd62f58ea96bc1559126e822f7119b"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_k2weights.py",
+      "bytes": 981,
+      "sha256": "3f9dc80faa0f927f9d3f8bdd6872a253f624efe98239bdcec2beb650ab9d0a3d"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_W.py",
+      "bytes": 2560,
+      "sha256": "c0e37d4a76646f40f4bbf4292a8717186058c19edbaede2a40ee8d66bdbbea67"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_boundary.py",
+      "bytes": 764,
+      "sha256": "0436344de99d451da4c82c2f1d5e26d34d96eb8584767e0ac42bf9aa1edd4961"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_coordinates.py",
+      "bytes": 2287,
+      "sha256": "325d11c29507a7da89dbb32ff3a8c9ca3d105439adb12bf37dd422e44c091407"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_face.py",
+      "bytes": 3651,
+      "sha256": "40ca30559a0886db568c548fd571549e1e133429f9470ecba89f9c5097d50053"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_fibre_pivots.py",
+      "bytes": 952,
+      "sha256": "833f0709a09543e1c7a7d5fd36f3ace55615fb1ff8f92104ce94b0044e8a4f1b"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_first.py",
+      "bytes": 1130,
+      "sha256": "91d20a2f106c85b3cf807337ad428013470b047a575e0026a096f8f2086c4976"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_integral.py",
+      "bytes": 1483,
+      "sha256": "3a9e5319276ad71932f04bf0a9dc69d918252750ca95fdf59388ab0c2a1e8163"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_invariant.py",
+      "bytes": 1159,
+      "sha256": "78f929151ed51d6567293ee41ca200e3b852fc3168bd110496ef6f4206d06c0c"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_otherend.py",
+      "bytes": 912,
+      "sha256": "e646a80cdd422fa39f9f2e4564528bdab659e9b00b61f0a7fbffc43c99435e31"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_second.py",
+      "bytes": 4493,
+      "sha256": "2f7e1df9c45e03f50ddabc518892fb525e3570e9c7eda5624da98d13fdb60f59"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_mixed_variation.py",
+      "bytes": 2483,
+      "sha256": "f42b2cd231b71ad668f17b25b741c5ae6fc7219de387ead1a4bc54f76374d742"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_nonpositive_certificate.py",
+      "bytes": 541,
+      "sha256": "62bdcc5e7a491e9a8b7ebeadeff574867a04125303b6776c8595261e0a9edf9a"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_normal_checks.py",
+      "bytes": 1516,
+      "sha256": "c70f9b77547cfe8d7f62b74851fb4d82f61819e629a344ed0c202dfc79e640ea"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_positive_all_certificate.py",
+      "bytes": 744,
+      "sha256": "85629ba66bac8f53668d94551de826f15edfe4b0f6e07e1f268534a74a434d25"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_radial_solve.py",
+      "bytes": 2182,
+      "sha256": "93742764598812b34300e291f24b6643d1d655290c8851c47611ccae26744e50"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_scale_source.py",
+      "bytes": 2209,
+      "sha256": "3fab78e850f845b988b5bc00a4f449dd89748b29e4f526f93c08de0834b8ee19"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/finite_singular.py",
+      "bytes": 167,
+      "sha256": "dee06e8533c380b4d99f9b3ca69d36ff785f16461ac2a79ba761011dc51538b2"
+    },
+    {
+      "path": "proofs/spatial_finite_characteristic/verify.py",
+      "bytes": 1529,
+      "sha256": "8e6abb6a42fc94d01d147e383e73a4dfe08466b4932412ca610e8191e7f20414"
+    },
+    {
+      "path": "proofs/spatial_finite_curvature.py",
+      "bytes": 4861,
+      "sha256": "d7ccc7cad3c7c3de82e1e8d88f682ffa93566560435be8604a76b5e0344b2d59"
+    },
+    {
+      "path": "proofs/spatial_forced_layer_certificate.py",
+      "bytes": 7547,
+      "sha256": "cf91bff43b1f2d78735347037c415d939ceb2c35394ff7feaadf6a9dfe615beb"
+    },
+    {
+      "path": "proofs/spatial_forced_special_certificate.py",
+      "bytes": 4785,
+      "sha256": "a5b52c4d82116c5aa30d03ded9542236120f61fcc85aa6d1ed0827717d289dff"
+    },
+    {
+      "path": "proofs/spatial_fourier_axis_certificate.py",
+      "bytes": 3647,
+      "sha256": "5f1f1e4075578bceded15a5fcf394029b9012251a24498d741baa2062197eafb"
+    },
+    {
+      "path": "proofs/spatial_homogeneous_certificate.py",
+      "bytes": 7001,
+      "sha256": "fa121b0aea48c1596629c70453396f8a1ae5cb0d5a38ea09b152637f08a5844a"
+    },
+    {
+      "path": "proofs/spatial_limit_branches.py",
+      "bytes": 7014,
+      "sha256": "ff106c190e0070e711ee8f9545ea63743a2b617d2f5423bbee2fc975d70aec17"
+    },
+    {
+      "path": "proofs/spatial_nonconstant_characteristic_shear.py",
+      "bytes": 6975,
+      "sha256": "26e23b744a2e73944d3e0e5ec5f3a3a0c6abf4622f439f31ad16b78de795459b"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_D.py",
+      "bytes": 1943,
+      "sha256": "f19cb70b37cc64ce9deca80572c4e3413cd690380ccf6fde95ff0cd762e70ef3"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_fourier.py",
+      "bytes": 1889,
+      "sha256": "1736a25d0c8ce5dff162642d9fde2d9d84207d7c86871052077fec0668ae43f5"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_integer_gate.py",
+      "bytes": 3614,
+      "sha256": "7a710299e1692fdffa6fbc0b7909d2bc0205179b13c462e0216ba9c11874bc57"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_slow_family.py",
+      "bytes": 2629,
+      "sha256": "f29c8a608a1a90e632da819374bc707b8babb8d0c8c845761f46227af90d45b0"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_slow_integer.py",
+      "bytes": 2532,
+      "sha256": "a4af5d8488cf63c35c1723efdc5188738bf2bf88c735ded8427d9bc205538d43"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_slow_integer_modes.py",
+      "bytes": 1855,
+      "sha256": "5e05eac890b011063ec436f6045449b77f8dc6b197061650adec5a869fcf3ab5"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_slow_vanishing_face.py",
+      "bytes": 1921,
+      "sha256": "c3790a3d2d474d3089430ec2a429648e7c3dd4d3568fad77cf0dcaf74d3941f8"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_special.py",
+      "bytes": 2569,
+      "sha256": "532fa88a438429d24fb7a387a6defee23956f111a65ea685102a7b1f36a8d953"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_static_filter.py",
+      "bytes": 1127,
+      "sha256": "f743e08dd50fe719c815a3180b8db320a2fa8bde18fdbf818ddea3a7d9d64611"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_static_gate.py",
+      "bytes": 1129,
+      "sha256": "82e73e1efc119713fea0304f8025e82986c6863ed81fe1c1e5a569a9f205e7fa"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_static_primary.py",
+      "bytes": 811,
+      "sha256": "3179bd65cd8f38219ecb0322060b420d49f115a0690e6e45586859c4a45dd5ba"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_bridge_zero_integer.py",
+      "bytes": 2624,
+      "sha256": "c2babc2351ad0fa80ea92687eb25890778ed34fb7b83cc06200864ac94601336"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_constant_slow_face.py",
+      "bytes": 3283,
+      "sha256": "c4837ac28d5522bf619737edf87a51ca4b75b3d6341e553e10bf432a71d992b7"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_equal_abel.py",
+      "bytes": 1071,
+      "sha256": "a97637867b109accc58ad8447fdecc64717a26258afc1e4423fb3665d6a2121d"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_equal_divisor_certificate.py",
+      "bytes": 1929,
+      "sha256": "5441959a488773425177db75947df3cd2bed774eec85bea5a15ddf74c15a914c"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_equal_euler_first.py",
+      "bytes": 1138,
+      "sha256": "2e56882df35b03281ae04c1df1fb6b5fe935f87c79832d52ceeac54ec77876c1"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_equal_euler_jet.py",
+      "bytes": 1401,
+      "sha256": "c52b70c8d25fefec6ff42625cc102ac18b1a71c80a483a26121d09d1f66e49b0"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_equal_full_primary.py",
+      "bytes": 2155,
+      "sha256": "9b723bd95891d3057735664b5109c596ca7ea3db92090192f2ccd6ea562f9f66"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_equal_polar_rows.py",
+      "bytes": 1993,
+      "sha256": "beb89fd115bdd89061122348a8069c8ad35c28553e0bcd71a2c40c4e90208cbd"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_equal_single_certificate.py",
+      "bytes": 5341,
+      "sha256": "4eddd2af0bf1285a7de466e3f7fa565511d90d41382dc8d99faa2a05d6661097"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_equal_y_boundary.py",
+      "bytes": 1158,
+      "sha256": "daa94d2fba80623569bda2b50c3667299258a8532281e8b03930483b02dced07"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_equal_zero_physical.py",
+      "bytes": 1767,
+      "sha256": "657e51c06245594df36b5ba8679e4e6500028e51c697b0af7ff30e80adcdf044"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/norm_slow_D.py",
+      "bytes": 706,
+      "sha256": "6191c777e864dedfc993c9ae4f3d7af1e3c41158b474410c2233e9bbbf26d386"
+    },
+    {
+      "path": "proofs/spatial_norm_bridge/verify.py",
+      "bytes": 1440,
+      "sha256": "2f0bc5bb54abd44a60d76ad2e8048bd62a917b83cc8cfcc597842035dad37e94"
+    },
+    {
+      "path": "proofs/spatial_null_contact_jets.py",
+      "bytes": 6639,
+      "sha256": "7bea3ce724081a39b02888874a95617a841371685ca7e87ee088c1029d4b6a2b"
+    },
+    {
+      "path": "proofs/spatial_null_contact_order.py",
+      "bytes": 6790,
+      "sha256": "c156b1e93de8919c402c33c64c94ab29480f8628be8dc5810cbd819d7530508f"
+    },
+    {
+      "path": "proofs/spatial_null_cubic_endpoint.py",
+      "bytes": 7445,
+      "sha256": "eafcac00a0a1dc23f6f7286389e9f951e29544aaa33feaf44cc985e6401b1119"
+    },
+    {
+      "path": "proofs/spatial_null_cubic_multiplicity.py",
+      "bytes": 4919,
+      "sha256": "06164fac0c28c2507e20fb6fa90f3d7f4e07e71bf71db0e2b1fbcc829269048c"
+    },
+    {
+      "path": "proofs/spatial_null_cubic_sections.py",
+      "bytes": 3830,
+      "sha256": "7badf37f48bb495334657f8c62c998b462e21b8a048fbec8361f9da750590b38"
+    },
+    {
+      "path": "proofs/spatial_null_endpoint_drift.py",
+      "bytes": 3336,
+      "sha256": "3c84d592246645166c63e0ac287b1c106f9ad2c6db8c329ae2de58685be14143"
+    },
+    {
+      "path": "proofs/spatial_null_endpoint_family.py",
+      "bytes": 6426,
+      "sha256": "c9a257a2b7beb2cc3092199e2d4b68d7978c2748428f31a3555a0c49db7c6d1e"
+    },
+    {
+      "path": "proofs/spatial_null_endpoint_sections.py",
+      "bytes": 2754,
+      "sha256": "0e1beab283d3928386cd64e96abd50480ca18f802c6f23435e27b0faa0b1b113"
+    },
+    {
+      "path": "proofs/spatial_null_first_correction.py",
+      "bytes": 8605,
+      "sha256": "b6348706ede8d4f635ea6b99a4b46a31b22147096e35eb959434badc48f8c8cc"
+    },
+    {
+      "path": "proofs/spatial_null_ramification_certificate.py",
+      "bytes": 6176,
+      "sha256": "2091235dfb3fcaf1a8f27ac656b2dd389b782cd201b260813d43ea53f75e1dba"
+    },
+    {
+      "path": "proofs/spatial_null_regular_exclusion.py",
+      "bytes": 11635,
+      "sha256": "135553d502de4dddf0b752f08cf3975d23ad4244b1caf6fc20f901f9bcbbc12a"
+    },
+    {
+      "path": "proofs/spatial_null_unit_endpoint.py",
+      "bytes": 2644,
+      "sha256": "bef3741c2e40a690152dd7e1ee41fd579816685b30d3d6867445c9970a10f1ce"
+    },
+    {
+      "path": "proofs/spatial_null_valuation_certificate.py",
+      "bytes": 6179,
+      "sha256": "086f102a38bfa7dde40e3231dc17835d161dea58cf51ae9ec31e41cc5da380a1"
+    },
+    {
+      "path": "proofs/spatial_ordinary_exclusion.py",
+      "bytes": 5890,
+      "sha256": "5376529f0ecc1e8c9d9be9418c9b60900a62b3699cea5824bcc22798f3ad39e1"
+    },
+    {
+      "path": "proofs/spatial_phase_certificate.py",
+      "bytes": 7255,
+      "sha256": "5c42fb2a905ea40fe09fd1344ffad3f494506b1af3069e37ced48ddca2e062ff"
+    },
+    {
+      "path": "proofs/spatial_phase_poles.py",
+      "bytes": 14206,
+      "sha256": "ec435edddde402d9f0e8cfe99f76dc1e8a5cfdf31d9a6520381920feaa17b56b"
+    },
+    {
+      "path": "proofs/spatial_proportional_strain.py",
+      "bytes": 7817,
+      "sha256": "0b9d78fc8f25c40b75a275b243919361fea58f49f22272e8d10f859347e243f1"
+    },
+    {
+      "path": "proofs/spatial_real_boundary_certificate.py",
+      "bytes": 5278,
+      "sha256": "c9aab1df3bbe53c9104ea217c13dbaee1bfaeac9efaab57702302424da35e803"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/cubic_degree_bound.py",
+      "bytes": 1488,
+      "sha256": "d8005ae08c3b5d474feb0e3406b56bac241bd534cdf8b2b922830c2103ff0c48"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/frac.py",
+      "bytes": 1538,
+      "sha256": "31db5362c73ac8dcf8bc00d2f01c84154ab958232786a5677bc11876b59aab51"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/general_field.py",
+      "bytes": 3315,
+      "sha256": "0870bef0ed3a2747c290be0f6144f82169fbc62ca2a0a7785638ab44240191be"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/general_global.py",
+      "bytes": 3041,
+      "sha256": "ce58af01891889714ba37bcbb3247f2aab19b821fec8b8c90509d571145dd763"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/nonunit_certificate.py",
+      "bytes": 4071,
+      "sha256": "b51e0d487adb5e20c294cb863139c35e5015fea26a0d6673c693b8c5580ee3a7"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/tangent.py",
+      "bytes": 1278,
+      "sha256": "0745134ee1d7ae03cbd903de7ead3966ac383738d473d696522629b38ba8eea8"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/unit_certificate.py",
+      "bytes": 2249,
+      "sha256": "bd860bedeb139ffbd83db3163cef8f2a7a7791bb602d023eb1e4b7586e23e4b5"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/unit_field.py",
+      "bytes": 3396,
+      "sha256": "36e75abd36dd84b29d5cb88baefe6c78d3d6d2a32c430e191e2262bdd43c90fc"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/unit_lie.py",
+      "bytes": 1156,
+      "sha256": "3d96884d7995722ab4626642199ef3f234feb01588df911cf6234c63ad890dbf"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/unit_lift.py",
+      "bytes": 3446,
+      "sha256": "820b41f326f28962a8775c5f7905b93a597f833d99c063cd2eee4aa1cbbf41a5"
+    },
+    {
+      "path": "proofs/spatial_regular_contact/verify_regular.py",
+      "bytes": 747,
+      "sha256": "fe6c78f1aec10e8d46d384184013cbefddb1e09630a20bff0fd0dd22d76b6291"
+    },
+    {
+      "path": "proofs/spatial_relative_ordinary_poles.py",
+      "bytes": 13106,
+      "sha256": "ad507425d0249070dd25b26e8f820106c61a3f5b655001cf23dfcdb0d21897e1"
+    },
+    {
+      "path": "proofs/spatial_slow_characteristic_shear.py",
+      "bytes": 7780,
+      "sha256": "52242e8106d0adc3bcb224e6d6ffbeca48de85e6f4d3c09ebdd185bfe1e26de4"
+    },
+    {
+      "path": "proofs/spatial_slow_shear_polar_rigidity.py",
+      "bytes": 9204,
+      "sha256": "000b75906ca70fd60f7c9198a4b5f35989862f5b560f14554aee260d2b6505bc"
+    },
+    {
+      "path": "proofs/spatial_slow_shear_zero_profile_rigidity.py",
+      "bytes": 13085,
+      "sha256": "ea165ea63d9283ab5b7d5b995c7f07b7cc16fb05865cdbf4b4fc351503cd9696"
+    },
+    {
+      "path": "proofs/spatial_small_strain.py",
+      "bytes": 4080,
+      "sha256": "9fa23e014b09f271046f4289594f8dad7c49b2acd9ef3e08a2a6f4efde3f48b0"
+    },
+    {
+      "path": "proofs/spatial_stationary_characteristic_shear.py",
+      "bytes": 11395,
+      "sha256": "78d4ee8104d9a50d57c64dcb746b8b5defd0c5a7dea6218f6d4de203c16a1b93"
+    },
+    {
+      "path": "proofs/spatial_strain_angular.py",
+      "bytes": 5857,
+      "sha256": "967a55cd9a0156e3fb4cf5af6afbd1043c8a935009db58030793bce00b0aebeb"
+    },
+    {
+      "path": "proofs/spatial_strain_speed.py",
+      "bytes": 5935,
+      "sha256": "f71f177464a4dcccae00abf9457e8ca61616220b774390c5cb880fc302698c0a"
+    },
+    {
+      "path": "proofs/spatial_torsion_escape.py",
+      "bytes": 7001,
+      "sha256": "b1e120f60e8dd3e824f5d7d2629edc955f349d18fd0e1e16a11c04e1e23937f9"
+    },
+    {
+      "path": "proofs/spatial_uniform_curvature.py",
+      "bytes": 4680,
+      "sha256": "d97f5caa92638391762ebe65bc825f1f87526ae5a67b290b014f62695596753c"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/constant_direction.py",
+      "bytes": 2719,
+      "sha256": "b024554c3f441b69ca9e5f4bc29ac0aab5ee265c0b506defdb10f82a41a73d94"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/constant_quartic.py",
+      "bytes": 481,
+      "sha256": "879e5dad51abe9d1d6e98383543233b59dad5eca38a862d90e9324854c1c5b28"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/finite_jets.py",
+      "bytes": 4224,
+      "sha256": "4f27eec64937f8540cf9d96c3a00e8c6d2feb0277b8531ce327a4e5832bd5e79"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/indicial.py",
+      "bytes": 1291,
+      "sha256": "65ce652449d86659c80e2368eb5ad895d3910876d2a8c91577c9fca1c2278e06"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/infinity_chart.py",
+      "bytes": 1596,
+      "sha256": "d5e21856dae444ea1697152a1a7be77ab4f2d75450b72b6c0aa410c47d758c56"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/infinity_jets.py",
+      "bytes": 3830,
+      "sha256": "fcecdafb54197a1428c9b90910139ad48cc02a2c0b84ad55ab502c3b9bfc4c5b"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/regular_jets.py",
+      "bytes": 3154,
+      "sha256": "c9b118569045bffc4d3cf28ad8b90e9692d0f45e9ea0c32beccbc88232084a8a"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/regular_obstructions.py",
+      "bytes": 1451,
+      "sha256": "25f06f98b19e967537b26841772a8dddef7fffb2769626346bf511b5ce51b91d"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/unit_chart.py",
+      "bytes": 3916,
+      "sha256": "29ffa0c35568283f362062127aa883912be2c9f1d0dad2c069509fb2bdbcb963"
+    },
+    {
+      "path": "proofs/spatial_unit_comparable/verify.py",
+      "bytes": 1873,
+      "sha256": "cbc216efefc67a789299185b2a5e3c8ff376c0bee2fc2a879a138601638e4004"
+    },
+    {
+      "path": "proofs/spatial_vertical_shapes.py",
+      "bytes": 5635,
+      "sha256": "6e5555511949f86317d1c3056f2181e0910a20ebf7effc97128b3164e8c296e2"
+    },
+    {
+      "path": "proofs/spatial_vertical_transport.py",
+      "bytes": 7059,
+      "sha256": "c55fd35e9e9f1f06c26f8ce4593e2d0f95cc09cbd6ccdb2a14f5aa30f20005ac"
+    },
+    {
+      "path": "proofs/spatial_zero_second_closed.py",
+      "bytes": 3162,
+      "sha256": "f8058daafc51ef46bcd79ffa8a6c9f9b2030c1f88c3106b424c9effc4dd96d82"
+    },
+    {
+      "path": "proofs/spatial_zero_second_strain.py",
+      "bytes": 6049,
+      "sha256": "7b451a766cfcae80c4df3993d28a80b6cc31fb90b8dc664ecb16a99f505c3742"
+    },
+    {
+      "path": "proofs/stationary_center_identity.py",
+      "bytes": 342,
+      "sha256": "ca857541ddaf19e47edb34f4658db147efcdcbeb2996d0107c6c9ae65860560e"
+    },
+    {
+      "path": "proofs/surface_equations.py",
+      "bytes": 3022,
+      "sha256": "e30f6494121d0c15b77f90b6cc9018f4d34f199ae7c3bd59c6e089a1eb9bbc3d"
+    },
+    {
+      "path": "proofs/unframed_curl_certificate.py",
+      "bytes": 5604,
+      "sha256": "e33a8bf473c448261d13d8aa78b85dc4be3159d0f7b53943ba45500904a18bc9"
+    },
+    {
+      "path": "relative-poles/README.md",
+      "bytes": 4495,
+      "sha256": "d8b854f191560c601caea6e96fc663dd886703a998650b608585fc84ee1c503c"
+    },
+    {
+      "path": "relative-poles/additional_expected.json",
+      "bytes": 3147,
+      "sha256": "8cf76c54295e0c2f196f5cabc2b75623ac257adb73f516cf1d1825b1abda4b9f"
+    },
+    {
+      "path": "relative-poles/algorithms.md",
+      "bytes": 5711,
+      "sha256": "1b808e54b66e0e6d1d4d66aeeb03d41b8ea3b03648fe36989825b98df03dfbd1"
+    },
+    {
+      "path": "relative-poles/comparable_euler.py",
+      "bytes": 6786,
+      "sha256": "554736309e9943e74b9c5bfc07192ff530c46e16a9b21bbddd1d4f436705d8a4"
+    },
+    {
+      "path": "relative-poles/comparable_projected_rows.json",
+      "bytes": 3375,
+      "sha256": "5d69db007052e5a19b584281a3343c117a3977c4e76a18838d83a11adf71a1d0"
+    },
+    {
+      "path": "relative-poles/fast_four_faces_physical.json",
+      "bytes": 152071,
+      "sha256": "ac13858b54ea6f97d8c6b2442715f38cd97db9a5ea80875200e571c1d0230e82"
+    },
+    {
+      "path": "relative-poles/fast_qab_qgb_certificate.json",
+      "bytes": 260263,
+      "sha256": "4d672427e3263266846552745def861abbd4617b60dc4cfaf0411a8768d9ed82"
+    },
+    {
+      "path": "relative-poles/fast_qab_qgb_identity.py",
+      "bytes": 1745,
+      "sha256": "402e6a1b145df9600c698461a0af876f4081d3ab35db72dedc9b074797278176"
+    },
+    {
+      "path": "relative-poles/fast_qab_qgb_templates.json",
+      "bytes": 17838,
+      "sha256": "2daa1618a9b37b1a0b22b21d66bd92dc8329366648ffee435e77ae66cd5c0e64"
+    },
+    {
+      "path": "relative-poles/qga-unit/index.json",
+      "bytes": 6640,
+      "sha256": "502835f89b78782ef12eede9e981e31b1ebee1ab1c9699114e1ab09fcfc4f882"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-01.txt",
+      "bytes": 265626,
+      "sha256": "4175f023f772dbc723944a50f571369de1448e143f4bfffab9f5524a1addfcbb"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-02.txt",
+      "bytes": 265512,
+      "sha256": "a579eb439ea10302ada60f29615d77237cb4d7abf400e1d600bbfd4b1216247c"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-03.txt",
+      "bytes": 265521,
+      "sha256": "30ad42134cc7ae2d60bd4d4b0d94047ac04bcdf2cb8eb1d28a91c5b9dea62549"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-04.txt",
+      "bytes": 265361,
+      "sha256": "717da1cc6a707641e6e6f37fea0e1067a714060eb941e1a28ac31caf744ca49d"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-05.txt",
+      "bytes": 265521,
+      "sha256": "152b68b289a162b014aa559c47d7616bf49ceecff1e3fefd68b9d231b5c42a47"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-06.txt",
+      "bytes": 265230,
+      "sha256": "ccd1993c285823abfc479ccbbfe6218944777298046e19e3c56279233af33607"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-07.txt",
+      "bytes": 265570,
+      "sha256": "ad146422bd54f04d76dea8f0a32759f66bfcae6920ade2545204b214c10f889c"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-08.txt",
+      "bytes": 265303,
+      "sha256": "925cfcc4eef246ea7677d758b4af899a2d075680f7901dee027aac0e18cb09b8"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-09.txt",
+      "bytes": 265214,
+      "sha256": "62f46bc0b881ac6a13ea5d43e128f07a66ede318708ac398d1f2e977f7b4c490"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-10.txt",
+      "bytes": 265542,
+      "sha256": "924ee089353bdaf04ae9f7f89839e7e8c0d72dfb73cfe6c800416f9c2666f772"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-11.txt",
+      "bytes": 265382,
+      "sha256": "e7479ae3cc2eded07afdc8e455070112a2495e4fe3fa3b105642e13b7092a704"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-12.txt",
+      "bytes": 265054,
+      "sha256": "04abcae0c75f8da8e86f391e41bd2c185b14bf8ba4bafe3ac6456c413d301d8a"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-13.txt",
+      "bytes": 265396,
+      "sha256": "60a87108aff425e97f3d88a4458e61078e763c82a8778e743bf5493608806d27"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-14.txt",
+      "bytes": 265478,
+      "sha256": "fa849e5332834f0c17fc00439158da3047f9e557252749095026451290f1b96a"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-15.txt",
+      "bytes": 265384,
+      "sha256": "62e926cc019941f8f60b4207bde3959b2422632332b1495cb48ab4e5347a570b"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-16.txt",
+      "bytes": 265083,
+      "sha256": "ee1e52709ce6cc1e943ed3e911ec58dd8d9126a14d36ec561895ccd3612ca33a"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-17.txt",
+      "bytes": 265007,
+      "sha256": "3619d2c1b9b0859ce0816ee603c1371d3a225cb4ec70f8fd5ed41cda10a092ee"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-18.txt",
+      "bytes": 265505,
+      "sha256": "65e6925f4947f989825c514570151288cf61e57f20b8aaa509f49827af8bdc7a"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-19.txt",
+      "bytes": 265482,
+      "sha256": "9b5a3ea517f9d0faa8e54ca3c7370ca80b6196aebad27c478161becb367e5943"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-20.txt",
+      "bytes": 265301,
+      "sha256": "738d96eaec502d47f5a3870f71efcdb572eabac840c75b452734554bd3e18941"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-21.txt",
+      "bytes": 265087,
+      "sha256": "173826fd175e6c5fbb90b542d820306a536503032e2cc9a7bf035e590a38fc97"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-22.txt",
+      "bytes": 264892,
+      "sha256": "c1e193c4736fee97756964cb527e0cd013b8d7756aedc1f9651a719376962794"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-23.txt",
+      "bytes": 265271,
+      "sha256": "a18902eb5166cf7cc299c96d162f8f049ffb89e76482e41e51116ea4ce90b3c8"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-24.txt",
+      "bytes": 265391,
+      "sha256": "54174b3dd793d3cc3b88c78c5801b2a91848887d35dde78cbeb739bca0cd21b7"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-25.txt",
+      "bytes": 265413,
+      "sha256": "56d08e14dc03b9513d5f5c0df959ff96682104504171b2ae04a7ec82d3703b1d"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-26.txt",
+      "bytes": 265206,
+      "sha256": "80f0fb7fe6d0c0a4491ef439b7d4812e01bc50f1e0347d9c6a24739a7248d049"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-27.txt",
+      "bytes": 265046,
+      "sha256": "b4b21ed207a2df9b5c66e3c0ff0d2a6f2df81b363fbb7a5d8508c798cfe21cb2"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-28.txt",
+      "bytes": 264876,
+      "sha256": "a72c15762bc6becda45f102ab20162181eae7945e21b91154f72faeed1dd0904"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-29.txt",
+      "bytes": 264959,
+      "sha256": "abd644ac8b3ca9e662e7f1fbe4cc0838f564a1b707419c28fcb8458c2704fe6c"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-30.txt",
+      "bytes": 265224,
+      "sha256": "2005463d8b7f7456a196a855c2c8af90ec422843f0f1f1d01ff8137547fe14a6"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-31.txt",
+      "bytes": 265151,
+      "sha256": "6d602ac45fe4d7d2a7c9b8e866b0ef9ab5a567a4be11cac6590f90025cbcdb00"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-32.txt",
+      "bytes": 265175,
+      "sha256": "fd4f18c3cb7415e7de2f6dfeeb95dcadec75eb7de6d6cb637d611d05d7f4529e"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-33.txt",
+      "bytes": 264977,
+      "sha256": "8d691637dc4474fdca0f72ad533622d2f4736abe881f50a1a6d5156eb36e92d7"
+    },
+    {
+      "path": "relative-poles/qga-unit/part-34.txt",
+      "bytes": 49661,
+      "sha256": "ffda5ab03de180f24e388d83985bbcfc824c1daea9f109f264fb04ab548fb431"
+    },
+    {
+      "path": "relative-poles/qga_euler_divisor.py",
+      "bytes": 4952,
+      "sha256": "490be560b5a793500e1615e4f7a2f1a419f4f75abb12d3892d02f5ef4da4a6c0"
+    },
+    {
+      "path": "relative-poles/qga_expected.json",
+      "bytes": 10325,
+      "sha256": "a9c9b55fa9f953130ba0febc75ab409b7b087eaeb32abd7214c087bc3ebb7ee7"
+    },
+    {
+      "path": "relative-poles/qga_high_parameter.py",
+      "bytes": 16246,
+      "sha256": "46ddb3fe8edf13b4ebae6af1bcfea0cc43e470d9c8951fd0a8d001db7b4becd5"
+    },
+    {
+      "path": "relative-poles/qga_local_ideal.py",
+      "bytes": 3766,
+      "sha256": "13fd64ff213865cd45aa7c1c45adc9ad306fedb55a14239927e2243459b1166f"
+    },
+    {
+      "path": "relative-poles/qga_nonzero_euler.py",
+      "bytes": 8085,
+      "sha256": "65e6138e0d1da68306932cbb35d2533493aec9bc9462644c99b8c64152230f1f"
+    },
+    {
+      "path": "relative-poles/qga_rows.json",
+      "bytes": 90970,
+      "sha256": "ad13aeada3ee4ccef15ab9e5c6c13e798a59c83973300936111a5da2914ffec2"
+    },
+    {
+      "path": "relative-poles/qga_unit_identity.py",
+      "bytes": 4779,
+      "sha256": "14b11805f713f19571d1197848bf3759e4702c9b14b7d617834d3cfc103bfd14"
+    },
+    {
+      "path": "relative-poles/qga_zero_euler.py",
+      "bytes": 7387,
+      "sha256": "a64eab45b8113f42007c4a165e63796304dff253d350dcefce784e59a8a60843"
+    },
+    {
+      "path": "relative-poles/verify_direct_ideals.py",
+      "bytes": 2739,
+      "sha256": "2aa3e2ac67dbba45eac2ca6e9d1194342bdd86b1aba1d9509312e65425bdfb6e"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 48,
+      "sha256": "54e8416c37be5f9e3cf392b68629354c5d91f8ca8f01c388f733899ba10fb1e3"
+    },
+    {
+      "path": "run_proof.py",
+      "bytes": 4772,
+      "sha256": "23a7cc1aa87b8ad596b8430fc3adec87119631572e193cf27aa665f45e1e2ea7"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 1793,
+      "sha256": "8e66c57586f66946fb162e9061eb416bb8a4c3ab848875ae567e68c60dda2b84"
+    }
+  ]
+}

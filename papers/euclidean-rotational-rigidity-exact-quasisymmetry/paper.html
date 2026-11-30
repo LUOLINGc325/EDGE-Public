@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有磁剪切的有限压强环形平衡中精确准对称的欧氏旋转刚性</title>
+<style>
+:root{color-scheme:light dark}body{max-width:55rem;margin:0 auto;padding:2rem clamp(1rem,4vw,3rem) 5rem;font-family:serif;line-height:1.72}h1,h2,h3{line-height:1.32}h1{font-size:2rem}h2{margin-top:2.2rem}p,li{overflow-wrap:anywhere}a{color:LinkText}blockquote{border-inline-start:.2rem solid GrayText;margin:1.2rem 0;padding-inline-start:1.1rem}table{border-collapse:collapse;display:block;overflow-x:auto}th,td{border:1px solid GrayText;padding:.35rem .65rem;text-align:left;vertical-align:top}pre{overflow-x:auto;padding:.75rem;line-height:1.4}code{font-size:.94em}.katex-display{display:block;overflow-x:auto;padding:.35rem 0}math{font-size:1.03em}annotation{display:none}@media print{body{max-width:none;padding:0}h2,h3{break-after:avoid}a{color:inherit}}
+</style>
+</head>
+<body><main>
+<h1 id="有磁剪切的有限压强环形平衡中精确准对称的欧氏旋转刚性">有磁剪切的有限压强环形平衡中精确准对称的欧氏旋转刚性</h1>
+<p><strong>2026 年 11 月 30 日</strong><br>
+数学证明的分支推导与精确算术程序随文列出。</p>
+<h2 id="摘要">摘要</h2>
+<p>在三维欧氏空间中，一个真正没有连续空间对称性的仿星器，能否在整个等离子体体积上达到精确准对称？本文考虑从一条非零磁轴起由嵌套环面填满的光滑实心环体、无外力的标量压强理想磁流体平衡、正则面上处处非零的压强导数，以及没有有理平台的非常数旋转变换。对任意固定的本原 Boozer 单螺旋度，其极向指标至少为一，只要场强在每张正则面上精确准对称，区域、磁场和压强便有一个共同的欧氏旋转群。证明先延拓准对称作用到磁轴，用欧氏旋度从轴的横向展开提取代数微分约束，再判定全部允许的实周期相位曲线。最后一项局部约束把有界应变定点的指标限制在 1 与 1/2。共同剖面及全局有理函数的极部关系排除剩余混合曲线。光滑唯一延拓将圆形磁轴的结论传到外磁边界。</p>
+<h2 id="1-问题及结论">1　问题及结论</h2>
+<p>设 Ω 为光滑嵌入 ℝ³ 的实心环体。B 在闭包上光滑、处处非零，在边界相切，并满足</p>
+<blockquote>
+<p>div B = 0，　(curl B) × B = μ₀ ∇pₚ。</p>
+</blockquote>
+<p>pₚ 为各向同性标量压强。轴外由以环向磁通 ψ 标号的光滑嵌套环面填满，内端缩至一条光滑嵌入闭磁轴 Γ。Boozer 角 (θ, ζ) 在轴外取标准子午及经向同调。压强为 pₚ(ψ)，在每张正则面上 pₚ′(ψ) ≠ 0。旋转变换 ι 非恒定，在任何开区间上均不恒等于有理数。给定互素整数 (Mₕ, N)，Mₕ ≥ 1。假设对全部正则磁面均有 |B| = F(ψ, Mₕ θ − N ζ)。</p>
+<p><strong>定理 1（欧氏旋转刚性）。</strong> 存在一条直线，使绕它的连续旋转保持 Ω、B 和 pₚ。因而即使另外要求在某个非共振开环壳上存在磁镜俘获，原存在性问题的答案仍是否定的。这里的旋转作用在物理欧氏空间中。</p>
+<p>误差判定涉及精确等式。对于允许改变边界、压强和电流剖面的序列，本定理没有给出非准对称 Fourier 模的统一正下界。真空、恒有理旋转变换、有外加体力、轴上场强为零及各向异性压力均超出定理的假设。</p>
+<h2 id="2-从-boozer-单角到物理磁轴">2　从 Boozer 单角到物理磁轴</h2>
+<p>令 P = μ₀pₚ，E = |B|²，β = B♭，V = ι∂θ + ∂ζ，H = N∂θ + Mₕ∂ζ。写 B = V/𝒥，β = K dψ + I dθ + G dζ，𝒥 = (G + ιI)/E。这里只有 K 可能有额外角向依赖。由 H𝒥 = 0 及平衡的径向分量得</p>
+<blockquote>
+<p>VK = G′ + ιI′ + P′𝒥，　V(HK) = 0。</p>
+</blockquote>
+<p>每张无理面上，HK 由磁力线稠密性为常数，又因角平均为零而消失。任何磁通区间都含无理面，故 HK 在全部正则面上为零。这样 H 同时保持 B、β 和体积，周期为 2π。若 g 为欧氏度量，便有 (ℒᴴg)(B, ·) = 0 及 tr₍g₎ ℒᴴg = 0。剩下的可能变形位于垂直 B 的二维平面内。<a href="proof/SPATIAL_RIGIDITY.md">磁学恒等式</a></p>
+<p>在物理轴管的固定横盘上，近轴磁面与横盘相交于一条本原子午圈。具体地，B 横截轴向角的各切片，内磁面到轴向圆的映射是纤维化。内磁面围出的区域与 Ω 之间为乘积领，该区域包含轴的标准小管，故边界到轴向圆的一阶同调映满，纤维连通。单相位 Mₕθ − Nζ 在这条子午圈的度数非零。横截圈实现整张磁面的场强值域，缩轴给出 E|Γ = E₀ &gt; 0。轴上 dP = 0。平衡于是给 ∇E = 2E₀ κ n，其中 κ、n 为轴的曲率、主法向。</p>
+<p>取 Y = ∇E × B。由体积形式的收缩恒等式，H 保持 Y。闭轴至少有一个 κ ≠ 0 的点，Y 在那里横截轴。沿 Y 的短流，从去轴区把 H 拉回，再沿 B 将延拓传至整轴。穿轴的例外流段在一张二维扫片上，故由稠密性和连续性得到相同的光滑场。一个轴点如有较短稳定时间，沿 Y 邻近的正则点也将具有该稳定时间，这与本原周期矛盾。由此 H 在轴上处处非零，κ 全轴为正，且 H 的邻轴轨道纵向绕数的绝对值为一，故 Mₕ = 1。这个步骤只用物理场在轴上光滑。<a href="proof/MAGNETIC_AXIS.md">磁轴延拓</a> · <a href="proof/axis-topology-and-gluing.md">横盘拓扑</a></p>
+<p>闭一形式 (H × B)♭ 在实心环体上绕轴周期为零。写它为 dΦ。足够近轴的每张正则磁面均有两个场强不同的点。若 Mₕι = N，则每条闭场线上的 E 恒定。沿各线积分本节的 VK 方程，由 P′ ≠ 0 得该面所有场线上的 E 一致，矛盾。因此 Φ 在去轴小管内是正则标号，在 H 的商盘上于轴处有严格极值。写 k = B·H、γ = dP/dΦ，则 curl B = k′(Φ) B + γ H。这给横向展开提供同一组磁通、压强和电流剖面。<a href="proof/MAGNETIC_AXIS.md">螺旋磁通与剖面</a></p>
+<h2 id="3-轴形的分支与物理旋度">3　轴形的分支与物理旋度</h2>
+<p>在商盘中，Φ 的 Hessian 半定。若 Hessian 为零，有限首阶只能为偶数。四阶首项由周期约束及下一横向阶的欧氏旋度排除非圆轴。较高首阶与全部 Taylor 项为零的情形由沿闭轴的周期恒等式迫使轴为圆。若 Hessian 非零，但与 ∇E 等值线相切的横向方向属于其核，则混合项也为零。共同核分支先由欧氏旋度给出沿实弧的第一积分，再用固定剖面与周期性排除非圆闭轴。恒曲率闭轴另行保留任意挠率处理。挠率非常数时，其代数延拓的两个简单极把剩余关系归成二次覆盖，极点相容条件与原旋度相矛盾。曲率和挠率都恒定时，Frenet 方程的常向量 τT + κb 与一周净位移点乘给 τ = 0。<a href="proof/DEGENERATE_AXIS.md">零 Hessian</a> · <a href="proof/QUARTIC_RIGIDITY.md">四阶首项</a> · <a href="proof/COMMON_KERNEL_RIGIDITY.md">共同核</a> · <a href="proof/CONSTANT_CURVATURE_AXIS.md">恒曲率</a></p>
+<p>余下的等值线方向二阶导数非零。定向与一次常数缩放将其化为一，再剪切横坐标使 Hessian 为 diag(A, 1)，A ≥ 0。归一化轴上 B = H = T、E = 1，取 ξ = E − 1、s 为弧长、X = d/ds。设 x 为物理嵌入，在轴上写 xξ = a n + w xᵥ、xᵥ = b/a、a² = z = 1/(4κ²)，其中 b 为 Frenet 副法向。本节以下的 M 是应变变量，p 是曲率半径的对数导数，即 p = −Xκ/κ。定义</p>
+<blockquote>
+<p>p = Xz/(2z)，　L = w − p，　M = z + m − τ，　J = L² + M²，<br>
+Xz = 2zp，　Xw = A + w² − z² + 2zM。</p>
+</blockquote>
+<p>m 为轴剖面常数。欧氏体积、B 的协变分量及物理旋度按 (ξ,v) 的次数递推。尚可自由选择的一项沿 xᵥ，在下一旋度相容条件中的主元为 j(j−1)|xᵥ|²，j ≥ 2。保留的旋度行因而是任何物理解必须满足的关系。以下记 Rⱼ,ᵢ,ₖ 为第 j 阶、横向单项式 ξⁱvᵏ 的相容条件。为避免极限代入时丢掉分支，积分常数、剖面导数在整轴上固定，只有已核为非零的函数域元素可约去，而在特殊点的取值需另验。<a href="proof/AXIS_PROFILE_DETERMINACY.md">坐标与递推</a> · <a href="proof/ALGEBRAIC_TORSION_AXIS.md">一般挠率的原式</a> · <a href="reproduction/proofs/spatial_curve_strict_slow_fourth/raw_fourth.py">原始欧氏槽的重建</a></p>
+<h2 id="4-相位为何是一条完整的紧曲线">4　相位为何是一条完整的紧曲线</h2>
+<p>固定剖面，先取一段 z 非恒定且 J &gt; 0 的实弧。原旋度方程在该弧给解析微分系统。消去最高导数，三变量 z,w,τ 必代数相关。若 w 代数于 z，则其余相位变量也代数于 z。另一种可能是完整函数域有限于 ℂ(z,w)，而 z,w 代数独立。为排除此项，令 k 为 ℂ(z) 的代数闭包，在 k 上取一般纤维的光滑射影曲线。先考察 J 的极点，再考察 f = L + iM 与 J/f = L − iM 的极点。原行依次覆盖 w 有限、w 与应变的极阶不等、二者等阶三类。最高项抵消时 L/M = ±i，须保留两张复图。取 σ² = −1、q = L/M − σ，原主元 16(q+σ) 与 −256σ(q+2σ) 在 q = 0 都非零。等阶变比支对第一积分作零、非零分流，特殊剖面 J = C − 1/(16z) 也保留。各极均排除，故射影纤维上 f 和 J/f 均为常数。两应变于是代数于 z。代回原行又迫使 w 代数于 z，与独立性矛盾。若 J 恒为零，实性给 L = M = 0，运动学直接给 X[(w²+z²+A)/z] = 0，整轴双应变为零的闭轴定理适用。<a href="proof/SPATIAL_DIMENSION_ONE.md">一般纤维的逐项排除</a> · <a href="proof/SPATIAL_ALGEBRAIC_STRAINS.md">两应变代数时的降维</a> · <a href="proof/CHARACTERISTIC_AXIS.md">双零轴</a></p>
+<p>由此 K = ℂ(z,w,p,τ) 有限于 ℂ(z)，弧长导子 X = 2zp d/dz 保持 K。还须保证整条物理轴使用同一个不可约分支。取普通弧的有限实弧长端点。此处 z 趋于有限正值，紧正规化到 z 球的纤维有限。连续提升的聚点集连通，故它只到达一个正规点。由有限非零 z 处的原行，X 在该点全纯。非恒轨道不可能在有限时间到达一个全纯向量场的零点，故它有穿端点的解析延拓。等价地，在正规参数中积分 ds = dz/(2zp)，要到达有限实时间便不能有对数或负幂发散；反演给收敛 Puiseux 展开，物理光滑性排除所有非整阶。若端点 J = 0，非恒解析芽的零阶有限，另一侧同样是普通弧。光滑的同一物理轴给两侧相同的全部射流，故解析芽相同。在紧周期上同一延拓的孤立零无法在有限弧长积聚，除非 J 恒零。这样得到整周期在一条紧曲线上的提升。<a href="proof/SPATIAL_AXIS.md">多重实零的原行</a> · <a href="proof/axis-topology-and-gluing.md">全轴接续</a></p>
+<p>在这条曲线上，X 是亚纯向量场。检查 z 为有限非零、零、无穷三组纤维。有限非零纤维用原微分方程判定导子的阶。无穷纤维按 w 与 z 的主比和第二应变是否消失分别计算。零纤维中若 w 发散且 z ∼ Z wˡ、l &lt; −2，原三阶的首项要求任何中间极阶 μ 满足 2l²−7l+6+μ(−l−μ) = 0，但 0 &lt; μ &lt; −l/2 时左端严格为正。第二应变只余有界或与 1/√z 同阶两种，第四阶旋度都予以排除。余下临界剪切芽无分歧，有限剪切的强速度芽以 √z 为正规参数。故 X 全纯。切丛次数为 2−2g，非零全纯截面要求亏格 g ≤ 1。椭圆曲线上 X 无零点。有理曲线上物理周期轨是实卵形，X 沿轨道无零点，故它在复球上有两个共轭的非实简单零点。<a href="proof/spatial_curve_ordinary_clock/SPATIAL_CURVE_ORDINARY_CLOCK.md">有限普通纤维</a> · <a href="proof/SPATIAL_CURVE_POLAR_PROJECTIONS.md">中间极阶</a> · <a href="proof/spatial_curve_infinity_clock/SPATIAL_CURVE_GLOBAL_CLOCK.md">全局弧长导子</a> · <a href="proof/spatial_curve_strict_slow_fourth/PROOF.md">严格慢极点</a></p>
+<h2 id="5-零纤维与两个定点">5　零纤维与两个定点</h2>
+<p>秩一 A = 0 时，真实极小值还给 h₃₀ = 0。原三、四阶在有限剪切强点及在剪切极点分别固定剖面或给出互斥的数值。耗尽零纤维后，秩一相位不成立。对 A &gt; 0，全面比较有限及无穷剪切时的原式，余下剖面满足 h₀₃ = h₁₃ = 0。这里 hᵢⱼ 是同一横向 Φ 剖面的固定系数。椭圆情形按零纤维中临界点占全部、一部分或没有分类，分别由临界点留数与全局椭圆函数约束、混合点的共同剖面、以及全有限剪切定理排除。有理情形中，实对合排除两个弱临界中心，第四阶原旋度排除最后一个耦合中心。详细分支与原始系数定位于附录。<a href="proof/SPATIAL_CURVE_RANKONE_RIGIDITY.md">秩一闭轴</a> · <a href="proof/SPATIAL_CURVE_RATIONAL_REMAINDER.md">有理与椭圆分类</a></p>
+<p>于是 K = ℂ(z,w) = ℂ(t)，Xt = iΩt，Ω &gt; 0，实卵形为 |t| = 1。两个定点 t = 0,∞ 都是 z 的零点，w 在此有值 b，b² = −A。若 z 还有零点，它们成共轭对，每个均为二重零。写 σ = s−s₀ 为其复弧长参数，由原式得</p>
+<blockquote>
+<p>z = −σ²/16 + O(σ⁴)，　w = bₛ + Aσ/2 + O(σ²)，<br>
+bₛ² = −A/2，　M = v + O(σ²)。</p>
+</blockquote>
+<p>所有这样的点共享同一个 v。原强点方程再确定 √z 的下一项，剖面的反向对称将这个系数识别于两种 bₛ 符号之间。这些零点在复延拓上；真实磁轴上始终 z &gt; 0。<a href="proof/SPATIAL_CURVE_FIBER_CONTACT.md">函数域下降与强点接触</a> · <a href="proof/SPATIAL_CURVE_FOURTH_STRONG_ZERO.md">第四阶系数</a></p>
+<p>若仅有两个定点且 M 有界，J 在紧球上正则，故为常数。对 w ± iz 作 Cayley 变换并去掉共同的旋转因子，得到两个只可能在 0,∞ 分歧的有理映射。Riemann–Hurwitz 与原欧氏行把可能性归结为具体的有限次数情形，并排除剩余四次和六次。若 M 有弱极点 M ∼ n z⁻ᵛ、0 &lt; v &lt; 1/2，第四阶原式的必要结式为 128v⁴(2v−1)²，矛盾。剩下的强极点为 M ∼ n/√z。令 χ = p(0)/b。原第三、第四阶的中心约束只容许 χ = 1 或 (χ,n²) = (2/3,−1/4)、(7/16,1/128)。只有两个定点时，去掉共同端点的零极阶后，两个有理函数的端点接触强迫它们经低次幂映射分解，与 K 的最小性或低次排除矛盾。<a href="proof/spatial_curve_rational_bounded_strain/CURVE_RATIONAL_BOUNDED_STRAIN.md">有界应变和次数</a> · <a href="proof/spatial_curve_weak_stationary_strain/CURVE_WEAK_FINITE_STRAIN_QUARTIC.md">弱极点</a> · <a href="proof/spatial_curve_rational_cayley/CURVE_RATIONAL_STRONG_FIXED_CAYLEY.md">强极点的端点接触</a></p>
+<p>如果有额外二重零，强极点还须与 v 的共同剖面相容。χ = 1 导出 8n²+1 = 0，但代回原行给 0 = −59。χ = 2/3 的两条线性必要条件相消后剩余非零常数。χ = 7/16 时原行迫使 b⁶ 为正有理数，与 b⁶ = −A³ &lt; 0 矛盾。故混合情形中 M 在两个定点上都有限。<a href="proof/spatial_curve_mixed_stationary/PROOF.md">三个中心的逐项消元</a></p>
+<h2 id="6-定点旋度与最后的混合情形">6　定点旋度与最后的混合情形</h2>
+<p>在任一定点，令 b = w(0)，χ = p(0)/b，假定 M 有限。对第二阶方程 D = R₂,₁,₀，zD 的最低项对 XL 的主元为 −1。用它消去 XL 及其延拓，保留各原槽 R 的前两层，写 zʲ⁻¹R = P₀+zP₁+O(z²)。将原行的最低射流表达式代入后，P₀ 在整张 z = 0 面恒零。因此在下一层求 S 时必须保留 P₀ 对射流的一阶变分。单独把 w 先设为 b 并丢弃该变分会给出不同的方程。把两条第三阶和一条第四阶的下一层合并，精确恒等式为</p>
+<blockquote>
+<p>S₄,₀,₃ + (2b/3)(2χ−1) S₃,₂,₀ + (2b³/3)χ(2χ−1) S₃,₀,₂<br>
+= −(2b³/3)(χ−1)²(2χ−1)。</p>
+</blockquote>
+<p>左侧三槽必须为零，b ≠ 0，因而 χ ∈ {1, 1/2}。恒等式在 M(0) 和 J(0) 任意取值时成立。定义 T = (w²+z²+A)/(2z)。若 T 在定点有极，w−b 的 z 阶数 ν 将满足 0 &lt; ν &lt; 1。将其首项代入 Xw = A+w²−z²+2zM，得到 νχ = 1，矛盾。故 T 在两定点均正则。<a href="proof/SPATIAL_CURVE_BOUNDED_STATIONARY_FOURTH.md">两层原旋度</a> · <a href="proof/independent_arclength/STATIONARY_ARCLENGTH_CHECK.md">独立的弧长变分核验</a></p>
+<p>令 C = (T−z)M − wL。运动学给出</p>
+<blockquote>
+<p>(T−z)²+w² = T²−A，　XT/2 = (T−z)L + wM，<br>
+C² + (XT)²/4 = (T²−A)J。</p>
+</blockquote>
+<p>J、T 的极点只在额外二重零。由第 5 节的弧长展开，J 的极部是 1/σ²−2bₛ/σ，T 的极部是 −4A/σ²−8Abₛ/σ。J+T/(4A) 在每点的常数项有同一值 Y₀。取 y = J + T/(4A) − Y₀ 及 l = y+2A。消除每个点的极部后，紧曲线上全局正则的差只能是常数，故存在常数 g,j,c，满足</p>
+<blockquote>
+<p>T = g+l²/2，　J = j+l−l²/(8A)，　C = c−l/4+vl²/2，<br>
+(Xl)² = P₄(l) = 4[(T²−A)J−C²]/l²。</p>
+</blockquote>
+<p>l 非恒且满射。右侧在 l = 0 处也有限，故 c = −2R₀、R₀(j−4R₀) = 0，其中 R₀ = g²−A。令 r 为 l 在定点的值。因 X 消失，Xl 的消失阶至少为 l−r 的消失阶，于是 P₄(r) = P₄′(r) = 0。这个结论允许任意分歧。设 T𝒇 = T(0)，则由 XT(0) = 0 得 M𝒇 = (χ−1)T𝒇、J𝒇 = (χ−1)²(T𝒇²−A)、C𝒇 = (χ−1)(T𝒇²−A)。<a href="proof/spatial_curve_regular_trace/GRAM.md">全局极部推导</a></p>
+<p>再令 θ₀ = m−v，h = h₁₂−A(k₁−2m)。原第三阶与强点的共同剖面给 h = 3χ−5/4 与下列两式</p>
+<blockquote>
+<p>(144χ−204)Aθ₀ = 312χ²−824χ+521，<br>
+8Am(1−χ)+16AM𝒇(2χ−1)(χ−1)+(34−24χ)Aθ₀−33χ+36 = 0。</p>
+</blockquote>
+<p>χ = 1 时第一式给 Aθ₀ = −3/20，第二式左侧为 3/2。χ = 1/2 时 Am = 35/12，Av = 13/3。若 r = 0，定点关系迫使 R₀ = j = c = 0，直接代入 P₄(0) 得 −1/4。若 r ≠ 0，取 H = r/A，t₀ = A³，G₀ = Ag，K₀ = A²j，U = (G₀+t₀H²/2)²−t₀，R = G₀²−t₀。强点上原 D 的下一系数给 1008K₀ = 180G₀+15115+1152t₀。其余四个必要等式是</p>
+<blockquote>
+<p>4(K₀+t₀H−t₀H²/8) − U = 0，<br>
+−2R−t₀H/4+13t₀H²/6+U/2 = 0，<br>
+U(6HG₀+3t₀H³+49H+9) = 0，　R(K₀−4R) = 0。</p>
+</blockquote>
+<p>代入 K₀ 后，四式连同 dH−1 在有理数域多项式环中的理想含 1。独立的四张图按 U 和 R 的消失分开，对一元消元式也都得到最大公因式 1。第三式保留因子 U，故覆盖各向同性定点。这排除了最后一种非圆相位。<a href="proof/spatial_curve_regular_trace/SHORT_CASES.md">原方程与短证</a> · <a href="reproduction/proofs/spatial_curve_regular_trace/half_ideal.py">有理数域理想</a> · <a href="reproduction/proofs/spatial_curve_regular_trace/half_short.py">独立最大公因式</a></p>
+<h2 id="7-从圆轴到整个实心环体">7　从圆轴到整个实心环体</h2>
+<p>令 Kₑ 为绕圆轴中心法线的普通旋转生成元，使其轴上取向、周期与 H 一致。轴上横向递推给两者以及磁场和压强旋转缺陷的全部 Taylor 系数为零。对于光滑函数，这一步还容许全阶平坦余项。为去掉它，在轴管内设 U = [Kₑ,B] + (KₑP)B/E。散度、旋度方程与沿准对称作用的周期输运共同控制 U。令 ρ 为适配的横向距离，wλ = exp[λ(−logρ+ρ&lt;sup&gt;δ&lt;/sup&gt;)]、0 &lt; δ &lt; 1。对紧支于去轴管的一形式 u，所用估计为</p>
+<blockquote>
+<p>√λ ‖ρ&lt;sup&gt;δ/2−1&lt;/sup&gt;u‖&lt;sub&gt;w&lt;/sub&gt; + λ&lt;sup&gt;−1/2&lt;/sup&gt; ‖ρ&lt;sup&gt;δ/2&lt;/sup&gt;∇u‖&lt;sub&gt;w&lt;/sub&gt; ≤ C (‖curl u‖&lt;sub&gt;w&lt;/sub&gt; + ‖div u‖&lt;sub&gt;w&lt;/sub&gt;)。</p>
+</blockquote>
+<p>它由欧氏 Hodge–Dirac 算子在对数半径坐标中共轭得到，并控制所有轴向频率。横向非退化时磁镜截面的输运估计控制余下的标量。对有限阶退化，沿非退化方向作 Morse 换元并逐项恢复可用的光滑标号，剩余秩一分支由闭轨约束处理。若 Φ 在轴上全阶平坦，沿 H 的周期去掉均值后积分，使用零频绕数恒等式恢复均值，再将散旋方程的迹项吸收入同一加权估计。取固定小管、去掉内截断并令 λ 趋于无穷，就得到一个真实旋转开管。<a href="proof/CIRCULAR_UNIQUENESS.md">圆轴的加权估计与有限阶分支</a> · <a href="proof/axis-estimates.md">非线性估计的细节</a> · <a href="proof/FLAT_RIGIDITY.md">全阶平坦分支</a></p>
+<p>在无理旋转变换面上，磁力线稠密性把开片扩至整张面。无有理平台保证这些面在磁通区间内稠密，由连续性补入有理面，再以薄壳输运延拓旋转开壳。在开壳的任一内部边缘正则面上，写 RBφ = L₀(P)、(Bᴿ,Bᶻ) = d₀(P)(−Pᶻ,Pᴿ)/R。L₀ = 0 会使磁力线成为纯子午圈，违反 Boozer 环向绕行。d₀ = 0 则力平衡要求 R² = −L₀L₀′ 在整张旋转环面上为常数，同样不可能。故边缘面横截性持续。分别对等场强与非等场强的边缘面用薄壳唯一延拓，即可越过每张内部正则面。旋转因而保持全部内部磁面、B 和 P，连续性将其传到闭包以及外磁边界。定理 1 得证。<a href="proof/SMOOTH_CONTINUATION.md">穿过正则面与边界</a></p>
+<h2 id="8-结果定位与复核">8　结果定位与复核</h2>
+<p>Garren 与 Boozer 的近轴论证指出方程超过可自由选择的函数数目。后续严格分析明确指出，超定系统仍可能有特殊相容解。本文新增的推断是对所列全体边界与剖面逐类排除这些例外，特别包括光滑退化磁轴及复相位分支。Landreman 以及 Issan 等的有剪切非恒压解析平衡提供了直接对照，其椭圆轴两端场强不同，违反本文由全体积单相位推出的轴上场强恒定。其他近期构造的区别包括轴上磁场为零、恒有理旋转变换或零压强梯度。<a href="https://doi.org/10.1063/1.859916">Garren–Boozer</a> · <a href="https://doi.org/10.1017/S0022377824001478">Burby 等</a> · <a href="https://arxiv.org/html/2609.26742v2#S3">Landreman 第 3 节</a> · <a href="https://arxiv.org/html/2610.07304v1#S3.SS1">Issan 等</a></p>
+<p>数值上，Landreman 与 Paul 在平均场强 1 T、长宽比 6 的真空构型中将破坏准对称的模幅降到约 50 μT。Wendelstein 7-X 的实验另给出了几何优化降低新经典能量输运的证据。前者衡量近似精度，后者测量输运效果。本研究判定的是指定有限压强平衡类中能否达到严格零误差。它没有给出装置性能、实验预测或误差最小值。<a href="https://doi.org/10.1103/PhysRevLett.128.035001">Landreman–Paul</a> · <a href="https://doi.org/10.1038/s41586-021-03687-w">Beidler 等</a></p>
+<p>横向消元采用精确有理算术、有限域保次数的互素检验以及注明系数域的标准基。紧化、实轨接续、唯一延拓和磁边界上的量词由书面证明承担。在严格快特征的 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo separator="true">,</mo><mi>g</mi><mo separator="true">,</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">q,g,a</annotation></semantics></math></span> 非零图中，当 Euler 第一积分为零时，末端物理除子可用整系数证书核对。从欧氏射流重生七个原行。清除分母后，将 1593 项单项式倍数相加，在 1661 个坐标中完整核对恒等式，展开这 1593 项乘积后共涉及 1660 个不同的单项式坐标。这一恒等式排除的是上述零 Euler 子支。非零 Euler 子支需在极点上另用真除子条件和斜率方程。其他三个快面分别按其非零主项和异常除数处理。<a href="proof/relative-poles/fast-qga-euler-divisor.md">非零 Euler 第一积分的除子</a> · <a href="proof/relative-poles/qga-nonzero-euler-large-slope.md">大斜率零点</a> · <a href="proof/relative-poles/fast-face-ideals.md">其他快特征首面</a> · <a href="proof/relative-poles/fast-gab.md">含异常系数的 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mi>a</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">gab</annotation></semantics></math></span> 面</a> · <a href="reproduction/relative-poles/qga_zero_euler.py">物理原行的重生</a> · <a href="reproduction/relative-poles/qga_unit_identity.py">整数恒等式核验</a> · <a href="reproduction/relative-poles/qga-unit/index.json">整数乘数</a></p>
+<p><a href="proof/SPATIAL_CURVE_RATIONAL_REMAINDER.md">有理曲线分支归约</a> · <a href="reproduction/README.md">复现说明</a> · <a href="guide.zh.md">简体中文导读</a> · <a href="paper.en.md">English manuscript</a></p>
+</main></body>
+</html>

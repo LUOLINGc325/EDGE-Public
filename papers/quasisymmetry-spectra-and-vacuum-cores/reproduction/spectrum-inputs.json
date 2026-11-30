@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "id": "ncsx-li383",
+      "designation": "NCSX li383_1.4m, optimized quasi-axisymmetric equilibrium",
+      "format": "netcdf_classic",
+      "source_filename": "boozmn_li383_1.4m.nc",
+      "source_url": "https://raw.githubusercontent.com/hiddenSymmetries/booz_xform/21aff118735de4255641aa1b64fc7ab35e8c9767/tests/test_files/boozmn_li383_1.4m.nc",
+      "source_version": "Boozer Transformation Code Version 2.0",
+      "repository_license": "BSD-2-Clause",
+      "license_url": "https://github.com/hiddenSymmetries/booz_xform/blob/21aff118735de4255641aa1b64fc7ab35e8c9767/LICENSE",
+      "reference_doi": "10.1016/S0920-3796(03)00183-2",
+      "bytes": 727552,
+      "sha256": "9af1c8e7146bc9396141272112af6987f6c4b07749763434e8fa0fce4c3aacf0",
+      "git_blob_sha1": "e6d3bab26a71ecd8eea2a99160e9b9729f597ed2"
+    },
+    {
+      "id": "landreman-sengupta-plunk-5-3",
+      "designation": "Landreman–Sengupta–Plunk §5.3, non-stellarator-symmetric quasi-axisymmetric equilibrium, A≈10",
+      "format": "netcdf_classic",
+      "source_filename": "boozmn_LandremanSenguptaPlunk_section5p3.nc",
+      "source_url": "https://raw.githubusercontent.com/hiddenSymmetries/booz_xform/21aff118735de4255641aa1b64fc7ab35e8c9767/tests/test_files/boozmn_LandremanSenguptaPlunk_section5p3.nc",
+      "source_version": "Boozer Transformation Code Version 2.0",
+      "repository_license": "BSD-2-Clause",
+      "license_url": "https://github.com/hiddenSymmetries/booz_xform/blob/21aff118735de4255641aa1b64fc7ab35e8c9767/LICENSE",
+      "reference_doi": "10.1017/S0022377818001344",
+      "bytes": 946144,
+      "sha256": "0574a8022913197e08fff6995d9adfdc0c076cb07e4cc6ae50ea498fc96b6f93",
+      "git_blob_sha1": "885a558baf486727c777d56de484e132ade2a8ca"
+    },
+    {
+      "id": "w7x-standard",
+      "designation": "Wendelstein 7-X standard design equilibrium",
+      "format": "geiger_ascii",
+      "source_filename": "w7x-sc1.bc",
+      "source_url": "https://raw.githubusercontent.com/landreman/sfincs/8df5453472e982df0f6ae005243ce38d57a83711/equilibria/w7x-sc1.bc",
+      "source_version": "Boozer-coordinate data file v0.1, J. Geiger, 2004-04-30",
+      "repository_license": "BSD-2-Clause",
+      "license_url": "https://github.com/landreman/sfincs/blob/8df5453472e982df0f6ae005243ce38d57a83711/LICENSE",
+      "reference_doi": "10.1063/1.4870077",
+      "bytes": 2344842,
+      "sha256": "1d096d5ad8104750fcc787ef226b2fbc8a82bcd3774fbab41a2f87dcb04ce831",
+      "git_blob_sha1": "3e35d2d094b1af3321fa25c557d283ae9aa1e627"
+    }
+  ],
+  "processing": {
+    "phase": "m*theta_B - n*zeta_B, with n in full-torus units",
+    "angular_power": "Uniform Boozer-angle Parseval power. Each nonconstant real mode contributes (cos^2 + sin^2)/2 in T^2. The (0,0) coefficient is removed. m=0,n≠0 counts in E and D, but has no admissible line.",
+    "quadrature": "Trapezoidal in normalized toroidal flux s on the closed interval between the first and last stored surfaces. No extension to s=0 or s=1, Jacobian weighting, or volume average.",
+    "radial": "For each admissible primitive direction h, W_h is the trapezoidal integral of power on that same integer line. E is the trapezoidal integral of all nonconstant power, W=max_h W_h, D=E-W, P=E^2-sum_h(W_h^2). Only the five strongest W_h are printed, but every admissible direction enters the calculation.",
+    "normalization": "Capture = W/E. Relative integrated RMS = sqrt(D / (trapezoidal integral of B00^2)). Each per-surface RMS uses its own best line and divides by that surface's |B00|.",
+    "truncation": "Use all modes stored on each surface, with unstored coefficients zero in the table's truncated model. Legacy Boozmn files supply jlist, with half-grid s given by the adjacent phi_b midpoint. Geiger's ASCII file supplies s directly and its mode count varies by surface."
+  }
+}

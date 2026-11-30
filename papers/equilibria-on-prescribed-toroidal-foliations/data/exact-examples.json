@@ -1,0 +1,47 @@
+{
+  "circular_shell": {
+    "decreasing_pressure_minimax": "4/5",
+    "geometric_residual_lower_bound": "1/2",
+    "increasing_pressure_alternation_radii": [
+      "1",
+      "18/13",
+      "3"
+    ],
+    "increasing_pressure_minimax": "1225/3169",
+    "normal_force_residual_lower_bound": "3/11"
+  },
+  "solovev": [
+    {
+      "axis_hessian": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "coefficient_of_R_squared_in_operator": 10,
+      "coefficient_of_R_squared_z_squared": 1,
+      "pressure_derivative_at_unit_permeability": -10
+    },
+    {
+      "axis_derivative_of_F_times_iota": "-15/2",
+      "axis_hessian": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "coefficient_of_R_squared_in_operator": 16,
+      "coefficient_of_R_squared_z_squared": 4,
+      "coefficient_of_flux_in_winding_mean": "15/16",
+      "pressure_derivative_at_unit_permeability": -16
+    }
+  ]
+}

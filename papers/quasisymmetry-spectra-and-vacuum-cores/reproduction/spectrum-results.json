@@ -1,0 +1,2687 @@
+{
+  "definition": {
+    "phase": "m*theta_B - n*zeta_B, with n in full-torus units",
+    "angular_power": "Uniform Boozer-angle Parseval power. Each nonconstant real mode contributes (cos^2 + sin^2)/2 in T^2. The (0,0) coefficient is removed. m=0,n≠0 counts in E and D, but has no admissible line.",
+    "quadrature": "Trapezoidal in normalized toroidal flux s on the closed interval between the first and last stored surfaces. No extension to s=0 or s=1, Jacobian weighting, or volume average.",
+    "radial": "For each admissible primitive direction h, W_h is the trapezoidal integral of power on that same integer line. E is the trapezoidal integral of all nonconstant power, W=max_h W_h, D=E-W, P=E^2-sum_h(W_h^2). Only the five strongest W_h are printed, but every admissible direction enters the calculation.",
+    "normalization": "Capture = W/E. Relative integrated RMS = sqrt(D / (trapezoidal integral of B00^2)). Each per-surface RMS uses its own best line and divides by that surface's |B00|.",
+    "truncation": "Use all modes stored on each surface, with unstored coefficients zero in the table's truncated model. Legacy Boozmn files supply jlist, with half-grid s given by the adjacent phi_b midpoint. Geiger's ASCII file supplies s directly and its mode count varies by surface."
+  },
+  "cases": [
+    {
+      "id": "ncsx-li383",
+      "periods": 3,
+      "aspect_ratio": 4.365254725961323,
+      "has_sine_spectrum": false,
+      "radial": {
+        "s_range": [
+          0.010416666666666657,
+          0.9895833333333333
+        ],
+        "quadrature": "trapezoidal in normalized toroidal flux s",
+        "common_primitive_m_n": [
+          1,
+          0
+        ],
+        "E_T2": 0.012844816471851433,
+        "W_T2": 0.012291400192017451,
+        "D_T2": 0.0005534162798340124,
+        "forbidden_power_T2": 0.000006742779636137108,
+        "sum_allowed_W_h_squared_T4": 0.00015116660901269566,
+        "P_T4": 0.00001382270118285098,
+        "ED_T4": 0.000007108530547002665,
+        "D_times_2E_minus_D_T4": 0.000013910791515220014,
+        "captured_fraction": 0.9569152053634431,
+        "integral_B00_squared_T2": 2.5396441971830788,
+        "rms_relative": 0.0147618071408795,
+        "allowed_line_count": 2139,
+        "leading_line_integrals_T2": [
+          {
+            "primitive_m_n": [
+              1,
+              0
+            ],
+            "W_h": 0.012291400192017451
+          },
+          {
+            "primitive_m_n": [
+              2,
+              3
+            ],
+            "W_h": 0.0002652512940490027
+          },
+          {
+            "primitive_m_n": [
+              1,
+              2
+            ],
+            "W_h": 0.00012124213399425054
+          },
+          {
+            "primitive_m_n": [
+              1,
+              3
+            ],
+            "W_h": 0.00003970086223670382
+          },
+          {
+            "primitive_m_n": [
+              1,
+              -3
+            ],
+            "W_h": 0.000024237881037581393
+          }
+        ]
+      },
+      "rows": [
+        {
+          "s": 0.010416666666666657,
+          "jlist": 2,
+          "B00_T": 1.5486045404526223,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 3478,
+          "m_max": 53,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.0002131530037844571,
+          "best_line_power_T2": 0.00021189250790430041,
+          "second_line_power_T2": 2.8578779661527835e-7,
+          "excluded_m0_power_T2": 4.03080780288412e-7,
+          "defect_power_T2": 0.0000012604958801567118,
+          "rms_T": 0.0011227180768815972,
+          "rms_relative": 0.0007249869463468394,
+          "max_breaking_mode_m_n": [
+            1,
+            -3
+          ],
+          "max_breaking_mode_amplitude_T": 0.0007559624371780735
+        },
+        {
+          "s": 0.031249999999999972,
+          "jlist": 3,
+          "B00_T": 1.549950667791209,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 3478,
+          "m_max": 53,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.000644902439895452,
+          "best_line_power_T2": 0.0006423767352122724,
+          "second_line_power_T2": 8.638139977766452e-7,
+          "excluded_m0_power_T2": 1.8748586205686266e-7,
+          "defect_power_T2": 0.000002525704683180051,
+          "rms_T": 0.001589246577211998,
+          "rms_relative": 0.0010253530065423234,
+          "max_breaking_mode_m_n": [
+            1,
+            -3
+          ],
+          "max_breaking_mode_amplitude_T": 0.0013138652174419796
+        },
+        {
+          "s": 0.0520833333333333,
+          "jlist": 4,
+          "B00_T": 1.551261185365561,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 3478,
+          "m_max": 53,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.0010873216148837613,
+          "best_line_power_T2": 0.0010832613495393797,
+          "second_line_power_T2": 0.0000013394775255936008,
+          "excluded_m0_power_T2": 7.372363921971511e-8,
+          "defect_power_T2": 0.000004060265344383802,
+          "rms_T": 0.002015010010988482,
+          "rms_relative": 0.0012989495450526835,
+          "max_breaking_mode_m_n": [
+            1,
+            -3
+          ],
+          "max_breaking_mode_amplitude_T": 0.0016354939745088803
+        },
+        {
+          "s": 0.4895833333333328,
+          "jlist": 25,
+          "B00_T": 1.6016456324811372,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 3478,
+          "m_max": 53,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.012027464512175883,
+          "best_line_power_T2": 0.011841299232332573,
+          "second_line_power_T2": 0.00010676596220441846,
+          "excluded_m0_power_T2": 0.0000017423243645749612,
+          "defect_power_T2": 0.00018616527984333846,
+          "rms_T": 0.013644239804523317,
+          "rms_relative": 0.008518888028550227,
+          "max_breaking_mode_m_n": [
+            2,
+            3
+          ],
+          "max_breaking_mode_amplitude_T": 0.01461003333823911
+        },
+        {
+          "s": 0.9895833333333333,
+          "jlist": 49,
+          "B00_T": 1.6860312371654995,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 3478,
+          "m_max": 53,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.02776843520161684,
+          "best_line_power_T2": 0.02590781488793807,
+          "second_line_power_T2": 0.0008597925433270604,
+          "excluded_m0_power_T2": 0.0000236042615040022,
+          "defect_power_T2": 0.001860620313678837,
+          "rms_T": 0.0431349082957045,
+          "rms_relative": 0.025583694622539437,
+          "max_breaking_mode_m_n": [
+            2,
+            3
+          ],
+          "max_breaking_mode_amplitude_T": 0.0412072389079758
+        }
+      ]
+    },
+    {
+      "id": "landreman-sengupta-plunk-5-3",
+      "periods": 3,
+      "aspect_ratio": 9.953585704530845,
+      "has_sine_spectrum": true,
+      "radial": {
+        "s_range": [
+          0.009999999999999995,
+          0.9500000000000001
+        ],
+        "quadrature": "trapezoidal in normalized toroidal flux s",
+        "common_primitive_m_n": [
+          1,
+          0
+        ],
+        "E_T2": 0.0027707211412298944,
+        "W_T2": 0.002674462283020548,
+        "D_T2": 0.00009625885820934992,
+        "forbidden_power_T2": 0.000017974243860787782,
+        "sum_allowed_W_h_squared_T4": 0.000007154826415614713,
+        "P_T4": 5.220692268435958e-7,
+        "ED_T4": 2.6670645347129663e-7,
+        "D_times_2E_minus_D_T4": 5.241471391588254e-7,
+        "captured_fraction": 0.9652585542525517,
+        "integral_B00_squared_T2": 0.9551162602516107,
+        "rms_relative": 0.010039041131301704,
+        "allowed_line_count": 1409,
+        "leading_line_integrals_T2": [
+          {
+            "primitive_m_n": [
+              1,
+              0
+            ],
+            "W_h": 0.002674462283020548
+          },
+          {
+            "primitive_m_n": [
+              2,
+              -3
+            ],
+            "W_h": 0.000043833463979038396
+          },
+          {
+            "primitive_m_n": [
+              1,
+              -3
+            ],
+            "W_h": 0.000007807615423432208
+          },
+          {
+            "primitive_m_n": [
+              1,
+              3
+            ],
+            "W_h": 0.000007051997828965382
+          },
+          {
+            "primitive_m_n": [
+              2,
+              -9
+            ],
+            "W_h": 0.0000036164561560038275
+          }
+        ]
+      },
+      "rows": [
+        {
+          "s": 0.009999999999999995,
+          "jlist": 2,
+          "B00_T": 1.012348933720527,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 2308,
+          "m_max": 35,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.00008990356346340752,
+          "best_line_power_T2": 0.00006144830194199716,
+          "second_line_power_T2": 5.405483872201247e-8,
+          "excluded_m0_power_T2": 0.00002830493452708309,
+          "defect_power_T2": 0.00002845526152141034,
+          "rms_T": 0.0053343473379046415,
+          "rms_relative": 0.005269277380774387,
+          "max_breaking_mode_m_n": [
+            0,
+            3
+          ],
+          "max_breaking_mode_amplitude_T": 0.005896007265914661
+        },
+        {
+          "s": 0.02999999999999999,
+          "jlist": 3,
+          "B00_T": 1.0122075354724174,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 2308,
+          "m_max": 35,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.0002109556214963396,
+          "best_line_power_T2": 0.00018424086683713255,
+          "second_line_power_T2": 1.733392589725453e-7,
+          "excluded_m0_power_T2": 0.00002612948198464061,
+          "defect_power_T2": 0.000026714754659206923,
+          "rms_T": 0.005168631797604364,
+          "rms_relative": 0.005106296501924441,
+          "max_breaking_mode_m_n": [
+            0,
+            3
+          ],
+          "max_breaking_mode_amplitude_T": 0.005727691221288055
+        },
+        {
+          "s": 0.049999999999999975,
+          "jlist": 4,
+          "B00_T": 1.0120589412181926,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 2308,
+          "m_max": 35,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.00033199246574359314,
+          "best_line_power_T2": 0.0003067688630763293,
+          "second_line_power_T2": 3.555398240443917e-7,
+          "excluded_m0_power_T2": 0.00002402349212971891,
+          "defect_power_T2": 0.000025223602667264227,
+          "rms_T": 0.005022310490925887,
+          "rms_relative": 0.0049624683764768135,
+          "max_breaking_mode_m_n": [
+            0,
+            3
+          ],
+          "max_breaking_mode_amplitude_T": 0.005555719747583623
+        },
+        {
+          "s": 0.46999999999999953,
+          "jlist": 25,
+          "B00_T": 1.008227646337779,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 2308,
+          "m_max": 35,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.0028808320760696396,
+          "best_line_power_T2": 0.002820651426015966,
+          "second_line_power_T2": 0.000030999309914595213,
+          "excluded_m0_power_T2": 0.00000418162144653045,
+          "defect_power_T2": 0.0000601806500536723,
+          "rms_T": 0.00775761883915885,
+          "rms_relative": 0.0076943127549984605,
+          "max_breaking_mode_m_n": [
+            2,
+            -3
+          ],
+          "max_breaking_mode_amplitude_T": 0.007873710374929642
+        },
+        {
+          "s": 0.9500000000000001,
+          "jlist": 49,
+          "B00_T": 1.0033344501593324,
+          "primitive_m_n": [
+            1,
+            0
+          ],
+          "mode_count": 2308,
+          "m_max": 35,
+          "abs_n_max": 96,
+          "total_nonconstant_power_T2": 0.005817459235293349,
+          "best_line_power_T2": 0.005555752879501693,
+          "second_line_power_T2": 0.00012417857003258062,
+          "excluded_m0_power_T2": 0.00004167377898478029,
+          "defect_power_T2": 0.0002617063557916699,
+          "rms_T": 0.01617734081336206,
+          "rms_relative": 0.016123577547639326,
+          "max_breaking_mode_m_n": [
+            2,
+            -3
+          ],
+          "max_breaking_mode_amplitude_T": 0.015757602290858177
+        }
+      ]
+    },
+    {
+      "id": "w7x-standard",
+      "periods": 5,
+      "aspect_ratio": 10.817075080247395,
+      "has_sine_spectrum": false,
+      "radial": {
+        "s_range": [
+          0.015306,
+          0.9949
+        ],
+        "quadrature": "trapezoidal in normalized toroidal flux s",
+        "common_primitive_m_n": [
+          1,
+          5
+        ],
+        "E_T2": 0.03340819531643538,
+        "W_T2": 0.01661813837656701,
+        "D_T2": 0.01679005693986837,
+        "forbidden_power_T2": 0.012187133038623812,
+        "sum_allowed_W_h_squared_T4": 0.0002915416581163634,
+        "P_T4": 0.0008245658561847302,
+        "ED_T4": 0.0005609255016211938,
+        "D_times_2E_minus_D_T4": 0.0008399449911983656,
+        "captured_fraction": 0.497427000146626,
+        "integral_B00_squared_T2": 9.406656661524735,
+        "rms_relative": 0.04224822214943055,
+        "allowed_line_count": 373,
+        "leading_line_integrals_T2": [
+          {
+            "primitive_m_n": [
+              1,
+              5
+            ],
+            "W_h": 0.01661813837656701
+          },
+          {
+            "primitive_m_n": [
+              1,
+              0
+            ],
+            "W_h": 0.003911163910405752
+          },
+          {
+            "primitive_m_n": [
+              3,
+              10
+            ],
+            "W_h": 0.00024705674915305643
+          },
+          {
+            "primitive_m_n": [
+              1,
+              -5
+            ],
+            "W_h": 0.0001000357119415217
+          },
+          {
+            "primitive_m_n": [
+              2,
+              5
+            ],
+            "W_h": 0.00005617798710802308
+          }
+        ]
+      },
+      "rows": [
+        {
+          "s": 0.015306,
+          "B00_T": 3.0779932,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 71,
+          "m_max": 13,
+          "abs_n_max": 75,
+          "total_nonconstant_power_T2": 0.009495586341168392,
+          "best_line_power_T2": 0.0005479067614185783,
+          "second_line_power_T2": 0.00009882907747427245,
+          "excluded_m0_power_T2": 0.00884572577830647,
+          "defect_power_T2": 0.008947679579749814,
+          "rms_T": 0.09459217504503115,
+          "rms_relative": 0.030731768687803192,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13283025
+        },
+        {
+          "s": 0.02551,
+          "B00_T": 3.0785139,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 82,
+          "m_max": 14,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.010015176148400739,
+          "best_line_power_T2": 0.0009303089826681721,
+          "second_line_power_T2": 0.00016757413281439873,
+          "excluded_m0_power_T2": 0.00891181480198545,
+          "defect_power_T2": 0.009084867165732567,
+          "rms_T": 0.09531456953547325,
+          "rms_relative": 0.030961227602536813,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13332607
+        },
+        {
+          "s": 0.035714,
+          "B00_T": 3.0789962,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 98,
+          "m_max": 15,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.010521022085548603,
+          "best_line_power_T2": 0.0013080757341283854,
+          "second_line_power_T2": 0.00023584311276650955,
+          "excluded_m0_power_T2": 0.008969106082206633,
+          "defect_power_T2": 0.009212946351420219,
+          "rms_T": 0.09598409426264447,
+          "rms_relative": 0.03117382680194424,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13375422
+        },
+        {
+          "s": 0.045918,
+          "B00_T": 3.0794826,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 104,
+          "m_max": 14,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.011028195322487739,
+          "best_line_power_T2": 0.0016844591986086895,
+          "second_line_power_T2": 0.0003046673645440136,
+          "excluded_m0_power_T2": 0.009028460748389625,
+          "defect_power_T2": 0.00934373612387905,
+          "rms_T": 0.09666300287017288,
+          "rms_relative": 0.03138936484660536,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13419642
+        },
+        {
+          "s": 0.056122,
+          "B00_T": 3.0799618,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 111,
+          "m_max": 14,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.011533009806258657,
+          "best_line_power_T2": 0.002059412861585998,
+          "second_line_power_T2": 0.0003737546851740043,
+          "excluded_m0_power_T2": 0.009086448231111852,
+          "defect_power_T2": 0.009473596944672657,
+          "rms_T": 0.09733240439171661,
+          "rms_relative": 0.031601821941985325,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13462703
+        },
+        {
+          "s": 0.066327,
+          "B00_T": 3.0804424,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 115,
+          "m_max": 14,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.012038852261458939,
+          "best_line_power_T2": 0.0024335907243323634,
+          "second_line_power_T2": 0.00044286016280523874,
+          "excluded_m0_power_T2": 0.009146057417350497,
+          "defect_power_T2": 0.009605261537126574,
+          "rms_T": 0.09800643620256057,
+          "rms_relative": 0.0318157016026531,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13506828
+        },
+        {
+          "s": 0.076531,
+          "B00_T": 3.0809224,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 120,
+          "m_max": 13,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.012544653304337185,
+          "best_line_power_T2": 0.002806769765497179,
+          "second_line_power_T2": 0.0005122850490002843,
+          "excluded_m0_power_T2": 0.00920611565524409,
+          "defect_power_T2": 0.009737883538840007,
+          "rms_T": 0.09868071513137715,
+          "rms_relative": 0.03202960098293198,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13551141
+        },
+        {
+          "s": 0.086735,
+          "B00_T": 3.0813994,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 123,
+          "m_max": 15,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.013050765473263134,
+          "best_line_power_T2": 0.00317940448260804,
+          "second_line_power_T2": 0.0005819942288678528,
+          "excluded_m0_power_T2": 0.009266562778255414,
+          "defect_power_T2": 0.009871360990655094,
+          "rms_T": 0.09935472304150968,
+          "rms_relative": 0.03224337716217822,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13595596
+        },
+        {
+          "s": 0.096939,
+          "B00_T": 3.0818772,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 129,
+          "m_max": 15,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.013557300845111623,
+          "best_line_power_T2": 0.0035510933199017543,
+          "second_line_power_T2": 0.0006520517852767285,
+          "excluded_m0_power_T2": 0.009327820831822297,
+          "defect_power_T2": 0.010006207525209867,
+          "rms_T": 0.10003103281087258,
+          "rms_relative": 0.03245782564304398,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13640501
+        },
+        {
+          "s": 0.10714,
+          "B00_T": 3.0823524,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 139,
+          "m_max": 15,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.01406433263729798,
+          "best_line_power_T2": 0.003922305419449334,
+          "second_line_power_T2": 0.0007224203953933607,
+          "excluded_m0_power_T2": 0.00938953287514504,
+          "defect_power_T2": 0.010142027217848648,
+          "rms_T": 0.10070763237137813,
+          "rms_relative": 0.032672329215627044,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.1368559
+        },
+        {
+          "s": 0.11735,
+          "B00_T": 3.082829,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 147,
+          "m_max": 15,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.01457194379263543,
+          "best_line_power_T2": 0.004292577570618007,
+          "second_line_power_T2": 0.0007931434247931212,
+          "excluded_m0_power_T2": 0.009452177569912706,
+          "defect_power_T2": 0.010279366222017423,
+          "rms_T": 0.10138720936103046,
+          "rms_relative": 0.03288771753510508,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.1373121
+        },
+        {
+          "s": 0.12755,
+          "B00_T": 3.083303,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 152,
+          "m_max": 15,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.015080109239380182,
+          "best_line_power_T2": 0.004662385614930261,
+          "second_line_power_T2": 0.0008641921034344644,
+          "excluded_m0_power_T2": 0.009515282519018496,
+          "defect_power_T2": 0.01041772362444992,
+          "rms_T": 0.10206725049911906,
+          "rms_relative": 0.03310321771785617,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13777012
+        },
+        {
+          "s": 0.13776,
+          "B00_T": 3.0837774,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 156,
+          "m_max": 16,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.01558868918305924,
+          "best_line_power_T2": 0.005031233491941992,
+          "second_line_power_T2": 0.0009356092781917845,
+          "excluded_m0_power_T2": 0.009579137630460971,
+          "defect_power_T2": 0.01055745569111725,
+          "rms_T": 0.10274948024743118,
+          "rms_relative": 0.03331935704809017,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13823204
+        },
+        {
+          "s": 0.14796,
+          "B00_T": 3.0842495,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 157,
+          "m_max": 16,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.01609779903602604,
+          "best_line_power_T2": 0.005399578978346153,
+          "second_line_power_T2": 0.0010073788623935142,
+          "excluded_m0_power_T2": 0.009643416416773484,
+          "defect_power_T2": 0.010698220057679873,
+          "rms_T": 0.10343220029410509,
+          "rms_relative": 0.033535613864606316,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13869546
+        },
+        {
+          "s": 0.15816,
+          "B00_T": 3.0847213,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 161,
+          "m_max": 16,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.016607271706326986,
+          "best_line_power_T2": 0.005766914362655007,
+          "second_line_power_T2": 0.0010795252897865463,
+          "excluded_m0_power_T2": 0.0097084131507146,
+          "defect_power_T2": 0.010840357343671978,
+          "rms_T": 0.10411703675994616,
+          "rms_relative": 0.03375249386709463,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13916248
+        },
+        {
+          "s": 0.16837,
+          "B00_T": 3.0851912,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 165,
+          "m_max": 16,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.017117358817339424,
+          "best_line_power_T2": 0.006133725367866499,
+          "second_line_power_T2": 0.0011520364590740157,
+          "excluded_m0_power_T2": 0.009773906324968058,
+          "defect_power_T2": 0.01098363344947292,
+          "rms_T": 0.10480283130465952,
+          "rms_relative": 0.03396963899827651,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.13963147
+        },
+        {
+          "s": 0.17857,
+          "B00_T": 3.0856612,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 167,
+          "m_max": 16,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.017627795725803096,
+          "best_line_power_T2": 0.006499476337011114,
+          "second_line_power_T2": 0.0012249292843999333,
+          "excluded_m0_power_T2": 0.00984012839214784,
+          "defect_power_T2": 0.011128319388791982,
+          "rms_T": 0.1054908497870407,
+          "rms_relative": 0.03418743761856963,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14010407
+        },
+        {
+          "s": 0.18878,
+          "B00_T": 3.0861287,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 169,
+          "m_max": 16,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.018138868446299285,
+          "best_line_power_T2": 0.006864678919729332,
+          "second_line_power_T2": 0.0012981965189805445,
+          "excluded_m0_power_T2": 0.009906862090557474,
+          "defect_power_T2": 0.011274189526569998,
+          "rms_T": 0.1061799864690611,
+          "rms_relative": 0.034405560101580045,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14057869
+        },
+        {
+          "s": 0.19898,
+          "B00_T": 3.0865963,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 172,
+          "m_max": 16,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.018650164237334843,
+          "best_line_power_T2": 0.007228759907208402,
+          "second_line_power_T2": 0.0013718530580926946,
+          "excluded_m0_power_T2": 0.009974231695871293,
+          "defect_power_T2": 0.011421404330126441,
+          "rms_T": 0.1068709704743362,
+          "rms_relative": 0.03462421388710153,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14105619
+        },
+        {
+          "s": 0.20918,
+          "B00_T": 3.0870612,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 174,
+          "m_max": 16,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.019161986684097573,
+          "best_line_power_T2": 0.007592235180547429,
+          "second_line_power_T2": 0.0014458913929913909,
+          "excluded_m0_power_T2": 0.010042032949191287,
+          "defect_power_T2": 0.011569751503550134,
+          "rms_T": 0.10756277935954488,
+          "rms_relative": 0.0348430991130156,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14153509
+        },
+        {
+          "s": 0.21939,
+          "B00_T": 3.0875256,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 176,
+          "m_max": 16,
+          "abs_n_max": 80,
+          "total_nonconstant_power_T2": 0.019673999851308018,
+          "best_line_power_T2": 0.007954546044361624,
+          "second_line_power_T2": 0.001520342263556482,
+          "excluded_m0_power_T2": 0.010110434036294283,
+          "defect_power_T2": 0.011719453806946395,
+          "rms_T": 0.10825642616928749,
+          "rms_relative": 0.03506251937450737,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14201656
+        },
+        {
+          "s": 0.22959,
+          "B00_T": 3.0879877,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 182,
+          "m_max": 16,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.020186544299744844,
+          "best_line_power_T2": 0.008316184253048711,
+          "second_line_power_T2": 0.0015951973310032207,
+          "excluded_m0_power_T2": 0.010179293048449355,
+          "defect_power_T2": 0.011870360046696145,
+          "rms_T": 0.10895118194263037,
+          "rms_relative": 0.03528225903964267,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14249957
+        },
+        {
+          "s": 0.2398,
+          "B00_T": 3.0884488,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 189,
+          "m_max": 16,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.020699212685892317,
+          "best_line_power_T2": 0.008676611103989817,
+          "second_line_power_T2": 0.0016704646935790737,
+          "excluded_m0_power_T2": 0.01024871535296142,
+          "defect_power_T2": 0.012022601581902497,
+          "rms_T": 0.10964762460674876,
+          "rms_relative": 0.035502490637613536,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14298484
+        },
+        {
+          "s": 0.25,
+          "B00_T": 3.0889077,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 193,
+          "m_max": 16,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.021212395995555786,
+          "best_line_power_T2": 0.009036303557093695,
+          "second_line_power_T2": 0.0017461417491525175,
+          "excluded_m0_power_T2": 0.010318616365807852,
+          "defect_power_T2": 0.012176092438462094,
+          "rms_T": 0.11034533265372892,
+          "rms_relative": 0.03572309158144445,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14347175
+        },
+        {
+          "s": 0.2602,
+          "B00_T": 3.0893655,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 198,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.021725669574951995,
+          "best_line_power_T2": 0.009394732501701352,
+          "second_line_power_T2": 0.0018222434197224325,
+          "excluded_m0_power_T2": 0.010389069224620502,
+          "defect_power_T2": 0.012330937073250631,
+          "rms_T": 0.11104475256963127,
+          "rms_relative": 0.03594419390312712,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14396079
+        },
+        {
+          "s": 0.27041,
+          "B00_T": 3.0898209,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 199,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.022239354795519393,
+          "best_line_power_T2": 0.009752358030159116,
+          "second_line_power_T2": 0.0018987579169892409,
+          "excluded_m0_power_T2": 0.010459949798801091,
+          "defect_power_T2": 0.01248699676536027,
+          "rms_T": 0.11174523151061198,
+          "rms_relative": 0.03616560154364028,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14445107
+        },
+        {
+          "s": 0.28061,
+          "B00_T": 3.0902753,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 202,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.022753107972592706,
+          "best_line_power_T2": 0.010108668607274019,
+          "second_line_power_T2": 0.0019757090696521282,
+          "excluded_m0_power_T2": 0.010531376115169957,
+          "defect_power_T2": 0.012644439365318701,
+          "rms_T": 0.11244749603845655,
+          "rms_relative": 0.036387533511482474,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14494339
+        },
+        {
+          "s": 0.29082,
+          "B00_T": 3.0907271,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 204,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.023267311405984127,
+          "best_line_power_T2": 0.010464125920201154,
+          "second_line_power_T2": 0.002053091343083549,
+          "excluded_m0_power_T2": 0.010603273757216173,
+          "defect_power_T2": 0.012803185485782978,
+          "rms_T": 0.1131511621053137,
+          "rms_relative": 0.036609884484888264,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14543721
+        },
+        {
+          "s": 0.30102,
+          "B00_T": 3.0911775,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 206,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.02378151043374196,
+          "best_line_power_T2": 0.010818207133104106,
+          "second_line_power_T2": 0.0021309208624545103,
+          "excluded_m0_power_T2": 0.01067567886824285,
+          "defect_power_T2": 0.012963303300637864,
+          "rms_T": 0.11385650311088016,
+          "rms_relative": 0.03683272898786309,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14593276
+        },
+        {
+          "s": 0.31122,
+          "B00_T": 3.0916255,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 212,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.024296091871164136,
+          "best_line_power_T2": 0.01117136229624774,
+          "second_line_power_T2": 0.002209189113647907,
+          "excluded_m0_power_T2": 0.010748536665187087,
+          "defect_power_T2": 0.013124729574916396,
+          "rms_T": 0.1145632121359924,
+          "rms_relative": 0.037055979819028015,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14642964
+        },
+        {
+          "s": 0.32143,
+          "B00_T": 3.0920722,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 212,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.024810669097708057,
+          "best_line_power_T2": 0.011523092091341284,
+          "second_line_power_T2": 0.002287913915687378,
+          "excluded_m0_power_T2": 0.010821924462208263,
+          "defect_power_T2": 0.013287577006366754,
+          "rms_T": 0.11527175285544483,
+          "rms_relative": 0.03727977401544661,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14692836
+        },
+        {
+          "s": 0.33163,
+          "B00_T": 3.0925162,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 217,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.02532553875341656,
+          "best_line_power_T2": 0.011873817602170418,
+          "second_line_power_T2": 0.0023670802781537307,
+          "excluded_m0_power_T2": 0.010895735702359556,
+          "defect_power_T2": 0.013451721151246184,
+          "rms_T": 0.11598155521998393,
+          "rms_relative": 0.0375039442703595,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14742817
+        },
+        {
+          "s": 0.34184,
+          "B00_T": 3.0929587,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 225,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.025840339972146593,
+          "best_line_power_T2": 0.012223061852833167,
+          "second_line_power_T2": 0.0024467078511152514,
+          "excluded_m0_power_T2": 0.010970047895743549,
+          "defect_power_T2": 0.01361727811931342,
+          "rms_T": 0.11669309370872563,
+          "rms_relative": 0.03772862977728271,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14792958
+        },
+        {
+          "s": 0.35204,
+          "B00_T": 3.0933986,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 228,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.026355476663690175,
+          "best_line_power_T2": 0.01257125261184895,
+          "second_line_power_T2": 0.0025267960039194676,
+          "excluded_m0_power_T2": 0.011044830656342949,
+          "defect_power_T2": 0.01378422405184122,
+          "rms_T": 0.1174062351489103,
+          "rms_relative": 0.0379538010875515,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14843236
+        },
+        {
+          "s": 0.36224,
+          "B00_T": 3.0938368,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 234,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.02687056655786924,
+          "best_line_power_T2": 0.012917918087303647,
+          "second_line_power_T2": 0.00260736026243722,
+          "excluded_m0_power_T2": 0.011120141570830942,
+          "defect_power_T2": 0.013952648470565602,
+          "rms_T": 0.11812132944801122,
+          "rms_relative": 0.0381795605534239,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14893688
+        },
+        {
+          "s": 0.37245,
+          "B00_T": 3.0942724,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 239,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.027385895730662493,
+          "best_line_power_T2": 0.01326344974203249,
+          "second_line_power_T2": 0.0026883885032512804,
+          "excluded_m0_power_T2": 0.01119589055579249,
+          "defect_power_T2": 0.014122445988630012,
+          "rms_T": 0.11883789794770863,
+          "rms_relative": 0.03840576477614208,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14944251
+        },
+        {
+          "s": 0.38265,
+          "B00_T": 3.0947063,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 242,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.02790116185594365,
+          "best_line_power_T2": 0.01360740629698898,
+          "second_line_power_T2": 0.002769902243492931,
+          "excluded_m0_power_T2": 0.011272174205170913,
+          "defect_power_T2": 0.014293755558954662,
+          "rms_T": 0.1195564952604193,
+          "rms_relative": 0.03863258211624777,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.14994988
+        },
+        {
+          "s": 0.39286,
+          "B00_T": 3.0951376,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 249,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.028416627162585136,
+          "best_line_power_T2": 0.013950158043578208,
+          "second_line_power_T2": 0.0028518939726415765,
+          "excluded_m0_power_T2": 0.011348894299833445,
+          "defect_power_T2": 0.014466469119006927,
+          "rms_T": 0.12027663579850796,
+          "rms_relative": 0.03885986710203383,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15045831
+        },
+        {
+          "s": 0.40306,
+          "B00_T": 3.0955667,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 254,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.0289319281683462,
+          "best_line_power_T2": 0.014291265404897136,
+          "second_line_power_T2": 0.002934376625087431,
+          "excluded_m0_power_T2": 0.01142610289770905,
+          "defect_power_T2": 0.014640662763449067,
+          "rms_T": 0.12099860645250865,
+          "rms_relative": 0.039087707737813775,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15096813
+        },
+        {
+          "s": 0.41327,
+          "B00_T": 3.0959935,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 254,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.02944744672782054,
+          "best_line_power_T2": 0.014631113770904586,
+          "second_line_power_T2": 0.0030173480021201383,
+          "excluded_m0_power_T2": 0.01150378388217758,
+          "defect_power_T2": 0.014816332956916006,
+          "rms_T": 0.12172236013533425,
+          "rms_relative": 0.039316090339121916,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15147921
+        },
+        {
+          "s": 0.42347,
+          "B00_T": 3.0964181,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 261,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.029962862340918543,
+          "best_line_power_T2": 0.01496928483001782,
+          "second_line_power_T2": 0.0031008253015312403,
+          "excluded_m0_power_T2": 0.011582000639161344,
+          "defect_power_T2": 0.014993577510900713,
+          "rms_T": 0.122448264630009,
+          "rms_relative": 0.03954513269057851,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15199195
+        },
+        {
+          "s": 0.43367,
+          "B00_T": 3.0968401,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 267,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.03047843065743268,
+          "best_line_power_T2": 0.015306118334484415,
+          "second_line_power_T2": 0.0031847956411615204,
+          "excluded_m0_power_T2": 0.011660684042552952,
+          "defect_power_T2": 0.015172312322948281,
+          "rms_T": 0.12317594051984454,
+          "rms_relative": 0.03977471762905826,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15250587
+        },
+        {
+          "s": 0.44388,
+          "B00_T": 3.0972602,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 271,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.030993847326766452,
+          "best_line_power_T2": 0.015641218711780074,
+          "second_line_power_T2": 0.0032692788815336165,
+          "excluded_m0_power_T2": 0.011739888745564208,
+          "defect_power_T2": 0.01535262861498638,
+          "rms_T": 0.12390572470627166,
+          "rms_relative": 0.04000494524362908,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15302131
+        },
+        {
+          "s": 0.45408,
+          "B00_T": 3.0976775,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 276,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.031509413766306504,
+          "best_line_power_T2": 0.015974923814495726,
+          "second_line_power_T2": 0.003354264989296499,
+          "excluded_m0_power_T2": 0.011819581763965937,
+          "defect_power_T2": 0.01553448995181079,
+          "rms_T": 0.12463743399079905,
+          "rms_relative": 0.04023576824598398,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15353803
+        },
+        {
+          "s": 0.46429,
+          "B00_T": 3.0980926,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 277,
+          "m_max": 18,
+          "abs_n_max": 85,
+          "total_nonconstant_power_T2": 0.03202477971188244,
+          "best_line_power_T2": 0.016306834591986216,
+          "second_line_power_T2": 0.0034397725281086256,
+          "excluded_m0_power_T2": 0.011899784483282638,
+          "defect_power_T2": 0.01571794511989625,
+          "rms_T": 0.12537122923500532,
+          "rms_relative": 0.04046723110697379,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15405615
+        },
+        {
+          "s": 0.47449,
+          "B00_T": 3.0985048,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 285,
+          "m_max": 18,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.03254024257074147,
+          "best_line_power_T2": 0.016637284111908263,
+          "second_line_power_T2": 0.003525794411821395,
+          "excluded_m0_power_T2": 0.011980462165640464,
+          "defect_power_T2": 0.01590295845883321,
+          "rms_T": 0.12610693263589123,
+          "rms_relative": 0.04069928587359013,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15457542
+        },
+        {
+          "s": 0.48469,
+          "B00_T": 3.0989149,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 289,
+          "m_max": 18,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.03305555855804254,
+          "best_line_power_T2": 0.01696591088658009,
+          "second_line_power_T2": 0.003612354843957051,
+          "excluded_m0_power_T2": 0.012061681015925856,
+          "defect_power_T2": 0.01608964767146241,
+          "rms_T": 0.1268449749555039,
+          "rms_relative": 0.04093206139849271,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15509625
+        },
+        {
+          "s": 0.4949,
+          "B00_T": 3.0993223,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 296,
+          "m_max": 18,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.03357098755849932,
+          "best_line_power_T2": 0.017293014581054984,
+          "second_line_power_T2": 0.003699439133757404,
+          "excluded_m0_power_T2": 0.012143412556900492,
+          "defect_power_T2": 0.016277972977444273,
+          "rms_T": 0.12758515970693562,
+          "rms_relative": 0.04116550244127099,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15561843
+        },
+        {
+          "s": 0.5051,
+          "B00_T": 3.0997274,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 300,
+          "m_max": 21,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.03408620049221793,
+          "best_line_power_T2": 0.01761823288838978,
+          "second_line_power_T2": 0.003787065969259408,
+          "excluded_m0_power_T2": 0.012225661568479408,
+          "defect_power_T2": 0.01646796760382818,
+          "rms_T": 0.12832757927985775,
+          "rms_relative": 0.04139963381291457,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15614197
+        },
+        {
+          "s": 0.51531,
+          "B00_T": 3.1001296,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 308,
+          "m_max": 21,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.034601521857475635,
+          "best_line_power_T2": 0.017941881055612417,
+          "second_line_power_T2": 0.003875226840851258,
+          "excluded_m0_power_T2": 0.012308432015465515,
+          "defect_power_T2": 0.016659640801863152,
+          "rms_T": 0.1290722309478811,
+          "rms_relative": 0.041634462942414116,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15666687
+        },
+        {
+          "s": 0.52551,
+          "B00_T": 3.1005294,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 313,
+          "m_max": 21,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.03511663667120587,
+          "best_line_power_T2": 0.01826359479001277,
+          "second_line_power_T2": 0.003963939632089639,
+          "excluded_m0_power_T2": 0.012391744479332521,
+          "defect_power_T2": 0.01685304188119307,
+          "rms_T": 0.1298192662172802,
+          "rms_relative": 0.0418700323297306,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15719324
+        },
+        {
+          "s": 0.53571,
+          "B00_T": 3.1009264,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 323,
+          "m_max": 21,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.035631800863468156,
+          "best_line_power_T2": 0.0185836682685941,
+          "second_line_power_T2": 0.00405319573018704,
+          "excluded_m0_power_T2": 0.012475566923250978,
+          "defect_power_T2": 0.017048132594874043,
+          "rms_T": 0.13056849771240397,
+          "rms_relative": 0.04210628724125925,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15772085
+        },
+        {
+          "s": 0.54592,
+          "B00_T": 3.1013212,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 329,
+          "m_max": 21,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.03614678893576119,
+          "best_line_power_T2": 0.018901774890999992,
+          "second_line_power_T2": 0.004143012519451998,
+          "excluded_m0_power_T2": 0.012559954914198647,
+          "defect_power_T2": 0.01724501404476122,
+          "rms_T": 0.131320272786654,
+          "rms_relative": 0.042343331863418085,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15825003
+        },
+        {
+          "s": 0.55612,
+          "B00_T": 3.1017129,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 337,
+          "m_max": 21,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.03666186815132183,
+          "best_line_power_T2": 0.019218195821129113,
+          "second_line_power_T2": 0.00423338125769134,
+          "excluded_m0_power_T2": 0.012644892291138521,
+          "defect_power_T2": 0.017443672330192603,
+          "rms_T": 0.13207449538117721,
+          "rms_relative": 0.04258114778488274,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15878065
+        },
+        {
+          "s": 0.56633,
+          "B00_T": 3.1021023,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 342,
+          "m_max": 21,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.037176746902362216,
+          "best_line_power_T2": 0.019532600869424356,
+          "second_line_power_T2": 0.004324319167211183,
+          "excluded_m0_power_T2": 0.012730389238323543,
+          "defect_power_T2": 0.01764414603293778,
+          "rms_T": 0.13283126903307738,
+          "rms_relative": 0.04281975776010913,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15931275
+        },
+        {
+          "s": 0.57653,
+          "B00_T": 3.102489,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 344,
+          "m_max": 21,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.037691687973397,
+          "best_line_power_T2": 0.019845259206866587,
+          "second_line_power_T2": 0.004415820423271781,
+          "excluded_m0_power_T2": 0.012816434289463056,
+          "defect_power_T2": 0.01784642876653044,
+          "rms_T": 0.13359052648496614,
+          "rms_relative": 0.04305914589381821,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.15984623
+        },
+        {
+          "s": 0.58673,
+          "B00_T": 3.1028728,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 347,
+          "m_max": 21,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.03820646586660963,
+          "best_line_power_T2": 0.02015587441526319,
+          "second_line_power_T2": 0.004507900559519022,
+          "excluded_m0_power_T2": 0.012903063335621598,
+          "defect_power_T2": 0.018050591451346444,
+          "rms_T": 0.1343524895614013,
+          "rms_relative": 0.04329938680096757,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16038129
+        },
+        {
+          "s": 0.59694,
+          "B00_T": 3.1032541,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 350,
+          "m_max": 23,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.038721294786287455,
+          "best_line_power_T2": 0.020464682350343443,
+          "second_line_power_T2": 0.0046005545336991575,
+          "excluded_m0_power_T2": 0.012990253776113432,
+          "defect_power_T2": 0.01825661243594397,
+          "rms_T": 0.1351170323680326,
+          "rms_relative": 0.04354043465793942,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16091776
+        },
+        {
+          "s": 0.60714,
+          "B00_T": 3.1036327,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 355,
+          "m_max": 23,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.039235940205168206,
+          "best_line_power_T2": 0.02077140017624089,
+          "second_line_power_T2": 0.004693798191998788,
+          "excluded_m0_power_T2": 0.013078022568144684,
+          "defect_power_T2": 0.018464540028927303,
+          "rms_T": 0.13588428911734904,
+          "rms_relative": 0.04378233581484982,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16145572
+        },
+        {
+          "s": 0.61735,
+          "B00_T": 3.1040084,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 356,
+          "m_max": 23,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.03975068032408965,
+          "best_line_power_T2": 0.021076270836471053,
+          "second_line_power_T2": 0.004787617971217357,
+          "excluded_m0_power_T2": 0.01316639232717195,
+          "defect_power_T2": 0.018674409487618615,
+          "rms_T": 0.13665434309826605,
+          "rms_relative": 0.04402512026006954,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16199528
+        },
+        {
+          "s": 0.62755,
+          "B00_T": 3.1043816,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 362,
+          "m_max": 23,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.04026527395091888,
+          "best_line_power_T2": 0.021379021622560935,
+          "second_line_power_T2": 0.0048820287892126,
+          "excluded_m0_power_T2": 0.013255367667182766,
+          "defect_power_T2": 0.01888625232835787,
+          "rms_T": 0.1374272619546714,
+          "rms_relative": 0.04426880443907778,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16253644
+        },
+        {
+          "s": 0.63776,
+          "B00_T": 3.1047518,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 365,
+          "m_max": 23,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.0407799408097108,
+          "best_line_power_T2": 0.02167986546381771,
+          "second_line_power_T2": 0.004977032120132358,
+          "excluded_m0_power_T2": 0.013344943970665763,
+          "defect_power_T2": 0.019100075345893086,
+          "rms_T": 0.13820302220245795,
+          "rms_relative": 0.04451338822074536,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16307914
+        },
+        {
+          "s": 0.64796,
+          "B00_T": 3.1051195,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 370,
+          "m_max": 23,
+          "abs_n_max": 100,
+          "total_nonconstant_power_T2": 0.041294487916948626,
+          "best_line_power_T2": 0.021978556129753118,
+          "second_line_power_T2": 0.0050726376936901,
+          "excluded_m0_power_T2": 0.01343514236639998,
+          "defect_power_T2": 0.019315931787195432,
+          "rms_T": 0.13898176782296098,
+          "rms_relative": 0.0447589111539704,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16362348
+        },
+        {
+          "s": 0.65816,
+          "B00_T": 3.1054842,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 383,
+          "m_max": 23,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.04180913022900433,
+          "best_line_power_T2": 0.022275301109036267,
+          "second_line_power_T2": 0.005168839106464073,
+          "excluded_m0_power_T2": 0.013525961668069634,
+          "defect_power_T2": 0.01953382911996806,
+          "rms_T": 0.13976347562925037,
+          "rms_relative": 0.045005373277780765,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16416942
+        },
+        {
+          "s": 0.66837,
+          "B00_T": 3.1058462,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 387,
+          "m_max": 23,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.04232364548032486,
+          "best_line_power_T2": 0.02256984976300059,
+          "second_line_power_T2": 0.005265656212628688,
+          "excluded_m0_power_T2": 0.01361739842583473,
+          "defect_power_T2": 0.01975379571732428,
+          "rms_T": 0.14054819713295608,
+          "rms_relative": 0.04525278718983448,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16471691
+        },
+        {
+          "s": 0.67857,
+          "B00_T": 3.1062055,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 395,
+          "m_max": 23,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.042838281226443974,
+          "best_line_power_T2": 0.022862406928813687,
+          "second_line_power_T2": 0.005363071589130822,
+          "excluded_m0_power_T2": 0.013709487907055597,
+          "defect_power_T2": 0.019975874297630338,
+          "rms_T": 0.14133603325985322,
+          "rms_relative": 0.04550118569420253,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16526613
+        },
+        {
+          "s": 0.68878,
+          "B00_T": 3.1065619,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 407,
+          "m_max": 24,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.04335283114900221,
+          "best_line_power_T2": 0.02315274058394017,
+          "second_line_power_T2": 0.005461102509548524,
+          "excluded_m0_power_T2": 0.013802215527735367,
+          "defect_power_T2": 0.020200090565061973,
+          "rms_T": 0.14212702264193805,
+          "rms_relative": 0.045750584477952314,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16581696
+        },
+        {
+          "s": 0.69898,
+          "B00_T": 3.1069157,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 414,
+          "m_max": 24,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.043867530318077726,
+          "best_line_power_T2": 0.023441040245674772,
+          "second_line_power_T2": 0.005559741053425367,
+          "excluded_m0_power_T2": 0.013895625357346056,
+          "defect_power_T2": 0.02042649007240298,
+          "rms_T": 0.14292127228793824,
+          "rms_relative": 0.04600101389552933,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16636963
+        },
+        {
+          "s": 0.70918,
+          "B00_T": 3.1072667,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 419,
+          "m_max": 24,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.044382174198847976,
+          "best_line_power_T2": 0.023727084322028705,
+          "second_line_power_T2": 0.005659001648044112,
+          "excluded_m0_power_T2": 0.013989696708219052,
+          "defect_power_T2": 0.02065508987681929,
+          "rms_T": 0.14371878748729858,
+          "rms_relative": 0.04625247890285652,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16692398
+        },
+        {
+          "s": 0.71939,
+          "B00_T": 3.1076148,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 424,
+          "m_max": 24,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.04489699452916055,
+          "best_line_power_T2": 0.024011052070194577,
+          "second_line_power_T2": 0.005758872021564907,
+          "excluded_m0_power_T2": 0.014084476068283096,
+          "defect_power_T2": 0.02088594245896598,
+          "rms_T": 0.14451969574755538,
+          "rms_relative": 0.04650502235590955,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16748025
+        },
+        {
+          "s": 0.72959,
+          "B00_T": 3.1079602,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 431,
+          "m_max": 24,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.045411801465444,
+          "best_line_power_T2": 0.024292741941616396,
+          "second_line_power_T2": 0.005859373621806386,
+          "excluded_m0_power_T2": 0.014179932624738767,
+          "defect_power_T2": 0.02111905952382756,
+          "rms_T": 0.14532398124132012,
+          "rms_relative": 0.04675863649776472,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16803822
+        },
+        {
+          "s": 0.7398,
+          "B00_T": 3.1083028,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 445,
+          "m_max": 24,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.045926820397703634,
+          "best_line_power_T2": 0.024572315980370057,
+          "second_line_power_T2": 0.005960487977235625,
+          "excluded_m0_power_T2": 0.01427612800639217,
+          "defect_power_T2": 0.021354504417333664,
+          "rms_T": 0.1461318049479088,
+          "rms_relative": 0.04701337493499951,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16859822
+        },
+        {
+          "s": 0.75,
+          "B00_T": 3.1086426,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 446,
+          "m_max": 24,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.04644184574286807,
+          "best_line_power_T2": 0.024849580335494923,
+          "second_line_power_T2": 0.006062235432927142,
+          "excluded_m0_power_T2": 0.014373008295569036,
+          "defect_power_T2": 0.02159226540737308,
+          "rms_T": 0.1469430685924759,
+          "rms_relative": 0.04726920637080503,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16915989
+        },
+        {
+          "s": 0.7602,
+          "B00_T": 3.1089795,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 457,
+          "m_max": 25,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.04695710786713812,
+          "best_line_power_T2": 0.025124692935151096,
+          "second_line_power_T2": 0.006164600785850741,
+          "excluded_m0_power_T2": 0.01447064121357211,
+          "defect_power_T2": 0.02183241493198697,
+          "rms_T": 0.14775796063829175,
+          "rms_relative": 0.04752619328570412,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.16972359
+        },
+        {
+          "s": 0.77041,
+          "B00_T": 3.1093137,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 463,
+          "m_max": 25,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.04747244631314731,
+          "best_line_power_T2": 0.02539746806541727,
+          "second_line_power_T2": 0.006267601365269867,
+          "excluded_m0_power_T2": 0.01456900837185167,
+          "defect_power_T2": 0.02207497824772999,
+          "rms_T": 0.14857650637880132,
+          "rms_relative": 0.04778434108427249,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17028917
+        },
+        {
+          "s": 0.78061,
+          "B00_T": 3.1096451,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 474,
+          "m_max": 25,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.04798803384032909,
+          "best_line_power_T2": 0.0256680420442751,
+          "second_line_power_T2": 0.0063712269744496414,
+          "excluded_m0_power_T2": 0.014668141238864878,
+          "defect_power_T2": 0.022319991796054015,
+          "rms_T": 0.14939876771932897,
+          "rms_relative": 0.048043671517154475,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17085677
+        },
+        {
+          "s": 0.79082,
+          "B00_T": 3.1099737,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 478,
+          "m_max": 25,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.048503743273510674,
+          "best_line_power_T2": 0.025936278430331475,
+          "second_line_power_T2": 0.006475494495161772,
+          "excluded_m0_power_T2": 0.014768006001632418,
+          "defect_power_T2": 0.02256746484317919,
+          "rms_T": 0.15022471448859268,
+          "rms_relative": 0.0483041752052735,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17142615
+        },
+        {
+          "s": 0.80102,
+          "B00_T": 3.1102996,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 483,
+          "m_max": 25,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.049019758611154776,
+          "best_line_power_T2": 0.02620227042447503,
+          "second_line_power_T2": 0.006580387291327995,
+          "excluded_m0_power_T2": 0.014868678321668306,
+          "defect_power_T2": 0.022817488186679707,
+          "rms_T": 0.1510545867780244,
+          "rms_relative": 0.04856592811124189,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17199771
+        },
+        {
+          "s": 0.81122,
+          "B00_T": 3.1106226,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 488,
+          "m_max": 25,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.04953595305864631,
+          "best_line_power_T2": 0.026465896791203262,
+          "second_line_power_T2": 0.006685920047536739,
+          "excluded_m0_power_T2": 0.014970123581813547,
+          "defect_power_T2": 0.023070056267443087,
+          "rms_T": 0.15188830194403743,
+          "rms_relative": 0.04882890709533115,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.1725712
+        },
+        {
+          "s": 0.82143,
+          "B00_T": 3.1109428,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 489,
+          "m_max": 25,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.05005246059905829,
+          "best_line_power_T2": 0.026727254067157254,
+          "second_line_power_T2": 0.00679209369410861,
+          "excluded_m0_power_T2": 0.015072358642234237,
+          "defect_power_T2": 0.023325206531900945,
+          "rms_T": 0.152725919646604,
+          "rms_relative": 0.049093130110461694,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17314667
+        },
+        {
+          "s": 0.83163,
+          "B00_T": 3.1112602,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 492,
+          "m_max": 25,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.050569221916878376,
+          "best_line_power_T2": 0.026986219638122682,
+          "second_line_power_T2": 0.006898916006152872,
+          "excluded_m0_power_T2": 0.015175405953544347,
+          "defect_power_T2": 0.023583002278755795,
+          "rms_T": 0.15356758212186514,
+          "rms_relative": 0.04935864320247633,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.1737242
+        },
+        {
+          "s": 0.84184,
+          "B00_T": 3.1115749,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 500,
+          "m_max": 26,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.05108636975656593,
+          "best_line_power_T2": 0.02724287206111828,
+          "second_line_power_T2": 0.007006363010475073,
+          "excluded_m0_power_T2": 0.015279312358094651,
+          "defect_power_T2": 0.023843497695447628,
+          "rms_T": 0.1544133986914595,
+          "rms_relative": 0.04962548023236063,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17430401
+        },
+        {
+          "s": 0.85204,
+          "B00_T": 3.1118865,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 501,
+          "m_max": 26,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.05160379764035458,
+          "best_line_power_T2": 0.027497126507860455,
+          "second_line_power_T2": 0.007114466720707455,
+          "excluded_m0_power_T2": 0.015384019147859676,
+          "defect_power_T2": 0.02410667113249412,
+          "rms_T": 0.1552632317469082,
+          "rms_relative": 0.04989360368603039,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17488571
+        },
+        {
+          "s": 0.86224,
+          "B00_T": 3.1121955,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 509,
+          "m_max": 26,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.052121605224603886,
+          "best_line_power_T2": 0.027749030713603483,
+          "second_line_power_T2": 0.0072232263519695855,
+          "excluded_m0_power_T2": 0.015489542269603465,
+          "defect_power_T2": 0.02437257451100047,
+          "rms_T": 0.15611718198520133,
+          "rms_relative": 0.05016303827481318,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17546934
+        },
+        {
+          "s": 0.87245,
+          "B00_T": 3.1125016,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 511,
+          "m_max": 26,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.0526398390488989,
+          "best_line_power_T2": 0.027998506697441757,
+          "second_line_power_T2": 0.007332607875986194,
+          "excluded_m0_power_T2": 0.01559596739312085,
+          "defect_power_T2": 0.024641332351457112,
+          "rms_T": 0.15697557883778326,
+          "rms_relative": 0.05043389498587993,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17605534
+        },
+        {
+          "s": 0.88265,
+          "B00_T": 3.1128047,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 519,
+          "m_max": 27,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.05315850179617757,
+          "best_line_power_T2": 0.028245615468297687,
+          "second_line_power_T2": 0.007442652831908541,
+          "excluded_m0_power_T2": 0.015703242586184885,
+          "defect_power_T2": 0.024912886327879927,
+          "rms_T": 0.15783816499148717,
+          "rms_relative": 0.0507060931228635,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17664334
+        },
+        {
+          "s": 0.89286,
+          "B00_T": 3.1131051,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 517,
+          "m_max": 27,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.053677607989452925,
+          "best_line_power_T2": 0.028490285586316146,
+          "second_line_power_T2": 0.0075533586058006115,
+          "excluded_m0_power_T2": 0.01581140839109214,
+          "defect_power_T2": 0.025187322403136838,
+          "rms_T": 0.1587051429637264,
+          "rms_relative": 0.0509796932213199,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17723352
+        },
+        {
+          "s": 0.90306,
+          "B00_T": 3.1134026,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 523,
+          "m_max": 27,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.05419721456693037,
+          "best_line_power_T2": 0.02873253363682626,
+          "second_line_power_T2": 0.0076647125572780125,
+          "excluded_m0_power_T2": 0.01592046546512167,
+          "defect_power_T2": 0.025464680930104105,
+          "rms_T": 0.15957656760973432,
+          "rms_relative": 0.05125471649883453,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17782582
+        },
+        {
+          "s": 0.91327,
+          "B00_T": 3.1136973,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 533,
+          "m_max": 27,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.05471731335650218,
+          "best_line_power_T2": 0.028972308063645445,
+          "second_line_power_T2": 0.007776743623835409,
+          "excluded_m0_power_T2": 0.016030412648623038,
+          "defect_power_T2": 0.0257450052928568,
+          "rms_T": 0.16045250167216715,
+          "rms_relative": 0.05153118181146483,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17842016
+        },
+        {
+          "s": 0.92347,
+          "B00_T": 3.1139889,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 537,
+          "m_max": 27,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.055237985165144894,
+          "best_line_power_T2": 0.0292096592966643,
+          "second_line_power_T2": 0.007889415747961386,
+          "excluded_m0_power_T2": 0.016141273762775035,
+          "defect_power_T2": 0.026028325868480577,
+          "rms_T": 0.16133296584542348,
+          "rms_relative": 0.05180910113244896,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17901661
+        },
+        {
+          "s": 0.93367,
+          "B00_T": 3.1142776,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 543,
+          "m_max": 28,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.05575913360160143,
+          "best_line_power_T2": 0.029444511832589525,
+          "second_line_power_T2": 0.008002801874390255,
+          "excluded_m0_power_T2": 0.016252990858254997,
+          "defect_power_T2": 0.02631462176901195,
+          "rms_T": 0.16221782198331955,
+          "rms_relative": 0.052088427179169755,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.17961475
+        },
+        {
+          "s": 0.94388,
+          "B00_T": 3.114563,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 546,
+          "m_max": 28,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.056280865326532724,
+          "best_line_power_T2": 0.029676876566121144,
+          "second_line_power_T2": 0.008116884623167935,
+          "excluded_m0_power_T2": 0.016365632349842202,
+          "defect_power_T2": 0.026603988760411607,
+          "rms_T": 0.16310729217423606,
+          "rms_relative": 0.05236923837284269,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.18021487
+        },
+        {
+          "s": 0.95408,
+          "B00_T": 3.1148458,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 552,
+          "m_max": 28,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.05680326415660182,
+          "best_line_power_T2": 0.029906689248536986,
+          "second_line_power_T2": 0.008231609545545639,
+          "excluded_m0_power_T2": 0.016479318951227707,
+          "defect_power_T2": 0.026896574908064817,
+          "rms_T": 0.16400175275912393,
+          "rms_relative": 0.052651644187048985,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.18081754
+        },
+        {
+          "s": 0.96429,
+          "B00_T": 3.1151247,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 554,
+          "m_max": 28,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.05732598793499375,
+          "best_line_power_T2": 0.030133924379471468,
+          "second_line_power_T2": 0.008347182295321129,
+          "excluded_m0_power_T2": 0.01659380496775466,
+          "defect_power_T2": 0.02719206355552234,
+          "rms_T": 0.16490016238779856,
+          "rms_relative": 0.052935332697210666,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.18142121
+        },
+        {
+          "s": 0.97449,
+          "B00_T": 3.1154003,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 564,
+          "m_max": 28,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.057849080604970515,
+          "best_line_power_T2": 0.03035847167036259,
+          "second_line_power_T2": 0.008463473551407374,
+          "excluded_m0_power_T2": 0.016709171876559847,
+          "defect_power_T2": 0.027490608934607932,
+          "rms_T": 0.16580292197246685,
+          "rms_relative": 0.05322042306167424,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.18202616
+        },
+        {
+          "s": 0.98469,
+          "B00_T": 3.1156678,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 578,
+          "m_max": 29,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.058370911650569846,
+          "best_line_power_T2": 0.030579977610503878,
+          "second_line_power_T2": 0.00858162254242441,
+          "excluded_m0_power_T2": 0.016824598495244883,
+          "defect_power_T2": 0.027790934040065888,
+          "rms_T": 0.16670613078128196,
+          "rms_relative": 0.05350574627413165,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.18262722
+        },
+        {
+          "s": 0.9949,
+          "B00_T": 3.1159227,
+          "primitive_m_n": [
+            1,
+            5
+          ],
+          "mode_count": 571,
+          "m_max": 29,
+          "abs_n_max": 105,
+          "total_nonconstant_power_T2": 0.058889497749888574,
+          "best_line_power_T2": 0.030797683572348484,
+          "second_line_power_T2": 0.008702188082717357,
+          "excluded_m0_power_T2": 0.016939017725036816,
+          "defect_power_T2": 0.028091814177540107,
+          "rms_T": 0.16760612810258493,
+          "rms_relative": 0.053790207344548355,
+          "max_breaking_mode_m_n": [
+            0,
+            5
+          ],
+          "max_breaking_mode_amplitude_T": 0.18321738
+        }
+      ]
+    }
+  ]
+}
