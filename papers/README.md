@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**533 research entries / 成果条目 · 651 manuscript versions / 论文版本**
+**531 research entries / 成果条目 · 651 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json)
 
@@ -58,7 +58,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Entropy of independent four-letter sums: exact ray classes and unrestricted asymptotics | — | [Read](quaternary-sum-entropy/paper.en.md) |
 | Equal-Reward Strict Priority with Heterogeneous Exponential Patience | — | [Read](equal-reward-priority-classification/paper.en.md) |
 | Essential Onset and Exact Matrix Thresholds in Control-Dependent Gaussian Sensing · [正文 / Manuscript](bilinear-ce-critical-transition/paper.md) | — | — |
-| Euclidean Rotational Rigidity of Exact Quasisymmetry in Toroidal Equilibria with Pressure and Magnetic Shear · [正文 / Manuscript](euclidean-rotational-rigidity-exact-quasisymmetry/paper.md) | — | [Read](euclidean-rotational-rigidity-exact-quasisymmetry/paper.en.md) |
+| Stellarator Exact Quasisymmetry, Rotational Rigidity, and Toroidal Equilibria · [三卷 / Three volumes](stellarator-exact-quasisymmetry-rigidity/) | [阅读](stellarator-exact-quasisymmetry-rigidity/euclidean-rotational-rigidity-exact-quasisymmetry/paper.md) | [Read](stellarator-exact-quasisymmetry-rigidity/euclidean-rotational-rigidity-exact-quasisymmetry/paper.en.md) |
 | Exact Affinity Tensorization for Fully Interactive Testing under Local Bit Budgets | — | [Read](blackboard-testing-affinity-tensorization/paper.en.md) |
 | Exact and local minimax stopping costs for critical sparse audits | — | [Read](critical-sparse-audit-stopping-limits/paper.en.md) |
 | Exact binary deletion-ball intersections with a growing alternating middle | — | [Read](periodic-infinite-counterexamples/paper.en.md) |
@@ -148,7 +148,6 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | High-Entropy Convolution on Ternary Groups: Exact Optimizers and Failure of Generalized Mrs. Gerber Convexity · [正文 / Manuscript](ternary-entropy-endpoint-nonconvexity/paper.md) | — | — |
 | High-order parity gaps and crossover radii for noisy qubit designs | — | [Read](high-order-parity-gap/paper.en.md) |
 | Hitting and cover-time robustness separate on bounded-degree graphs | — | [Read](bounded-degree-cover-hitting-separation/paper.en.md) |
-| How Prescribed Toroidal Foliations Constrain Pressure, Magnetic Energy, and Magnetic Shear · [正文 / Manuscript](equilibria-on-prescribed-toroidal-foliations/paper.md) | — | — |
 | Identifiability and Information Recovery for Random-Clock Ornstein–Uhlenbeck Dynamics · [正文 / Manuscript](random-clock-ou-identifiability/paper.md) | — | — |
 | Identity information over many stopping stages: sharp overlap laws and experiment frontiers · [正文 / Manuscript](two-arrival-label-channel-frontier/paper.md) | — | — |
 | Indexability and local universality in assortment exploration · [正文 / Manuscript](assortment-prior-index-universality/paper.md) | — | — |
@@ -208,7 +207,6 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Proper hat-guessing saturation of windmills and cone bouquets | — | [Read](all-clique-saturation/paper.en.md) |
 | Purification of Fixed-Marginal Quantum Tests: Counterexamples and Sharp Resource Laws · [正文 / Manuscript](conditional-entropy-purification-obstruction/paper.md) | — | — |
 | Quantitative gains from refunds under finite valuation uncertainty | — | [Read](finite-value-robust-refund-gain/paper.en.md) |
-| Quasisymmetry Spectra, Rotational Rigidity, and Vacuum Cores in Toroidal Magnetic Fields · [正文 / Manuscript](quasisymmetry-spectra-and-vacuum-cores/paper.md) | — | — |
 | Range-free relative certificates for e-value discovery matrices and interval geometry of symmetric means · [正文 / Manuscript](cubic-evalue-chord/paper.md) | — | — |
 | Rank selection, invariant residual planes, and singular crossover in Gaussian Sinkhorn dynamics · [正文 / Manuscript](gaussian-sinkhorn-rank-crossover/paper.md) | — | — |
 | Rare categorical boundary crossings and certified compound-p calibration · [正文 / Manuscript](compound-p-global-null-extremes/paper.md) | — | — |
