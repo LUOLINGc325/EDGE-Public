@@ -9,7 +9,6 @@
 
 - [A Common Revenue Threshold for Regular Proportional Choice](../../../papers/rank-cutoff-common-threshold-half/)
 - [A Sharp Reward Threshold for Faster, More Patient Jobs in a Two-Class Clearing System](../../../papers/two-class-clearing-reward-threshold/)
-- [An order \(1/n\) horizon bound for record-constrained prophet inequalities](../../../papers/uniform-bin-minimum-rate/)
 - [Capacity and temporal order in finite-advice online conversion](../../../papers/ocs-finite-advice-precision/)
 - [Equal-Reward Strict Priority with Heterogeneous Exponential Patience](../../../papers/equal-reward-priority-classification/)
 - [Exact CVaR One-Max Search at a Fixed Announced Horizon](../../../papers/announced-fixed-horizon/)

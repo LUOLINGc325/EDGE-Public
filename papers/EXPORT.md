@@ -15,6 +15,8 @@ python3 tools/export_project.py random-occupancy-threshold --output random-occup
 
 Each project has a stable directory and one primary subject. Related subject directories link to the same project. The project ID selects its files for export. The ZIP contains the Git-tracked project files and the repository files cited by its documents. The root README links to its manuscripts and reports the number of unavailable relative references at the selected revision. Existing ZIP files are protected from overwrite.
 
+旧目录对应的合并入口见[同题成果入口](MOVED.md)。用合并后的项目 ID 导出时，归档包含该项目的初研与续研。
+
 ## 新增成果 / Adding a project
 
 1. 使用稳定的学术题名标识，在 `papers/` 下为新成果建立独立目录。

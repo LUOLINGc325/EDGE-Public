@@ -650,4 +650,4 @@ The present superlevel method alone leaves chains that may begin with $(1,2)$, c
 
 4. Ansh Mishra and Aryan Senthilkumar, *The Cost of Quantum State Conversion*, arXiv:2611.19725v1, 15 November 2026. In particular Theorem 1 and Appendix B.1. https://arxiv.org/abs/2611.19725v1
 
-5. *The quadratic dissipation bound for qubits with arbitrary finite machines*, 24 November 2026. [Chinese manuscript](../qubit-cooling-arbitrary-machine/paper.zh.md).
+5. *The quadratic dissipation bound for qubits with arbitrary finite machines*, 24 November 2026. [Chinese manuscript](../../paper.zh.md).

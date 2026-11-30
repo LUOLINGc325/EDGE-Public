@@ -648,4 +648,4 @@ Taranto 等人 [2] 提供了热力学几何背景及具体的有限资源冷却�
 2. P. Taranto et al., *Efficiently Cooling Quantum Systems with Finite Resources: Insights from Thermodynamic Geometry*, Physical Review Letters **134**, 070401 (2025)。[DOI](https://doi.org/10.1103/PhysRevLett.134.070401)。
 3. 《双能级系统的热机器壳容量界》及关于重数比二的补充研究稿，2026年11月24日。
 4. Ansh Mishra and Aryan Senthilkumar, *The Cost of Quantum State Conversion*, arXiv:2611.19725v1，2026年11月15日。特别参见定理 1 及附录 B.1。[固定版本](https://arxiv.org/abs/2611.19725v1)。
-5. [《任意维热机器下双能级系统的二阶耗散下界》](../qubit-cooling-arbitrary-machine/paper.zh.md)，2026年11月24日。
+5. [《任意维热机器下双能级系统的二阶耗散下界》](../../paper.zh.md)，2026年11月24日。

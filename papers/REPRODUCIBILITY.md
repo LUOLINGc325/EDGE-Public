@@ -198,7 +198,7 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [non overlapping unidomination threshold](non-overlapping-unidomination-threshold/paper.zh.md) | [code](non-overlapping-unidomination-threshold/code/) | [results](non-overlapping-unidomination-threshold/results/) | — |
 | [nonadaptive bernoulli moment characterization](nonadaptive-bernoulli-moment-characterization/paper.en.md) | [code](nonadaptive-bernoulli-moment-characterization/code/) | [results](nonadaptive-bernoulli-moment-characterization/results/) | — |
 | [noncommuting pell aliases](noncommuting-pell-aliases/paper.en.md) | [code](noncommuting-pell-aliases/code/) | [results](noncommuting-pell-aliases/results/) | — |
-| [odd cycle exact complexity](odd-cycle-exact-complexity/paper.en.md) | — | [results](odd-cycle-exact-complexity/results/) | — |
+| [odd cycle exact complexity](pauli-lindblad-pec-parity/continuations/odd-cycle-exact-complexity/paper.en.md) | — | [results](pauli-lindblad-pec-parity/continuations/odd-cycle-exact-complexity/results/) | — |
 | [odd qudit replica phase reflection](odd-qudit-replica-phase-reflection/paper.zh.md) | [code](odd-qudit-replica-phase-reflection/code/) | [results](odd-qudit-replica-phase-reflection/results/) | — |
 | [online conformal critical known oracle](online-conformal-critical-known-oracle/paper.zh.md) | [code](online-conformal-critical-known-oracle/code/) | [results](online-conformal-critical-known-oracle/results/) | — |
 | [online conformal critical variational limit](online-conformal-critical-variational-limit/paper.zh.md) | — | [results](online-conformal-critical-variational-limit/results/) | — |
@@ -231,7 +231,7 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [quantum transport polygon exactness](quantum-transport-polygon-exactness/paper.en.md) | [code](quantum-transport-polygon-exactness/code/) | [results](quantum-transport-polygon-exactness/results/) | — |
 | [qubit cooling arbitrary machine](qubit-cooling-arbitrary-machine/paper.zh.md) | [code](qubit-cooling-arbitrary-machine/code/) | [results](qubit-cooling-arbitrary-machine/results/) | — |
 | [qubit cooling bernstein certificate](qubit-cooling-bernstein-certificate/paper.en.md) | [code](qubit-cooling-bernstein-certificate/code/) | [results](qubit-cooling-bernstein-certificate/results/) | — |
-| [qubit cooling bounded degeneracy](qubit-cooling-bounded-degeneracy/paper.en.md) | [code](qubit-cooling-bounded-degeneracy/code/) | [results](qubit-cooling-bounded-degeneracy/results/) | — |
+| [qubit cooling bounded degeneracy](qubit-cooling-arbitrary-machine/continuations/qubit-cooling-bounded-degeneracy/paper.en.md) | [code](qubit-cooling-arbitrary-machine/continuations/qubit-cooling-bounded-degeneracy/code/) | [results](qubit-cooling-arbitrary-machine/continuations/qubit-cooling-bounded-degeneracy/results/) | — |
 | [ququart swapping fixed resource range](ququart-swapping-fixed-resource-range/paper.zh.md) | [code](ququart-swapping-fixed-resource-range/code/) | [results](ququart-swapping-fixed-resource-range/results/) | — |
 | [qutrit ecqc sharp bound](qutrit-ecqc-sharp-bound/paper.en.md) | [code](qutrit-ecqc-sharp-bound/code/) | [results](qutrit-ecqc-sharp-bound/results/) | [figures](qutrit-ecqc-sharp-bound/figures/) |
 | [random occupancy threshold](random-occupancy-threshold/paper.en.md) | — | [results](random-occupancy-threshold/results/) | — |
@@ -257,7 +257,7 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [sequential target recalculation](sequential-target-recalculation/paper.en.md) | [code](sequential-target-recalculation/code/) | [results](sequential-target-recalculation/results/) | — |
 | [sharp minimal failures](sharp-minimal-failures/paper.en.md) | [code](sharp-minimal-failures/code/) | [results](sharp-minimal-failures/results/) | — |
 | [sharp nonmonotone correlation gap](sharp-nonmonotone-correlation-gap/paper.en.md) | [code](sharp-nonmonotone-correlation-gap/code/) | [results](sharp-nonmonotone-correlation-gap/results/) | [figures](sharp-nonmonotone-correlation-gap/figures/) |
-| [sharp two step activity](sharp-two-step-activity/paper.en.md) | [code](sharp-two-step-activity/code/) | [results](sharp-two-step-activity/results/) | — |
+| [sharp two step activity](glauber-activity-counterexample/continuations/sharp-two-step-activity/paper.en.md) | [code](glauber-activity-counterexample/continuations/sharp-two-step-activity/code/) | [results](glauber-activity-counterexample/continuations/sharp-two-step-activity/results/) | — |
 | [sibuya quantum reset rate](sibuya-quantum-reset-rate/paper.en.md) | [code](sibuya-quantum-reset-rate/code/) | [results](sibuya-quantum-reset-rate/results/) | [figures](sibuya-quantum-reset-rate/figures/) |
 | [simes band curvature](simes-band-curvature/paper.zh.md) | [code](simes-band-curvature/code/) | [results](simes-band-curvature/results/) | — |
 | [single qubit fixed angle all orders](single-qubit-fixed-angle-all-orders/paper.zh.md) | [code](single-qubit-fixed-angle-all-orders/code/) | [results](single-qubit-fixed-angle-all-orders/results/) | — |
@@ -301,14 +301,14 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [announced fixed horizon](announced-fixed-horizon/paper.en.md) | [code](announced-fixed-horizon/code/) | — | — |
 | [approximate dp epower exponent](approximate-dp-epower-exponent/paper.en.md) | — | [results](approximate-dp-epower-exponent/results/) | — |
 | [bandit view table sharp conversion](bandit-view-table-sharp-conversion/paper.en.md) | [code](bandit-view-table-sharp-conversion/code/) | — | — |
-| [binary reliability exponents](binary-reliability-exponents/paper.en.md) | [code](binary-reliability-exponents/code/) | [results](binary-reliability-exponents/results/) | — |
+| [binary reliability exponents](rank-two-permutation-sharp-constant/continuations/binary-reliability-exponents/paper.en.md) | [code](rank-two-permutation-sharp-constant/continuations/binary-reliability-exponents/code/) | [results](rank-two-permutation-sharp-constant/continuations/binary-reliability-exponents/results/) | — |
 | [bottleneck spectral neighbor](bottleneck-spectral-neighbor/paper.en.md) | [code](bottleneck-spectral-neighbor/code/) | [results](bottleneck-spectral-neighbor/results/) | — |
 | [bounded edge deleters](bounded-edge-deleters/paper.en.md) | [code](bounded-edge-deleters/code/) | — | — |
 | [complete fixed count classification](complete-fixed-count-classification/paper.en.md) | [code](complete-fixed-count-classification/code/) | [results](complete-fixed-count-classification/results/) | — |
 | [complete multipartite potentials and weighted cycles](complete-multipartite-potentials-and-weighted-cycles/paper.zh.md) | [code](complete-multipartite-potentials-and-weighted-cycles/code/) | — | — |
 | [composition multiple orders](composition-multiple-orders/paper.en.md) | — | [results](composition-multiple-orders/results/) | — |
 | [continuous star partition optimality](continuous-star-partition-optimality/paper.en.md) | [code](continuous-star-partition-optimality/code/) | — | — |
-| [counted feedback additive frontier](counted-feedback-additive-frontier/paper.en.md) | — | [results](counted-feedback-additive-frontier/results/) | — |
+| [counted feedback additive frontier](adaptive-erasure-feedback-law/continuations/counted-feedback-additive-frontier/paper.en.md) | — | [results](adaptive-erasure-feedback-law/continuations/counted-feedback-additive-frontier/results/) | — |
 | [critical sparse audit stopping limits](critical-sparse-audit-stopping-limits/paper.en.md) | [code](critical-sparse-audit-stopping-limits/code/) | — | — |
 | [dominant jordan order limit](dominant-jordan-order-limit/paper.en.md) | [code](dominant-jordan-order-limit/code/) | [results](dominant-jordan-order-limit/results/) | — |
 | [exact coverage and risk transitions](exact-coverage-and-risk-transitions/paper.en.md) | [code](exact-coverage-and-risk-transitions/code/) | [results](exact-coverage-and-risk-transitions/results/) | — |
@@ -319,12 +319,12 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [finite reversible certificates and spectral criteria](finite-reversible-certificates-and-spectral-criteria/paper.zh.md) | [code](finite-reversible-certificates-and-spectral-criteria/code/) | — | — |
 | [finite worst models transient learning](finite-worst-models-transient-learning/paper.en.md) | [code](finite-worst-models-transient-learning/code/) | [results](finite-worst-models-transient-learning/results/) | — |
 | [first count tomography](first-count-tomography/paper.en.md) | [code](first-count-tomography/code/) | [results](first-count-tomography/results/) | — |
-| [fixed population sharp deficit](fixed-population-sharp-deficit/paper.en.md) | — | [results](fixed-population-sharp-deficit/results/) | — |
+| [fixed population sharp deficit](euclidean-median-all-p-sharp/continuations/fixed-population-sharp-deficit/paper.en.md) | — | [results](euclidean-median-all-p-sharp/continuations/fixed-population-sharp-deficit/results/) | — |
 | [fixed statistic sensitivity envelope](fixed-statistic-sensitivity-envelope/paper.en.md) | [code](fixed-statistic-sensitivity-envelope/code/) | [results](fixed-statistic-sensitivity-envelope/results/) | — |
 | [four qubit pauli mub obstruction and robustness](four-qubit-pauli-mub-obstruction-and-robustness/paper.en.md) | [code](four-qubit-pauli-mub-obstruction-and-robustness/code/) | — | — |
 | [general qutrit cooling](general-qutrit-cooling/paper.zh.md) | [code](general-qutrit-cooling/code/) | — | — |
-| [gray critical endpoint](gray-critical-endpoint/paper.en.md) | — | [results](gray-critical-endpoint/results/) | — |
-| [growing round blocklength](growing-round-blocklength/paper.en.md) | — | [results](growing-round-blocklength/results/) | — |
+| [gray critical endpoint](binary-markov-gray-dispersion/continuations/gray-critical-endpoint/paper.en.md) | — | [results](binary-markov-gray-dispersion/continuations/gray-critical-endpoint/results/) | — |
+| [growing round blocklength](adaptive-erasure-feedback-law/continuations/growing-round-blocklength/paper.en.md) | — | [results](adaptive-erasure-feedback-law/continuations/growing-round-blocklength/results/) | — |
 | [haar schmidt magic](haar-schmidt-magic/paper.zh.md) | [code](haar-schmidt-magic/code/) | — | — |
 | [heavy ball planar cycle domain](heavy-ball-planar-cycle-domain/paper.zh.md) | [code](heavy-ball-planar-cycle-domain/code/) | [results](heavy-ball-planar-cycle-domain/results/) | — |
 | [high order parity gap](high-order-parity-gap/paper.en.md) | — | [results](high-order-parity-gap/results/) | — |
@@ -336,8 +336,8 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [markov missing mass minimax](markov-missing-mass-minimax/paper.zh.md) | [code](markov-missing-mass-minimax/code/) | — | — |
 | [mixed null square root boundary](mixed-null-square-root-boundary/paper.en.md) | — | [results](mixed-null-square-root-boundary/results/) | — |
 | [moment bayes minimax geometry](moment-bayes-minimax-geometry/paper.zh.md) | [code](moment-bayes-minimax-geometry/code/) | — | — |
-| [narrow corridor expansion](narrow-corridor-expansion/paper.en.md) | [code](narrow-corridor-expansion/code/) | [results](narrow-corridor-expansion/results/) | — |
-| [nongreedy exchangeable rank optimality](nongreedy-exchangeable-rank-optimality/paper.en.md) | — | [results](nongreedy-exchangeable-rank-optimality/results/) | — |
+| [narrow corridor expansion](online-conformal-parabolic-evaluation/continuations/narrow-corridor-expansion/paper.en.md) | [code](online-conformal-parabolic-evaluation/continuations/narrow-corridor-expansion/code/) | [results](online-conformal-parabolic-evaluation/continuations/narrow-corridor-expansion/results/) | — |
+| [nongreedy exchangeable rank optimality](pairwise-independent-online-crs-sharp/continuations/nongreedy-exchangeable-rank-optimality/paper.en.md) | — | [results](pairwise-independent-online-crs-sharp/continuations/nongreedy-exchangeable-rank-optimality/results/) | — |
 | [one fast many slow threshold](one-fast-many-slow-threshold/paper.en.md) | [code](one-fast-many-slow-threshold/code/) | [results](one-fast-many-slow-threshold/results/) | — |
 | [online unbounded knapsack minimax](online-unbounded-knapsack-minimax/paper.en.md) | [code](online-unbounded-knapsack-minimax/code/) | — | — |
 | [optimal charging entanglement](optimal-charging-entanglement/paper.en.md) | [code](optimal-charging-entanglement/code/) | [results](optimal-charging-entanglement/results/) | — |
@@ -345,7 +345,7 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [path drift switch budget](path-drift-switch-budget/paper.en.md) | [code](path-drift-switch-budget/code/) | [results](path-drift-switch-budget/results/) | — |
 | [polynomial exact phase sweep](polynomial-exact-phase-sweep/paper.en.md) | [code](polynomial-exact-phase-sweep/code/) | [results](polynomial-exact-phase-sweep/results/) | — |
 | [post conjugation anisotropic parity](post-conjugation-anisotropic-parity/paper.en.md) | — | [results](post-conjugation-anisotropic-parity/results/) | — |
-| [private slot coalescence](private-slot-coalescence/paper.en.md) | [code](private-slot-coalescence/code/) | — | — |
+| [private slot coalescence](chained-index-uniform-direct-product/continuations/private-slot-coalescence/paper.en.md) | [code](chained-index-uniform-direct-product/continuations/private-slot-coalescence/code/) | — | — |
 | [proper interval linear weighted](proper-interval-linear-weighted/paper.en.md) | [code](proper-interval-linear-weighted/code/) | [results](proper-interval-linear-weighted/results/) | — |
 | [quantum channel product bound universality](quantum-channel-product-bound-universality/paper.en.md) | [code](quantum-channel-product-bound-universality/code/) | — | — |
 | [quantum chi2 tensorization regions](quantum-chi2-tensorization-regions/paper.en.md) | [code](quantum-chi2-tensorization-regions/code/) | — | — |
@@ -373,7 +373,7 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [two quadrant complexity](two-quadrant-complexity/paper.en.md) | — | [results](two-quadrant-complexity/results/) | — |
 | [two three agent complexity](two-three-agent-complexity/paper.en.md) | [code](two-three-agent-complexity/code/) | [results](two-three-agent-complexity/results/) | — |
 | [two weight qutrit sharp cooling](two-weight-qutrit-sharp-cooling/paper.en.md) | [code](two-weight-qutrit-sharp-cooling/code/) | — | — |
-| [uniform bin minimum rate](uniform-bin-minimum-rate/paper.en.md) | [code](uniform-bin-minimum-rate/code/) | [results](uniform-bin-minimum-rate/results/) | — |
+| [uniform bin minimum rate](record-constrained-prophet-gap/continuations/uniform-bin-minimum-rate/paper.en.md) | [code](record-constrained-prophet-gap/continuations/uniform-bin-minimum-rate/code/) | [results](record-constrained-prophet-gap/continuations/uniform-bin-minimum-rate/results/) | — |
 | [uniform endpoint singular correlations](uniform-endpoint-singular-correlations/paper.en.md) | [code](uniform-endpoint-singular-correlations/code/) | [results](uniform-endpoint-singular-correlations/results/) | — |
 | [universal fixed degree positivity](universal-fixed-degree-positivity/paper.en.md) | — | [results](universal-fixed-degree-positivity/results/) | — |
 | [unknown budget robust pricing](unknown-budget-robust-pricing/paper.zh.md) | [code](unknown-budget-robust-pricing/code/) | [results](unknown-budget-robust-pricing/results/) | — |
@@ -381,7 +381,7 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [unknown reference hard sign classifier](unknown-reference-hard-sign-classifier/paper.en.md) | [code](unknown-reference-hard-sign-classifier/code/) | [results](unknown-reference-hard-sign-classifier/results/) | — |
 | [unrestricted correlation boundary](unrestricted-correlation-boundary/paper.en.md) | — | [results](unrestricted-correlation-boundary/results/) | — |
 | [upper clique transversal simultaneous xp](upper-clique-transversal-simultaneous-xp/paper.en.md) | [code](upper-clique-transversal-simultaneous-xp/code/) | — | — |
-| [vanishing epsilon two scales](vanishing-epsilon-two-scales/paper.en.md) | — | [results](vanishing-epsilon-two-scales/results/) | — |
+| [vanishing epsilon two scales](approximate-dp-epower-exponent/continuations/vanishing-epsilon-two-scales/paper.en.md) | — | [results](approximate-dp-epower-exponent/continuations/vanishing-epsilon-two-scales/results/) | — |
 | [weighted bivariate tail](weighted-bivariate-tail/paper.en.md) | [code](weighted-bivariate-tail/code/) | [results](weighted-bivariate-tail/results/) | — |
 | [weighted interval inapproximability](weighted-interval-inapproximability/paper.en.md) | — | [results](weighted-interval-inapproximability/results/) | — |
 | [weighted maxcut feedback](weighted-maxcut-feedback/paper.zh.md) | [code](weighted-maxcut-feedback/code/) | [results](weighted-maxcut-feedback/results/) | — |
@@ -406,7 +406,7 @@ Each row links to a manuscript and the available programs, recorded results, or 
 | [noisy smooth online sharp limit](noisy-smooth-online-sharp-limit/paper.en.md) | [exact_certificate.json](noisy-smooth-online-sharp-limit/results/exact_certificate.json) |
 | [optimal resetting logconcave](optimal-resetting-logconcave/paper.en.md) | [discrete_optimization.py](optimal-resetting-logconcave/code/discrete_optimization.py), [independent_review.py](optimal-resetting-logconcave/code/independent_review.py) |
 | [pairwise independent online crs sharp](pairwise-independent-online-crs-sharp/paper.en.md) | [upper_checks.json](pairwise-independent-online-crs-sharp/results/upper_checks.json) |
-| [private slot coalescence](private-slot-coalescence/paper.en.md) | [exact_checks.json](private-slot-coalescence/results/exact_checks.json) |
+| [private slot coalescence](chained-index-uniform-direct-product/continuations/private-slot-coalescence/paper.en.md) | [exact_checks.json](chained-index-uniform-direct-product/continuations/private-slot-coalescence/results/exact_checks.json) |
 | [processing oracle two phase](processing-oracle-two-phase/paper.en.md) | [physical_subsolution_check.json](processing-oracle-two-phase/results/physical_subsolution_check.json) |
 | [quantum renyi45 erasure bound](quantum-renyi45-erasure-bound/paper.en.md) | [numerical_checks.json](quantum-renyi45-erasure-bound/results/numerical_checks.json) |
 | [qutrit ecqc sharp bound](qutrit-ecqc-sharp-bound/paper.en.md) | [noise_certificate.json](qutrit-ecqc-sharp-bound/results/noise_certificate.json) |
@@ -470,7 +470,7 @@ The table gives the local check status of each supplement. Compiled entries cove
 | [noisy qubit design parity](noisy-qubit-design-parity/paper.zh.md) | [Modules](noisy-qubit-design-parity/formalization/README.md) | Compiled and checked |
 | [nonadaptive bernoulli moment characterization](nonadaptive-bernoulli-moment-characterization/paper.en.md) | [Modules](nonadaptive-bernoulli-moment-characterization/formalization/README.md) | Compiled and checked |
 | [noncommuting pell aliases](noncommuting-pell-aliases/paper.en.md) | [Modules](noncommuting-pell-aliases/formalization/README.md) | Compiled and checked |
-| [odd cycle exact complexity](odd-cycle-exact-complexity/paper.en.md) | [Modules](odd-cycle-exact-complexity/formalization/README.md) | Compiled and checked |
+| [odd cycle exact complexity](pauli-lindblad-pec-parity/continuations/odd-cycle-exact-complexity/paper.en.md) | [Modules](pauli-lindblad-pec-parity/continuations/odd-cycle-exact-complexity/formalization/README.md) | Compiled and checked |
 | [odd qudit replica phase reflection](odd-qudit-replica-phase-reflection/paper.zh.md) | [Modules](odd-qudit-replica-phase-reflection/formalization/README.md) | Compiled and checked |
 | [online conformal parabolic evaluation](online-conformal-parabolic-evaluation/paper.zh.md) | [Modules](online-conformal-parabolic-evaluation/formalization/README.md) | Compiled and checked |
 | [online unbounded knapsack minimax](online-unbounded-knapsack-minimax/paper.en.md) | [Modules](online-unbounded-knapsack-minimax/formalization/README.md) | Compiled and checked |
@@ -506,7 +506,7 @@ The table gives the local check status of each supplement. Compiled entries cove
 | [sharp amplification and pointwise monotonicity](sharp-amplification-and-pointwise-monotonicity/paper.en.md) | [Modules](sharp-amplification-and-pointwise-monotonicity/formalization/README.md) | Compiled and checked |
 | [sharp conditional ranks under tilts](sharp-conditional-ranks-under-tilts/paper.en.md) | [Modules](sharp-conditional-ranks-under-tilts/formalization/README.md) | Compiled and checked |
 | [sharp minimal failures](sharp-minimal-failures/paper.en.md) | [Modules](sharp-minimal-failures/formalization/README.md) | Compiled and checked |
-| [sharp two step activity](sharp-two-step-activity/paper.en.md) | [Modules](sharp-two-step-activity/formalization/README.md) | Compiled and checked |
+| [sharp two step activity](glauber-activity-counterexample/continuations/sharp-two-step-activity/paper.en.md) | [Modules](glauber-activity-counterexample/continuations/sharp-two-step-activity/formalization/README.md) | Compiled and checked |
 | [shifted coefficient boundary](shifted-coefficient-boundary/paper.zh.md) | [Modules](shifted-coefficient-boundary/formalization/README.md) | Compiled and checked |
 | [six cycle even replica factorization](six-cycle-even-replica-factorization/paper.zh.md) | [Modules](six-cycle-even-replica-factorization/formalization/README.md) | Compiled and checked |
 | [six cycle replica arithmetic](six-cycle-replica-arithmetic/paper.zh.md) | [Modules](six-cycle-replica-arithmetic/formalization/README.md) | Compiled and checked |

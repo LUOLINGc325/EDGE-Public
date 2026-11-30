@@ -318,7 +318,9 @@
       "category": "information-communication",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/counted-feedback-additive-frontier/paper.en.md",
+        "continuations/growing-round-blocklength/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
@@ -453,11 +455,15 @@
       "category": "information-communication",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/vanishing-epsilon-two-scales/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
-      "legacy_paths": {}
+      "legacy_paths": {},
+      "related_categories": [
+        "mathematics"
+      ]
     },
     {
       "slug": "approximate-ldp-blackwell-structure",
@@ -636,26 +642,19 @@
       "category": "information-communication",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/gray-critical-endpoint/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
-      "legacy_paths": {}
+      "legacy_paths": {},
+      "related_categories": [
+        "probability-statistics"
+      ]
     },
     {
       "slug": "binary-post-channel-certificates",
       "title": "Finite Certificates and Memory Penalties for Binary POST Channels",
-      "category": "information-communication",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
-      "slug": "binary-reliability-exponents",
-      "title": "Reliability exponents for binary noisy-permutation channels",
       "category": "information-communication",
       "manuscripts": [
         "paper.en.md"
@@ -914,11 +913,15 @@
       "category": "information-communication",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/private-slot-coalescence/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 1,
-      "legacy_paths": {}
+      "legacy_paths": {},
+      "related_categories": [
+        "mathematics"
+      ]
     },
     {
       "dependencies": [],
@@ -1351,17 +1354,6 @@
       "manuscripts": [
         "paper.md"
       ]
-    },
-    {
-      "slug": "counted-feedback-additive-frontier",
-      "title": "The additive cost of counted feedback at the growing-round erasure frontier",
-      "category": "information-communication",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
     },
     {
       "slug": "covalent-switch-finite-resource-response",
@@ -1867,7 +1859,8 @@
       "category": "probability-statistics",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/fixed-population-sharp-deficit/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
@@ -2255,17 +2248,6 @@
       "legacy_paths": {}
     },
     {
-      "slug": "fixed-population-sharp-deficit",
-      "title": "The finite-population effect for Euclidean coordinate medians",
-      "category": "probability-statistics",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
       "slug": "fixed-statistic-sensitivity-envelope",
       "title": "Sharp fixed-statistic sensitivity envelopes for Gaffke's statistic",
       "category": "mathematics",
@@ -2630,17 +2612,6 @@
       ]
     },
     {
-      "slug": "gaussian-threshold-phase-curve",
-      "title": "The exact Gaussian threshold noise-stability phase curve",
-      "category": "probability-statistics",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
       "slug": "general-qutrit-cooling",
       "title": "三态机器在任意有限系统上的锐冷却耗散界",
       "category": "quantum-physics",
@@ -2668,7 +2639,8 @@
       "category": "mathematics",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/sharp-two-step-activity/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
@@ -2705,28 +2677,6 @@
       "manuscripts": [
         "paper.en.md",
         "paper.zh.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
-      "slug": "gray-critical-endpoint",
-      "title": "Dispersion at the Gray distortion endpoint for binary Markov sources",
-      "category": "probability-statistics",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
-      "slug": "growing-round-blocklength",
-      "title": "Polynomial forward length for growing-round adaptive erasure feedback",
-      "category": "information-communication",
-      "manuscripts": [
-        "paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
@@ -2962,17 +2912,6 @@
       "slug": "high-order-parity-gap",
       "title": "High-order parity gaps and crossover radii for noisy qubit designs",
       "category": "quantum-physics",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
-      "slug": "high-overlap-crossover",
-      "title": "A Poisson-to-Gaussian crossover for nearly coincident threshold counts",
-      "category": "probability-statistics",
       "manuscripts": [
         "paper.en.md"
       ],
@@ -3785,17 +3724,6 @@
       ]
     },
     {
-      "slug": "narrow-corridor-expansion",
-      "title": "Narrow corridors in critical online conformal prediction",
-      "category": "learning-inference",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
       "slug": "nbue-dynamic-matching-half",
       "title": "Optimal half guarantees for dynamic matching with NBUE lifetimes",
       "category": "theoretical-computer-science",
@@ -3936,17 +3864,6 @@
       "legacy_paths": {}
     },
     {
-      "slug": "nongreedy-exchangeable-rank-optimality",
-      "title": "Prefix constraints and optimal rank protection in online contention resolution",
-      "category": "mathematics",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
       "slug": "nonhermitian-skin-imbalance",
       "title": "周期谱线隙与多体趋肤效应：一个严格反例",
       "category": "mathematics",
@@ -4026,17 +3943,6 @@
       "manuscripts": [
         "paper.md"
       ]
-    },
-    {
-      "slug": "odd-cycle-exact-complexity",
-      "title": "Computational complexity of optimal Pauli error cancellation on odd cycles",
-      "category": "quantum-physics",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
     },
     {
       "slug": "odd-qudit-replica-phase-reflection",
@@ -4142,7 +4048,8 @@
       "title": "临界共形预测首项的固定区间抛物方程求值",
       "category": "learning-inference",
       "manuscripts": [
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/narrow-corridor-expansion/paper.en.md"
       ],
       "dependencies": [
         "papers/online-conformal-critical-known-oracle/paper.zh.md",
@@ -4377,7 +4284,8 @@
       "category": "mathematics",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/nongreedy-exchangeable-rank-optimality/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
@@ -4447,7 +4355,8 @@
       "category": "quantum-physics",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/odd-cycle-exact-complexity/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
@@ -4533,7 +4442,9 @@
       "category": "probability-statistics",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/gaussian-threshold-phase-curve/paper.en.md",
+        "continuations/high-overlap-crossover/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
@@ -4689,17 +4600,6 @@
       "manuscripts": [
         "paper.md"
       ]
-    },
-    {
-      "slug": "private-slot-coalescence",
-      "title": "Private-chain silence does not reduce chained index below linear payload",
-      "category": "mathematics",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
     },
     {
       "slug": "processing-oracle-two-phase",
@@ -4932,7 +4832,9 @@
       "title": "任意维热机器下双能级系统的二阶耗散下界",
       "category": "quantum-physics",
       "manuscripts": [
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/qubit-cooling-bounded-degeneracy/paper.en.md",
+        "continuations/qubit-cooling-bounded-degeneracy/paper.zh.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
@@ -4941,20 +4843,6 @@
     {
       "slug": "qubit-cooling-bernstein-certificate",
       "title": "双能级冷却壳容量的多项式时间精确证书",
-      "category": "quantum-physics",
-      "manuscripts": [
-        "paper.en.md",
-        "paper.zh.md"
-      ],
-      "dependencies": [
-        "papers/qubit-cooling-arbitrary-machine/paper.zh.md"
-      ],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
-      "slug": "qubit-cooling-bounded-degeneracy",
-      "title": "有界简并量子冷却的超水平集解析证明与显式余量",
       "category": "quantum-physics",
       "manuscripts": [
         "paper.en.md",
@@ -5081,11 +4969,15 @@
       "category": "mathematics",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/binary-reliability-exponents/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
-      "legacy_paths": {}
+      "legacy_paths": {},
+      "related_categories": [
+        "information-communication"
+      ]
     },
     {
       "slug": "rank-two-scale-classification",
@@ -5164,7 +5056,8 @@
       "category": "optimization-operations",
       "manuscripts": [
         "paper.en.md",
-        "paper.zh.md"
+        "paper.zh.md",
+        "continuations/uniform-bin-minimum-rate/paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,
@@ -5643,17 +5536,6 @@
       "slug": "sharp-qubit-separable-gap",
       "title": "Optimal separable gaps for perfect exclusion with a pure two-qubit probe",
       "category": "quantum-physics",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
-      "slug": "sharp-two-step-activity",
-      "title": "The sharp two-step activity bound for Glauber annealing on regular graphs",
-      "category": "mathematics",
       "manuscripts": [
         "paper.en.md"
       ],
@@ -6415,17 +6297,6 @@
       "legacy_paths": {}
     },
     {
-      "slug": "uniform-bin-minimum-rate",
-      "title": "An order \\(1/n\\) horizon bound for record-constrained prophet inequalities",
-      "category": "optimization-operations",
-      "manuscripts": [
-        "paper.en.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
       "slug": "uniform-endpoint-singular-correlations",
       "title": "The trivariate Gaussian Simes inequality uniformly near level one",
       "category": "probability-statistics",
@@ -6559,17 +6430,6 @@
       "category": "theoretical-computer-science",
       "manuscripts": [
         "paper.zh.md"
-      ],
-      "dependencies": [],
-      "unavailable_links": 0,
-      "legacy_paths": {}
-    },
-    {
-      "slug": "vanishing-epsilon-two-scales",
-      "title": "Two scales of private e-power when epsilon tends to zero",
-      "category": "mathematics",
-      "manuscripts": [
-        "paper.en.md"
       ],
       "dependencies": [],
       "unavailable_links": 0,

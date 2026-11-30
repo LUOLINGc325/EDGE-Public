@@ -46,8 +46,6 @@
 - [Optimal two-sample closeness testing with one hard classifier](unknown-reference-hard-sign-classifier/)
 - [p-spin Curie–Weiss 模型在驻拐点边界上的混合时间](pspin-curie-weiss-spinodal/)
 - [Precise independent e-value mergers without symmetry](precise-mergers-without-symmetry/)
-- [Prefix constraints and optimal rank protection in online contention resolution](nongreedy-exchangeable-rank-optimality/)
-- [Private-chain silence does not reduce chained index below linear payload](private-slot-coalescence/)
 - [Rank selection, invariant residual planes, and singular crossover in Gaussian Sinkhorn dynamics](gaussian-sinkhorn-rank-crossover/)
 - [Reciprocal Haar spanning trees for arbitrary spectra](haar-mst-spectral-profile/)
 - [Self-deleting paths with bounded deleters per edge](bounded-edge-deleters/)
@@ -66,12 +64,10 @@
 - [The complexity of exact terminal induction with slack composite nulls](slack-null-induction-complexity/)
 - [The exact principal entropy endpoint near a three-state sampling resonance](exact-principal-entropy-endpoint/)
 - [The pointwise extension frontier of the exchangeable arithmetic prefix rule](three-coordinate-extension-frontier/)
-- [The sharp two-step activity bound for Glauber annealing on regular graphs](sharp-two-step-activity/)
 - [Thermodynamic boundary charge in the two-track non-Hermitian fermion chain](thermodynamic-boundary-charge/)
 - [Three Items with Additive Externalities: Oriented Obstructions and Binary Existence](three-item-obstructions-and-binary-existence/)
 - [Transfer of monotone iid inequalities to finite exchangeability](extendible-two-look-markov-frontier/)
 - [Truthful reports break the optimal report-independent envy-ratio barrier](envy-ratio-truthful-report-separation/)
-- [Two scales of private e-power when epsilon tends to zero](vanishing-epsilon-two-scales/)
 - [Two-season frequency witnesses on directed cycles](directed-cycle-two-season-witness/)
 - [Weighting makes unique-cover preassignment hard on interval graphs](weighted-interval-inapproximability/)
 - [When Is LookAhead Globally Optimal? An Exact Boundary for Affine Age Costs](lookahead-full-information-boundary/)
@@ -158,10 +154,12 @@
 - [超图搜索中的逆奖励策略：最小反例与锐5/6保证](reciprocal-reward-counterexamples/)
 - [距离三删除球交集精确值猜想的有限反例](deletion-intersection-counterexample/)
 - [路径漂移与实际切换预算遗憾](path-drift-switch-budget/)
+- [近似差分隐私下最优 e-power 的指数预算相图 · The Privacy-Failure Exponent in Optimal Differentially Private E-Power](approximate-dp-epower-exponent/) · 交叉 / Cross-listed
 - [重算投注目标能带来多少收益](sequential-target-recalculation/)
 - [量子通道高阶张量矩的精确谱半径](rb-all-tensor-contractivity/)
 - [量子首次通过核的逆实现与任意维可见例外点](first-passage-kernel-inverse-realization/)
 - [链图等距路径划分与覆盖的更快算法](faster-isometric-paths-chain/)
+- [链式索引的统一通信下界与强直接积](chained-index-uniform-direct-product/) · 交叉 / Cross-listed
 - [闭合三角链的 Johnson 诱导表示](johnson-triangle-chain-parity/)
 - [降温可使 Glauber 活动度超过二分之一](glauber-activity-counterexample/)
 - [非负次模函数在边际概率上限下的精确相关间隙](sharp-nonmonotone-correlation-gap/)
@@ -185,11 +183,9 @@
 
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/probability-statistics/)
 
-- [A Poisson-to-Gaussian crossover for nearly coincident threshold counts](high-overlap-crossover/)
 - [A Vanishing Second Spike in a Real Haar Interaction Graph](real-haar-mst-singular-regularization/)
 - [Binary Information, Global Risk, and a Three-Symbol Transition](identifiable-binary-fisher-information/)
 - [Cell distance and splitting at local minima of fixed-weight Gaussian mixtures](gmm-no-unassociated-centers/)
-- [Dispersion at the Gray distortion endpoint for binary Markov sources](gray-critical-endpoint/)
 - [Effective error certificates for Sibuya quantum resetting](sibuya-reset-error-certificates/)
 - [Exact and local minimax stopping costs for critical sparse audits](critical-sparse-audit-stopping-limits/)
 - [Exact Convexification and Critical Frontiers for Robust Hellinger Testing](hellinger-robust-slack-frontier/)
@@ -201,6 +197,7 @@
 - [Global Optimality of Two-Atom Spatial Resetting for Brownian Search in a Finite Interval](spatial-resetting-two-atom-globality/)
 - [Good-Turing is asymptotically minimax for missing-mass estimation](iid-missing-mass-exact-minimax/)
 - [Gradual stability transitions for nonregular median estimation](nonregular-median-stability-frontier/)
+- [Gray 区间内部二元 Markov 源的操作色散](binary-markov-gray-dispersion/) · 交叉 / Cross-listed
 - [Hidden-state complexity from excursion moments: inertia bounds and a quantitative dissipation penalty](hidden-state-inertia-budget/)
 - [Loss geometry, evidence efficiency, and adaptive repair in multivariate mean testing](gue-loss-sign-growth-frontier/)
 - [Matrix discrepancy on two-dimensional subspaces and sharp variance-profile bounds](kadison-singer-sharp-constant/) · 交叉 / Cross-listed
@@ -217,8 +214,6 @@
 - [Tail-moment thresholds for spectral-gap creation under Gaussian smoothing](gaussian-smoothing-tail-threshold/)
 - [Tail-Sensitive and Robust Capacity Laws for Random-Rank Matrix Channels](gamma-random-rank-capacity-transitions/) · 交叉 / Cross-listed
 - [The Cost of Zeros in Exact Adaptive Rejection Sampling](nonnegative-holder-rejection-minimax/)
-- [The exact Gaussian threshold noise-stability phase curve](gaussian-threshold-phase-curve/)
-- [The finite-population effect for Euclidean coordinate medians](fixed-population-sharp-deficit/)
 - [The least dissipation of linear relaxation: spectral determinacy and exact acceleration frontiers](ou-entropy-spectral-frontier/)
 - [The price of anytime validity under Gaussian and Gamma inflation](gaussian-anytime-occupation-minimax/)
 - [The sharp random EFX threshold for two-class nullity chores](random-occupancy-threshold/)
@@ -317,7 +312,6 @@
 
 - [A Common Revenue Threshold for Regular Proportional Choice](rank-cutoff-common-threshold-half/)
 - [A Sharp Reward Threshold for Faster, More Patient Jobs in a Two-Class Clearing System](two-class-clearing-reward-threshold/)
-- [An order \(1/n\) horizon bound for record-constrained prophet inequalities](uniform-bin-minimum-rate/)
 - [Capacity and temporal order in finite-advice online conversion](ocs-finite-advice-precision/)
 - [Equal-Reward Strict Priority with Heterogeneous Exponential Patience](equal-reward-priority-classification/)
 - [Exact CVaR One-Max Search at a Fixed Announced Horizon](announced-fixed-horizon/)
@@ -426,7 +420,6 @@
 - [Exact causal quantum log-loss at short horizons and a Gram-matrix reduction](quantum-logloss-minimax-frontier/) · 交叉 / Cross-listed
 - [Fractional neural kernels: radial spectral laws, threshold interference, and inverse limits](fractional-neural-threshold-spectral-transition/)
 - [Good-Turing is asymptotically minimax for missing-mass estimation](iid-missing-mass-exact-minimax/) · 交叉 / Cross-listed
-- [Narrow corridors in critical online conformal prediction](narrow-corridor-expansion/)
 - [Output constraints and exact instance frontiers in best-arm retention](best-arm-retention-adaptive-regret/)
 - [Scale thresholds, weak recovery, and stopping-design limits for heterogeneous repeated measurements](heterogeneous-replication-scale-minimax/) · 交叉 / Cross-listed
 - [Sharp contamination and inference frontiers for the optimal sub-Gaussian variance proxy](optimal-proxy-tail-envelope-minimax/)
@@ -506,10 +499,8 @@
 - [Optimal fibers in information bottlenecks: stability, tensor products, and regular continuation](ib-canonical-strict-concavity/)
 - [Output-Dimensional Bounds and Quadratic Separations for Entanglement-Assisted Communication](output-dimensional-entanglement-advantage/)
 - [Persistent memory is required to observe schedule-induced indivisibility](renewal-resetting-divisibility-frontier/) · 交叉 / Cross-listed
-- [Polynomial forward length for growing-round adaptive erasure feedback](growing-round-blocklength/)
 - [Rare-information guessing: uniform rank laws and optimal message geometry](bec-greedy-prefix-instability/)
 - [Reliability Boundaries and Sharp Constants for Identification over Noisy Permutation Channels](noisy-permutation-identification-rank-law/)
-- [Reliability exponents for binary noisy-permutation channels](binary-reliability-exponents/)
 - [Resource and quality frontiers for endpoint memories in quantum repeater chains](repeater-endpoint-memory-asymptotics/) · 交叉 / Cross-listed
 - [Rényi contraction of repeated symmetric channels](renyi-product-order-phase/)
 - [Sharp Autonomous-Memory Resource Laws for Quantum-Repeater Waiting](repeater-cutoff-sharp-frontier/) · 交叉 / Cross-listed
@@ -517,7 +508,6 @@
 - [Sharp Rare-Erasure Asymptotics for Remote Estimation with Distinguishable Silence](visible-erasure-sharp-reliability/)
 - [Tail-Sensitive and Robust Capacity Laws for Random-Rank Matrix Channels](gamma-random-rank-capacity-transitions/)
 - [Task-dependent placement of entanglement sources](isotropic-qubit-source-placement/) · 交叉 / Cross-listed
-- [The additive cost of counted feedback at the growing-round erasure frontier](counted-feedback-additive-frontier/)
 - [The exact asymptotic privacy gain of the Gaussian-product mechanism](gaussian-product-sharp-zcdp/)
 - [The first capacity transition of the power-constrained Cauchy channel](cauchy-channel-capacity-transition/)
 - [The sharp seventh-order quantum Rényi erasure bound](order-seven-sharp-erasure/)
@@ -526,6 +516,7 @@
 - [When pinching makes a Schur channel mixed unitary](ppt-squared-toroidal-mixing/)
 - [三阶 Rényi 约束下的最优通道设计](renyi-three-channel-frontier/)
 - [未知尺度非自适应一比特均值估计的尖锐样本复杂度](unknown-scale-onebit-mean-minimax/)
+- [秩二有噪声置换信道的精确固定错误率定律](rank-two-permutation-sharp-constant/) · 交叉 / Cross-listed
 - [近似差分隐私下最优 e-power 的指数预算相图 · The Privacy-Failure Exponent in Optimal Differentially Private E-Power](approximate-dp-epower-exponent/)
 - [链式索引的统一通信下界与强直接积](chained-index-uniform-direct-product/)
 - [顺序局部隐私下的高斯自协方差估计](sequential-ldp-autocovariance-minimax/)
@@ -607,7 +598,6 @@
 - [Calibration, observation and control resources for qubit repeater chains](repeater-fidelity-extremal-partition/)
 - [Clock-scale crossover for high-fidelity quantum repeater chains](quantum-repeater-clock-crossover/)
 - [Coherence ordering in quantum repeater chains with stored endpoints](repeater-retained-endpoint-laplace/)
-- [Computational complexity of optimal Pauli error cancellation on odd cycles](odd-cycle-exact-complexity/)
 - [Correlated sources in heralded entanglement swapping: exact limits and indistinguishable record statistics](heralded-chain-correlation-frontier/)
 - [Entanglement required for optimal charging in a Clifford battery](optimal-charging-entanglement/)
 - [Exact causal quantum log-loss at short horizons and a Gram-matrix reduction](quantum-logloss-minimax-frontier/)
@@ -677,7 +667,6 @@
 - [循环 Bell 纠缠交换链的尖锐乘法系数](bell-chain-sharp-parity/)
 - [排序 Schmidt 参考态在 $0&lt;\alpha&lt;1$ 的失效与两种最小置换维数](low-order-failure-and-minimal-permutation-dimension/)
 - [排序 Schmidt 参考态最优性的半阶精确反例](schmidt-reference-renyi-half-counterexample/)
-- [有界简并量子冷却的超水平集解析证明与显式余量](qubit-cooling-bounded-degeneracy/)
 - [量子 χ² 的异质张量化与精确区域](quantum-chi2-tensorization-regions/)
 - [量子输运代价的精确多边形逼近](quantum-transport-polygon-exactness/)
 
