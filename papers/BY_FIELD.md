@@ -22,6 +22,7 @@
 - [Entropy of independent four-letter sums: exact ray classes and unrestricted asymptotics](quaternary-sum-entropy/)
 - [Exact Affinity Tensorization for Fully Interactive Testing under Local Bit Budgets](blackboard-testing-affinity-tensorization/)
 - [Exact binary deletion-ball intersections with a growing alternating middle](periodic-infinite-counterexamples/)
+- [Exact body-centered recovery prefactors and finite Jensen certification for lattice Gaussian and Poisson laws](discrete-gaussian-convolution-boundary/) · 交叉 / Cross-listed
 - [Exact capacity of additive two-stage exponential noise](two-stage-exponential-capacity/)
 - [Exact capital for convex-profile e-value mergers](exact-convex-profile-capital/)
 - [Exact cumulative envy is already hard for two agents](complete-fixed-count-classification/)
@@ -188,7 +189,9 @@
 - [Binary Information, Global Risk, and a Three-Symbol Transition](identifiable-binary-fisher-information/)
 - [Cell distance and splitting at local minima of fixed-weight Gaussian mixtures](gmm-no-unassociated-centers/)
 - [Effective error certificates for Sibuya quantum resetting](sibuya-reset-error-certificates/)
+- [Effective extremal laws for iid multiselection prophet inequalities](iid-multiselection-prophet-minimax/)
 - [Exact and local minimax stopping costs for critical sparse audits](critical-sparse-audit-stopping-limits/)
+- [Exact body-centered recovery prefactors and finite Jensen certification for lattice Gaussian and Poisson laws](discrete-gaussian-convolution-boundary/)
 - [Exact Convexification and Critical Frontiers for Robust Hellinger Testing](hellinger-robust-slack-frontier/)
 - [Exact Geometry of Calibrated Confidence Sets](gaussian-evcs-prior-geometry/)
 - [Exact pivotalization for finite composite tests](finite-null-exact-pivotalization/)
@@ -257,10 +260,12 @@
 - [Gaussian scale calibration with finite affine-sign and offset budgets](gaussian-affine-sign-identifiability/)
 - [Global completeness and physical ambiguity of polarimetric interferometric invariants](polarimetric-closure-orbit-completeness/) · 交叉 / Cross-listed
 - [Identifiability and Information Recovery for Random-Clock Ornstein–Uhlenbeck Dynamics](random-clock-ou-identifiability/)
+- [Observation channels and graph-dependent resource laws for entropy production](nonuniform-three-state-entropy-fiber/) · 交叉 / Cross-listed
 - [Pointwise minimax rates for sampled birth–death trees under vanishing intervention contrast](controlled-birth-death-inverse-design/)
 - [Positive-sky polarization ambiguity in finite pulsar timing arrays](pta-positive-sky-polarization/) · 交叉 / Cross-listed
 - [Sharp moment–Love regions for Newtonian fluid bodies](newtonian-moment-love-feasible-region/) · 交叉 / Cross-listed
 - [Sharp observation costs for randomly missed reaction events](blackout-laplace-sensor-boundary/)
+- [Sharp observation precision for stability decisions in positive friction memory](friction-memory-two-moment-stability/) · 交叉 / Cross-listed
 - [Spectral Counts and Learning in Heterogeneously Discounted Scalar Linear–Quadratic Models](heterogeneous-discount-lq-spectral-count/)
 - [Stress-scan tomography of diffusion in complex-fluid tube flow](taylor-dispersion-tensor-identifiability/) · 交叉 / Cross-listed
 - [Third-Order Identification and Sharp Statistical Scales for Noisy Hawkes DAGs](dag-hawkes-noise-calibration/)
@@ -278,7 +283,9 @@
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/probability-statistics/stochastic-processes/)
 
 - [Clock-tail universality and optimal control of branching restart](branching-restart-high-rate/)
+- [Exact stationary-noise limits with a fixed complete spectrum](feedback-noise-spectral-frontier/) · 交叉 / Cross-listed
 - [Information, Kinetics, and Statistical Cost of Net-Cycle Timing](unicyclic-passage-inverse-geometry/)
+- [Observation channels and graph-dependent resource laws for entropy production](nonuniform-three-state-entropy-fiber/)
 - [Original cycle affinities bound finite-lag correlation asymmetry](finite-lag-affinity-correlation-bound/) · 交叉 / Cross-listed
 - [Persistence exponents for ordered families of Brownian and Ornstein–Uhlenbeck walkers](tasep-real-renyi-persistence/)
 - [Sharp Entropy First-Passage Skewness Bounds for Unicyclic Markov Chains](unicyclic-entropy-skewness-envelope/)
@@ -314,6 +321,7 @@
 - [A Common Revenue Threshold for Regular Proportional Choice](rank-cutoff-common-threshold-half/)
 - [A Sharp Reward Threshold for Faster, More Patient Jobs in a Two-Class Clearing System](two-class-clearing-reward-threshold/)
 - [Capacity and temporal order in finite-advice online conversion](ocs-finite-advice-precision/)
+- [Effective extremal laws for iid multiselection prophet inequalities](iid-multiselection-prophet-minimax/) · 交叉 / Cross-listed
 - [Equal-Reward Strict Priority with Heterogeneous Exponential Patience](equal-reward-priority-classification/)
 - [Exact CVaR One-Max Search at a Fixed Announced Horizon](announced-fixed-horizon/)
 - [Exact information costs and resource boundaries in hidden-scale restart](restart-moment-feasibility-frontier/)
@@ -333,12 +341,14 @@
 - [Positive Robin resolvents and certified synthesis for delayed feedback](delay-feedback-operator-convexity/) · 交叉 / Cross-listed
 - [Quantitative gains from refunds under finite valuation uncertainty](finite-value-robust-refund-gain/)
 - [Serial service and the exact ordinal scheduling frontier](serial-service-frontier/)
+- [Sharp constitutive limits and exact architecture design for passive thermal rectifiers](thermal-library-global-design/) · 交叉 / Cross-listed
 - [Sharp demand-shape and information boundaries in random-capacity inventory control](discount-replenishment-full-capacity/)
 - [Sharp finite-size inefficiency on common-slope exponential parallel links](log-convex-routing-efficiency/) · 交叉 / Cross-listed
 - [Sharp Monotone Support Paths in Finite Moment Optimization](mlr-moment-support-paths/) · 交叉 / Cross-listed
 - [Stable FCFS queues with maximal total-variation separation](ergodic-queue-total-variation-separation/)
 - [Strict Priority in Nonpreemptive Clearing Systems with Common Exponential Patience](equal-patience-priority-classification/)
 - [Synchronization, relaxation gaps, and uniform planning horizons in heterogeneous restless bandits](heterogeneous-rmab-uniform-horizon/)
+- [The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling](randomized-scheduling-near-consistency/)
 - [The exact finite-job consistency–robustness frontier for non-clairvoyant scheduling](finite-n-prediction-scheduling/)
 - [Two scales of heavy traffic in a scheduled queue](scheduled-queue-continuous-extremes/)
 - [一次查询秘书问题的排列层级及有理界](ordinal-query-secretary-upper-bound/)
@@ -390,6 +400,7 @@
 - [Predictive Placement with Additive Portfolio Complexity](uniform-metric-prediction-portfolio/)
 - [Proper hat-guessing saturation of windmills and cone bouquets](all-clique-saturation/)
 - [Robust certification hardness for complete four-XOR with near-quadratic equal-weight candidates](pure-four-xor-spectral-certification/)
+- [The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling](randomized-scheduling-near-consistency/) · 交叉 / Cross-listed
 - [Upper Clique Transversal on simultaneous interval representations](upper-clique-transversal-simultaneous-xp/)
 - [两参与者的主观 SD-EF1 与共同市场 EF1](two-agent-sd-ef1-market/)
 - [两类拟阵零度家务的最坏近似 EFX 因子](efx-binary-partition-nullity/)
@@ -477,6 +488,7 @@
 - [Boolean Lautum Information: Exact Boundary Optimization and an Unbounded Separation from Parity](boolean-lautum-boundary/)
 - [Calibration, observation and control resources for qubit repeater chains](repeater-fidelity-extremal-partition/) · 交叉 / Cross-listed
 - [Critical Risk under Hard Erasure Budgets](hard-erasure-critical-testing/)
+- [Exact Capacity and Finite Signaling for Peak-Constrained Uniform-Noise Channels](uniform-noise-convex-cost-capacity/)
 - [Exact Capacity of the Laplace Channel under an Absolute Input Cost](laplace-absolute-cost-capacity/)
 - [Exact capacity of the quadratic-cost Laplace channel](laplace-quadratic-cost-capacity/)
 - [Exact erasure resilience with adaptively scheduled feedback](adaptive-erasure-feedback-law/)
@@ -551,6 +563,7 @@
 - [Arbitrarily degenerate slow modes admit robust damping enhancement](degenerate-modes-robust-damping/) · 交叉 / Cross-listed
 - [Calibrated Josephson inverse response: finite-channel recovery and the singular precision cost of endpoint thermometry](josephson-inductance-identifiability/)
 - [Conservative drag spectra and growth limits in multicomponent self-gravitating discs](multiphase-drag-gravitational-spectrum/)
+- [Critical center layers and uniform temporal crossover in Carreau pipe dispersion](carreau-critical-dispersion/)
 - [Distribution uncertainty in polydisperse dust settling](dust-settling-size-edge/)
 - [Driving rank and self-stress control stability in adaptive flow networks](adaptive-flow-rank-rigidity/) · 交叉 / Cross-listed
 - [Stellarator Exact Quasisymmetry, Rotational Rigidity, and Toroidal Equilibria](stellarator-exact-quasisymmetry-rigidity/)
@@ -562,11 +575,13 @@
 - [Finite positive-mass lenses with identical wave-optics magnitudes and different phases](finite-mass-lens-phase-ambiguity/)
 - [Finite relaxation data and the boundedness of frictional instability thresholds](friction-moment-stiffness-boundary/)
 - [Finite-resolution stability and exact information limits for radiative moment prediction](radiative-rankone-closure-illposedness/)
+- [Fixed modal budgets for negative inertia: attainable bandwidth regions and exact noncommuting resource savings](negative-inertia-bandwidth-region/)
 - [Fixed-Resource Limits of Phase-Engineered Josephson Diode Arrays](josephson-diode-resource-frontier/)
 - [Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening](stellar-jitter-positive-realization/)
 - [Global completeness and physical ambiguity of polarimetric interferometric invariants](polarimetric-closure-orbit-completeness/)
 - [Joint local and cluster statistics do not determine effective conductivity](microstructure-joint-statistics-transport/)
 - [Mixed-sign Hall optimality: an exact counterexample and a contrast theorem](mixed-sign-hall-laminate-optimality/)
+- [Observation channels and graph-dependent resource laws for entropy production](nonuniform-three-state-entropy-fiber/) · 交叉 / Cross-listed
 - [Observation noise and startup information in the stimulation cost of hidden dissipation](hidden-dissipation-stimulation-frontier/)
 - [Optimal passive exceptional points with prescribed complete loss spectra](passive-fragmented-ep-response/)
 - [Original cycle affinities bound finite-lag correlation asymmetry](finite-lag-affinity-correlation-bound/)
@@ -574,8 +589,10 @@
 - [Physical resource and fabrication-tolerance limits for phase-averaged Josephson rectification](phase-averaged-josephson-spectral-cost/)
 - [Positive-sky polarization ambiguity in finite pulsar timing arrays](pta-positive-sky-polarization/)
 - [Relaxation constraints on entropy skewness in reversible-gated diffusion](reversible-gate-entropy-skewness/)
+- [Sharp constitutive limits and exact architecture design for passive thermal rectifiers](thermal-library-global-design/)
 - [Sharp coupling-budget boundary and rigidity in fully stable Josephson arrays](josephson-array-stable-envelope/)
 - [Sharp energy costs for nearly ideal Josephson diodes with arbitrary transparency mixtures](josephson-harmonic-frontier/)
+- [Sharp finite-budget power rebound in passive nonreciprocal systems](odd-viscous-obstacle-power/)
 - [Sharp isotropic Hall bounds from field-defect identities](isotropic-hall-conjectured-bounds/)
 - [Sharp moment–Love regions for Newtonian fluid bodies](newtonian-moment-love-feasible-region/)
 - [Sharp Spectral Dissipation and Unstable Thermodynamic Identification](abelian-two-layer-reversible-sampling/)
@@ -608,6 +625,7 @@
 - [Exact one-use private information of the dephrasure channel](dephrasure-private-information-geometry/)
 - [Exact reconstruction and quantum repair of flagged subsystem channels](correlated-erasure-degradability-repair/)
 - [Extremal visibility of logical Pauli operators under product measurements](stabilizer-logical-pauli-visibility/)
+- [Finite-copy Gaussian metrology: exact rank-one optimization, complete gain criteria and collective-block costs](mixed-gaussian-finite-copy/)
 - [High-order parity gaps and crossover radii for noisy qubit designs](high-order-parity-gap/)
 - [KCBS 五角环的标量及算子重叠锐界](kcbs-rank-one-all-dimensions/)
 - [Magnetization projection at every integer stabilizer Rényi order](integer-order-projection-law/)
@@ -760,16 +778,19 @@
 - [Exact power thresholds for noncyclic Gaussian sources and their discontinuity at pole coalescence](noncyclic-mimo-power-elimination/)
 - [Exact pressure-constrained growth frontier for Vlasov–Poisson modes](vlasov-pressure-growth-frontier/) · 交叉 / Cross-listed
 - [Exact robust tuning and constant-initialization witnesses for delayed gradients](delayed-gradient-switching-frontier/)
+- [Exact stationary-noise limits with a fixed complete spectrum](feedback-noise-spectral-frontier/)
 - [Exact tail phases of intermittent Kalman filtering: Jordan corrections and scalar shape classification](intermittent-kalman-tail-phase/)
 - [Finite certificates for continuum rate-and-state stability](rate-state-continuum-certificate/)
 - [Finite relaxation data and the boundedness of frictional instability thresholds](friction-moment-stiffness-boundary/) · 交叉 / Cross-listed
 - [Finite-resource response of reversible covalent switches](covalent-switch-finite-resource-response/)
 - [Fixed chemical drives under kinetic modulation](chemical-probe-realizability-gap/) · 交叉 / Cross-listed
+- [Fixed modal budgets for negative inertia: attainable bandwidth regions and exact noncommuting resource savings](negative-inertia-bandwidth-region/) · 交叉 / Cross-listed
 - [Global and Stable Recovery of Compositional Lotka–Volterra Dynamics](compositional-glv-convex-recovery/)
 - [Global optimality and uniqueness for conjugate-target renewal resetting](conjugate-resetting-global-optimality/)
 - [Global period bounds and an exact resource frontier for electrothermal networks](electrothermal-period-resource-frontier/) · 交叉 / Cross-listed
 - [Optimal finite preparation for delayed Newton cooling](finite-common-preparation/)
 - [Positive Robin resolvents and certified synthesis for delayed feedback](delay-feedback-operator-convexity/)
+- [Sharp observation precision for stability decisions in positive friction memory](friction-memory-two-moment-stability/)
 - [Sharp tail-budget costs of near-maximal electrostatic Vlasov growth](vlasov-tail-budget-growth/) · 交叉 / Cross-listed
 - [Spurious Local Minima and Certified Global Optimization in Two-Sensor Switched-Linear Scheduling](switched-linear-scheduling-global-certificate/)
 - [Stability boundaries of divisive-normalization circuits: exact recurrence classifications and norm-one counterexamples](divisive-normalization-stability-boundary/)

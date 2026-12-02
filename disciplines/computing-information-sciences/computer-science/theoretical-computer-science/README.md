@@ -12,6 +12,7 @@
 - [Predictive Placement with Additive Portfolio Complexity](../../../../papers/uniform-metric-prediction-portfolio/)
 - [Proper hat-guessing saturation of windmills and cone bouquets](../../../../papers/all-clique-saturation/)
 - [Robust certification hardness for complete four-XOR with near-quadratic equal-weight candidates](../../../../papers/pure-four-xor-spectral-certification/)
+- [The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling](../../../../papers/randomized-scheduling-near-consistency/) · 交叉 / Cross-listed ([优化与运筹 / Optimization and operations research](../../../mathematical-statistical-sciences/optimization-operations/))
 - [Upper Clique Transversal on simultaneous interval representations](../../../../papers/upper-clique-transversal-simultaneous-xp/)
 - [两参与者的主观 SD-EF1 与共同市场 EF1](../../../../papers/two-agent-sd-ef1-market/)
 - [两类拟阵零度家务的最坏近似 EFX 因子](../../../../papers/efx-binary-partition-nullity/)

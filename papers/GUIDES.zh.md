@@ -143,3 +143,20 @@
 - [When periodic kinetic control enlarges stationary design: a graph classification and a quadratic resource law](fixed-affinity-attainability-topology/guide.zh.md)
 - [任意多障碍势流的 Appellian 环量严格凸性与定量误差界](appellian-multibody-convexity/guide.zh.md)
 - [驻留时间尾部强制的隐藏耗散](hidden-dwell-curvature-dissipation/guide.zh.md)
+
+## 新收录的导读
+
+- **Critical center layers and uniform temporal crossover in Carreau pipe dispersion** · [中文导读](carreau-critical-dispersion/guide.zh.md) · [PDF](carreau-critical-dispersion/guide.zh.pdf)
+- **Effective extremal laws for iid multiselection prophet inequalities** · [中文导读](iid-multiselection-prophet-minimax/guide.zh.md) · [PDF](iid-multiselection-prophet-minimax/guide.zh.pdf)
+- **Exact Capacity and Finite Signaling for Peak-Constrained Uniform-Noise Channels** · [中文导读](uniform-noise-convex-cost-capacity/guide.zh.md) · [PDF](uniform-noise-convex-cost-capacity/guide.zh.pdf)
+- **Exact body-centered recovery prefactors and finite Jensen certification for lattice Gaussian and Poisson laws** · [中文导读](discrete-gaussian-convolution-boundary/guide.zh.md) · [PDF](discrete-gaussian-convolution-boundary/guide.zh.pdf)
+- **Exact stationary-noise limits with a fixed complete spectrum** · [中文导读](feedback-noise-spectral-frontier/guide.zh.md) · [PDF](feedback-noise-spectral-frontier/guide.zh.pdf)
+- **Finite random seeds in risk-sensitive ski rental** · [中文导读](continuous-high-risk-prefactor/continuations/finite-random-seeds/guide.zh.md) · [PDF](continuous-high-risk-prefactor/continuations/finite-random-seeds/guide.zh.pdf)
+- **Finite-copy Gaussian metrology: exact rank-one optimization, complete gain criteria and collective-block costs** · [中文导读](mixed-gaussian-finite-copy/guide.zh.md) · [PDF](mixed-gaussian-finite-copy/guide.zh.pdf)
+- **Fixed modal budgets for negative inertia: attainable bandwidth regions and exact noncommuting resource savings** · [中文导读](negative-inertia-bandwidth-region/guide.zh.md) · [PDF](negative-inertia-bandwidth-region/guide.zh.pdf)
+- **Observation channels and graph-dependent resource laws for entropy production** · [中文导读](nonuniform-three-state-entropy-fiber/guide.zh.md) · [PDF](nonuniform-three-state-entropy-fiber/guide.zh.pdf)
+- **Sharp constitutive limits and exact architecture design for passive thermal rectifiers** · [中文导读](thermal-library-global-design/guide.zh.md) · [PDF](thermal-library-global-design/guide.zh.pdf)
+- **Sharp finite-budget power rebound in passive nonreciprocal systems** · [中文导读](odd-viscous-obstacle-power/guide.zh.md) · [PDF](odd-viscous-obstacle-power/guide.zh.pdf)
+- **Sharp local memory hierarchies in binary POST channels** · [中文导读](binary-post-channel-certificates/continuations/local-memory-hierarchies/guide.zh.md) · [PDF](binary-post-channel-certificates/continuations/local-memory-hierarchies/guide.zh.pdf)
+- **Sharp observation precision for stability decisions in positive friction memory** · [中文导读](friction-memory-two-moment-stability/guide.zh.md) · [PDF](friction-memory-two-moment-stability/guide.zh.pdf)
+- **The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling** · [中文导读](randomized-scheduling-near-consistency/guide.zh.md) · [PDF](randomized-scheduling-near-consistency/guide.zh.pdf)

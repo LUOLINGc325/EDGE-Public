@@ -17,6 +17,7 @@
 - [Exact one-use private information of the dephrasure channel](../../../../papers/dephrasure-private-information-geometry/)
 - [Exact reconstruction and quantum repair of flagged subsystem channels](../../../../papers/correlated-erasure-degradability-repair/)
 - [Extremal visibility of logical Pauli operators under product measurements](../../../../papers/stabilizer-logical-pauli-visibility/)
+- [Finite-copy Gaussian metrology: exact rank-one optimization, complete gain criteria and collective-block costs](../../../../papers/mixed-gaussian-finite-copy/)
 - [High-order parity gaps and crossover radii for noisy qubit designs](../../../../papers/high-order-parity-gap/)
 - [KCBS 五角环的标量及算子重叠锐界](../../../../papers/kcbs-rank-one-all-dimensions/)
 - [Magnetization projection at every integer stabilizer Rényi order](../../../../papers/integer-order-projection-law/)

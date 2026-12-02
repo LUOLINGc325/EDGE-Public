@@ -12,6 +12,7 @@
 - [Boolean Lautum Information: Exact Boundary Optimization and an Unbounded Separation from Parity](../../../../papers/boolean-lautum-boundary/)
 - [Calibration, observation and control resources for qubit repeater chains](../../../../papers/repeater-fidelity-extremal-partition/) · 交叉 / Cross-listed ([量子信息与物理 / Quantum information and physics](../../../physical-sciences/physics/quantum-physics/))
 - [Critical Risk under Hard Erasure Budgets](../../../../papers/hard-erasure-critical-testing/)
+- [Exact Capacity and Finite Signaling for Peak-Constrained Uniform-Noise Channels](../../../../papers/uniform-noise-convex-cost-capacity/)
 - [Exact Capacity of the Laplace Channel under an Absolute Input Cost](../../../../papers/laplace-absolute-cost-capacity/)
 - [Exact capacity of the quadratic-cost Laplace channel](../../../../papers/laplace-quadratic-cost-capacity/)
 - [Exact erasure resilience with adaptively scheduled feedback](../../../../papers/adaptive-erasure-feedback-law/)

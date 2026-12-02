@@ -5,7 +5,9 @@
 [上级学科 / Parent](../)
 
 - [Clock-tail universality and optimal control of branching restart](../../../../papers/branching-restart-high-rate/)
+- [Exact stationary-noise limits with a fixed complete spectrum](../../../../papers/feedback-noise-spectral-frontier/) · 交叉 / Cross-listed ([控制与动力系统 / Control and dynamical systems](../../../engineering-systems/control-dynamics/))
 - [Information, Kinetics, and Statistical Cost of Net-Cycle Timing](../../../../papers/unicyclic-passage-inverse-geometry/)
+- [Observation channels and graph-dependent resource laws for entropy production](../../../../papers/nonuniform-three-state-entropy-fiber/)
 - [Original cycle affinities bound finite-lag correlation asymmetry](../../../../papers/finite-lag-affinity-correlation-bound/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))
 - [Persistence exponents for ordered families of Brownian and Ornstein–Uhlenbeck walkers](../../../../papers/tasep-real-renyi-persistence/)
 - [Sharp Entropy First-Passage Skewness Bounds for Unicyclic Markov Chains](../../../../papers/unicyclic-entropy-skewness-envelope/)

@@ -660,3 +660,16 @@ The project pages link to the available scientific code, data, or figures.
 - [Snapshot precision, hidden fluctuations and time-average noise in nonreciprocal sensors](nonreciprocal-sensor-resource-region/README.md)
 - [Topology determines thermal observability in calibrated passive RC networks](rc-thermal-observability/README.md)
 - [Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening](stellar-jitter-positive-realization/README.md)
+
+## 近期新增的计算材料 / Additional calculations
+
+- [Effective extremal laws for iid multiselection prophet inequalities](iid-multiselection-prophet-minimax/REPRODUCTION.md)
+- [Exact Capacity and Finite Signaling for Peak-Constrained Uniform-Noise Channels](uniform-noise-convex-cost-capacity/REPRODUCTION.md)
+- [Exact body-centered recovery prefactors and finite Jensen certification for lattice Gaussian and Poisson laws](discrete-gaussian-convolution-boundary/REPRODUCTION.md)
+- [Finite-copy Gaussian metrology: exact rank-one optimization, complete gain criteria and collective-block costs](mixed-gaussian-finite-copy/REPRODUCTION.md)
+- [Fixed modal budgets for negative inertia: attainable bandwidth regions and exact noncommuting resource savings](negative-inertia-bandwidth-region/REPRODUCTION.md)
+- [Observation channels and graph-dependent resource laws for entropy production](nonuniform-three-state-entropy-fiber/REPRODUCTION.md)
+- [Sharp constitutive limits and exact architecture design for passive thermal rectifiers](thermal-library-global-design/REPRODUCTION.md)
+- [Sharp finite-budget power rebound in passive nonreciprocal systems](odd-viscous-obstacle-power/REPRODUCTION.md)
+- [Sharp observation precision for stability decisions in positive friction memory](friction-memory-two-moment-stability/REPRODUCTION.md)
+- [The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling](randomized-scheduling-near-consistency/REPRODUCTION.md)

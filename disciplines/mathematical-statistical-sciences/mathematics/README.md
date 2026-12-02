@@ -16,6 +16,7 @@
 - [Entropy of independent four-letter sums: exact ray classes and unrestricted asymptotics](../../../papers/quaternary-sum-entropy/)
 - [Exact Affinity Tensorization for Fully Interactive Testing under Local Bit Budgets](../../../papers/blackboard-testing-affinity-tensorization/)
 - [Exact binary deletion-ball intersections with a growing alternating middle](../../../papers/periodic-infinite-counterexamples/)
+- [Exact body-centered recovery prefactors and finite Jensen certification for lattice Gaussian and Poisson laws](../../../papers/discrete-gaussian-convolution-boundary/) · 交叉 / Cross-listed ([概率与统计 / Probability and statistics](../probability-statistics/))
 - [Exact capacity of additive two-stage exponential noise](../../../papers/two-stage-exponential-capacity/)
 - [Exact capital for convex-profile e-value mergers](../../../papers/exact-convex-profile-capital/)
 - [Exact cumulative envy is already hard for two agents](../../../papers/complete-fixed-count-classification/)
