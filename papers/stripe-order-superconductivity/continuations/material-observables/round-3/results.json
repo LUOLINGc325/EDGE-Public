@@ -1,0 +1,31 @@
+{
+  "single_bin": {
+    "intrinsic": 0.09999999999999998,
+    "variance": 0.035,
+    "dark": 0.025
+  },
+  "bands": {
+    "K": {
+      "a": 2,
+      "x": 0,
+      "y": 0,
+      "b": 0.5
+    },
+    "F": {
+      "a": 10,
+      "x": 0,
+      "y": 0,
+      "b": 0.5
+    },
+    "dark_if_collapsed": 0,
+    "dark_if_resolved": 0.25,
+    "given_dark_budget": 0.1
+  },
+  "material_numbers": {
+    "relative_diffracting_amplitude_if_equal_transfer": 0.1414213562373095,
+    "nematic_second_moment_floor_from_reported_areas": 0.0405,
+    "reference_q_charge_rlu": 0.235,
+    "ybco_tested_half_q_rlu": 0.1635
+  },
+  "checks": 2428
+}

@@ -675,3 +675,5 @@ The project pages link to the available scientific code, data, or figures.
 - [The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling](randomized-scheduling-near-consistency/REPRODUCTION.md)
 
 - [能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/REPRODUCTION.md)
+
+- [条纹序与超导共存](stripe-order-superconductivity/REPRODUCTION.md)

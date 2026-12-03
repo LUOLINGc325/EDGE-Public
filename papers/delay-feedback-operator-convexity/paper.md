@@ -802,7 +802,7 @@ The companion diagnostic program evaluates the closed form, partial spectra, sca
 
 [BV04] S. Boyd and L. Vandenberghe. Convex Optimization. Cambridge University Press (2004), Section 3.1 (matrix fractional function) and Appendix A.5 (Schur complements). Author-hosted text: https://www.seas.ucla.edu/~vandenbe/cvxbook/bv_cvxbook.pdf .
 
-## Appendix: Chinese undergraduate guide
+## Appendix: Chinese reading guide
 
 ### 中文导读
 

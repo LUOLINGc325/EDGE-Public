@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**544 research entries / 成果条目 · 666 manuscript versions / 论文版本**
+**545 research entries / 成果条目 · 669 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json)
 
@@ -493,6 +493,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | 未知离散度下 Gamma 均值检验的有限样本条件似然 | [阅读](gamma-calibration-unknown-dispersion/paper.zh.md) | — |
 | 未知间距适应前沿与似然重尾分界 | — | [Read](unknown-gap-adaptation-boundary/paper.en.md) |
 | 条件独立信息评分的结构刚性、精确 Shannon 修复预算与二元最小修复 | [阅读](ci-score-quadratic-rigidity/paper.zh.md) | — |
+| 条纹序与超导共存 · [续研 / Follow-up](stripe-order-superconductivity/) | — | [Read](stripe-order-superconductivity/paper.en.md) |
 | 极大无环匹配的最小化：弦图的 NP 完全性与区间图算法 | [阅读](minimum-maximal-acyclic-matching-chordal/paper.zh.md) | — |
 | 标量 LQ 全局学习与自治离散临界步 | — | [Read](scalar-lq-global-learning-bifurcations/paper.en.md) |
 | 模磁化投影态的魔性分辨率定律 | [阅读](modular-magnetization-magic/paper.zh.md) | [Read](modular-magnetization-magic/paper.en.md) |

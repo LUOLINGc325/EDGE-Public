@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "x": 0.12,
+      "T_K": 24,
+      "m_surface_meV": 14.639274895684995
+    },
+    {
+      "x": 0.15,
+      "T_K": 24,
+      "m_surface_meV": 10.857775193967303
+    },
+    {
+      "x": 0.17,
+      "T_K": 24,
+      "m_surface_meV": 7.95434242461833
+    },
+    {
+      "x": 0.18,
+      "T_K": 24,
+      "m_surface_meV": 6.277105781581479
+    }
+  ],
+  "checks": 84,
+  "interval_nu": [
+    0.66,
+    0.82
+  ],
+  "exponent_inputs": {
+    "O2": 0.67169,
+    "O4": 0.74817
+  },
+  "min_width_factor_when_Gamma_at_least_m": 1.4142135623730951,
+  "max_length_factor": 0.7071067811865476,
+  "min_velocity_ratio_for_length_growth": "c2/c1 > sqrt(m2^2+Gamma2^2)/sqrt(m1^2+Gamma1^2)"
+}

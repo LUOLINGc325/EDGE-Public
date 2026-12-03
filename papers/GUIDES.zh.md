@@ -162,3 +162,7 @@
 - **The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling** · [中文导读](randomized-scheduling-near-consistency/guide.zh.md) · [PDF](randomized-scheduling-near-consistency/guide.zh.pdf)
 
 - **能否从超流刚度反推出相干温度？** · [中文导读](superfluid-stiffness-coherence-rank/guide.zh.md) · [PDF](superfluid-stiffness-coherence-rank/guide.zh.pdf)
+
+- **微观候选模型的电荷分离与配对** · [中文导读](stripe-order-superconductivity/guide.zh.md) · [PDF](stripe-order-superconductivity/guide.zh.pdf)
+- **铜氧化物电荷条纹与超导共存的观测判据** · [中文导读](stripe-order-superconductivity/continuations/material-observables/guide.zh.md) · [PDF](stripe-order-superconductivity/continuations/material-observables/guide.zh.pdf)
+- **从电荷散射约束短程电子对凝聚** · [中文导读](stripe-order-superconductivity/continuations/pairing-and-scattering/guide.zh.md) · [PDF](stripe-order-superconductivity/continuations/pairing-and-scattering/guide.zh.pdf)

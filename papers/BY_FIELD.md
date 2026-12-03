@@ -607,6 +607,7 @@
 - [The strain cost of forgetting a finite cloud in planar linear flows](finite-cloud-mixing-cost/)
 - [Unbounded Same-Sign Verdet Enhancement in Three-Phase Ideal Reiterated Laminates](multiphase-verdet-enhancement/)
 - [任意多障碍势流的 Appellian 环量严格凸性与定量误差界](appellian-multibody-convexity/)
+- [条纹序与超导共存](stripe-order-superconductivity/)
 - [能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/)
 - [驻留时间尾部强制的隐藏耗散](hidden-dwell-curvature-dissipation/)
 
@@ -689,6 +690,7 @@
 - [循环 Bell 纠缠交换链的尖锐乘法系数](bell-chain-sharp-parity/)
 - [排序 Schmidt 参考态在 $0&lt;\alpha&lt;1$ 的失效与两种最小置换维数](low-order-failure-and-minimal-permutation-dimension/)
 - [排序 Schmidt 参考态最优性的半阶精确反例](schmidt-reference-renyi-half-counterexample/)
+- [条纹序与超导共存](stripe-order-superconductivity/) · 交叉 / Cross-listed
 - [量子 χ² 的异质张量化与精确区域](quantum-chi2-tensorization-regions/)
 - [量子输运代价的精确多边形逼近](quantum-transport-polygon-exactness/)
 
