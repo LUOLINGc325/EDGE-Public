@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**543 research entries / 成果条目 · 665 manuscript versions / 论文版本**
+**544 research entries / 成果条目 · 666 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json)
 
@@ -516,6 +516,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | 纵向硬预算协方差与低秩异质风险 | — | [Read](hard-budget-covariance-fourth-moment/paper.en.md) |
 | 经验 Wasserstein 重心二阈值猜想的有限反例 | [阅读](wasserstein-barycenter-threshold-two/paper.zh.md) | [Read](wasserstein-barycenter-threshold-two/paper.en.md) |
 | 联合 RR 洗牌的真实隐私上端包络 | — | [Read](shuffle-rr-hamming-extremality/paper.en.md) |
+| 能否从超流刚度反推出相干温度？ | [阅读](superfluid-stiffness-coherence-rank/paper.zh.md) | — |
 | 自删除图寻路的确定性参数界 | [阅读](self-deleting-path-derandomization/paper.zh.md) | [Read](self-deleting-path-derandomization/paper.en.md) |
 | 自适应指数核回归的尖锐同时置信宽度 · Sharp simultaneous confidence widths for adaptive exponential-kernel regression | [阅读](adaptive-exponential-kernel-confidence/paper.zh.md) | [Read](adaptive-exponential-kernel-confidence/paper.en.md) |
 | 色类支配着色按团簇顶点删除数固定参数可解 | [阅读](class-domination-coloring-cluster-deletion/paper.zh.md) | — |

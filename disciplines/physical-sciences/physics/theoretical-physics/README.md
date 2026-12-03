@@ -50,4 +50,5 @@
 - [The strain cost of forgetting a finite cloud in planar linear flows](../../../../papers/finite-cloud-mixing-cost/)
 - [Unbounded Same-Sign Verdet Enhancement in Three-Phase Ideal Reiterated Laminates](../../../../papers/multiphase-verdet-enhancement/)
 - [任意多障碍势流的 Appellian 环量严格凸性与定量误差界](../../../../papers/appellian-multibody-convexity/)
+- [能否从超流刚度反推出相干温度？](../../../../papers/superfluid-stiffness-coherence-rank/)
 - [驻留时间尾部强制的隐藏耗散](../../../../papers/hidden-dwell-curvature-dissipation/)

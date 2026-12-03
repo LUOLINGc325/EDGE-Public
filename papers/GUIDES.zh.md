@@ -160,3 +160,5 @@
 - **Sharp local memory hierarchies in binary POST channels** · [中文导读](binary-post-channel-certificates/continuations/local-memory-hierarchies/guide.zh.md) · [PDF](binary-post-channel-certificates/continuations/local-memory-hierarchies/guide.zh.pdf)
 - **Sharp observation precision for stability decisions in positive friction memory** · [中文导读](friction-memory-two-moment-stability/guide.zh.md) · [PDF](friction-memory-two-moment-stability/guide.zh.pdf)
 - **The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling** · [中文导读](randomized-scheduling-near-consistency/guide.zh.md) · [PDF](randomized-scheduling-near-consistency/guide.zh.pdf)
+
+- **能否从超流刚度反推出相干温度？** · [中文导读](superfluid-stiffness-coherence-rank/guide.zh.md) · [PDF](superfluid-stiffness-coherence-rank/guide.zh.pdf)

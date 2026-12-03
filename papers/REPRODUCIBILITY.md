@@ -673,3 +673,5 @@ The project pages link to the available scientific code, data, or figures.
 - [Sharp finite-budget power rebound in passive nonreciprocal systems](odd-viscous-obstacle-power/REPRODUCTION.md)
 - [Sharp observation precision for stability decisions in positive friction memory](friction-memory-two-moment-stability/REPRODUCTION.md)
 - [The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling](randomized-scheduling-near-consistency/REPRODUCTION.md)
+
+- [能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/REPRODUCTION.md)

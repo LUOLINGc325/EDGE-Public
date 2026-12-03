@@ -291,6 +291,7 @@
 - [Sharp Entropy First-Passage Skewness Bounds for Unicyclic Markov Chains](unicyclic-entropy-skewness-envelope/)
 - [Sharp spectral boundary laws and singular realizability for thermodynamic Markov operators](markov-farey-boundary-rigidity/)
 - [The exact majorization radius of stationary LRU caching](lru-near-uniform-schur-radius/) · 交叉 / Cross-listed
+- [能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/) · 交叉 / Cross-listed
 - [驻留时间尾部强制的隐藏耗散](hidden-dwell-curvature-dissipation/) · 交叉 / Cross-listed
 
 #### 统计校准 / Statistical calibration
@@ -606,6 +607,7 @@
 - [The strain cost of forgetting a finite cloud in planar linear flows](finite-cloud-mixing-cost/)
 - [Unbounded Same-Sign Verdet Enhancement in Three-Phase Ideal Reiterated Laminates](multiphase-verdet-enhancement/)
 - [任意多障碍势流的 Appellian 环量严格凸性与定量误差界](appellian-multibody-convexity/)
+- [能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/)
 - [驻留时间尾部强制的隐藏耗散](hidden-dwell-curvature-dissipation/)
 
 #### 量子信息与物理 / Quantum information and physics
