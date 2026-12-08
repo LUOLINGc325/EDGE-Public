@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "method": "actual execution of code/check_coupled_rational_example.py using exact SymPy rational arithmetic",
+  "stiffness_condition_number": "256",
+  "matrix_floor": "C >= sqrt(K)",
+  "projected_relative_damping": "8/17",
+  "endpoint": "4",
+  "finite_coupling_damper": "1000",
+  "frequency": "7/5",
+  "baseline_real_response": "102135072481/85063842481",
+  "coupled_real_response": "-9304148944852991/78782431469677009",
+  "negative_response_witness_verified": true,
+  "projection_contrast_equality_verified": true,
+  "lean_verification": false,
+  "global_mathematical_audit": false,
+  "independent_review": false
+}

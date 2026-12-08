@@ -1,0 +1,39 @@
+{
+  "symbolic_checks": {
+    "scalar_E_first_derivative": true,
+    "scalar_E_second_derivative": true,
+    "E_removable_value": true,
+    "E_first_epsilon_coefficient": true,
+    "C_removable_value": true,
+    "C_limiting_first_derivative": true,
+    "C_limiting_second_derivative": true,
+    "quadratic_core_laplacian": true,
+    "explicit_raw_noise_constant_33_over_46": true
+  },
+  "symbolic_checks_passed": 9,
+  "gram_diagnostic": {
+    "scope": "80-digit quadrature illustration only; positivity in the theorem is analytic",
+    "annulus_R": [
+      "0.125",
+      "0.875"
+    ],
+    "effective_frequencies": [
+      1
+    ],
+    "basis": [
+      "cos(R)",
+      "sin(R)",
+      "R^2 cos(R)",
+      "R^2 sin(R)"
+    ],
+    "eigenvalues": [
+      "0.000004482597405688218686798577",
+      "0.0002923426205965759273495599",
+      "0.0198333818166260920122407",
+      "0.4763130779931834983476221"
+    ],
+    "condition_number": "106258.2772632588373856035",
+    "inverse_duality_max_residual": "4.216879177e-81"
+  },
+  "proof_status": "finite checks support algebra only; no formalization and no interval-certified numerical lower constant"
+}

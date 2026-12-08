@@ -1,0 +1,28 @@
+{
+  "kind": "exact_symbolic_development_diagnostics",
+  "external_peer_review": false,
+  "formal_mathematical_audit": false,
+  "sympy_version": "1.14.0",
+  "checks": {
+    "first_probe_identity": true,
+    "second_probe_identity": true,
+    "characteristic_polynomial": true,
+    "unknown_amplitude_cancellation": true,
+    "slope_formula": true,
+    "frobenius_difference": true,
+    "positive_branch_discriminant": true,
+    "negative_branch_discriminant": true,
+    "discriminant_leading_coefficient": true,
+    "controllability_+1": true,
+    "pd_response_+1_1/10000": true,
+    "pd_response_+1_1/1000": true,
+    "pd_response_+1_1/100": true,
+    "controllability_-1": true,
+    "pd_response_-1_1/10000": true,
+    "pd_response_-1_1/1000": true,
+    "pd_response_-1_1/100": true
+  },
+  "all_passed": true,
+  "scope": "Exact matrix identities, polynomial identities and six finite positive-definiteness diagnostics; not a substitute for the general proofs or value review.",
+  "paper_sha256": "89f75a697c2bd2fdb19f7d1a933609a0a3f834adbc32c0aec2dbce681d728070"
+}

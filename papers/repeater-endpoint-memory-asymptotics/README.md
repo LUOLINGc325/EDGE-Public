@@ -6,3 +6,7 @@
 
 - [QUALITY_CERTIFICATES.json](reproduction/QUALITY_CERTIFICATES.json)
 - [SCHEDULE_CERTIFICATES.json](reproduction/SCHEDULE_CERTIFICATES.json)
+
+## 续研
+
+- [Endpoint storage and operation accuracy after a reset repeater source](continuations/storage-and-operation-accuracy/README.md) · [中文导读](continuations/storage-and-operation-accuracy/guide.zh.md)

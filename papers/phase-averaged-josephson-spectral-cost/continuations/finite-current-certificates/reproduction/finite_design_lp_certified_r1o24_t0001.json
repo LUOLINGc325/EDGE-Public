@@ -1,0 +1,604 @@
+{
+  "schema": "positive-array-primal-dual-exact-interval-v1",
+  "sigma": "19/20",
+  "t": "1/1000",
+  "r": "1/24",
+  "efficiency_target": "23/25",
+  "degree": 80,
+  "evaluation_count": 4096,
+  "nominal_source_mass": "1",
+  "arm_count": 62,
+  "arms": [
+    {
+      "phase_in_turns": "0",
+      "positive_weight": "195110140198549/8000000000000000"
+    },
+    {
+      "phase_in_turns": "5/256",
+      "positive_weight": "2125941123213653/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "13/512",
+      "positive_weight": "5808209434662999/250000000000000000"
+    },
+    {
+      "phase_in_turns": "25/512",
+      "positive_weight": "2964735732219147/200000000000000000"
+    },
+    {
+      "phase_in_turns": "27/512",
+      "positive_weight": "10962487293365379/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "19/256",
+      "positive_weight": "426159461314143/200000000000000000"
+    },
+    {
+      "phase_in_turns": "39/512",
+      "positive_weight": "925987514675663/40000000000000000"
+    },
+    {
+      "phase_in_turns": "51/512",
+      "positive_weight": "94659939400679/40000000000000000"
+    },
+    {
+      "phase_in_turns": "13/128",
+      "positive_weight": "1153061950821477/50000000000000000"
+    },
+    {
+      "phase_in_turns": "1/8",
+      "positive_weight": "831317486789047/500000000000000000"
+    },
+    {
+      "phase_in_turns": "65/512",
+      "positive_weight": "1189874196171857/50000000000000000"
+    },
+    {
+      "phase_in_turns": "77/512",
+      "positive_weight": "609010659766641/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "39/256",
+      "positive_weight": "2487798955462113/100000000000000000"
+    },
+    {
+      "phase_in_turns": "91/512",
+      "positive_weight": "12072357351688129/500000000000000000"
+    },
+    {
+      "phase_in_turns": "23/128",
+      "positive_weight": "742424423244773/500000000000000000"
+    },
+    {
+      "phase_in_turns": "13/64",
+      "positive_weight": "9460831951597727/500000000000000000"
+    },
+    {
+      "phase_in_turns": "105/512",
+      "positive_weight": "889111589252077/125000000000000000"
+    },
+    {
+      "phase_in_turns": "117/512",
+      "positive_weight": "1381055391189971/200000000000000000"
+    },
+    {
+      "phase_in_turns": "59/256",
+      "positive_weight": "246583226326387/12500000000000000"
+    },
+    {
+      "phase_in_turns": "131/512",
+      "positive_weight": "1356682601838063/125000000000000000"
+    },
+    {
+      "phase_in_turns": "33/128",
+      "positive_weight": "836611472645101/50000000000000000"
+    },
+    {
+      "phase_in_turns": "73/256",
+      "positive_weight": "14355171482263007/500000000000000000"
+    },
+    {
+      "phase_in_turns": "161/512",
+      "positive_weight": "81484764877759/3125000000000000"
+    },
+    {
+      "phase_in_turns": "81/256",
+      "positive_weight": "177975967467617/40000000000000000"
+    },
+    {
+      "phase_in_turns": "177/512",
+      "positive_weight": "172137219075709/8000000000000000"
+    },
+    {
+      "phase_in_turns": "89/256",
+      "positive_weight": "11355109946410799/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "97/256",
+      "positive_weight": "3345877051161803/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "195/512",
+      "positive_weight": "81357785403157/2500000000000000"
+    },
+    {
+      "phase_in_turns": "107/256",
+      "positive_weight": "3229781099461441/125000000000000000"
+    },
+    {
+      "phase_in_turns": "215/512",
+      "positive_weight": "14590257940776563/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "59/128",
+      "positive_weight": "1128109395296143/100000000000000000"
+    },
+    {
+      "phase_in_turns": "237/512",
+      "positive_weight": "908170483412133/25000000000000000"
+    },
+    {
+      "phase_in_turns": "131/256",
+      "positive_weight": "147076847366033/7812500000000000"
+    },
+    {
+      "phase_in_turns": "263/512",
+      "positive_weight": "3233960780711253/100000000000000000"
+    },
+    {
+      "phase_in_turns": "287/512",
+      "positive_weight": "43651856329918411/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "307/512",
+      "positive_weight": "3642588236542449/500000000000000000"
+    },
+    {
+      "phase_in_turns": "77/128",
+      "positive_weight": "7704813153468177/250000000000000000"
+    },
+    {
+      "phase_in_turns": "163/256",
+      "positive_weight": "2262261304282007/100000000000000000"
+    },
+    {
+      "phase_in_turns": "327/512",
+      "positive_weight": "5941183695541419/500000000000000000"
+    },
+    {
+      "phase_in_turns": "343/512",
+      "positive_weight": "22819005873831937/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "43/64",
+      "positive_weight": "4484731657550281/500000000000000000"
+    },
+    {
+      "phase_in_turns": "359/512",
+      "positive_weight": "371733916815079/12500000000000000"
+    },
+    {
+      "phase_in_turns": "373/512",
+      "positive_weight": "2887984792953991/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "187/256",
+      "positive_weight": "25644310212437113/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "97/128",
+      "positive_weight": "10320499539214647/500000000000000000"
+    },
+    {
+      "phase_in_turns": "389/512",
+      "positive_weight": "1375980066558691/200000000000000000"
+    },
+    {
+      "phase_in_turns": "201/256",
+      "positive_weight": "5230012904416461/200000000000000000"
+    },
+    {
+      "phase_in_turns": "207/256",
+      "positive_weight": "39801632576063/250000000000000000"
+    },
+    {
+      "phase_in_turns": "415/512",
+      "positive_weight": "2434281098919163/100000000000000000"
+    },
+    {
+      "phase_in_turns": "427/512",
+      "positive_weight": "4482734317707409/200000000000000000"
+    },
+    {
+      "phase_in_turns": "219/256",
+      "positive_weight": "2094966019055699/125000000000000000"
+    },
+    {
+      "phase_in_turns": "439/512",
+      "positive_weight": "127361651616607/25000000000000000"
+    },
+    {
+      "phase_in_turns": "449/512",
+      "positive_weight": "563583514792571/40000000000000000"
+    },
+    {
+      "phase_in_turns": "451/512",
+      "positive_weight": "8409720837729687/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "113/128",
+      "positive_weight": "586936211262041/500000000000000000"
+    },
+    {
+      "phase_in_turns": "231/256",
+      "positive_weight": "23697472374810517/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "237/256",
+      "positive_weight": "1711800327875089/100000000000000000"
+    },
+    {
+      "phase_in_turns": "475/512",
+      "positive_weight": "7044883922412877/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "243/256",
+      "positive_weight": "2991530529848031/200000000000000000"
+    },
+    {
+      "phase_in_turns": "61/64",
+      "positive_weight": "9685550021101849/1000000000000000000"
+    },
+    {
+      "phase_in_turns": "499/512",
+      "positive_weight": "10628120527154873/500000000000000000"
+    },
+    {
+      "phase_in_turns": "251/256",
+      "positive_weight": "3536640545068869/1000000000000000000"
+    }
+  ],
+  "positive_current_reference": {
+    "lo": "0.0000469334250094019496103003847571098214",
+    "hi": "0.0000469334250094024205767474275609413206"
+  },
+  "all_phase_minimum": {
+    "lo": "-0.0000019387694788558853795604027371341272",
+    "hi": "-0.0000019373893573944946708822619702037621"
+  },
+  "all_phase_maximum": {
+    "lo": "0.0000469334250094019496103003847571098214",
+    "hi": "0.0000469348051308633403189785255240402575"
+  },
+  "all_phase_ratio_margin": {
+    "lo": "0.0000000167898965358625208687799610787820",
+    "hi": "0.0000000181700179972728531488808448354596"
+  },
+  "primal_certified": true,
+  "primal_curvature_upper_bound": {
+    "lo": "0.0046921021177956074903485701632213504647",
+    "hi": "0.0046921021177972205520649761574178401993"
+  },
+  "primal_interpolation_error": {
+    "lo": "0.0000000013801214609192677697506373759089",
+    "hi": "0.0000000013801214609197422310979630989369"
+  },
+  "phase_box_sufficient_radius": {
+    "lo": "0.0000000154023656950994756604866936374814",
+    "hi": "0.0000000154023656950994759472413360342337"
+  },
+  "safe_phase_radius_is_lower_endpoint": true,
+  "safe_phase_radius_positive_current_verified": true,
+  "all_positive_source_optimum_upper_bound": {
+    "lo": "0.0000554448487784141858015784702932441640",
+    "hi": "0.0000555041475250490888338623933910099612"
+  },
+  "dual_mass": "500912835157426519/2000000000000000",
+  "dual_curvature_upper_bound": {
+    "lo": "0.2016023820857107513975322799062938611013",
+    "hi": "0.2016023820861331995205241188457512381571"
+  },
+  "dual_interpolation_error": {
+    "lo": "0.0000000592987465114363819844431857466538",
+    "hi": "0.0000000592987465115606396638433970887726"
+  },
+  "dual": [
+    {
+      "phase_in_turns": "11/256",
+      "nonnegative_weight": "256635015128971/40000000000000"
+    },
+    {
+      "phase_in_turns": "89/2048",
+      "nonnegative_weight": "4640780719166491/1000000000000000"
+    },
+    {
+      "phase_in_turns": "171/2048",
+      "nonnegative_weight": "893600027020831/250000000000000"
+    },
+    {
+      "phase_in_turns": "43/512",
+      "nonnegative_weight": "6625162749793661/1000000000000000"
+    },
+    {
+      "phase_in_turns": "31/256",
+      "nonnegative_weight": "935096366829831/100000000000000"
+    },
+    {
+      "phase_in_turns": "159/1024",
+      "nonnegative_weight": "2858827118222729/500000000000000"
+    },
+    {
+      "phase_in_turns": "319/2048",
+      "nonnegative_weight": "14721252431561207/5000000000000000"
+    },
+    {
+      "phase_in_turns": "377/2048",
+      "nonnegative_weight": "1364622679603863/5000000000000000"
+    },
+    {
+      "phase_in_turns": "3/16",
+      "nonnegative_weight": "7801216843431127/1000000000000000"
+    },
+    {
+      "phase_in_turns": "437/2048",
+      "nonnegative_weight": "13595250741931753/10000000000000000"
+    },
+    {
+      "phase_in_turns": "447/2048",
+      "nonnegative_weight": "3151223372515303/500000000000000"
+    },
+    {
+      "phase_in_turns": "251/1024",
+      "nonnegative_weight": "268336101146489/40000000000000"
+    },
+    {
+      "phase_in_turns": "535/2048",
+      "nonnegative_weight": "3585033793190739/2500000000000000"
+    },
+    {
+      "phase_in_turns": "561/2048",
+      "nonnegative_weight": "1479548494745689/250000000000000"
+    },
+    {
+      "phase_in_turns": "603/2048",
+      "nonnegative_weight": "33018702037923227/10000000000000000"
+    },
+    {
+      "phase_in_turns": "621/2048",
+      "nonnegative_weight": "7568647629976411/2000000000000000"
+    },
+    {
+      "phase_in_turns": "663/2048",
+      "nonnegative_weight": "178196048451257/31250000000000"
+    },
+    {
+      "phase_in_turns": "341/1024",
+      "nonnegative_weight": "2103692623906237/5000000000000000"
+    },
+    {
+      "phase_in_turns": "355/1024",
+      "nonnegative_weight": "5517617689379519/1000000000000000"
+    },
+    {
+      "phase_in_turns": "373/1024",
+      "nonnegative_weight": "5990333954068591/2000000000000000"
+    },
+    {
+      "phase_in_turns": "3/8",
+      "nonnegative_weight": "9981132902088069/2500000000000000"
+    },
+    {
+      "phase_in_turns": "791/2048",
+      "nonnegative_weight": "4674743920821027/10000000000000000"
+    },
+    {
+      "phase_in_turns": "405/1024",
+      "nonnegative_weight": "5386116145035977/1000000000000000"
+    },
+    {
+      "phase_in_turns": "853/2048",
+      "nonnegative_weight": "10500297311935979/2000000000000000"
+    },
+    {
+      "phase_in_turns": "879/2048",
+      "nonnegative_weight": "2802259530129441/2000000000000000"
+    },
+    {
+      "phase_in_turns": "225/512",
+      "nonnegative_weight": "39072542637607457/10000000000000000"
+    },
+    {
+      "phase_in_turns": "921/2048",
+      "nonnegative_weight": "5847114490623193/2500000000000000"
+    },
+    {
+      "phase_in_turns": "475/1024",
+      "nonnegative_weight": "41843513899641/10000000000000"
+    },
+    {
+      "phase_in_turns": "485/1024",
+      "nonnegative_weight": "8709051043608669/5000000000000000"
+    },
+    {
+      "phase_in_turns": "993/2048",
+      "nonnegative_weight": "30039049321662947/10000000000000000"
+    },
+    {
+      "phase_in_turns": "1011/2048",
+      "nonnegative_weight": "23858073209651/8000000000000"
+    },
+    {
+      "phase_in_turns": "1045/2048",
+      "nonnegative_weight": "4988648137543427/1000000000000000"
+    },
+    {
+      "phase_in_turns": "1083/2048",
+      "nonnegative_weight": "4205649589681409/1000000000000000"
+    },
+    {
+      "phase_in_turns": "551/1024",
+      "nonnegative_weight": "999893905065063/500000000000000"
+    },
+    {
+      "phase_in_turns": "1133/2048",
+      "nonnegative_weight": "2567878974688137/500000000000000"
+    },
+    {
+      "phase_in_turns": "293/512",
+      "nonnegative_weight": "2199421854991909/500000000000000"
+    },
+    {
+      "phase_in_turns": "1199/2048",
+      "nonnegative_weight": "123676730024589/40000000000000"
+    },
+    {
+      "phase_in_turns": "609/1024",
+      "nonnegative_weight": "51793565986167/50000000000000"
+    },
+    {
+      "phase_in_turns": "619/1024",
+      "nonnegative_weight": "4976749974598959/1000000000000000"
+    },
+    {
+      "phase_in_turns": "641/1024",
+      "nonnegative_weight": "1480278602931107/250000000000000"
+    },
+    {
+      "phase_in_turns": "83/128",
+      "nonnegative_weight": "1404657011642447/250000000000000"
+    },
+    {
+      "phase_in_turns": "679/1024",
+      "nonnegative_weight": "1868191985776001/1000000000000000"
+    },
+    {
+      "phase_in_turns": "691/1024",
+      "nonnegative_weight": "1148991010137539/250000000000000"
+    },
+    {
+      "phase_in_turns": "175/256",
+      "nonnegative_weight": "5312844191245999/5000000000000000"
+    },
+    {
+      "phase_in_turns": "1423/2048",
+      "nonnegative_weight": "7634230323479967/2500000000000000"
+    },
+    {
+      "phase_in_turns": "723/1024",
+      "nonnegative_weight": "540587622344721/125000000000000"
+    },
+    {
+      "phase_in_turns": "743/1024",
+      "nonnegative_weight": "975886645288321/250000000000000"
+    },
+    {
+      "phase_in_turns": "751/1024",
+      "nonnegative_weight": "32067444161113863/10000000000000000"
+    },
+    {
+      "phase_in_turns": "387/512",
+      "nonnegative_weight": "1729497249733167/250000000000000"
+    },
+    {
+      "phase_in_turns": "801/1024",
+      "nonnegative_weight": "10110278073099197/2000000000000000"
+    },
+    {
+      "phase_in_turns": "1611/2048",
+      "nonnegative_weight": "1285999295824221/500000000000000"
+    },
+    {
+      "phase_in_turns": "13/16",
+      "nonnegative_weight": "5539038510213629/1000000000000000"
+    },
+    {
+      "phase_in_turns": "1671/2048",
+      "nonnegative_weight": "2499054603050311/1000000000000000"
+    },
+    {
+      "phase_in_turns": "865/1024",
+      "nonnegative_weight": "4174222324863531/1000000000000000"
+    },
+    {
+      "phase_in_turns": "433/512",
+      "nonnegative_weight": "4391885528888859/1000000000000000"
+    },
+    {
+      "phase_in_turns": "225/256",
+      "nonnegative_weight": "383933720380947/200000000000000"
+    },
+    {
+      "phase_in_turns": "1801/2048",
+      "nonnegative_weight": "3687374836752987/500000000000000"
+    },
+    {
+      "phase_in_turns": "469/512",
+      "nonnegative_weight": "2967959140686981/1250000000000000"
+    },
+    {
+      "phase_in_turns": "1877/2048",
+      "nonnegative_weight": "7782603992690239/1000000000000000"
+    },
+    {
+      "phase_in_turns": "1959/2048",
+      "nonnegative_weight": "8341654354030179/2500000000000000"
+    },
+    {
+      "phase_in_turns": "245/256",
+      "nonnegative_weight": "1537422260215293/200000000000000"
+    }
+  ],
+  "full_fourier_tails": {
+    "output": {
+      "lo": "0.0000000000000000002354832235214019153538",
+      "hi": "0.0000000000000000002354832235214019153542"
+    },
+    "slope": {
+      "lo": "0.0000000000000000194829559888274862718509",
+      "hi": "0.0000000000000000194829559888274862718737"
+    },
+    "curvature": {
+      "lo": "0.0000000000000016130617164059941964706379",
+      "hi": "0.0000000000000016130617164059941964725122"
+    }
+  },
+  "claims": {
+    "fixed_common_transparency": true,
+    "fixed_total_positive_energy": true,
+    "primal_finite_positive_array": true,
+    "dual_covers_arbitrary_source_measures": true,
+    "all_phases_and_full_harmonic_tail": true,
+    "floating_point_in_asserted_inequalities": false,
+    "directed_integer_interval": true,
+    "global_optimum_exactly_found": false,
+    "quantized_integer_channel_hardware": false,
+    "switching_current": false
+  },
+  "fixed_array_robust_time_phase_box": {
+    "time_lower": "999/1000000",
+    "time_upper": "1001/1000000",
+    "independent_static_phase_radius_radians": "1/200000000",
+    "source_curvature_uniform_upper_bound": {
+      "lo": "0.0046932182074400995857773609495439864481",
+      "hi": "0.0046932182074417232655862512000046863079"
+    },
+    "kernel_slope_uniform_upper_bound": {
+      "lo": "1.0464972753428422583036371317644304594774",
+      "hi": "1.0464972753428422779148410521199109086923"
+    },
+    "uniform_response_change_bound": {
+      "lo": "0.0000000099257045841543108772955466083660",
+      "hi": "0.0000000099257045841559346551604564606043"
+    },
+    "all_phase_ratio_margin": {
+      "lo": "0.0000000064506209273667556029878189323191",
+      "hi": "0.0000000078307423887787793183646504517451"
+    },
+    "positive_current_reference_lower_bound": {
+      "lo": "0.0000469234993048177936756452243006492171",
+      "hi": "0.0000469234993048182662658701320143329546"
+    },
+    "entire_time_phase_rectangle_certified": true,
+    "experimentally_measured_time_interval": false
+  }
+}

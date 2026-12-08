@@ -677,3 +677,17 @@ The project pages link to the available scientific code, data, or figures.
 - [能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/REPRODUCTION.md)
 
 - [条纹序与超导共存](stripe-order-superconductivity/REPRODUCTION.md)
+
+- [Causal comparison and critical information in quantum erasure simulation](correlated-erasure-postprocessing/REPRODUCTION.md)
+- [Near-unit dynamical activity under strictly cooling single-spin Ising dynamics](glauber-activity-counterexample/continuations/strictly-cooling-activity/REPRODUCTION.md)
+- [Harmonic, inductive and finite-device resource frontiers for Josephson diodes](josephson-diode-resource-frontier/continuations/harmonic-and-inductive-limits/REPRODUCTION.md)
+- [Calibration, internal stability, and resource limits in Josephson arrays](josephson-array-stable-envelope/continuations/calibration-and-noise/REPRODUCTION.md)
+- [Multiport thermometry of calibrated RC networks: passive obstructions and a sharp sensor–tuner frontier](rc-thermal-observability/continuations/multiport-thermometry/REPRODUCTION.md)
+- [Negative effective inertia with coupled viscous damping: sharp extinction boundaries, frequency envelopes, and the complete bandwidth region](negative-inertia-bandwidth-region/continuations/coupled-damping/REPRODUCTION.md)
+- [Sharp spectral-atom recovery and the cost of inferring boundary memory](optical-atom-matsubara-minimax/REPRODUCTION.md)
+- [Finite useful-current certificates and phase-control limits for positive Josephson arrays](phase-averaged-josephson-spectral-cost/continuations/finite-current-certificates/REPRODUCTION.md)
+- [Complete chemical-probe data and the limits of kinetic inference](probe-convexification-kinetic-realizability/REPRODUCTION.md)
+- [Calibrated hidden dynamics and resource-limited tipping](slew-limited-fold-tipping/REPRODUCTION.md)
+- [What stationary data can determine in thermodynamic networks](thermodynamic-probe-realizability/REPRODUCTION.md)
+- [未知强度噪声探针的精确实验复杂度与线性网络识别](two-probe-network-functional-ranges/REPRODUCTION.md)
+- [Curvature and noise in nonlinear wave-optics lens certification](wave-lens-finite-track-nonuniqueness/REPRODUCTION.md)

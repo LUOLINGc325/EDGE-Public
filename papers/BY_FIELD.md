@@ -266,9 +266,11 @@
 - [Sharp moment–Love regions for Newtonian fluid bodies](newtonian-moment-love-feasible-region/) · 交叉 / Cross-listed
 - [Sharp observation costs for randomly missed reaction events](blackout-laplace-sensor-boundary/)
 - [Sharp observation precision for stability decisions in positive friction memory](friction-memory-two-moment-stability/) · 交叉 / Cross-listed
+- [Sharp spectral-atom recovery and the cost of inferring boundary memory](optical-atom-matsubara-minimax/)
 - [Spectral Counts and Learning in Heterogeneously Discounted Scalar Linear–Quadratic Models](heterogeneous-discount-lq-spectral-count/)
 - [Stress-scan tomography of diffusion in complex-fluid tube flow](taylor-dispersion-tensor-identifiability/) · 交叉 / Cross-listed
 - [Third-Order Identification and Sharp Statistical Scales for Noisy Hawkes DAGs](dag-hawkes-noise-calibration/)
+- [未知强度噪声探针的精确实验复杂度与线性网络识别](two-probe-network-functional-ranges/)
 
 #### 多重检验 / Multiple testing
 
@@ -564,7 +566,9 @@
 - [Arbitrarily degenerate slow modes admit robust damping enhancement](degenerate-modes-robust-damping/) · 交叉 / Cross-listed
 - [Calibrated Josephson inverse response: finite-channel recovery and the singular precision cost of endpoint thermometry](josephson-inductance-identifiability/)
 - [Conservative drag spectra and growth limits in multicomponent self-gravitating discs](multiphase-drag-gravitational-spectrum/)
+- [Continuous-material magnetohydrostatic ground states: transverse structure, resolution, and diffusion-created available energy](mhd-finite-species-layer-classification/)
 - [Critical center layers and uniform temporal crossover in Carreau pipe dispersion](carreau-critical-dispersion/)
+- [Curvature and noise in nonlinear wave-optics lens certification](wave-lens-finite-track-nonuniqueness/)
 - [Distribution uncertainty in polydisperse dust settling](dust-settling-size-edge/)
 - [Driving rank and self-stress control stability in adaptive flow networks](adaptive-flow-rank-rigidity/) · 交叉 / Cross-listed
 - [Stellarator Exact Quasisymmetry, Rotational Rigidity, and Toroidal Equilibria](stellarator-exact-quasisymmetry-rigidity/)
@@ -576,6 +580,7 @@
 - [Finite positive-mass lenses with identical wave-optics magnitudes and different phases](finite-mass-lens-phase-ambiguity/)
 - [Finite relaxation data and the boundedness of frictional instability thresholds](friction-moment-stiffness-boundary/)
 - [Finite-resolution stability and exact information limits for radiative moment prediction](radiative-rankone-closure-illposedness/)
+- [Finite-wavelength resonance and optical crossover in smooth Einstein black-hole exteriors](shadow-lyapunov-joint-region/)
 - [Fixed modal budgets for negative inertia: attainable bandwidth regions and exact noncommuting resource savings](negative-inertia-bandwidth-region/)
 - [Fixed-Resource Limits of Phase-Engineered Josephson Diode Arrays](josephson-diode-resource-frontier/)
 - [Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening](stellar-jitter-positive-realization/)
@@ -618,6 +623,7 @@
 - [A global Wigner–Husimi comparison and sharp energy thresholds for negativity certification](wigner-husimi-sharp-inequality/)
 - [Blind first-count calibration with singular quantum jump maps](first-passage-ray-channel-threshold/)
 - [Calibration, observation and control resources for qubit repeater chains](repeater-fidelity-extremal-partition/)
+- [Causal comparison and critical information in quantum erasure simulation](correlated-erasure-postprocessing/)
 - [Clock-scale crossover for high-fidelity quantum repeater chains](quantum-repeater-clock-crossover/)
 - [Coherence ordering in quantum repeater chains with stored endpoints](repeater-retained-endpoint-laplace/)
 - [Correlated sources in heralded entanglement swapping: exact limits and indistinguishable record statistics](heralded-chain-correlation-frontier/)
@@ -641,6 +647,7 @@
 - [Policy-uniform memory thresholds and raw-quality exponents in unencoded quantum repeater chains](repeater-memory-quality-separation/)
 - [Product-kernel geometry and finite entanglement horizons in qubit repeater chains](qubit-product-kernel-horizon/)
 - [Purification of Fixed-Marginal Quantum Tests: Counterexamples and Sharp Resource Laws](conditional-entropy-purification-obstruction/)
+- [Record-limited distillation in rare phase sources: finite-experiment frontiers and fidelity staircases](repeater-timing-label-compression/)
 - [Reflection symmetry and sharp entanglement lifetimes in forward-reverse quantum switches](reverse-order-switch-eb/)
 - [Replication instability of quantum states over time](coherent-erasure-temporal-amplification/)
 - [Resource and quality frontiers for endpoint memories in quantum repeater chains](repeater-endpoint-memory-asymptotics/)
@@ -703,12 +710,14 @@
 
 [学科目录 / Field directory](../disciplines/physical-sciences/chemistry/theoretical-chemistry/)
 
+- [Complete chemical-probe data and the limits of kinetic inference](probe-convexification-kinetic-realizability/)
 - [Finite-resource response of reversible covalent switches](covalent-switch-finite-resource-response/) · 交叉 / Cross-listed
 - [Fixed chemical drives under kinetic modulation](chemical-probe-realizability-gap/)
 - [Geometry of jointly attainable chemical steady states](chemical-probe-attainability-gap/)
 - [Graph topology and log-convex kinetic steady-state spaces](kinetic-steady-state-cactus/)
 - [Stationary Chemical Design under Finite Kinetic Resources](crn-probe-realizability-gap/)
 - [Thermodynamic completeness and retention limits of one-species chemical memories](thermodynamic-drift-noise-lattice/)
+- [What stationary data can determine in thermodynamic networks](thermodynamic-probe-realizability/)
 - [When periodic kinetic control enlarges stationary design: a graph classification and a quadratic resource law](fixed-affinity-attainability-topology/)
 
 ## 经济与金融科学 / Economics and finance
@@ -774,6 +783,7 @@
 - [Arbitrarily degenerate slow modes admit robust damping enhancement](degenerate-modes-robust-damping/)
 - [Binary diffusion design and an unbounded wave–stationary threshold gap](ternary-diffusion-wave-gap/)
 - [Blind first-count calibration with singular quantum jump maps](first-passage-ray-channel-threshold/) · 交叉 / Cross-listed
+- [Calibrated hidden dynamics and resource-limited tipping](slew-limited-fold-tipping/)
 - [Conservative drag spectra and growth limits in multicomponent self-gravitating discs](multiphase-drag-gravitational-spectrum/) · 交叉 / Cross-listed
 - [Driving rank and self-stress control stability in adaptive flow networks](adaptive-flow-rank-rigidity/)
 - [Exact Geometry and Uniform Recovery of Congestion Monotonicity on AC Lines](ac-line-congestion-geometry/)

@@ -7,6 +7,7 @@
 - [Arbitrarily degenerate slow modes admit robust damping enhancement](../../../papers/degenerate-modes-robust-damping/)
 - [Binary diffusion design and an unbounded wave–stationary threshold gap](../../../papers/ternary-diffusion-wave-gap/)
 - [Blind first-count calibration with singular quantum jump maps](../../../papers/first-passage-ray-channel-threshold/) · 交叉 / Cross-listed ([量子信息与物理 / Quantum information and physics](../../physical-sciences/physics/quantum-physics/))
+- [Calibrated hidden dynamics and resource-limited tipping](../../../papers/slew-limited-fold-tipping/)
 - [Conservative drag spectra and growth limits in multicomponent self-gravitating discs](../../../papers/multiphase-drag-gravitational-spectrum/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../physical-sciences/physics/theoretical-physics/))
 - [Driving rank and self-stress control stability in adaptive flow networks](../../../papers/adaptive-flow-rank-rigidity/)
 - [Exact Geometry and Uniform Recovery of Congestion Monotonicity on AC Lines](../../../papers/ac-line-congestion-geometry/)

@@ -1,0 +1,101 @@
+{
+  "status": "PASS_FINITE_EXACT_ARITHMETIC",
+  "arithmetic": "Python standard-library fractions.Fraction",
+  "monte_carlo_used": false,
+  "assertions": 13132,
+  "groups": {
+    "optimal_precision_total": 30,
+    "optimal_precision_variance": 30,
+    "other_allocations_not_better": 90,
+    "integer_counts_within_budget": 27,
+    "integer_counts_positive": 27,
+    "integer_counts_lower_bound": 27,
+    "integer_allocation_variance": 81,
+    "integer_half_budget_bound": 57,
+    "weighted_cost_exact": 30,
+    "weighted_variance_exact": 30,
+    "gaussian_kl_constant": 7,
+    "pinsker_tv_constant_squared": 7,
+    "absolute_loss_constant": 28,
+    "squared_loss_constant": 28,
+    "overlap_tv_identity": 225,
+    "finite_two_point_loss_p1": 6075,
+    "finite_two_point_loss_p2": 6075,
+    "truncation_sd_power": 28,
+    "truncation_variance_power": 28,
+    "loss_exponent_bookkeeping": 10,
+    "fixed_moment_atom_margin": 1,
+    "bernoulli_constant_risk": 189,
+    "negative_control_signed_norm_rejected": 1,
+    "negative_control_uniform_not_optimal": 1
+  },
+  "loss_exponent_examples": [
+    {
+      "c": "1/4",
+      "loss_power": 1,
+      "log_risk_power": "-1/2"
+    },
+    {
+      "c": "1/4",
+      "loss_power": 2,
+      "log_risk_power": "-1"
+    },
+    {
+      "c": "1/2",
+      "loss_power": 1,
+      "log_risk_power": "-1"
+    },
+    {
+      "c": "1/2",
+      "loss_power": 2,
+      "log_risk_power": "-2"
+    },
+    {
+      "c": "1",
+      "loss_power": 1,
+      "log_risk_power": "-2"
+    },
+    {
+      "c": "1",
+      "loss_power": 2,
+      "log_risk_power": "-4"
+    },
+    {
+      "c": "3/2",
+      "loss_power": 1,
+      "log_risk_power": "-3"
+    },
+    {
+      "c": "3/2",
+      "loss_power": 2,
+      "log_risk_power": "-6"
+    },
+    {
+      "c": "2",
+      "loss_power": 1,
+      "log_risk_power": "-4"
+    },
+    {
+      "c": "2",
+      "loss_power": 2,
+      "log_risk_power": "-8"
+    }
+  ],
+  "coverage": [
+    "Finite rational allocation and integer-rounding cases",
+    "Weighted precision identities with perfect-square prices",
+    "KL, Pinsker and two-point numerical constants",
+    "Three-point probability-law two-point risk inequalities",
+    "Logarithmic truncation power bookkeeping",
+    "Fixed-moment atom positivity margin using pi > 3",
+    "Classical Bernoulli constant-risk identity",
+    "Two negative controls"
+  ],
+  "not_verified_by_this_script": [
+    "The analytic Stieltjes or outer-function constructions",
+    "Universal mathematical correctness or research value",
+    "Any actual instrument's Gaussian noise assumptions",
+    "Lean formal verification"
+  ],
+  "report_sha256": "5aa1bb490b9febfa40b1d9eb93acd03da44235dfafb15e94355c004bcfca8003"
+}

@@ -8,3 +8,7 @@
 - [math_beta_certificate.json](reproduction/math_beta_certificate.json)
 - [math_mixed_certificate.json](reproduction/math_mixed_certificate.json)
 - [math_mixed_certificate_input.json](reproduction/math_mixed_certificate_input.json)
+
+## 续研
+
+- [Maximum Josephson current at fixed conductance: exact efficiency frontiers and transition laws](continuations/conductance-and-tail-certificates/README.md) · [中文导读](continuations/conductance-and-tail-certificates/guide.zh.md)

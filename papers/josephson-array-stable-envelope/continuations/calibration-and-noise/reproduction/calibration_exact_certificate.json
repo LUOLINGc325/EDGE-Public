@@ -1,0 +1,67 @@
+{
+  "schema": "josephson-calibration-rational-certificate-v1",
+  "parameters": {
+    "S_over_theta": 20,
+    "PhiBar_M_over_theta": 1,
+    "nu": "1/20",
+    "delta": "1/20",
+    "q": 20
+  },
+  "contract": "Every static independent offset vector in [-epsilon,epsilon]^L must have forward peak >= M and reverse peak <= delta*M.",
+  "rho_exponential_strict_lower": {
+    "numerator": "1599",
+    "denominator": "500",
+    "display_decimal": 3.198
+  },
+  "alias_sum_upper": {
+    "numerator": "311188963836508853244017488282902516467425251874287998667980194091796875000000000000000000000000000000000000",
+    "denominator": "18093196698478333108392470416122166872806935983406154887134791692315527054293027194377665887524288553062778872242401",
+    "display_decimal": 1.719922515752456e-08
+  },
+  "midpoint_sum_upper": {
+    "numerator": "728245511769597777430663240690195256319316219999178103957791993469200134277343750000000000000000000000000000000000000000",
+    "denominator": "142540589243750603907356701008756082300131144180760876778615321422918738819990789695452021484117590159449256362499006957516736001",
+    "display_decimal": 5.109039576960541e-09
+  },
+  "kappa_strict_lower": {
+    "numerator": "605331435934244328122672698950211885474654945065823965629477937739791272815354790324683966175224959232231874334653289798632071369",
+    "denominator": "907076477005685661228633551873902341909925462968478306773006590873119247036305025334694682171657391923767995034084589729651956370",
+    "display_decimal": 0.6673433291231188
+  },
+  "sin_epsilon_strict_upper": {
+    "numerator": "463428961998180497648806114013822318652064867272204247973140359480400085449218750000000000000000000000000000000000000000",
+    "denominator": "605331435934244328122672698950211885474654945065823965629477937739791272815354790324683966175224959232231874334653289798632071369",
+    "display_decimal": 7.655788787558055e-10
+  },
+  "epsilon_radians_strict_upper": {
+    "numerator": "463428961998180497648806114013822318652064867272204247973140359480400085449218750000000000000000000000000000000000000000",
+    "denominator": "605331435470815366124492201301405771460832626413759098357273689766650913334954704875465216175224959232231874334653289798632071369",
+    "display_decimal": 7.655788793419165e-10
+  },
+  "epsilon_radians_readable_strict_upper": "0.0000000007656",
+  "uncertainty_radius_pi_times_2_minus_b_bits_necessary": 32,
+  "32_bits_sufficient_claimed": false,
+  "retained_parent_minimum_modules": 1005815,
+  "retained_parent_minimum_junctions": 2011630,
+  "decisive_arithmetic": "Python fractions.Fraction",
+  "checked_assertions": 16,
+  "checks": [
+    "A(10.27)<19/20",
+    "A(11)>19/20",
+    "thermal gap interval nonempty below cap",
+    "J0 alternating lower sum positive",
+    "J0 omitted terms decrease",
+    "J1 positive on (0,jlo] from two-term bound",
+    "t>1",
+    "exp(rho)>3.198",
+    "positive q-grid peak margin",
+    "nonnegative alias bound",
+    "kappa strictly positive",
+    "sin-radius bound in (0,1)",
+    "angle strictly below 7.656e-10 radians",
+    "31 uncertainty bits insufficient",
+    "parent integer count at least 1005815",
+    "exact parent rational ceiling"
+  ],
+  "scope": "Finite inequalities only; the all-design continuum theorem uses the written Fourier/erosion proof. No stochastic noise, switching lifetime, or hardware control energy is inferred."
+}

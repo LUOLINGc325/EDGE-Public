@@ -9,3 +9,7 @@
 ## 续研 / Follow-up manuscripts
 
 - **The sharp two-step activity bound for Glauber annealing on regular graphs** · [English manuscript](continuations/sharp-two-step-activity/paper.en.md) · [Lean 验证范围 / Lean verification scope](continuations/sharp-two-step-activity/formalization/README.md)
+
+## 续研
+
+- [Near-unit dynamical activity under strictly cooling single-spin Ising dynamics](continuations/strictly-cooling-activity/README.md) · [中文导读](continuations/strictly-cooling-activity/guide.zh.md)

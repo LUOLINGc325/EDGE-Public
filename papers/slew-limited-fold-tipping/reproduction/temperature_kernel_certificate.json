@@ -1,0 +1,72 @@
+{
+  "certificate_type": "exact integer fixed-point interval arithmetic with explicit analytic remainders",
+  "proof_scope": "literal published fit and explicitly stated new cascade; no empirical validation",
+  "precision_decimal_places": 42,
+  "pi_interval": {
+    "lo": "785398163397448309615660845819875721049291/250000000000000000000000000000000000000000",
+    "hi": "49087385212340519350978802863742232565581/15625000000000000000000000000000000000000",
+    "decimal_display": [
+      3.141592653589793,
+      3.141592653589793
+    ]
+  },
+  "negative_mass_upper": "33547073150629687602951547364035947466281/250000000000000000000000000000000000000000",
+  "negative_mass_upper_decimal_display": 0.13418829260251874,
+  "negative_mass_target": "27/200",
+  "normalized_total_mass": "1, proved by symbolic formula in manuscript",
+  "integration_cutoff_years": 10000,
+  "sign_partition_width_years": 5,
+  "sign_partition_counts": {
+    "positive": 1232,
+    "negative": 695,
+    "ambiguous": 73
+  },
+  "absolute_tail_bound": {
+    "lo": "180392037892980050411907114550359861/1000000000000000000000000000000000000000000",
+    "hi": "45098009473245012602976778637590017/250000000000000000000000000000000000000000",
+    "decimal_display": [
+      1.8039203789298006e-07,
+      1.8039203789298006e-07
+    ]
+  },
+  "forcing_knots_years": [
+    0,
+    20,
+    1541,
+    1561,
+    1685,
+    1705,
+    2100,
+    2120
+  ],
+  "forcing_values": [
+    "0",
+    "169/100",
+    "169/100",
+    "0",
+    "0",
+    "169/100",
+    "169/100",
+    "0"
+  ],
+  "forcing_M": "169/100",
+  "forcing_R": "169/2000",
+  "forcing_full_dose_C_year": "82641/25",
+  "time_window_years": [
+    1970,
+    2030
+  ],
+  "sample_count": 601,
+  "mesh_years": "1/10",
+  "global_output_lipschitz_bound": "338/3125",
+  "certified_warming_window_lower": "43745488397509000730484027624217562185919/25000000000000000000000000000000000000000",
+  "certified_warming_window_lower_decimal_display": 1.74981953590036,
+  "warming_target": "87/50",
+  "certified_unit_DC_kernel_L1_perturbation_radius": "1/200",
+  "perturbed_negative_mass_bound": "7/50",
+  "perturbed_window_lower": "43534238397509000730484027624217562185919/25000000000000000000000000000000000000000",
+  "global_temperature_lower": "33-(169/100)*(7/50)=163817/5000>819/25",
+  "float_used_in_proof": false,
+  "lean_kernel_verified": false,
+  "all_assertions_passed": true
+}

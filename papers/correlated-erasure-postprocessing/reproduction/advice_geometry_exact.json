@@ -1,0 +1,62 @@
+{
+  "scope": "exact finite primal-dual certificate only",
+  "passed": true,
+  "support": "all eight subsets of a three-element set",
+  "p": [
+    "1/100",
+    "47/100",
+    "1/100",
+    "1/100",
+    "1/100",
+    "1/100",
+    "47/100",
+    "1/100"
+  ],
+  "strict_comparable_edges_checked": 19,
+  "potential": [
+    "0",
+    "46/25",
+    "1",
+    "71/25",
+    "1",
+    "71/25",
+    "2",
+    "96/25"
+  ],
+  "potential_mean": "48/25",
+  "centered_potential": [
+    "-48/25",
+    "-2/25",
+    "-23/25",
+    "23/25",
+    "-23/25",
+    "23/25",
+    "2/25",
+    "48/25"
+  ],
+  "potential_variance": "71/625",
+  "active_flow": {
+    "6->2": "47/284",
+    "6->4": "47/284",
+    "2->0": "6/71",
+    "4->0": "6/71",
+    "7->3": "6/71",
+    "7->5": "6/71",
+    "3->1": "47/284",
+    "5->1": "47/284"
+  },
+  "flow_total": "1",
+  "flow_divergence": [
+    "-12/71",
+    "-47/142",
+    "-23/284",
+    "23/284",
+    "-23/284",
+    "23/284",
+    "47/142",
+    "12/71"
+  ],
+  "mahalanobis_norm_squared": "625/71",
+  "physical_cardinality_variance": "29/100",
+  "asymptotic_theorem_machine_proved": false
+}

@@ -1,0 +1,303 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact SymPy integer/rational/complex",
+  "sympy_version": "1.14.0",
+  "connected_labelled_graphs_checked": 43,
+  "graph_port_combinations_checked": 322,
+  "limit_rank_summary": [
+    {
+      "n": 2,
+      "cumulative_graphs": 1,
+      "cumulative_port_cases": 2
+    },
+    {
+      "n": 3,
+      "cumulative_graphs": 5,
+      "cumulative_port_cases": 18
+    },
+    {
+      "n": 4,
+      "cumulative_graphs": 43,
+      "cumulative_port_cases": 322
+    }
+  ],
+  "finite_positive_frequency_cases": [
+    {
+      "n": 2,
+      "edges": 1,
+      "ports": [
+        0
+      ],
+      "configurations": 1,
+      "rank": 1,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 2,
+      "edges": 1,
+      "ports": [
+        0,
+        1
+      ],
+      "configurations": 1,
+      "rank": 1,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 2,
+      "edges": 1,
+      "ports": [
+        0,
+        1
+      ],
+      "configurations": 1,
+      "rank": 1,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 3,
+      "edges": 3,
+      "ports": [
+        0
+      ],
+      "configurations": 3,
+      "rank": 3,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 3,
+      "edges": 3,
+      "ports": [
+        0,
+        1
+      ],
+      "configurations": 1,
+      "rank": 3,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 3,
+      "edges": 3,
+      "ports": [
+        0,
+        1,
+        2
+      ],
+      "configurations": 1,
+      "rank": 3,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 3,
+      "ports": [
+        0
+      ],
+      "configurations": 6,
+      "rank": 3,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 3,
+      "ports": [
+        0,
+        1
+      ],
+      "configurations": 3,
+      "rank": 3,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 3,
+      "ports": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "configurations": 1,
+      "rank": 3,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 4,
+      "ports": [
+        0
+      ],
+      "configurations": 6,
+      "rank": 4,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 4,
+      "ports": [
+        0,
+        1
+      ],
+      "configurations": 3,
+      "rank": 4,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 4,
+      "ports": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "configurations": 1,
+      "rank": 4,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 3,
+      "ports": [
+        0
+      ],
+      "configurations": 6,
+      "rank": 3,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 3,
+      "ports": [
+        0,
+        1
+      ],
+      "configurations": 3,
+      "rank": 3,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 3,
+      "ports": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "configurations": 1,
+      "rank": 3,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 6,
+      "ports": [
+        0
+      ],
+      "configurations": 6,
+      "rank": 6,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 6,
+      "ports": [
+        0,
+        1
+      ],
+      "configurations": 3,
+      "rank": 6,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 4,
+      "edges": 6,
+      "ports": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "configurations": 1,
+      "rank": 6,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 5,
+      "edges": 6,
+      "ports": [
+        0
+      ],
+      "configurations": 10,
+      "rank": 6,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 5,
+      "edges": 6,
+      "ports": [
+        0,
+        1
+      ],
+      "configurations": 6,
+      "rank": 6,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    },
+    {
+      "n": 5,
+      "edges": 6,
+      "ports": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "configurations": 1,
+      "rank": 6,
+      "frequency": "1/101",
+      "exact_reconstruction": true
+    }
+  ],
+  "uniform_blind_direction": {
+    "complete_graph_vertices": 4,
+    "untuned_unmeasured_vertices": [
+      2,
+      3
+    ],
+    "bath_direction": [
+      "0",
+      "5/24",
+      "-5/6",
+      "-1/36",
+      "1/60",
+      "7/4"
+    ],
+    "symbolic_all_frequency_identity": true,
+    "independent_of_other_capacitances": true
+  },
+  "port_loading_congruence_exact_check": true,
+  "scope": "Finite verification supports but does not replace the general proofs. No Lean execution.",
+  "elapsed_seconds": 6.409
+}

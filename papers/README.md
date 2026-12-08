@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**545 research entries / 成果条目 · 669 manuscript versions / 论文版本**
+**555 research entries / 成果条目 · 689 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json)
 
@@ -35,23 +35,28 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Blind first-count calibration with singular quantum jump maps · [正文 / Manuscript](first-passage-ray-channel-threshold/paper.md) | — | — |
 | Boolean Lautum Information: Exact Boundary Optimization and an Unbounded Separation from Parity · [正文 / Manuscript](boolean-lautum-boundary/paper.md) | — | — |
 | Boundary information for matroids · [正文 / Manuscript](matroid-boundary-information/paper.md) | — | — |
+| Calibrated hidden dynamics and resource-limited tipping | — | [Read](slew-limited-fold-tipping/paper.en.md) |
 | Calibrated Josephson inverse response: finite-channel recovery and the singular precision cost of endpoint thermometry · [正文 / Manuscript](josephson-inductance-identifiability/paper.md) | — | — |
 | Calibration and computational limits of Gaussian source irreversibility · [正文 / Manuscript](gaussian-filter-irreversibility-frontier/paper.md) | — | — |
 | Calibration architecture and sharp recovery limits in Poisson mixtures · [正文 / Manuscript](telegraph-fast-switching-information-frontier/paper.md) | — | — |
 | Calibration, observation and control resources for qubit repeater chains · [正文 / Manuscript](repeater-fidelity-extremal-partition/paper.md) | — | — |
 | Capacity and temporal order in finite-advice online conversion · [正文 / Manuscript](ocs-finite-advice-precision/paper.md) | — | — |
+| Causal comparison and critical information in quantum erasure simulation | — | [Read](correlated-erasure-postprocessing/paper.en.md) |
 | Cell distance and splitting at local minima of fixed-weight Gaussian mixtures · [正文 / Manuscript](gmm-no-unassociated-centers/paper.md) | — | — |
 | Clock-scale crossover for high-fidelity quantum repeater chains · [正文 / Manuscript](quantum-repeater-clock-crossover/paper.md) | — | — |
 | Clock-tail universality and optimal control of branching restart · [正文 / Manuscript](branching-restart-high-rate/paper.md) | — | — |
 | Coherence ordering in quantum repeater chains with stored endpoints · [正文 / Manuscript](repeater-retained-endpoint-laplace/paper.md) | — | — |
 | Collision acquisition under prescribed marginals: spectral laws and adaptive reuse · [正文 / Manuscript](conditional-functional-sampling-frontier/paper.md) | — | — |
+| Complete chemical-probe data and the limits of kinetic inference | — | [Read](probe-convexification-kinetic-realizability/paper.en.md) |
 | Computing the additive discrepancy between flat and nested coherent risk · [正文 / Manuscript](coherent-risk-binary-tower-rigidity/paper.md) | — | — |
 | Conservative drag spectra and growth limits in multicomponent self-gravitating discs · [正文 / Manuscript](multiphase-drag-gravitational-spectrum/paper.md) | — | — |
+| Continuous-material magnetohydrostatic ground states: transverse structure, resolution, and diffusion-created available energy | — | [Read](mhd-finite-species-layer-classification/paper.en.md) |
 | Correlated sources in heralded entanglement swapping: exact limits and indistinguishable record statistics · [正文 / Manuscript](heralded-chain-correlation-frontier/paper.md) | — | — |
 | Critical center layers and uniform temporal crossover in Carreau pipe dispersion · [正文 / Manuscript](carreau-critical-dispersion/paper.md) | — | — |
 | Critical Gabor phase retrieval: exact range, sharp conditioning, and programmable recoverable subspaces · [正文 / Manuscript](gabor-density-category-transition/paper.md) | — | — |
 | Critical Risk under Hard Erasure Budgets | — | [Read](hard-erasure-critical-testing/paper.en.md) |
 | Cumulative envy is weakly NP-complete with two and three identical agents | — | [Read](two-three-agent-complexity/paper.en.md) |
+| Curvature and noise in nonlinear wave-optics lens certification | — | [Read](wave-lens-finite-track-nonuniqueness/paper.en.md) |
 | Distribution uncertainty in polydisperse dust settling · [正文 / Manuscript](dust-settling-size-edge/paper.md) | — | — |
 | Driving rank and self-stress control stability in adaptive flow networks · [正文 / Manuscript](adaptive-flow-rank-rigidity/paper.md) | — | — |
 | Effective error certificates for Sibuya quantum resetting | — | [Read](sibuya-reset-error-certificates/paper.en.md) |
@@ -123,17 +128,18 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Finite-sample resolution and calibration resources for adaptive robust confidence intervals · [正文 / Manuscript](calibrated-gaussian-arci-sharp-phase/paper.md) | — | — |
 | Finite-Scenario Obstructions and Exact Certificates for Robust DC Power-Flow Feasibility · [正文 / Manuscript](dc-robust-feasibility-scenario-obstruction/paper.md) | — | — |
 | Finite-size nonmonotone submodular correlation gaps | — | [Read](finite-cardinality-profile/paper.en.md) |
+| Finite-wavelength resonance and optical crossover in smooth Einstein black-hole exteriors | — | [Read](shadow-lyapunov-joint-region/paper.en.md) |
 | Fixed Block Perception Budgets | — | [Read](block-fdiv-perception-frontier/paper.en.md) |
 | Fixed chemical drives under kinetic modulation · [正文 / Manuscript](chemical-probe-realizability-gap/paper.md) | — | — |
-| Fixed modal budgets for negative inertia: attainable bandwidth regions and exact noncommuting resource savings · [正文 / Manuscript](negative-inertia-bandwidth-region/paper.md) | — | — |
-| Fixed-Resource Limits of Phase-Engineered Josephson Diode Arrays · [正文 / Manuscript](josephson-diode-resource-frontier/paper.md) | — | — |
+| Fixed modal budgets for negative inertia: attainable bandwidth regions and exact noncommuting resource savings · [正文 / Manuscript](negative-inertia-bandwidth-region/paper.md) · [续研 / Follow-up](negative-inertia-bandwidth-region/) | — | — |
+| Fixed-Resource Limits of Phase-Engineered Josephson Diode Arrays · [正文 / Manuscript](josephson-diode-resource-frontier/paper.md) · [续研 / Follow-up](josephson-diode-resource-frontier/) | — | — |
 | Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening · [正文 / Manuscript](stellar-jitter-positive-realization/paper.md) | — | — |
 | Fractional neural kernels: radial spectral laws, threshold interference, and inverse limits · [正文 / Manuscript](fractional-neural-threshold-spectral-transition/paper.md) | — | — |
 | Full-support unbounded service times with a quantitative feedback capacity gap · [正文 / Manuscript](unbounded-queue-feedback-separation/paper.md) | — | — |
 | Gaffke 统计量留一系数的尖锐下界 | [阅读](gaffke-delta-sharp-bound/paper.zh.md) | [Read](gaffke-delta-sharp-bound/paper.en.md) |
 | Gaussian Forecast Queries and the Statistical Cost of Limited Observation · [正文 / Manuscript](gaussian-forecast-query-depth/paper.md) | — | — |
 | Gaussian mixing recovery under response-dependent repeat measurements · [正文 / Manuscript](gaussian-mixture-finite-design-minimax/paper.md) | — | — |
-| Gaussian scale calibration with finite affine-sign and offset budgets · [正文 / Manuscript](gaussian-affine-sign-identifiability/paper.md) | — | — |
+| Gaussian scale calibration with finite affine-sign and offset budgets · [正文 / Manuscript](gaussian-affine-sign-identifiability/paper.md) · [续研 / Follow-up](gaussian-affine-sign-identifiability/) | — | — |
 | Geometry of jointly attainable chemical steady states · [正文 / Manuscript](chemical-probe-attainability-gap/paper.md) | — | — |
 | Glauber 退火中过量活动度的桥结构机制 | [阅读](glauber-annealing-activity-counterexample/paper.zh.md) | [Read](glauber-annealing-activity-counterexample/paper.en.md) |
 | Global allocation in sparse two-sided matching · [正文 / Manuscript](two-sided-flexibility-optimal-allocation/paper.md) | — | — |
@@ -203,7 +209,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Pauli–Lindblad 误差缓解的奇偶判据与开销渐近 · [续研 / Follow-up](pauli-lindblad-pec-parity/) | [阅读](pauli-lindblad-pec-parity/paper.zh.md) | [Read](pauli-lindblad-pec-parity/paper.en.md) |
 | Persistence exponents for ordered families of Brownian and Ornstein–Uhlenbeck walkers · [正文 / Manuscript](tasep-real-renyi-persistence/paper.md) | — | — |
 | Persistent memory is required to observe schedule-induced indivisibility · [正文 / Manuscript](renewal-resetting-divisibility-frontier/paper.md) | — | — |
-| Physical resource and fabrication-tolerance limits for phase-averaged Josephson rectification · [正文 / Manuscript](phase-averaged-josephson-spectral-cost/paper.md) | — | — |
+| Physical resource and fabrication-tolerance limits for phase-averaged Josephson rectification · [正文 / Manuscript](phase-averaged-josephson-spectral-cost/paper.md) · [续研 / Follow-up](phase-averaged-josephson-spectral-cost/) | — | — |
 | Pointwise minimax rates for sampled birth–death trees under vanishing intervention contrast · [正文 / Manuscript](controlled-birth-death-inverse-design/paper.md) | — | — |
 | Policy-uniform memory thresholds and raw-quality exponents in unencoded quantum repeater chains · [正文 / Manuscript](repeater-memory-quality-separation/paper.md) | — | — |
 | Positive Robin resolvents and certified synthesis for delayed feedback · [正文 / Manuscript](delay-feedback-operator-convexity/paper.md) | — | — |
@@ -220,11 +226,12 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Rare categorical boundary crossings and certified compound-p calibration · [正文 / Manuscript](compound-p-global-null-extremes/paper.md) | — | — |
 | Rare-information guessing: uniform rank laws and optimal message geometry · [正文 / Manuscript](bec-greedy-prefix-instability/paper.md) | — | — |
 | Reciprocal Haar spanning trees for arbitrary spectra | — | [Read](haar-mst-spectral-profile/paper.en.md) |
+| Record-limited distillation in rare phase sources: finite-experiment frontiers and fidelity staircases | — | [Read](repeater-timing-label-compression/paper.en.md) |
 | Reflection symmetry and sharp entanglement lifetimes in forward-reverse quantum switches · [正文 / Manuscript](reverse-order-switch-eb/paper.md) | — | — |
 | Relaxation constraints on entropy skewness in reversible-gated diffusion · [正文 / Manuscript](reversible-gate-entropy-skewness/paper.md) | — | — |
 | Reliability Boundaries and Sharp Constants for Identification over Noisy Permutation Channels · [正文 / Manuscript](noisy-permutation-identification-rank-law/paper.md) | — | — |
 | Replication instability of quantum states over time · [正文 / Manuscript](coherent-erasure-temporal-amplification/paper.md) | — | — |
-| Resource and quality frontiers for endpoint memories in quantum repeater chains · [正文 / Manuscript](repeater-endpoint-memory-asymptotics/paper.md) | — | — |
+| Resource and quality frontiers for endpoint memories in quantum repeater chains · [正文 / Manuscript](repeater-endpoint-memory-asymptotics/paper.md) · [续研 / Follow-up](repeater-endpoint-memory-asymptotics/) | — | — |
 | Rigidity and stability of optimal quantum polygon approximations | — | [Read](minimizer-rigidity-stability/paper.en.md) |
 | Risk Budgets under Scenario Mixing: Exact Tail Profiles and Finite-Spectrum Complexity · [正文 / Manuscript](finite-cvar-three-value-complexity/paper.md) | — | — |
 | Robust certification hardness for complete four-XOR with near-quadratic equal-weight candidates · [正文 / Manuscript](pure-four-xor-spectral-certification/paper.md) | — | — |
@@ -244,10 +251,10 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Sharp constellation size for stretched-exponential accuracy on the amplitude-constrained Gaussian channel · [正文 / Manuscript](awgn-constellation-cardinality-frontier/paper.md) | — | — |
 | Sharp constitutive limits and exact architecture design for passive thermal rectifiers · [正文 / Manuscript](thermal-library-global-design/paper.md) | — | — |
 | Sharp contamination and inference frontiers for the optimal sub-Gaussian variance proxy | — | [Read](optimal-proxy-tail-envelope-minimax/paper.en.md) |
-| Sharp coupling-budget boundary and rigidity in fully stable Josephson arrays · [正文 / Manuscript](josephson-array-stable-envelope/paper.md) | — | — |
+| Sharp coupling-budget boundary and rigidity in fully stable Josephson arrays · [正文 / Manuscript](josephson-array-stable-envelope/paper.md) · [续研 / Follow-up](josephson-array-stable-envelope/) | — | — |
 | Sharp deficiency and the size of least-favourable restrictions for Poisson signals · [正文 / Manuscript](poisson-background-experiment-transition/paper.md) | — | — |
 | Sharp demand-shape and information boundaries in random-capacity inventory control | — | [Read](discount-replenishment-full-capacity/paper.en.md) |
-| Sharp energy costs for nearly ideal Josephson diodes with arbitrary transparency mixtures · [正文 / Manuscript](josephson-harmonic-frontier/paper.md) | — | — |
+| Sharp energy costs for nearly ideal Josephson diodes with arbitrary transparency mixtures · [正文 / Manuscript](josephson-harmonic-frontier/paper.md) · [续研 / Follow-up](josephson-harmonic-frontier/) | — | — |
 | Sharp Entropy First-Passage Skewness Bounds for Unicyclic Markov Chains · [正文 / Manuscript](unicyclic-entropy-skewness-envelope/paper.md) | — | — |
 | Sharp exact-calibration costs, similar tests, and compensation budgets for finite composite hypotheses · [正文 / Manuscript](finite-null-support-growth-candidate/paper.md) | — | — |
 | Sharp FDR envelopes for weighted conformal BH in rare-weight limits · [正文 / Manuscript](weighted-conformal-critical-joint-limit/paper.md) | — | — |
@@ -276,6 +283,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Sharp resource laws for ancilla-assisted detector calibration | — | [Read](detector-calibration-ancilla-gap/paper.en.md) |
 | Sharp spectral boundary laws and singular realizability for thermodynamic Markov operators · [正文 / Manuscript](markov-farey-boundary-rigidity/paper.md) | — | — |
 | Sharp Spectral Dissipation and Unstable Thermodynamic Identification · [正文 / Manuscript](abelian-two-layer-reversible-sampling/paper.md) | — | — |
+| Sharp spectral-atom recovery and the cost of inferring boundary memory | — | [Read](optical-atom-matsubara-minimax/paper.en.md) |
 | Sharp tail-budget costs of near-maximal electrostatic Vlasov growth · [正文 / Manuscript](vlasov-tail-budget-growth/paper.md) | — | — |
 | Sharp two-moment envelopes for fast neutrino flavor growth · [正文 / Manuscript](neutrino-two-moment-growth-frontier/paper.md) | — | — |
 | Sharp Universal Moment Costs for Common-Population Order Constraints · [正文 / Manuscript](arbitrary-rank-order-envelope/paper.md) | — | — |
@@ -332,7 +340,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Three Items with Additive Externalities: Oriented Obstructions and Binary Existence | — | [Read](three-item-obstructions-and-binary-existence/paper.en.md) |
 | Three Laplace samples generically identify a quantum no-jump generator | — | [Read](first-count-tomography/paper.en.md) |
 | Three Projective Measurements Witness an Exclusion Advantage for Every Pure Entangled State | [阅读](pure-entanglement-three-measurement-exclusion/paper.zh.md) | [Read](pure-entanglement-three-measurement-exclusion/paper.en.md) |
-| Topology determines thermal observability in calibrated passive RC networks · [正文 / Manuscript](rc-thermal-observability/paper.md) | — | — |
+| Topology determines thermal observability in calibrated passive RC networks · [正文 / Manuscript](rc-thermal-observability/paper.md) · [续研 / Follow-up](rc-thermal-observability/) | — | — |
 | Transfer of monotone iid inequalities to finite exchangeability · [正文 / Manuscript](extendible-two-look-markov-frontier/paper.md) | — | — |
 | Transient learning at a common reward threshold in finite-state Markov decision processes | — | [Read](finite-worst-models-transient-learning/paper.en.md) |
 | Truthful reports break the optimal report-independent envy-ratio barrier | — | [Read](envy-ratio-truthful-report-separation/paper.en.md) |
@@ -346,6 +354,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Universal finite removal of negative-order common-information excess · [正文 / Manuscript](dsbs-negative-renyi-frontier/paper.md) | — | — |
 | Upper Clique Transversal on simultaneous interval representations | — | [Read](upper-clique-transversal-simultaneous-xp/paper.en.md) |
 | Weighting makes unique-cover preassignment hard on interval graphs | — | [Read](weighted-interval-inapproximability/paper.en.md) |
+| What stationary data can determine in thermodynamic networks | — | [Read](thermodynamic-probe-realizability/paper.en.md) |
 | When Is LookAhead Globally Optimal? An Exact Boundary for Affine Age Costs | — | [Read](lookahead-full-information-boundary/paper.en.md) |
 | When periodic kinetic control enlarges stationary design: a graph classification and a quadratic resource law · [正文 / Manuscript](fixed-affinity-attainability-topology/paper.md) | — | — |
 | When pinching makes a Schur channel mixed unitary | [阅读](ppt-squared-toroidal-mixing/paper.zh.md) | [Read](ppt-squared-toroidal-mixing/paper.en.md) |
@@ -453,7 +462,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | 完全边消除二分图上的最小填边是 NP 完全的 | [阅读](minimum-fill-in-perfect-elimination-bipartite/paper.zh.md) | — |
 | 完工反馈队列路由与双临界极小极大 | — | [Read](queue-routing-logarithmic-regret/paper.en.md) |
 | 定时观测下马尔可夫生成元的拓扑刚性 | [阅读](topology-constrained-markov-reconstruction/paper.zh.md) | [Read](topology-constrained-markov-reconstruction/paper.en.md) |
-| 实权最大割的稳定性、单中心度与弥散外围 | [阅读](weighted-maxcut-feedback/paper.zh.md) | — |
+| 实权最大割的稳定性、单中心度与弥散外围 · [续研 / Follow-up](weighted-maxcut-feedback/) | [阅读](weighted-maxcut-feedback/paper.zh.md) | — |
 | 对数凹密度均匀置信带的量化分辨率 | — | [Read](logconcave-band-smooth-minimax/paper.en.md) |
 | 对称严格对数凹目标下的最优重置位置 | [阅读](optimal-resetting-logconcave/paper.zh.md) | [Read](optimal-resetting-logconcave/paper.en.md) |
 | 对称临界共形走廊的严格数值夹界 | [阅读](certified-symmetric-corridor/paper.zh.md) | — |
@@ -489,6 +498,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | 未知分布下在线共形覆盖的精确有限时域极小极大值 | [阅读](online-conformal-minimax-dp/paper.zh.md) | — |
 | 未知分布临界共形预测的精确渐近变分极限 | [阅读](online-conformal-critical-variational-limit/paper.zh.md) | — |
 | 未知尺度非自适应一比特均值估计的尖锐样本复杂度 | [阅读](unknown-scale-onebit-mean-minimax/paper.zh.md) | [Read](unknown-scale-onebit-mean-minimax/paper.en.md) |
+| 未知强度噪声探针的精确实验复杂度与线性网络识别 | [阅读](two-probe-network-functional-ranges/paper.zh.md) | — |
 | 未知污染预算定价的全前缀保证 | [阅读](unknown-budget-robust-pricing/paper.zh.md) | — |
 | 未知离散度下 Gamma 均值检验的有限样本条件似然 | [阅读](gamma-calibration-unknown-dispersion/paper.zh.md) | — |
 | 未知间距适应前沿与似然重尾分界 | — | [Read](unknown-gap-adaptation-boundary/paper.en.md) |

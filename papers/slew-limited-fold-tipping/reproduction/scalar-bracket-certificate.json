@@ -1,0 +1,125 @@
+{
+  "certificate_type": "exact_rational_with_analytic_tail_bounds",
+  "arithmetic": "Python fractions.Fraction; no float used in assertions",
+  "normal_caps": {
+    "M": "2",
+    "R": "1"
+  },
+  "barrier_error": "1/1000",
+  "safe": {
+    "dose": "4",
+    "baseline": "999/1000",
+    "all_admissible_shapes_return": true,
+    "ramp": {
+      "a": 0.999,
+      "degree": 80,
+      "ramp_endpoint": 2.0,
+      "y": {
+        "lower_float_for_display": 3.6035612661403227,
+        "upper_float_for_display": 3.6035612661403573
+      },
+      "dy": {
+        "lower_float_for_display": 0.020136385721664377,
+        "upper_float_for_display": 0.020136385723083405
+      },
+      "y_min": 0.9999999999999827,
+      "dy_min": 0.020136385721664377,
+      "tail_y": 1.730520273995713e-14,
+      "tail_dy": 7.095133123382423e-13
+    }
+  },
+  "unsafe": {
+    "dose": "41/10",
+    "baseline": "1001/1000",
+    "witness": "saturated trapezoid; half plateau 1/40",
+    "strict_escape": true,
+    "ramp": {
+      "a": 1.001,
+      "degree": 80,
+      "ramp_endpoint": 2.0,
+      "y": {
+        "lower_float_for_display": 3.612717025307105,
+        "upper_float_for_display": 3.612717025307139
+      },
+      "dy": {
+        "lower_float_for_display": 0.02769080480144706,
+        "upper_float_for_display": 0.02769080480286609
+      },
+      "y_min": 0.9999999999999827,
+      "dy_min": 0.02769080480144706,
+      "tail_y": 1.730520273995713e-14,
+      "tail_dy": 7.095133123382423e-13
+    },
+    "centre_y": {
+      "lower_float_for_display": 3.6122814369756613,
+      "upper_float_for_display": 3.612281436975731
+    },
+    "centre_derivative": {
+      "lower_float_for_display": -0.06253605816162747,
+      "upper_float_for_display": -0.06253605816020802
+    }
+  },
+  "wide_bracket": {
+    "barrier_error": "1/25",
+    "safe": {
+      "dose": "361/100",
+      "baseline": "24/25",
+      "all_admissible_shapes_return": true,
+      "ramp": {
+        "a": 0.96,
+        "degree": 80,
+        "ramp_endpoint": 1.9,
+        "y": {
+          "lower_float_for_display": 3.4222484117785656,
+          "upper_float_for_display": 3.4222484117786003
+        },
+        "dy": {
+          "lower_float_for_display": 0.21656339671756625,
+          "upper_float_for_display": 0.21656339671898525
+        },
+        "y_min": 0.9999999999999827,
+        "dy_min": 0.21656339671756625,
+        "tail_y": 1.730520273995713e-14,
+        "tail_dy": 7.095133123382423e-13
+      }
+    },
+    "unsafe": {
+      "dose": "9/2",
+      "baseline": "26/25",
+      "witness": "saturated trapezoid; half plateau 1/8",
+      "strict_escape": true,
+      "ramp": {
+        "a": 1.04,
+        "degree": 80,
+        "ramp_endpoint": 2.0,
+        "y": {
+          "lower_float_for_display": 3.793484771300116,
+          "upper_float_for_display": 3.7934847713001507
+        },
+        "dy": {
+          "lower_float_for_display": 0.17946682143264955,
+          "upper_float_for_display": 0.17946682143406859
+        },
+        "y_min": 0.9999999999999827,
+        "dy_min": 0.17946682143264955,
+        "tail_y": 1.730520273995713e-14,
+        "tail_dy": 7.095133123382423e-13
+      },
+      "centre_y": {
+        "lower_float_for_display": 3.787446493002799,
+        "upper_float_for_display": 3.7874464930030105
+      },
+      "centre_derivative": {
+        "lower_float_for_display": -0.2759584784216013,
+        "upper_float_for_display": -0.2759584784201888
+      }
+    }
+  },
+  "proof_dependencies": [
+    "complex-path Gronwall and Cauchy coefficient estimate",
+    "Bernstein convex-hull enclosure on the whole ramp",
+    "alternating Taylor remainder on the plateau",
+    "manuscript's all-waveform concentration and first-root theorem"
+  ],
+  "does_not_prove": "The generic fold reduction or Cessi basin bridge; those have separate analytic proofs and parameter certificates."
+}

@@ -5,3 +5,7 @@
 ### Supporting material / 附件
 
 - [finite_certificates.json](reproduction/finite_certificates.json)
+
+## 续研
+
+- [Finite useful-current certificates and phase-control limits for positive Josephson arrays](continuations/finite-current-certificates/README.md) · [中文导读](continuations/finite-current-certificates/guide.zh.md)

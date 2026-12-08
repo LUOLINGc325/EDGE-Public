@@ -19,6 +19,8 @@
 - [Sharp moment–Love regions for Newtonian fluid bodies](../../../../papers/newtonian-moment-love-feasible-region/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))
 - [Sharp observation costs for randomly missed reaction events](../../../../papers/blackout-laplace-sensor-boundary/)
 - [Sharp observation precision for stability decisions in positive friction memory](../../../../papers/friction-memory-two-moment-stability/) · 交叉 / Cross-listed ([控制与动力系统 / Control and dynamical systems](../../../engineering-systems/control-dynamics/))
+- [Sharp spectral-atom recovery and the cost of inferring boundary memory](../../../../papers/optical-atom-matsubara-minimax/)
 - [Spectral Counts and Learning in Heterogeneously Discounted Scalar Linear–Quadratic Models](../../../../papers/heterogeneous-discount-lq-spectral-count/)
 - [Stress-scan tomography of diffusion in complex-fluid tube flow](../../../../papers/taylor-dispersion-tensor-identifiability/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))
 - [Third-Order Identification and Sharp Statistical Scales for Noisy Hawkes DAGs](../../../../papers/dag-hawkes-noise-calibration/)
+- [未知强度噪声探针的精确实验复杂度与线性网络识别](../../../../papers/two-probe-network-functional-ranges/)

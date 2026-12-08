@@ -19,3 +19,7 @@ Written mathematical manuscript.
 ## 中文导读
 
 - [中文导读](guide.zh.md) · [对应论文](paper.md)
+
+## 续研
+
+- [Multiport thermometry of calibrated RC networks: passive obstructions and a sharp sensor–tuner frontier](continuations/multiport-thermometry/README.md) · [中文导读](continuations/multiport-thermometry/guide.zh.md)

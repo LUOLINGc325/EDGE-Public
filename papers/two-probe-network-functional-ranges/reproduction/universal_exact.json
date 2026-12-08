@@ -1,0 +1,225 @@
+{
+  "schema": "finite_exact_diagnostics_v1",
+  "arithmetic": "sympy rational exact",
+  "scope": "rank witnesses and scalar lower-bound instances; not a proof of generality",
+  "checks": 24,
+  "all_passed": true,
+  "records": [
+    {
+      "name": "scalar_2_witness",
+      "n": 2,
+      "probes": 3,
+      "equations": 9,
+      "unknowns": 7,
+      "rank": 6,
+      "nullity": 1
+    },
+    {
+      "name": "scalar_3_witness",
+      "n": 3,
+      "probes": 4,
+      "equations": 24,
+      "unknowns": 13,
+      "rank": 12,
+      "nullity": 1
+    },
+    {
+      "name": "scalar_5_witness",
+      "n": 5,
+      "probes": 6,
+      "equations": 90,
+      "unknowns": 31,
+      "rank": 30,
+      "nullity": 1
+    },
+    {
+      "name": "distinct_4_witness",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "real_chain_4_witness",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "two_equal_real_chains_witness",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "complex_simple_witness",
+      "n": 2,
+      "probes": 3,
+      "equations": 9,
+      "unknowns": 7,
+      "rank": 6,
+      "nullity": 1
+    },
+    {
+      "name": "complex_chain_2_witness",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "repeated_complex_blocks_witness",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "real_complex_mix_witness",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "two_real_one_complex_witness",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "complex_chain_real_mix_witness",
+      "n": 5,
+      "probes": 6,
+      "equations": 90,
+      "unknowns": 31,
+      "rank": 30,
+      "nullity": 1
+    },
+    {
+      "name": "scalar_lower_bound_2",
+      "n": 2,
+      "probes": 2,
+      "equations": 6,
+      "unknowns": 6,
+      "rank": 4,
+      "nullity": 2
+    },
+    {
+      "name": "scalar_lower_bound_3",
+      "n": 3,
+      "probes": 3,
+      "equations": 18,
+      "unknowns": 12,
+      "rank": 9,
+      "nullity": 3
+    },
+    {
+      "name": "scalar_lower_bound_4",
+      "n": 4,
+      "probes": 4,
+      "equations": 40,
+      "unknowns": 20,
+      "rank": 16,
+      "nullity": 4
+    },
+    {
+      "name": "scalar_lower_bound_5",
+      "n": 5,
+      "probes": 5,
+      "equations": 75,
+      "unknowns": 30,
+      "rank": 25,
+      "nullity": 5
+    },
+    {
+      "name": "nonorthogonal_similarity",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "distinct_4_rational_design",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "real_chain_4_rational_design",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "two_equal_real_chains_rational_design",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "complex_chain_2_rational_design",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "repeated_complex_blocks_rational_design",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "real_complex_mix_rational_design",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    },
+    {
+      "name": "two_real_one_complex_rational_design",
+      "n": 4,
+      "probes": 5,
+      "equations": 50,
+      "unknowns": 21,
+      "rank": 20,
+      "nullity": 1
+    }
+  ]
+}
