@@ -1,0 +1,28 @@
+{
+  "general_derivative_identity": "verified exactly",
+  "imaginary_axis_decomposition": "verified exactly",
+  "rational_law_derivatives": "verified exactly",
+  "negative_G_second_derivative": "-3363011/25721250",
+  "negative_two_point_Jensen_gap": "-1977590591/302742654926880",
+  "imaginary_axis_C0": "-113/32768",
+  "imaginary_axis_C1": "49599/32768",
+  "network_quartic_explicit_coefficients": [
+    "-g + r + 422692/28375",
+    "-40669*g/56750 + 422692*r/28375 + 4120473/1418750",
+    "-5781*g/22700 + 4120473*r/1418750 + 12478829/5675000",
+    "12478829*r/5675000"
+  ],
+  "network_positive_springs": [
+    "417/50",
+    "31/100",
+    "146/25"
+  ],
+  "network_determinant": "265507/5000",
+  "gaussian_smoothing_delta": "1/1000000",
+  "relative_interval_strict_inclusion": "verified using 1-delta <= exp(-delta), exp(delta) <= (1-delta)^(-1)",
+  "corner_distance_ratios": [
+    "17249/1356",
+    "678/367"
+  ],
+  "sampling_used_for_universal_claims": false
+}

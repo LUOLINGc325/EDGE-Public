@@ -1,0 +1,1801 @@
+{
+  "scope": "Exact integer checks; no MILP and no general sqrt(n) assertion",
+  "exhaustive_Q4_containing_zero": {
+    "labelled_families": 32768,
+    "connected": 20769,
+    "accepted": 689,
+    "obstructed": 0,
+    "pairs_checked": 38630,
+    "by_order": {
+      "1": 1,
+      "2": 4,
+      "3": 6,
+      "4": 10,
+      "5": 13,
+      "6": 18,
+      "7": 31,
+      "8": 36,
+      "9": 55,
+      "10": 78,
+      "11": 107,
+      "12": 140,
+      "13": 123,
+      "14": 55,
+      "15": 11,
+      "16": 1
+    }
+  },
+  "L_d_checks": [
+    {
+      "d": 1,
+      "n": 2,
+      "classes": 1,
+      "squares": 0
+    },
+    {
+      "d": 2,
+      "n": 4,
+      "classes": 2,
+      "squares": 1
+    },
+    {
+      "d": 3,
+      "n": 7,
+      "classes": 3,
+      "squares": 3
+    },
+    {
+      "d": 4,
+      "n": 11,
+      "classes": 4,
+      "squares": 6
+    },
+    {
+      "d": 5,
+      "n": 16,
+      "classes": 5,
+      "squares": 10
+    },
+    {
+      "d": 6,
+      "n": 22,
+      "classes": 6,
+      "squares": 15
+    },
+    {
+      "d": 7,
+      "n": 29,
+      "classes": 7,
+      "squares": 21
+    },
+    {
+      "d": 8,
+      "n": 37,
+      "classes": 8,
+      "squares": 28
+    },
+    {
+      "d": 9,
+      "n": 46,
+      "classes": 9,
+      "squares": 36
+    },
+    {
+      "d": 10,
+      "n": 56,
+      "classes": 10,
+      "squares": 45
+    },
+    {
+      "d": 11,
+      "n": 67,
+      "classes": 11,
+      "squares": 55
+    },
+    {
+      "d": 12,
+      "n": 79,
+      "classes": 12,
+      "squares": 66
+    },
+    {
+      "d": 13,
+      "n": 92,
+      "classes": 13,
+      "squares": 78
+    },
+    {
+      "d": 14,
+      "n": 106,
+      "classes": 14,
+      "squares": 91
+    },
+    {
+      "d": 15,
+      "n": 121,
+      "classes": 15,
+      "squares": 105
+    },
+    {
+      "d": 16,
+      "n": 137,
+      "classes": 16,
+      "squares": 120
+    }
+  ],
+  "extremizers_every_n_2_to_100": [
+    {
+      "n": 2,
+      "D": 1,
+      "a": 0,
+      "b": 1,
+      "classes": 1,
+      "pairs_checked": 1
+    },
+    {
+      "n": 3,
+      "D": 2,
+      "a": 1,
+      "b": 1,
+      "classes": 2,
+      "pairs_checked": 3
+    },
+    {
+      "n": 4,
+      "D": 2,
+      "a": 1,
+      "b": 1,
+      "classes": 3,
+      "pairs_checked": 6
+    },
+    {
+      "n": 5,
+      "D": 3,
+      "a": 1,
+      "b": 2,
+      "classes": 3,
+      "pairs_checked": 10
+    },
+    {
+      "n": 6,
+      "D": 3,
+      "a": 1,
+      "b": 2,
+      "classes": 4,
+      "pairs_checked": 15
+    },
+    {
+      "n": 7,
+      "D": 4,
+      "a": 2,
+      "b": 2,
+      "classes": 4,
+      "pairs_checked": 21
+    },
+    {
+      "n": 8,
+      "D": 4,
+      "a": 2,
+      "b": 2,
+      "classes": 5,
+      "pairs_checked": 28
+    },
+    {
+      "n": 9,
+      "D": 4,
+      "a": 2,
+      "b": 2,
+      "classes": 6,
+      "pairs_checked": 36
+    },
+    {
+      "n": 10,
+      "D": 5,
+      "a": 2,
+      "b": 3,
+      "classes": 5,
+      "pairs_checked": 45
+    },
+    {
+      "n": 11,
+      "D": 5,
+      "a": 2,
+      "b": 3,
+      "classes": 6,
+      "pairs_checked": 55
+    },
+    {
+      "n": 12,
+      "D": 5,
+      "a": 2,
+      "b": 3,
+      "classes": 7,
+      "pairs_checked": 66
+    },
+    {
+      "n": 13,
+      "D": 6,
+      "a": 3,
+      "b": 3,
+      "classes": 6,
+      "pairs_checked": 78
+    },
+    {
+      "n": 14,
+      "D": 6,
+      "a": 3,
+      "b": 3,
+      "classes": 7,
+      "pairs_checked": 91
+    },
+    {
+      "n": 15,
+      "D": 6,
+      "a": 3,
+      "b": 3,
+      "classes": 8,
+      "pairs_checked": 105
+    },
+    {
+      "n": 16,
+      "D": 6,
+      "a": 3,
+      "b": 3,
+      "classes": 9,
+      "pairs_checked": 120
+    },
+    {
+      "n": 17,
+      "D": 7,
+      "a": 3,
+      "b": 4,
+      "classes": 7,
+      "pairs_checked": 136
+    },
+    {
+      "n": 18,
+      "D": 7,
+      "a": 3,
+      "b": 4,
+      "classes": 8,
+      "pairs_checked": 153
+    },
+    {
+      "n": 19,
+      "D": 7,
+      "a": 3,
+      "b": 4,
+      "classes": 9,
+      "pairs_checked": 171
+    },
+    {
+      "n": 20,
+      "D": 7,
+      "a": 3,
+      "b": 4,
+      "classes": 10,
+      "pairs_checked": 190
+    },
+    {
+      "n": 21,
+      "D": 8,
+      "a": 4,
+      "b": 4,
+      "classes": 8,
+      "pairs_checked": 210
+    },
+    {
+      "n": 22,
+      "D": 8,
+      "a": 4,
+      "b": 4,
+      "classes": 9,
+      "pairs_checked": 231
+    },
+    {
+      "n": 23,
+      "D": 8,
+      "a": 4,
+      "b": 4,
+      "classes": 10,
+      "pairs_checked": 253
+    },
+    {
+      "n": 24,
+      "D": 8,
+      "a": 4,
+      "b": 4,
+      "classes": 11,
+      "pairs_checked": 276
+    },
+    {
+      "n": 25,
+      "D": 8,
+      "a": 4,
+      "b": 4,
+      "classes": 12,
+      "pairs_checked": 300
+    },
+    {
+      "n": 26,
+      "D": 9,
+      "a": 4,
+      "b": 5,
+      "classes": 9,
+      "pairs_checked": 325
+    },
+    {
+      "n": 27,
+      "D": 9,
+      "a": 4,
+      "b": 5,
+      "classes": 10,
+      "pairs_checked": 351
+    },
+    {
+      "n": 28,
+      "D": 9,
+      "a": 4,
+      "b": 5,
+      "classes": 11,
+      "pairs_checked": 378
+    },
+    {
+      "n": 29,
+      "D": 9,
+      "a": 4,
+      "b": 5,
+      "classes": 12,
+      "pairs_checked": 406
+    },
+    {
+      "n": 30,
+      "D": 9,
+      "a": 4,
+      "b": 5,
+      "classes": 13,
+      "pairs_checked": 435
+    },
+    {
+      "n": 31,
+      "D": 10,
+      "a": 5,
+      "b": 5,
+      "classes": 10,
+      "pairs_checked": 465
+    },
+    {
+      "n": 32,
+      "D": 10,
+      "a": 5,
+      "b": 5,
+      "classes": 11,
+      "pairs_checked": 496
+    },
+    {
+      "n": 33,
+      "D": 10,
+      "a": 5,
+      "b": 5,
+      "classes": 12,
+      "pairs_checked": 528
+    },
+    {
+      "n": 34,
+      "D": 10,
+      "a": 5,
+      "b": 5,
+      "classes": 13,
+      "pairs_checked": 561
+    },
+    {
+      "n": 35,
+      "D": 10,
+      "a": 5,
+      "b": 5,
+      "classes": 14,
+      "pairs_checked": 595
+    },
+    {
+      "n": 36,
+      "D": 10,
+      "a": 5,
+      "b": 5,
+      "classes": 15,
+      "pairs_checked": 630
+    },
+    {
+      "n": 37,
+      "D": 11,
+      "a": 5,
+      "b": 6,
+      "classes": 11,
+      "pairs_checked": 666
+    },
+    {
+      "n": 38,
+      "D": 11,
+      "a": 5,
+      "b": 6,
+      "classes": 12,
+      "pairs_checked": 703
+    },
+    {
+      "n": 39,
+      "D": 11,
+      "a": 5,
+      "b": 6,
+      "classes": 13,
+      "pairs_checked": 741
+    },
+    {
+      "n": 40,
+      "D": 11,
+      "a": 5,
+      "b": 6,
+      "classes": 14,
+      "pairs_checked": 780
+    },
+    {
+      "n": 41,
+      "D": 11,
+      "a": 5,
+      "b": 6,
+      "classes": 15,
+      "pairs_checked": 820
+    },
+    {
+      "n": 42,
+      "D": 11,
+      "a": 5,
+      "b": 6,
+      "classes": 16,
+      "pairs_checked": 861
+    },
+    {
+      "n": 43,
+      "D": 12,
+      "a": 6,
+      "b": 6,
+      "classes": 12,
+      "pairs_checked": 903
+    },
+    {
+      "n": 44,
+      "D": 12,
+      "a": 6,
+      "b": 6,
+      "classes": 13,
+      "pairs_checked": 946
+    },
+    {
+      "n": 45,
+      "D": 12,
+      "a": 6,
+      "b": 6,
+      "classes": 14,
+      "pairs_checked": 990
+    },
+    {
+      "n": 46,
+      "D": 12,
+      "a": 6,
+      "b": 6,
+      "classes": 15,
+      "pairs_checked": 1035
+    },
+    {
+      "n": 47,
+      "D": 12,
+      "a": 6,
+      "b": 6,
+      "classes": 16,
+      "pairs_checked": 1081
+    },
+    {
+      "n": 48,
+      "D": 12,
+      "a": 6,
+      "b": 6,
+      "classes": 17,
+      "pairs_checked": 1128
+    },
+    {
+      "n": 49,
+      "D": 12,
+      "a": 6,
+      "b": 6,
+      "classes": 18,
+      "pairs_checked": 1176
+    },
+    {
+      "n": 50,
+      "D": 13,
+      "a": 6,
+      "b": 7,
+      "classes": 13,
+      "pairs_checked": 1225
+    },
+    {
+      "n": 51,
+      "D": 13,
+      "a": 6,
+      "b": 7,
+      "classes": 14,
+      "pairs_checked": 1275
+    },
+    {
+      "n": 52,
+      "D": 13,
+      "a": 6,
+      "b": 7,
+      "classes": 15,
+      "pairs_checked": 1326
+    },
+    {
+      "n": 53,
+      "D": 13,
+      "a": 6,
+      "b": 7,
+      "classes": 16,
+      "pairs_checked": 1378
+    },
+    {
+      "n": 54,
+      "D": 13,
+      "a": 6,
+      "b": 7,
+      "classes": 17,
+      "pairs_checked": 1431
+    },
+    {
+      "n": 55,
+      "D": 13,
+      "a": 6,
+      "b": 7,
+      "classes": 18,
+      "pairs_checked": 1485
+    },
+    {
+      "n": 56,
+      "D": 13,
+      "a": 6,
+      "b": 7,
+      "classes": 19,
+      "pairs_checked": 1540
+    },
+    {
+      "n": 57,
+      "D": 14,
+      "a": 7,
+      "b": 7,
+      "classes": 14,
+      "pairs_checked": 1596
+    },
+    {
+      "n": 58,
+      "D": 14,
+      "a": 7,
+      "b": 7,
+      "classes": 15,
+      "pairs_checked": 1653
+    },
+    {
+      "n": 59,
+      "D": 14,
+      "a": 7,
+      "b": 7,
+      "classes": 16,
+      "pairs_checked": 1711
+    },
+    {
+      "n": 60,
+      "D": 14,
+      "a": 7,
+      "b": 7,
+      "classes": 17,
+      "pairs_checked": 1770
+    },
+    {
+      "n": 61,
+      "D": 14,
+      "a": 7,
+      "b": 7,
+      "classes": 18,
+      "pairs_checked": 1830
+    },
+    {
+      "n": 62,
+      "D": 14,
+      "a": 7,
+      "b": 7,
+      "classes": 19,
+      "pairs_checked": 1891
+    },
+    {
+      "n": 63,
+      "D": 14,
+      "a": 7,
+      "b": 7,
+      "classes": 20,
+      "pairs_checked": 1953
+    },
+    {
+      "n": 64,
+      "D": 14,
+      "a": 7,
+      "b": 7,
+      "classes": 21,
+      "pairs_checked": 2016
+    },
+    {
+      "n": 65,
+      "D": 15,
+      "a": 7,
+      "b": 8,
+      "classes": 15,
+      "pairs_checked": 2080
+    },
+    {
+      "n": 66,
+      "D": 15,
+      "a": 7,
+      "b": 8,
+      "classes": 16,
+      "pairs_checked": 2145
+    },
+    {
+      "n": 67,
+      "D": 15,
+      "a": 7,
+      "b": 8,
+      "classes": 17,
+      "pairs_checked": 2211
+    },
+    {
+      "n": 68,
+      "D": 15,
+      "a": 7,
+      "b": 8,
+      "classes": 18,
+      "pairs_checked": 2278
+    },
+    {
+      "n": 69,
+      "D": 15,
+      "a": 7,
+      "b": 8,
+      "classes": 19,
+      "pairs_checked": 2346
+    },
+    {
+      "n": 70,
+      "D": 15,
+      "a": 7,
+      "b": 8,
+      "classes": 20,
+      "pairs_checked": 2415
+    },
+    {
+      "n": 71,
+      "D": 15,
+      "a": 7,
+      "b": 8,
+      "classes": 21,
+      "pairs_checked": 2485
+    },
+    {
+      "n": 72,
+      "D": 15,
+      "a": 7,
+      "b": 8,
+      "classes": 22,
+      "pairs_checked": 2556
+    },
+    {
+      "n": 73,
+      "D": 16,
+      "a": 8,
+      "b": 8,
+      "classes": 16,
+      "pairs_checked": 2628
+    },
+    {
+      "n": 74,
+      "D": 16,
+      "a": 8,
+      "b": 8,
+      "classes": 17,
+      "pairs_checked": 2701
+    },
+    {
+      "n": 75,
+      "D": 16,
+      "a": 8,
+      "b": 8,
+      "classes": 18,
+      "pairs_checked": 2775
+    },
+    {
+      "n": 76,
+      "D": 16,
+      "a": 8,
+      "b": 8,
+      "classes": 19,
+      "pairs_checked": 2850
+    },
+    {
+      "n": 77,
+      "D": 16,
+      "a": 8,
+      "b": 8,
+      "classes": 20,
+      "pairs_checked": 2926
+    },
+    {
+      "n": 78,
+      "D": 16,
+      "a": 8,
+      "b": 8,
+      "classes": 21,
+      "pairs_checked": 3003
+    },
+    {
+      "n": 79,
+      "D": 16,
+      "a": 8,
+      "b": 8,
+      "classes": 22,
+      "pairs_checked": 3081
+    },
+    {
+      "n": 80,
+      "D": 16,
+      "a": 8,
+      "b": 8,
+      "classes": 23,
+      "pairs_checked": 3160
+    },
+    {
+      "n": 81,
+      "D": 16,
+      "a": 8,
+      "b": 8,
+      "classes": 24,
+      "pairs_checked": 3240
+    },
+    {
+      "n": 82,
+      "D": 17,
+      "a": 8,
+      "b": 9,
+      "classes": 17,
+      "pairs_checked": 3321
+    },
+    {
+      "n": 83,
+      "D": 17,
+      "a": 8,
+      "b": 9,
+      "classes": 18,
+      "pairs_checked": 3403
+    },
+    {
+      "n": 84,
+      "D": 17,
+      "a": 8,
+      "b": 9,
+      "classes": 19,
+      "pairs_checked": 3486
+    },
+    {
+      "n": 85,
+      "D": 17,
+      "a": 8,
+      "b": 9,
+      "classes": 20,
+      "pairs_checked": 3570
+    },
+    {
+      "n": 86,
+      "D": 17,
+      "a": 8,
+      "b": 9,
+      "classes": 21,
+      "pairs_checked": 3655
+    },
+    {
+      "n": 87,
+      "D": 17,
+      "a": 8,
+      "b": 9,
+      "classes": 22,
+      "pairs_checked": 3741
+    },
+    {
+      "n": 88,
+      "D": 17,
+      "a": 8,
+      "b": 9,
+      "classes": 23,
+      "pairs_checked": 3828
+    },
+    {
+      "n": 89,
+      "D": 17,
+      "a": 8,
+      "b": 9,
+      "classes": 24,
+      "pairs_checked": 3916
+    },
+    {
+      "n": 90,
+      "D": 17,
+      "a": 8,
+      "b": 9,
+      "classes": 25,
+      "pairs_checked": 4005
+    },
+    {
+      "n": 91,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 18,
+      "pairs_checked": 4095
+    },
+    {
+      "n": 92,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 19,
+      "pairs_checked": 4186
+    },
+    {
+      "n": 93,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 20,
+      "pairs_checked": 4278
+    },
+    {
+      "n": 94,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 21,
+      "pairs_checked": 4371
+    },
+    {
+      "n": 95,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 22,
+      "pairs_checked": 4465
+    },
+    {
+      "n": 96,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 23,
+      "pairs_checked": 4560
+    },
+    {
+      "n": 97,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 24,
+      "pairs_checked": 4656
+    },
+    {
+      "n": 98,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 25,
+      "pairs_checked": 4753
+    },
+    {
+      "n": 99,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 26,
+      "pairs_checked": 4851
+    },
+    {
+      "n": 100,
+      "D": 18,
+      "a": 9,
+      "b": 9,
+      "classes": 27,
+      "pairs_checked": 4950
+    }
+  ],
+  "literal_small_certificates": [
+    {
+      "order": 3,
+      "original_words": [
+        0,
+        1,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "certificate": {
+        "status": "ACCEPTED",
+        "n": 3,
+        "m": 2,
+        "classes": 2,
+        "root_degree": 2,
+        "squares": 0,
+        "words": [
+          0,
+          1,
+          2
+        ],
+        "sets": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "diameter": 2,
+        "pairs_checked": 3
+      }
+    },
+    {
+      "order": 5,
+      "original_words": [
+        0,
+        1,
+        2,
+        4,
+        6
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "certificate": {
+        "status": "ACCEPTED",
+        "n": 5,
+        "m": 5,
+        "classes": 3,
+        "root_degree": 3,
+        "squares": 1,
+        "words": [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        "sets": [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            5
+          ]
+        ],
+        "diameter": 3,
+        "pairs_checked": 10
+      }
+    },
+    {
+      "order": 7,
+      "original_words": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        12
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "certificate": {
+        "status": "ACCEPTED",
+        "n": 7,
+        "m": 8,
+        "classes": 4,
+        "root_degree": 4,
+        "squares": 2,
+        "words": [
+          0,
+          1,
+          4,
+          5,
+          2,
+          8,
+          10
+        ],
+        "sets": [
+          [
+            0,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            0,
+            2,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            6
+          ],
+          [
+            0,
+            2,
+            4,
+            7
+          ],
+          [
+            0,
+            3,
+            4,
+            7
+          ]
+        ],
+        "diameter": 4,
+        "pairs_checked": 21
+      }
+    },
+    {
+      "order": 10,
+      "original_words": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        12,
+        16,
+        20,
+        28
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "certificate": {
+        "status": "ACCEPTED",
+        "n": 10,
+        "m": 13,
+        "classes": 5,
+        "root_degree": 5,
+        "squares": 4,
+        "words": [
+          0,
+          1,
+          4,
+          5,
+          2,
+          8,
+          10,
+          16,
+          18,
+          26
+        ],
+        "sets": [
+          [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          [
+            0,
+            2,
+            5,
+            6,
+            8
+          ],
+          [
+            1,
+            2,
+            5,
+            6,
+            8
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            8
+          ],
+          [
+            0,
+            2,
+            4,
+            7,
+            8
+          ],
+          [
+            0,
+            3,
+            4,
+            7,
+            8
+          ],
+          [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            9
+          ],
+          [
+            0,
+            3,
+            4,
+            7,
+            9
+          ]
+        ],
+        "diameter": 5,
+        "pairs_checked": 45
+      }
+    },
+    {
+      "order": 13,
+      "original_words": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        16,
+        24,
+        32,
+        40,
+        56
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "certificate": {
+        "status": "ACCEPTED",
+        "n": 13,
+        "m": 18,
+        "classes": 6,
+        "root_degree": 6,
+        "squares": 6,
+        "words": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9,
+          13,
+          2,
+          16,
+          18,
+          32,
+          34,
+          50
+        ],
+        "sets": [
+          [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          [
+            1,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          [
+            0,
+            2,
+            5,
+            6,
+            8,
+            10
+          ],
+          [
+            1,
+            2,
+            5,
+            6,
+            8,
+            10
+          ],
+          [
+            0,
+            2,
+            4,
+            7,
+            8,
+            10
+          ],
+          [
+            1,
+            2,
+            4,
+            7,
+            8,
+            10
+          ],
+          [
+            1,
+            2,
+            5,
+            7,
+            8,
+            10
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            8,
+            10
+          ],
+          [
+            0,
+            2,
+            4,
+            6,
+            9,
+            10
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            9,
+            10
+          ],
+          [
+            0,
+            2,
+            4,
+            6,
+            8,
+            11
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            8,
+            11
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11
+          ]
+        ],
+        "diameter": 6,
+        "pairs_checked": 78
+      }
+    }
+  ],
+  "boundary_cases": {
+    "P4_middle_root": {
+      "status": "OUTSIDE",
+      "reason": "a square class misses the root",
+      "classes": 3,
+      "root_degree": 2
+    },
+    "C6": {
+      "status": "OUTSIDE",
+      "reason": "a square class misses the root",
+      "classes": 6,
+      "root_degree": 2
+    },
+    "K23": {
+      "status": "OBSTRUCTED",
+      "reason": "one square class has two root edges"
+    },
+    "K3": {
+      "status": "OUTSIDE",
+      "reason": "contains a triangle"
+    },
+    "nonisometric_Q4_minus_12_and_1234": {
+      "status": "ACCEPTED",
+      "n": 14,
+      "m": 24,
+      "classes": 4,
+      "root_degree": 4,
+      "squares": 13,
+      "words": [
+        0,
+        1,
+        8,
+        2,
+        3,
+        10,
+        11,
+        4,
+        5,
+        12,
+        13,
+        6,
+        7,
+        14
+      ],
+      "sets": [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          5,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          5,
+          7
+        ]
+      ],
+      "diameter": 4,
+      "pairs_checked": 91,
+      "original_words": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          13
+        ]
+      ],
+      "distinguished_original_words": [
+        7,
+        11
+      ],
+      "pair_graph_distance": 4,
+      "pair_Johnson_distance": 2,
+      "original_word_shortest_path": [
+        7,
+        5,
+        1,
+        9,
+        11
+      ]
+    }
+  }
+}

@@ -4,6 +4,8 @@
 
 [上级学科 / Parent](../)
 
+- [鲁棒稳定性 / Robust stability](robust-stability/)
+
 - [Arbitrarily degenerate slow modes admit robust damping enhancement](../../../papers/degenerate-modes-robust-damping/)
 - [Binary diffusion design and an unbounded wave–stationary threshold gap](../../../papers/ternary-diffusion-wave-gap/)
 - [Blind first-count calibration with singular quantum jump maps](../../../papers/first-passage-ray-channel-threshold/) · 交叉 / Cross-listed ([量子信息与物理 / Quantum information and physics](../../physical-sciences/physics/quantum-physics/))

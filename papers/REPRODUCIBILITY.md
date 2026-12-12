@@ -691,3 +691,6 @@ The project pages link to the available scientific code, data, or figures.
 - [What stationary data can determine in thermodynamic networks](thermodynamic-probe-realizability/REPRODUCTION.md)
 - [未知强度噪声探针的精确实验复杂度与线性网络识别](two-probe-network-functional-ranges/REPRODUCTION.md)
 - [Curvature and noise in nonlinear wave-optics lens certification](wave-lens-finite-track-nonuniqueness/REPRODUCTION.md)
+
+- [Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank](johnson-induced-diameter/reproduction/README.md)
+- [Exact fixed-clock network composition and lossless convexification of dynamical families](rrf-local-budget-composition/reproduction/README.md)

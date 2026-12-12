@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**555 research entries / 成果条目 · 689 manuscript versions / 论文版本**
+**557 research entries / 成果条目 · 691 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json)
 
@@ -83,6 +83,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Exact feedback thresholds and critical scaling in compound-geometric FIFO timing channels · [正文 / Manuscript](block-geometric-finite-feedback/paper.md) | — | — |
 | Exact finite-decision realizations in strictly feasible convex scenario optimization | — | [Read](convex-scenario-finite-decision-realizations/paper.en.md) |
 | Exact finite-power prediction with corrupted smooth feedback | — | [Read](exact-finite-power-plateau/paper.en.md) |
+| Exact fixed-clock network composition and lossless convexification of dynamical families | — | [Read](rrf-local-budget-composition/paper.en.md) |
 | Exact Gamma Capacity and Joint Endpoint Transitions for Low-Cost Signaling · [正文 / Manuscript](logconcave-low-cost-flash-frontier/paper.md) | — | — |
 | Exact Geometry and Uniform Recovery of Congestion Monotonicity on AC Lines | — | [Read](ac-line-congestion-geometry/paper.en.md) |
 | Exact Geometry of Calibrated Confidence Sets | — | [Read](gaussian-evcs-prior-geometry/paper.en.md) |
@@ -194,6 +195,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | Optimal finite preparation for delayed Newton cooling | — | [Read](finite-common-preparation/paper.en.md) |
 | Optimal half guarantees for dynamic matching with NBUE lifetimes | — | [Read](nbue-dynamic-matching-half/paper.en.md) |
 | Optimal identity testing with one hard classifier | — | [Read](original-alphabet-hard-classifier/paper.en.md) |
+| Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank · [正文 / Manuscript](johnson-induced-diameter/paper.md) | — | — |
 | Optimal induction of bounded composite sequential tests on finite trees | [阅读](composite-sequential-test-induction/paper.zh.md) | [Read](composite-sequential-test-induction/paper.en.md) |
 | Optimal passive exceptional points with prescribed complete loss spectra · [正文 / Manuscript](passive-fragmented-ep-response/paper.md) | — | — |
 | Optimal separable gaps for perfect exclusion with a pure two-qubit probe | — | [Read](sharp-qubit-separable-gap/paper.en.md) |

@@ -181,6 +181,12 @@
 
 - [Matrix discrepancy on two-dimensional subspaces and sharp variance-profile bounds](kadison-singer-sharp-constant/)
 
+#### 图论 / Graph theory
+
+[学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/mathematics/graph-theory/)
+
+- [Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank](johnson-induced-diameter/)
+
 ### 概率与统计 / Probability and statistics
 
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/probability-statistics/)
@@ -400,6 +406,7 @@
 - [Helly 圆弧图的最大极小团横截与锐利比例界](upper-clique-transversal-helly-circular-arc/)
 - [Hitting and cover-time robustness separate on bounded-degree graphs](bounded-degree-cover-hitting-separation/)
 - [Optimal half guarantees for dynamic matching with NBUE lifetimes](nbue-dynamic-matching-half/)
+- [Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank](johnson-induced-diameter/) · 交叉 / Cross-listed
 - [Predictive Placement with Additive Portfolio Complexity](uniform-metric-prediction-portfolio/)
 - [Proper hat-guessing saturation of windmills and cone bouquets](all-clique-saturation/)
 - [Robust certification hardness for complete four-XOR with near-quadratic equal-weight candidates](pure-four-xor-spectral-certification/)
@@ -823,6 +830,12 @@
 - [重抽样最大幂分样本似然比的水平反例](subsampled-max-power-lqrt/)
 - [重球周期轨道的最小维数和开集稳定性](heavy-ball-planar-cycle-domain/)
 - [限速谐势阱的精确最省功控制](speed-limited-harmonic-equilibration/)
+
+#### 鲁棒稳定性 / Robust stability
+
+[学科目录 / Field directory](../disciplines/engineering-systems/control-dynamics/robust-stability/)
+
+- [Exact fixed-clock network composition and lossless convexification of dynamical families](rrf-local-budget-composition/)
 
 ### 电气工程 / Electrical engineering
 

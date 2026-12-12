@@ -187,3 +187,6 @@
 - **未知强度噪声探针的精确实验复杂度与线性网络识别** · [中文导读](two-probe-network-functional-ranges/guide.zh.md) · [PDF](two-probe-network-functional-ranges/guide.zh.pdf)
 - **Curvature and noise in nonlinear wave-optics lens certification** · [中文导读](wave-lens-finite-track-nonuniqueness/guide.zh.md) · [PDF](wave-lens-finite-track-nonuniqueness/guide.zh.pdf)
 - **A sharp squared-degree bound for weighted cuts and a fourth-moment inequality for centered vectors** · [中文导读](weighted-maxcut-feedback/continuations/weighted-cuts-and-fourth-moments/guide.zh.md) · [PDF](weighted-maxcut-feedback/continuations/weighted-cuts-and-fourth-moments/guide.zh.pdf)
+
+- **Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank** · [中文导读](johnson-induced-diameter/guide.zh.md)
+- **Exact fixed-clock network composition and lossless convexification of dynamical families** · [中文导读](rrf-local-budget-composition/guide.zh.md)

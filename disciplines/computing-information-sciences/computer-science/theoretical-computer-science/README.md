@@ -9,6 +9,7 @@
 - [Helly 圆弧图的最大极小团横截与锐利比例界](../../../../papers/upper-clique-transversal-helly-circular-arc/)
 - [Hitting and cover-time robustness separate on bounded-degree graphs](../../../../papers/bounded-degree-cover-hitting-separation/)
 - [Optimal half guarantees for dynamic matching with NBUE lifetimes](../../../../papers/nbue-dynamic-matching-half/)
+- [Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank](../../../../papers/johnson-induced-diameter/) · 交叉 / Cross-listed ([图论 / Graph theory](../../../mathematical-statistical-sciences/mathematics/graph-theory/))
 - [Predictive Placement with Additive Portfolio Complexity](../../../../papers/uniform-metric-prediction-portfolio/)
 - [Proper hat-guessing saturation of windmills and cone bouquets](../../../../papers/all-clique-saturation/)
 - [Robust certification hardness for complete four-XOR with near-quadratic equal-weight candidates](../../../../papers/pure-four-xor-spectral-certification/)

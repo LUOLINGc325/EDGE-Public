@@ -1,0 +1,1095 @@
+{
+  "schema": "exact-three-layer-johnson-diagnostics-v1",
+  "arithmetic": "finite sets and integers; no floating-point decisions",
+  "scope": "all partial-injection normal forms for 1<=r,t<=3 and s in {1,2}",
+  "counts": {
+    "models_checked": 3194,
+    "valid_models": 2618,
+    "invalid_models": 576,
+    "classification_assertions": 3194,
+    "resource_assertions": 6388,
+    "distance_formula_assertions": 140444,
+    "minimum_formula_assertions": 36,
+    "pair_minimum_assertions": 392,
+    "diameter_assertions": 18
+  },
+  "cases": [
+    {
+      "r": 1,
+      "s": 1,
+      "t": 1,
+      "models": 4,
+      "valid_models": 3,
+      "ideal_vertices": 4,
+      "minimum_ground": 5,
+      "minimum_rank_coranks": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "jis_diameter": 2
+    },
+    {
+      "r": 1,
+      "s": 1,
+      "t": 2,
+      "models": 9,
+      "valid_models": 7,
+      "ideal_vertices": 6,
+      "minimum_ground": 6,
+      "minimum_rank_coranks": [
+        [
+          3,
+          3
+        ]
+      ],
+      "jis_diameter": 3
+    },
+    {
+      "r": 1,
+      "s": 1,
+      "t": 3,
+      "models": 16,
+      "valid_models": 13,
+      "ideal_vertices": 10,
+      "minimum_ground": 8,
+      "minimum_rank_coranks": [
+        [
+          4,
+          4
+        ]
+      ],
+      "jis_diameter": 4
+    },
+    {
+      "r": 1,
+      "s": 2,
+      "t": 1,
+      "models": 4,
+      "valid_models": 4,
+      "ideal_vertices": 6,
+      "minimum_ground": 6,
+      "minimum_rank_coranks": [
+        [
+          3,
+          3
+        ]
+      ],
+      "jis_diameter": 3
+    },
+    {
+      "r": 1,
+      "s": 2,
+      "t": 2,
+      "models": 9,
+      "valid_models": 9,
+      "ideal_vertices": 8,
+      "minimum_ground": 8,
+      "minimum_rank_coranks": [
+        [
+          4,
+          4
+        ]
+      ],
+      "jis_diameter": 4
+    },
+    {
+      "r": 1,
+      "s": 2,
+      "t": 3,
+      "models": 16,
+      "valid_models": 16,
+      "ideal_vertices": 12,
+      "minimum_ground": 10,
+      "minimum_rank_coranks": [
+        [
+          5,
+          5
+        ]
+      ],
+      "jis_diameter": 5
+    },
+    {
+      "r": 2,
+      "s": 1,
+      "t": 1,
+      "models": 9,
+      "valid_models": 7,
+      "ideal_vertices": 6,
+      "minimum_ground": 6,
+      "minimum_rank_coranks": [
+        [
+          3,
+          3
+        ]
+      ],
+      "jis_diameter": 3
+    },
+    {
+      "r": 2,
+      "s": 1,
+      "t": 2,
+      "models": 49,
+      "valid_models": 33,
+      "ideal_vertices": 8,
+      "minimum_ground": 7,
+      "minimum_rank_coranks": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "jis_diameter": 3
+    },
+    {
+      "r": 2,
+      "s": 1,
+      "t": 3,
+      "models": 169,
+      "valid_models": 115,
+      "ideal_vertices": 12,
+      "minimum_ground": 8,
+      "minimum_rank_coranks": [
+        [
+          4,
+          4
+        ]
+      ],
+      "jis_diameter": 4
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "t": 1,
+      "models": 9,
+      "valid_models": 9,
+      "ideal_vertices": 8,
+      "minimum_ground": 8,
+      "minimum_rank_coranks": [
+        [
+          4,
+          4
+        ]
+      ],
+      "jis_diameter": 4
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "t": 2,
+      "models": 49,
+      "valid_models": 49,
+      "ideal_vertices": 10,
+      "minimum_ground": 8,
+      "minimum_rank_coranks": [
+        [
+          4,
+          4
+        ]
+      ],
+      "jis_diameter": 4
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "t": 3,
+      "models": 169,
+      "valid_models": 169,
+      "ideal_vertices": 14,
+      "minimum_ground": 10,
+      "minimum_rank_coranks": [
+        [
+          5,
+          5
+        ]
+      ],
+      "jis_diameter": 5
+    },
+    {
+      "r": 3,
+      "s": 1,
+      "t": 1,
+      "models": 16,
+      "valid_models": 13,
+      "ideal_vertices": 10,
+      "minimum_ground": 8,
+      "minimum_rank_coranks": [
+        [
+          4,
+          4
+        ]
+      ],
+      "jis_diameter": 4
+    },
+    {
+      "r": 3,
+      "s": 1,
+      "t": 2,
+      "models": 169,
+      "valid_models": 115,
+      "ideal_vertices": 12,
+      "minimum_ground": 8,
+      "minimum_rank_coranks": [
+        [
+          4,
+          4
+        ]
+      ],
+      "jis_diameter": 4
+    },
+    {
+      "r": 3,
+      "s": 1,
+      "t": 3,
+      "models": 1156,
+      "valid_models": 715,
+      "ideal_vertices": 16,
+      "minimum_ground": 9,
+      "minimum_rank_coranks": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "jis_diameter": 4
+    },
+    {
+      "r": 3,
+      "s": 2,
+      "t": 1,
+      "models": 16,
+      "valid_models": 16,
+      "ideal_vertices": 12,
+      "minimum_ground": 10,
+      "minimum_rank_coranks": [
+        [
+          5,
+          5
+        ]
+      ],
+      "jis_diameter": 5
+    },
+    {
+      "r": 3,
+      "s": 2,
+      "t": 2,
+      "models": 169,
+      "valid_models": 169,
+      "ideal_vertices": 14,
+      "minimum_ground": 10,
+      "minimum_rank_coranks": [
+        [
+          5,
+          5
+        ]
+      ],
+      "jis_diameter": 5
+    },
+    {
+      "r": 3,
+      "s": 2,
+      "t": 3,
+      "models": 1156,
+      "valid_models": 1156,
+      "ideal_vertices": 18,
+      "minimum_ground": 10,
+      "minimum_rank_coranks": [
+        [
+          5,
+          5
+        ]
+      ],
+      "jis_diameter": 5
+    }
+  ],
+  "unbounded_triangle_witnesses": [
+    {
+      "m": 3,
+      "A_to_A_distance_all_embeddings": 6,
+      "individual_minimum_distances_to_C": [
+        2,
+        2
+      ],
+      "triangle_ratio_numerator": 3,
+      "triangle_ratio_denominator": 2,
+      "attaining_embeddings_are_distinct": true,
+      "attaining_witnesses": [
+        {
+          "missing_A_indices": [
+            0,
+            1,
+            2
+          ],
+          "alpha": [
+            0,
+            1,
+            2
+          ],
+          "beta": [
+            1,
+            2,
+            -1
+          ],
+          "rank": 7,
+          "ground": 15,
+          "distance_to_C_top": 2,
+          "A_image": [
+            [
+              "a",
+              0
+            ],
+            [
+              "a",
+              1
+            ],
+            [
+              "a",
+              2
+            ],
+            [
+              "b",
+              3
+            ],
+            [
+              "b",
+              4
+            ],
+            [
+              "b",
+              5
+            ],
+            [
+              "x",
+              0
+            ]
+          ],
+          "C_top_image": [
+            [
+              "a",
+              1
+            ],
+            [
+              "a",
+              2
+            ],
+            [
+              "b",
+              3
+            ],
+            [
+              "b",
+              4
+            ],
+            [
+              "b",
+              5
+            ],
+            [
+              "d",
+              2
+            ],
+            [
+              "y",
+              0
+            ]
+          ]
+        },
+        {
+          "missing_A_indices": [
+            3,
+            4,
+            5
+          ],
+          "alpha": [
+            3,
+            4,
+            5
+          ],
+          "beta": [
+            4,
+            5,
+            -1
+          ],
+          "rank": 7,
+          "ground": 15,
+          "distance_to_C_top": 2,
+          "A_image": [
+            [
+              "a",
+              3
+            ],
+            [
+              "a",
+              4
+            ],
+            [
+              "a",
+              5
+            ],
+            [
+              "b",
+              0
+            ],
+            [
+              "b",
+              1
+            ],
+            [
+              "b",
+              2
+            ],
+            [
+              "x",
+              0
+            ]
+          ],
+          "C_top_image": [
+            [
+              "a",
+              4
+            ],
+            [
+              "a",
+              5
+            ],
+            [
+              "b",
+              0
+            ],
+            [
+              "b",
+              1
+            ],
+            [
+              "b",
+              2
+            ],
+            [
+              "d",
+              2
+            ],
+            [
+              "y",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "m": 4,
+      "A_to_A_distance_all_embeddings": 8,
+      "individual_minimum_distances_to_C": [
+        2,
+        2
+      ],
+      "triangle_ratio_numerator": 4,
+      "triangle_ratio_denominator": 2,
+      "attaining_embeddings_are_distinct": true,
+      "attaining_witnesses": [
+        {
+          "missing_A_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "alpha": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "beta": [
+            1,
+            2,
+            3,
+            -1
+          ],
+          "rank": 9,
+          "ground": 19,
+          "distance_to_C_top": 2,
+          "A_image": [
+            [
+              "a",
+              0
+            ],
+            [
+              "a",
+              1
+            ],
+            [
+              "a",
+              2
+            ],
+            [
+              "a",
+              3
+            ],
+            [
+              "b",
+              4
+            ],
+            [
+              "b",
+              5
+            ],
+            [
+              "b",
+              6
+            ],
+            [
+              "b",
+              7
+            ],
+            [
+              "x",
+              0
+            ]
+          ],
+          "C_top_image": [
+            [
+              "a",
+              1
+            ],
+            [
+              "a",
+              2
+            ],
+            [
+              "a",
+              3
+            ],
+            [
+              "b",
+              4
+            ],
+            [
+              "b",
+              5
+            ],
+            [
+              "b",
+              6
+            ],
+            [
+              "b",
+              7
+            ],
+            [
+              "d",
+              3
+            ],
+            [
+              "y",
+              0
+            ]
+          ]
+        },
+        {
+          "missing_A_indices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "alpha": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "beta": [
+            5,
+            6,
+            7,
+            -1
+          ],
+          "rank": 9,
+          "ground": 19,
+          "distance_to_C_top": 2,
+          "A_image": [
+            [
+              "a",
+              4
+            ],
+            [
+              "a",
+              5
+            ],
+            [
+              "a",
+              6
+            ],
+            [
+              "a",
+              7
+            ],
+            [
+              "b",
+              0
+            ],
+            [
+              "b",
+              1
+            ],
+            [
+              "b",
+              2
+            ],
+            [
+              "b",
+              3
+            ],
+            [
+              "x",
+              0
+            ]
+          ],
+          "C_top_image": [
+            [
+              "a",
+              5
+            ],
+            [
+              "a",
+              6
+            ],
+            [
+              "a",
+              7
+            ],
+            [
+              "b",
+              0
+            ],
+            [
+              "b",
+              1
+            ],
+            [
+              "b",
+              2
+            ],
+            [
+              "b",
+              3
+            ],
+            [
+              "d",
+              3
+            ],
+            [
+              "y",
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "m": 5,
+      "A_to_A_distance_all_embeddings": 10,
+      "individual_minimum_distances_to_C": [
+        2,
+        2
+      ],
+      "triangle_ratio_numerator": 5,
+      "triangle_ratio_denominator": 2,
+      "attaining_embeddings_are_distinct": true,
+      "attaining_witnesses": [
+        {
+          "missing_A_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "alpha": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "beta": [
+            1,
+            2,
+            3,
+            4,
+            -1
+          ],
+          "rank": 11,
+          "ground": 23,
+          "distance_to_C_top": 2,
+          "A_image": [
+            [
+              "a",
+              0
+            ],
+            [
+              "a",
+              1
+            ],
+            [
+              "a",
+              2
+            ],
+            [
+              "a",
+              3
+            ],
+            [
+              "a",
+              4
+            ],
+            [
+              "b",
+              5
+            ],
+            [
+              "b",
+              6
+            ],
+            [
+              "b",
+              7
+            ],
+            [
+              "b",
+              8
+            ],
+            [
+              "b",
+              9
+            ],
+            [
+              "x",
+              0
+            ]
+          ],
+          "C_top_image": [
+            [
+              "a",
+              1
+            ],
+            [
+              "a",
+              2
+            ],
+            [
+              "a",
+              3
+            ],
+            [
+              "a",
+              4
+            ],
+            [
+              "b",
+              5
+            ],
+            [
+              "b",
+              6
+            ],
+            [
+              "b",
+              7
+            ],
+            [
+              "b",
+              8
+            ],
+            [
+              "b",
+              9
+            ],
+            [
+              "d",
+              4
+            ],
+            [
+              "y",
+              0
+            ]
+          ]
+        },
+        {
+          "missing_A_indices": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "alpha": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "beta": [
+            6,
+            7,
+            8,
+            9,
+            -1
+          ],
+          "rank": 11,
+          "ground": 23,
+          "distance_to_C_top": 2,
+          "A_image": [
+            [
+              "a",
+              5
+            ],
+            [
+              "a",
+              6
+            ],
+            [
+              "a",
+              7
+            ],
+            [
+              "a",
+              8
+            ],
+            [
+              "a",
+              9
+            ],
+            [
+              "b",
+              0
+            ],
+            [
+              "b",
+              1
+            ],
+            [
+              "b",
+              2
+            ],
+            [
+              "b",
+              3
+            ],
+            [
+              "b",
+              4
+            ],
+            [
+              "x",
+              0
+            ]
+          ],
+          "C_top_image": [
+            [
+              "a",
+              6
+            ],
+            [
+              "a",
+              7
+            ],
+            [
+              "a",
+              8
+            ],
+            [
+              "a",
+              9
+            ],
+            [
+              "b",
+              0
+            ],
+            [
+              "b",
+              1
+            ],
+            [
+              "b",
+              2
+            ],
+            [
+              "b",
+              3
+            ],
+            [
+              "b",
+              4
+            ],
+            [
+              "d",
+              4
+            ],
+            [
+              "y",
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "exhaustive_distortion_minimization": [
+    {
+      "m": 1,
+      "all_legal_normal_forms": 7,
+      "pair_count": 15,
+      "minimum_distortion": [
+        1,
+        1
+      ],
+      "pair_minima_computed_from_actual_set_images": true
+    },
+    {
+      "m": 2,
+      "all_legal_normal_forms": 313,
+      "pair_count": 190,
+      "minimum_distortion": [
+        2,
+        1
+      ],
+      "pair_minima_computed_from_actual_set_images": true
+    }
+  ],
+  "optimal_distortion_constructions": [
+    {
+      "m": 1,
+      "ground": 6,
+      "rank": 3,
+      "vertices": 6,
+      "distortion": [
+        1,
+        1
+      ],
+      "maximizing_vertex_pair_indices": null,
+      "alpha": [
+        0
+      ],
+      "beta": [
+        1
+      ]
+    },
+    {
+      "m": 2,
+      "ground": 10,
+      "rank": 5,
+      "vertices": 20,
+      "distortion": [
+        2,
+        1
+      ],
+      "maximizing_vertex_pair_indices": [
+        5,
+        17
+      ],
+      "alpha": [
+        0,
+        1
+      ],
+      "beta": [
+        2,
+        3
+      ]
+    },
+    {
+      "m": 3,
+      "ground": 14,
+      "rank": 7,
+      "vertices": 72,
+      "distortion": [
+        5,
+        2
+      ],
+      "maximizing_vertex_pair_indices": [
+        11,
+        67
+      ],
+      "alpha": [
+        0,
+        1,
+        2
+      ],
+      "beta": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "m": 4,
+      "ground": 18,
+      "rank": 9,
+      "vertices": 272,
+      "distortion": [
+        3,
+        1
+      ],
+      "maximizing_vertex_pair_indices": [
+        55,
+        259
+      ],
+      "alpha": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "beta": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "m": 5,
+      "ground": 22,
+      "rank": 11,
+      "vertices": 1056,
+      "distortion": [
+        4,
+        1
+      ],
+      "maximizing_vertex_pair_indices": [
+        231,
+        1031
+      ],
+      "alpha": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "beta": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "limits": "finite diagnostics supplement the written all-parameter proof; no Lean compilation"
+}

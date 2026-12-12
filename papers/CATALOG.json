@@ -281,6 +281,20 @@
       "en": "Caching and performance analysis",
       "parent": "computer-science",
       "level": "specialty"
+    },
+    {
+      "id": "graph-theory",
+      "parent": "mathematics",
+      "level": "specialty",
+      "zh": "图论",
+      "en": "Graph theory"
+    },
+    {
+      "id": "robust-stability",
+      "parent": "control-dynamics",
+      "level": "specialty",
+      "zh": "鲁棒稳定性",
+      "en": "Robust stability"
     }
   ],
   "projects": [
@@ -3153,6 +3167,20 @@
       ]
     },
     {
+      "dependencies": [],
+      "unavailable_links": 0,
+      "legacy_paths": {},
+      "slug": "johnson-induced-diameter",
+      "title": "Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank",
+      "category": "graph-theory",
+      "related_categories": [
+        "theoretical-computer-science"
+      ],
+      "manuscripts": [
+        "paper.md"
+      ]
+    },
+    {
       "slug": "johnson-representation-size",
       "title": "诱导 Johnson 表示的地面规模与中位图最小秩",
       "category": "mathematics",
@@ -5532,6 +5560,18 @@
       "dependencies": [],
       "unavailable_links": 0,
       "legacy_paths": {}
+    },
+    {
+      "dependencies": [],
+      "unavailable_links": 0,
+      "legacy_paths": {},
+      "slug": "rrf-local-budget-composition",
+      "title": "Exact fixed-clock network composition and lossless convexification of dynamical families",
+      "category": "robust-stability",
+      "related_categories": [],
+      "manuscripts": [
+        "paper.en.md"
+      ]
     },
     {
       "slug": "sbps-radial-tail-cutoff",

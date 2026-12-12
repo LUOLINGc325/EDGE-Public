@@ -1,0 +1,1107 @@
+{
+  "method": "Exhaustive binary cut classification and exact determinants",
+  "optimization_solver_used": false,
+  "cases": [
+    {
+      "tree": "S(1,2,4)",
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "edges_in_table_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "necessary_hypermetric_vector": [
+        6,
+        -3,
+        -4,
+        2,
+        -5,
+        4,
+        -3,
+        2
+      ],
+      "vector_sum": -1,
+      "M_times_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "normalized_binary_columns_exhausted": 127,
+      "matching_columns": 30,
+      "tight_columns": 9,
+      "cut_table": [
+        {
+          "mask": 5,
+          "column": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bits_vertices_1_to_n_minus_1": "1010000",
+          "flipped_edges_1_based": [
+            1,
+            3
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 24,
+          "column": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "bits_vertices_1_to_n_minus_1": "0001100",
+          "flipped_edges_1_based": [
+            4,
+            6
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 53,
+          "column": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "bits_vertices_1_to_n_minus_1": "1010110",
+          "flipped_edges_1_based": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "hypermetric_value": 0,
+          "total_multiplicity_divided_by_q": 0
+        },
+        {
+          "mask": 54,
+          "column": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "bits_vertices_1_to_n_minus_1": "0110110",
+          "flipped_edges_1_based": [
+            2,
+            5,
+            7
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 65,
+          "column": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "bits_vertices_1_to_n_minus_1": "1000001",
+          "flipped_edges_1_based": [
+            1,
+            7
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 0
+        },
+        {
+          "mask": 70,
+          "column": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "bits_vertices_1_to_n_minus_1": "0110001",
+          "flipped_edges_1_based": [
+            2,
+            7
+          ],
+          "hypermetric_value": 0,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 96,
+          "column": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "bits_vertices_1_to_n_minus_1": "0000011",
+          "flipped_edges_1_based": [
+            6
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 113,
+          "column": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "bits_vertices_1_to_n_minus_1": "1000111",
+          "flipped_edges_1_based": [
+            1,
+            5
+          ],
+          "hypermetric_value": 0,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 124,
+          "column": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "bits_vertices_1_to_n_minus_1": "0011111",
+          "flipped_edges_1_based": [
+            3,
+            4
+          ],
+          "hypermetric_value": 0,
+          "total_multiplicity_divided_by_q": 1
+        }
+      ],
+      "distance_target": "2 q on edges, 4 q on nonedges",
+      "distance_equations_checked": 28,
+      "distance_minor_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "distance_minor": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "distance_minor_determinant": 8,
+      "orientation_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "orientation_matrix_determinant": 2,
+      "supported_cut_count": 7,
+      "q2_certificate": {
+        "N": 14,
+        "rank": 7,
+        "sets": [
+          [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          [
+            0,
+            5,
+            8,
+            9,
+            10,
+            11,
+            13
+          ],
+          [
+            2,
+            3,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          [
+            0,
+            2,
+            3,
+            6,
+            8,
+            11,
+            12
+          ],
+          [
+            1,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            1,
+            2,
+            5,
+            6,
+            7,
+            10,
+            11
+          ],
+          [
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "all_pair_checks": 28
+      },
+      "deduction": {
+        "total_multiplicity_of_each_supported_cut": "q",
+        "orientation_difference_of_each_supported_cut": 0,
+        "multiplicity_of_each_orientation": "q/2",
+        "positive_integer_Johnson_scale_spectrum": "2,4,6,...",
+        "active_coordinate_count": "7 q",
+        "active_rank": "7 q/2"
+      },
+      "exact_arithmetic_verified": true
+    },
+    {
+      "tree": "S(1,2,5)",
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "edges_in_table_order": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "necessary_hypermetric_vector": [
+        6,
+        -3,
+        -4,
+        2,
+        -5,
+        4,
+        -3,
+        2,
+        -1
+      ],
+      "vector_sum": -2,
+      "M_times_vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "normalized_binary_columns_exhausted": 255,
+      "matching_columns": 49,
+      "tight_columns": 8,
+      "cut_table": [
+        {
+          "mask": 5,
+          "column": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bits_vertices_1_to_n_minus_1": "10100000",
+          "flipped_edges_1_based": [
+            1,
+            3
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 24,
+          "column": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "bits_vertices_1_to_n_minus_1": "00011000",
+          "flipped_edges_1_based": [
+            4,
+            6
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 54,
+          "column": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "bits_vertices_1_to_n_minus_1": "01101100",
+          "flipped_edges_1_based": [
+            2,
+            5,
+            7
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 96,
+          "column": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "bits_vertices_1_to_n_minus_1": "00000110",
+          "flipped_edges_1_based": [
+            6,
+            8
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 128,
+          "column": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "bits_vertices_1_to_n_minus_1": "00000001",
+          "flipped_edges_1_based": [
+            8
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 198,
+          "column": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "bits_vertices_1_to_n_minus_1": "01100011",
+          "flipped_edges_1_based": [
+            2,
+            7
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 241,
+          "column": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "bits_vertices_1_to_n_minus_1": "10001111",
+          "flipped_edges_1_based": [
+            1,
+            5
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        },
+        {
+          "mask": 252,
+          "column": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "bits_vertices_1_to_n_minus_1": "00111111",
+          "flipped_edges_1_based": [
+            3,
+            4
+          ],
+          "hypermetric_value": -1,
+          "total_multiplicity_divided_by_q": 1
+        }
+      ],
+      "distance_target": "2 q on edges, 4 q on nonedges",
+      "distance_equations_checked": 36,
+      "distance_minor_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "distance_minor": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "distance_minor_determinant": -2,
+      "orientation_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "orientation_matrix_determinant": 2,
+      "supported_cut_count": 8,
+      "q2_certificate": {
+        "N": 16,
+        "rank": 8,
+        "sets": [
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            0,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15
+          ],
+          [
+            2,
+            5,
+            8,
+            9,
+            11,
+            12,
+            14,
+            15
+          ],
+          [
+            0,
+            2,
+            5,
+            7,
+            9,
+            11,
+            12,
+            14
+          ],
+          [
+            1,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          [
+            1,
+            2,
+            6,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13
+          ],
+          [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        ],
+        "all_pair_checks": 36
+      },
+      "deduction": {
+        "total_multiplicity_of_each_supported_cut": "q",
+        "orientation_difference_of_each_supported_cut": 0,
+        "multiplicity_of_each_orientation": "q/2",
+        "positive_integer_Johnson_scale_spectrum": "2,4,6,...",
+        "active_coordinate_count": "8 q",
+        "active_rank": "8 q/2"
+      },
+      "exact_arithmetic_verified": true
+    }
+  ]
+}

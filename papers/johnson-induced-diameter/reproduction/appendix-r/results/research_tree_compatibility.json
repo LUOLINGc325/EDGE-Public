@@ -1,0 +1,343 @@
+{
+  "schema": "post-hold-tree-double-star-exact-checks-v1",
+  "arithmetic": "integer finite-set encodings and Fraction; no tolerances",
+  "chronology": "targeted supplement after first full-draft actual-value HOLD",
+  "tree_result_provenance": "direct consequence of Naimi-Shaw 2012 Proposition 4 and degree-one construction in Proposition 5; not new tool",
+  "tree_counts": {
+    "labelled_trees": 1442,
+    "target_pairs_with_diagonal": 29273,
+    "all_pair_inducedness_checks": 428007,
+    "full_distance_formula_checks": 428007
+  },
+  "tree_cases": [
+    {
+      "vertices": 1,
+      "labelled_trees": 1
+    },
+    {
+      "vertices": 2,
+      "labelled_trees": 1
+    },
+    {
+      "vertices": 3,
+      "labelled_trees": 3
+    },
+    {
+      "vertices": 4,
+      "labelled_trees": 16
+    },
+    {
+      "vertices": 5,
+      "labelled_trees": 125
+    },
+    {
+      "vertices": 6,
+      "labelled_trees": 1296
+    }
+  ],
+  "double_star_counts": {
+    "normal_forms": 56868,
+    "legal_forms": 37348,
+    "illegal_forms": 19520,
+    "all_pair_checks": 2415964,
+    "cross_leaf_formula_checks": 846812,
+    "exact_optima_checked": 16
+  },
+  "double_star_cases": [
+    {
+      "p": 1,
+      "q": 1,
+      "normal_forms": 4,
+      "compatible_normal_forms": 2,
+      "minimum_joint_pointwise_ratio": [
+        1,
+        1
+      ]
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "normal_forms": 9,
+      "compatible_normal_forms": 2,
+      "minimum_joint_pointwise_ratio": [
+        1,
+        1
+      ]
+    },
+    {
+      "p": 1,
+      "q": 3,
+      "normal_forms": 16,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 1,
+      "q": 4,
+      "normal_forms": 25,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "normal_forms": 9,
+      "compatible_normal_forms": 2,
+      "minimum_joint_pointwise_ratio": [
+        1,
+        1
+      ]
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "normal_forms": 49,
+      "compatible_normal_forms": 2,
+      "minimum_joint_pointwise_ratio": [
+        1,
+        1
+      ]
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "normal_forms": 169,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 2,
+      "q": 4,
+      "normal_forms": 441,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 3,
+      "q": 1,
+      "normal_forms": 16,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 3,
+      "q": 2,
+      "normal_forms": 169,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 3,
+      "q": 3,
+      "normal_forms": 1156,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 3,
+      "q": 4,
+      "normal_forms": 5329,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 4,
+      "q": 1,
+      "normal_forms": 25,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 4,
+      "q": 2,
+      "normal_forms": 441,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 4,
+      "q": 3,
+      "normal_forms": 5329,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 4,
+      "q": 4,
+      "normal_forms": 43681,
+      "compatible_normal_forms": 0,
+      "minimum_joint_pointwise_ratio": [
+        3,
+        2
+      ]
+    }
+  ],
+  "boundary_witnesses": [
+    {
+      "p": 1,
+      "q": 1,
+      "rank": 3,
+      "universe_size": 6,
+      "images_in_order_centers_left_leaves_right_leaves": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "rank": 3,
+      "universe_size": 6,
+      "images_in_order_centers_left_leaves_right_leaves": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "rank": 3,
+      "universe_size": 6,
+      "images_in_order_centers_left_leaves_right_leaves": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "rank": 3,
+      "universe_size": 6,
+      "images_in_order_centers_left_leaves_right_leaves": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ]
+    }
+  ],
+  "limits": "finite diagnostics do not replace the written all-parameter proof, novelty assessment, or Lean verification"
+}
