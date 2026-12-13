@@ -1,4 +1,4 @@
-# Joint local and cluster statistics do not determine effective conductivity
+# \#529 Joint local and cluster statistics do not determine effective conductivity
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

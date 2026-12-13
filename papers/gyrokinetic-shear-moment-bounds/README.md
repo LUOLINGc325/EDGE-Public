@@ -1,4 +1,4 @@
-# Gyrokinetic growth under magnetic shear, kinetic instability thresholds and the cost of moment bounds
+# \#585 Gyrokinetic growth under magnetic shear, kinetic instability thresholds and the cost of moment bounds
 
 [论文正文](paper.md) · [离线阅读版](paper.html) · [中文导读](guide.zh.md) · [核验范围](verification.json)
 

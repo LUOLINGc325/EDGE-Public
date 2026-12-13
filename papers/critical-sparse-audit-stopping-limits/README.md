@@ -1,4 +1,4 @@
-# Exact and local minimax stopping costs for critical sparse audits
+# \#239 Exact and local minimax stopping costs for critical sparse audits
 
 ## Research continuation / 后续研究
 

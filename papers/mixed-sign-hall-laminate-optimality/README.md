@@ -1,4 +1,4 @@
-# Mixed-sign Hall optimality: an exact counterexample and a contrast theorem
+# \#530 Mixed-sign Hall optimality: an exact counterexample and a contrast theorem
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

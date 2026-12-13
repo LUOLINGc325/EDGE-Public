@@ -1,4 +1,4 @@
-# Finite Certificates and Memory Penalties for Binary POST Channels
+# \#226 Finite Certificates and Memory Penalties for Binary POST Channels
 
 ## 早期论文 / Earlier research
 

@@ -1,4 +1,4 @@
-# Fixed modal budgets for negative inertia: attainable bandwidth regions and exact noncommuting resource savings
+# \#556 Fixed modal budgets for negative inertia: attainable bandwidth regions and exact noncommuting resource savings
 
 [论文 PDF](paper.pdf) · [Markdown 论文](paper.md) · [中文导读](guide.zh.md) · [导读 PDF](guide.zh.pdf)
 

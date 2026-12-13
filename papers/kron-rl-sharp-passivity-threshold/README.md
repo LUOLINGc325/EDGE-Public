@@ -1,4 +1,4 @@
-# Sharp heterogeneity thresholds for passive branches after Kron reduction
+# \#493 Sharp heterogeneity thresholds for passive branches after Kron reduction
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# Good-Turing is asymptotically minimax for missing-mass estimation
+# \#387 Good-Turing is asymptotically minimax for missing-mass estimation
 
 The first-order asymptotic minimax risk for i.i.d. missing-mass estimation and the Good–Turing estimator.
 

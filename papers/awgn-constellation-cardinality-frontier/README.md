@@ -1,4 +1,4 @@
-# Sharp constellation size for stretched-exponential accuracy on the amplitude-constrained Gaussian channel
+# \#397 Sharp constellation size for stretched-exponential accuracy on the amplitude-constrained Gaussian channel
 
 - [Paper](paper.md)
 - [HTML reading copy](paper.html)

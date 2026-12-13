@@ -1,4 +1,4 @@
-# Wideband Capacity of Dead-Time Detector Channels
+# \#323 Wideband Capacity of Dead-Time Detector Channels
 
 - [Research manuscript](paper.en.md)
 

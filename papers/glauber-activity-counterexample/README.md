@@ -1,4 +1,4 @@
-# 降温可使 Glauber 活动度超过二分之一
+# \#96 降温可使 Glauber 活动度超过二分之一
 
 ## 初研 / Original manuscripts
 

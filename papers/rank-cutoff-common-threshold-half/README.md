@@ -1,4 +1,4 @@
-# A Common Revenue Threshold for Regular Proportional Choice
+# \#356 A Common Revenue Threshold for Regular Proportional Choice
 
 - [Research manuscript](paper.en.md)
 - [Offline MathML reading copy](paper.en.html)

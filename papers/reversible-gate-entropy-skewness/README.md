@@ -1,4 +1,4 @@
-# Relaxation constraints on entropy skewness in reversible-gated diffusion
+# \#503 Relaxation constraints on entropy skewness in reversible-gated diffusion
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

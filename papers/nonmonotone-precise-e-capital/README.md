@@ -1,4 +1,4 @@
-# Twelve-point certificates and exact structured capital for precise e-value merging
+# \#454 Twelve-point certificates and exact structured capital for precise e-value merging
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

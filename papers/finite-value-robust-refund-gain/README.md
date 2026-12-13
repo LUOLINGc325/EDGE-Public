@@ -1,4 +1,4 @@
-# Quantitative gains from refunds under finite valuation uncertainty
+# \#331 Quantitative gains from refunds under finite valuation uncertainty
 
 - [Research manuscript](paper.en.md)
 

@@ -1,4 +1,4 @@
-# Sharp energy costs for nearly ideal Josephson diodes with arbitrary transparency mixtures
+# \#527 Sharp energy costs for nearly ideal Josephson diodes with arbitrary transparency mixtures
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

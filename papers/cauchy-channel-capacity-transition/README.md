@@ -1,4 +1,4 @@
-# The first capacity transition of the power-constrained Cauchy channel
+# \#313 The first capacity transition of the power-constrained Cauchy channel
 
 The manuscript includes the exact first capacity transition and an extension on regularly varying noise, Gaussian information, and estimation.
 

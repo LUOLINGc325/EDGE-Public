@@ -1,4 +1,4 @@
-# Global Optimality of Two-Atom Spatial Resetting for Brownian Search in a Finite Interval
+# \#471 Global Optimality of Two-Atom Spatial Resetting for Brownian Search in a Finite Interval
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

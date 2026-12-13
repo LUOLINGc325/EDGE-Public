@@ -1,4 +1,4 @@
-# Sharp isotropic Hall bounds from field-defect identities
+# \#524 Sharp isotropic Hall bounds from field-defect identities
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# Safe transfer geometry in lossy trees: a terminal topology classification and sharp weak-link margins
+# \#495 Safe transfer geometry in lossy trees: a terminal topology classification and sharp weak-link margins
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

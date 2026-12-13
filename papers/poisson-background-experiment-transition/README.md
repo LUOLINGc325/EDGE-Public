@@ -1,4 +1,4 @@
-# Sharp deficiency and the size of least-favourable restrictions for Poisson signals
+# \#403 Sharp deficiency and the size of least-favourable restrictions for Poisson signals
 
 - [Paper](paper.md)
 - [HTML reading copy](paper.html)

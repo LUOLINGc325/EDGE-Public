@@ -1,4 +1,4 @@
-# Sharp two-layer extension and length sequences of Fibonacci growth for q-ary fix-free codes
+# \#584 Sharp two-layer extension and length sequences of Fibonacci growth for q-ary fix-free codes
 
 [论文正文](paper.md) · [离线阅读版](paper.html) · [中文导读](guide.zh.md) · [核验范围](verification.json)
 

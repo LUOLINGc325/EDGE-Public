@@ -1,4 +1,4 @@
-# Sharp constitutive limits and exact architecture design for passive thermal rectifiers
+# \#560 Sharp constitutive limits and exact architecture design for passive thermal rectifiers
 
 [论文 PDF](paper.pdf) · [Markdown 论文](paper.md) · [中文导读](guide.zh.md) · [导读 PDF](guide.zh.pdf)
 

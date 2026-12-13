@@ -1,4 +1,4 @@
-# Strong Mpemba design under finite kinetic resources and independent rate errors
+# \#496 Strong Mpemba design under finite kinetic resources and independent rate errors
 
 ## 续研 / Further results
 

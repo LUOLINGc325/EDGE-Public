@@ -1,4 +1,4 @@
-# Memory and feedback in spatial resetting with a hidden target
+# \#596 Memory and feedback in spatial resetting with a hidden target
 
 [论文正文](paper.md) · [离线阅读版](paper.html) · [中文导读](guide.zh.md) · [核验范围](verification.json)
 

@@ -1,4 +1,4 @@
-# Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank
+# \#574 Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank
 
 - [Manuscript](paper.md)
 - [HTML reading edition](paper.html)

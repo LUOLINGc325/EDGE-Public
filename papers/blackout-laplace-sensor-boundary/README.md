@@ -1,4 +1,4 @@
-# Sharp observation costs for randomly missed reaction events
+# \#482 Sharp observation costs for randomly missed reaction events
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

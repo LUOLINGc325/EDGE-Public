@@ -1,4 +1,4 @@
-# Feasible-output frontiers and covert communication over Gamma noise
+# \#332 Feasible-output frontiers and covert communication over Gamma noise
 
 - [Research manuscript](paper.en.md)
 

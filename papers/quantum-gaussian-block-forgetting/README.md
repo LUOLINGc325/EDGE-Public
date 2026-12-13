@@ -1,4 +1,4 @@
-# Sharp Block Decoupling and Idle-Time Costs in Gaussian Dephasing Channels
+# \#500 Sharp Block Decoupling and Idle-Time Costs in Gaussian Dephasing Channels
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

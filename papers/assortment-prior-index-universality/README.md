@@ -1,4 +1,4 @@
-# Indexability and local universality in assortment exploration
+# \#380 Indexability and local universality in assortment exploration
 
 Exact finite comparisons for assortment exploration, including moment-matched constructions.
 

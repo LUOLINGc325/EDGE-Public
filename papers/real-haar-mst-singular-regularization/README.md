@@ -1,4 +1,4 @@
-# A Vanishing Second Spike in a Real Haar Interaction Graph
+# \#357 A Vanishing Second Spike in a Real Haar Interaction Graph
 
 - [Research manuscript](paper.en.md)
 - [Offline MathML reading copy](paper.en.html)

@@ -1,4 +1,4 @@
-# Task-dependent placement of entanglement sources
+# \#525 Task-dependent placement of entanglement sources
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

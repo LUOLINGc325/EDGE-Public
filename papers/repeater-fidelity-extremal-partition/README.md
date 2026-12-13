@@ -1,4 +1,4 @@
-# Calibration, observation and control resources for qubit repeater chains
+# \#541 Calibration, observation and control resources for qubit repeater chains
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

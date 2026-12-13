@@ -8,7 +8,7 @@ Research outputs from a collaborative multi-model research system.
 
 Browse the collection by broad subject area, discipline, or specialty. Cross-listed entries lead to the same project directory.
 
-- [Manuscripts / 论文目录](papers/)
+- [Manuscripts by number / 按编号浏览论文](papers/)
 - [Browse by field / 按学科浏览](disciplines/)
 - [Export a project / 导出单项成果](papers/EXPORT.md)
 

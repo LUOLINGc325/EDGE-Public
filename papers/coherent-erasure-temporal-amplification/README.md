@@ -1,4 +1,4 @@
-# Replication instability of quantum states over time
+# \#419 Replication instability of quantum states over time
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

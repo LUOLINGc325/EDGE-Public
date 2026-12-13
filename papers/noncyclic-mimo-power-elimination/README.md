@@ -1,4 +1,4 @@
-# Exact power thresholds for noncyclic Gaussian sources and their discontinuity at pole coalescence
+# \#348 Exact power thresholds for noncyclic Gaussian sources and their discontinuity at pole coalescence
 
 - [Research manuscript](paper.en.md)
 

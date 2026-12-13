@@ -1,4 +1,4 @@
-# Environmental speed, optimal growth and competitive exclusion under fixed migration
+# \#589 Environmental speed, optimal growth and competitive exclusion under fixed migration
 
 [论文正文](paper.md) · [离线阅读版](paper.html) · [中文导读](guide.zh.md) · [核验范围](verification.json)
 

@@ -1,4 +1,4 @@
-# Calibration and computational limits of Gaussian source irreversibility
+# \#489 Calibration and computational limits of Gaussian source irreversibility
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# Global period bounds and an exact resource frontier for electrothermal networks
+# \#517 Global period bounds and an exact resource frontier for electrothermal networks
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

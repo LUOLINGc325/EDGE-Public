@@ -1,4 +1,4 @@
-# Resource and quality frontiers for endpoint memories in quantum repeater chains
+# \#540 Resource and quality frontiers for endpoint memories in quantum repeater chains
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

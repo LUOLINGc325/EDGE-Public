@@ -1,4 +1,4 @@
-# 近似差分隐私下最优 e-power 的指数预算相图 · The Privacy-Failure Exponent in Optimal Differentially Private E-Power
+# \#3 近似差分隐私下最优 e-power 的指数预算相图 · The Privacy-Failure Exponent in Optimal Differentially Private E-Power
 
 ## 初研 / Original manuscripts
 

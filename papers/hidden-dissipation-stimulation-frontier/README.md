@@ -1,4 +1,4 @@
-# Observation noise and startup information in the stimulation cost of hidden dissipation
+# \#490 Observation noise and startup information in the stimulation cost of hidden dissipation
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

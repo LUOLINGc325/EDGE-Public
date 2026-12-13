@@ -1,4 +1,4 @@
-# Finite-wavelength resonance and optical crossover in smooth Einstein black-hole exteriors
+# \#569 Finite-wavelength resonance and optical crossover in smooth Einstein black-hole exteriors
 
 [论文 Markdown](paper.en.md) · [论文 PDF](paper.en.pdf)
 

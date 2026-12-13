@@ -1,4 +1,4 @@
-# Synchronization, relaxation gaps, and uniform planning horizons in heterogeneous restless bandits
+# \#339 Synchronization, relaxation gaps, and uniform planning horizons in heterogeneous restless bandits
 
 - [Research manuscript](paper.en.md)
 

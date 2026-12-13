@@ -1,4 +1,4 @@
-# Exact causal quantum log-loss at short horizons and a Gram-matrix reduction
+# \#404 Exact causal quantum log-loss at short horizons and a Gram-matrix reduction
 
 - [Paper](paper.md)
 - [HTML reading copy](paper.html)

@@ -1,4 +1,4 @@
-# Optimal half guarantees for dynamic matching with NBUE lifetimes
+# \#347 Optimal half guarantees for dynamic matching with NBUE lifetimes
 
 - [Research manuscript](paper.en.md)
 

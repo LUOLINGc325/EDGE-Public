@@ -1,4 +1,4 @@
-# Finite-resource response of reversible covalent switches
+# \#322 Finite-resource response of reversible covalent switches
 
 - [Research manuscript](paper.en.md)
 - [Offline MathML reading copy](paper.en.html)

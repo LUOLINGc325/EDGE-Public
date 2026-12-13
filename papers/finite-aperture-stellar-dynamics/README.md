@@ -1,4 +1,4 @@
-# Finite-aperture stellar dynamics: exact moment ambiguity and constructive mass recovery from full velocity laws
+# \#582 Finite-aperture stellar dynamics: exact moment ambiguity and constructive mass recovery from full velocity laws
 
 [论文正文](paper.md) · [离线阅读版](paper.html) · [中文导读](guide.zh.md) · [核验范围](verification.json)
 

@@ -1,4 +1,4 @@
-# Gaussian mixing recovery under response-dependent repeat measurements
+# \#392 Gaussian mixing recovery under response-dependent repeat measurements
 
 **高斯混合分布在依响应复测下的最优恢复速度**
 

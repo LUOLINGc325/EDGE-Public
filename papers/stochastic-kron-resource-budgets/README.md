@@ -1,4 +1,4 @@
-# Stochastic Kron reduction across complete resource budgets
+# \#597 Stochastic Kron reduction across complete resource budgets
 
 [论文正文](paper.md) · [离线阅读版](paper.html) · [中文导读](guide.zh.md) · [核验范围](verification.json)
 

@@ -1,4 +1,4 @@
-# Spectral control and exact attainment of nonlocal stabilizer entropy in odd Weyl systems
+# \#460 Spectral control and exact attainment of nonlocal stabilizer entropy in odd Weyl systems
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# Sharp Monotone Support Paths in Finite Moment Optimization
+# \#388 Sharp Monotone Support Paths in Finite Moment Optimization
 
 Nested support changes and exact certificates for finite moment optimization under monotone likelihood ratios.
 

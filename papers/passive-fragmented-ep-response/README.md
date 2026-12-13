@@ -1,4 +1,4 @@
-# Optimal passive exceptional points with prescribed complete loss spectra
+# \#499 Optimal passive exceptional points with prescribed complete loss spectra
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

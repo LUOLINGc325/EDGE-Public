@@ -1,4 +1,4 @@
-# Causal comparison and critical information in quantum erasure simulation
+# \#564 Causal comparison and critical information in quantum erasure simulation
 
 [论文 Markdown](paper.en.md) · [论文 PDF](paper.en.pdf)
 

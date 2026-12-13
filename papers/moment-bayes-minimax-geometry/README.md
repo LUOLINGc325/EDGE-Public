@@ -1,4 +1,4 @@
-# 矩约束 Bayes 错误率的极值、达到及奇阶删阶
+# \#193 矩约束 Bayes 错误率的极值、达到及奇阶删阶
 
 ## Research continuation / 后续研究
 

@@ -1,4 +1,4 @@
-# Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening
+# \#505 Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

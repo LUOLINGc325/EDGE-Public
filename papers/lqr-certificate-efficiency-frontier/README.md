@@ -1,4 +1,4 @@
-# The Exact Statistical Price of a Robust-Regret Certificate in LQR
+# \#345 The Exact Statistical Price of a Robust-Regret Certificate in LQR
 
 - [Research manuscript](paper.en.md)
 

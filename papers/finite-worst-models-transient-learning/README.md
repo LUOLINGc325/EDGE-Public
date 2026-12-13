@@ -1,4 +1,4 @@
-# Transient learning at a common reward threshold in finite-state Markov decision processes
+# \#170 Transient learning at a common reward threshold in finite-state Markov decision processes
 
 ## Research continuation / 后续研究
 

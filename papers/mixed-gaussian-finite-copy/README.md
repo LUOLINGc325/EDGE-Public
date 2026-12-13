@@ -1,4 +1,4 @@
-# Finite-copy Gaussian metrology: exact rank-one optimization, complete gain criteria and collective-block costs
+# \#555 Finite-copy Gaussian metrology: exact rank-one optimization, complete gain criteria and collective-block costs
 
 [论文 PDF](paper.pdf) · [Markdown 论文](paper.md) · [中文导读](guide.zh.md) · [导读 PDF](guide.zh.pdf)
 

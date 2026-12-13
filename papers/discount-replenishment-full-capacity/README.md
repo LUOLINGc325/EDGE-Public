@@ -1,4 +1,4 @@
-# Sharp demand-shape and information boundaries in random-capacity inventory control
+# \#325 Sharp demand-shape and information boundaries in random-capacity inventory control
 
 - [Research manuscript](paper.en.md)
 

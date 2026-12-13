@@ -1,4 +1,4 @@
-# Matrix discrepancy on two-dimensional subspaces and sharp variance-profile bounds
+# \#405 Matrix discrepancy on two-dimensional subspaces and sharp variance-profile bounds
 
 For independent finitely supported real scalars multiplying rank-one positive semidefinite matrices, the smallest universal discrepancy constant is two standard deviations. Every finite instance with positive variance admits a choice from the original supports with strictly smaller discrepancy.
 

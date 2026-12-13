@@ -1,4 +1,4 @@
-# A square-to-clipped-square transition in high-privacy noise
+# \#317 A square-to-clipped-square transition in high-privacy noise
 
 **高隐私极限下从正方形到削角正方形的最优噪声**
 

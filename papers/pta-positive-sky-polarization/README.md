@@ -1,4 +1,4 @@
-# Positive-sky polarization ambiguity in finite pulsar timing arrays
+# \#536 Positive-sky polarization ambiguity in finite pulsar timing arrays
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

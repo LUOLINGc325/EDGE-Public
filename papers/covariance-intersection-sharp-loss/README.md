@@ -1,4 +1,4 @@
-# The exact loss of covariance intersection under graph-structured uncertainty
+# \#399 The exact loss of covariance intersection under graph-structured uncertainty
 
 - [Paper](paper.md)
 - [HTML reading copy](paper.html)

@@ -1,4 +1,4 @@
-# Topology determines thermal observability in calibrated passive RC networks
+# \#501 Topology determines thermal observability in calibrated passive RC networks
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

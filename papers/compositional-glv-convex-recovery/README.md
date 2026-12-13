@@ -1,4 +1,4 @@
-# Global and Stable Recovery of Compositional Lotka–Volterra Dynamics
+# \#321 Global and Stable Recovery of Compositional Lotka–Volterra Dynamics
 
 - [Research manuscript](paper.en.md)
 

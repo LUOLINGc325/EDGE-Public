@@ -1,4 +1,4 @@
-# 零边际投影、共享模数与素数间隔 168
+# \#599 零边际投影、共享模数与素数间隔 168
 
 [候选证明](paper.md) · [离线阅读版](paper.html) · [中文导读](guide.zh.md) · [式 (5.8) 勘误](erratum.md) · [复算入口](reproduce.py) · [验证范围](verification.json)
 

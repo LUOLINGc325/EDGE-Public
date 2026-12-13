@@ -1,4 +1,4 @@
-# Spectral Counts and Learning in Heterogeneously Discounted Scalar Linear–Quadratic Models
+# \#444 Spectral Counts and Learning in Heterogeneously Discounted Scalar Linear–Quadratic Models
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

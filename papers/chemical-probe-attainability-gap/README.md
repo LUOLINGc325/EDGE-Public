@@ -1,4 +1,4 @@
-# Geometry of jointly attainable chemical steady states
+# \#483 Geometry of jointly attainable chemical steady states
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

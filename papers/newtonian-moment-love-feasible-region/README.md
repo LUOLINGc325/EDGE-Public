@@ -1,4 +1,4 @@
-# Sharp moment–Love regions for Newtonian fluid bodies
+# \#533 Sharp moment–Love regions for Newtonian fluid bodies
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

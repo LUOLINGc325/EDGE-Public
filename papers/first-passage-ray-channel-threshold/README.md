@@ -1,4 +1,4 @@
-# Blind first-count calibration with singular quantum jump maps
+# \#391 Blind first-count calibration with singular quantum jump maps
 
 **含奇异跳跃映射的量子首计数盲校准**
 

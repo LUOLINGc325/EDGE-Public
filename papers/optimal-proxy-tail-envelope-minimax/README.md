@@ -1,4 +1,4 @@
-# Sharp contamination and inference frontiers for the optimal sub-Gaussian variance proxy
+# \#352 Sharp contamination and inference frontiers for the optimal sub-Gaussian variance proxy
 
 - [Research manuscript](paper.en.md)
 

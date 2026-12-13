@@ -1,4 +1,4 @@
-# Gaussian scale calibration with finite affine-sign and offset budgets
+# \#401 Gaussian scale calibration with finite affine-sign and offset budgets
 
 - [Paper](paper.md)
 - [HTML reading copy](paper.html)

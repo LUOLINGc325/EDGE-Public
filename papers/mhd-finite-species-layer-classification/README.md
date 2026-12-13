@@ -1,4 +1,4 @@
-# Continuous-material magnetohydrostatic ground states: transverse structure, resolution, and diffusion-created available energy
+# \#565 Continuous-material magnetohydrostatic ground states: transverse structure, resolution, and diffusion-created available energy
 
 [论文 Markdown](paper.en.md) · [论文 PDF](paper.en.pdf)
 

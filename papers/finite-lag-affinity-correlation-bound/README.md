@@ -1,4 +1,4 @@
-# Original cycle affinities bound finite-lag correlation asymmetry
+# \#518 Original cycle affinities bound finite-lag correlation asymmetry
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

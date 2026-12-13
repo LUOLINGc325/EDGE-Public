@@ -1,4 +1,4 @@
-# Exact one-use private information of the dephrasure channel
+# \#516 Exact one-use private information of the dephrasure channel
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

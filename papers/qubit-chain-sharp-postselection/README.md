@@ -1,4 +1,4 @@
-# Sharp postselected entanglement horizons of heterogeneous qubit chains
+# \#464 Sharp postselected entanglement horizons of heterogeneous qubit chains
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

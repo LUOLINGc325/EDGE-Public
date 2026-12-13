@@ -1,6 +1,6 @@
 # 导出单项成果 / Export one project
 
-[按学科浏览](BY_FIELD.md) · [论文目录](README.md) · [项目清单](CATALOG.json)
+[按学科浏览](BY_FIELD.md) · [论文目录](README.md) · [项目清单](CATALOG.json) · [编号规则](NUMBERING.md)
 
 每项成果使用固定的 `papers/<project-id>/`。这个目录收录该项目的论文、导读及实际公开的计算、数据和证明附件。项目清单为每项成果指定一个主学科，便于浏览。
 
@@ -21,5 +21,6 @@ Each project has a stable directory and one primary subject. Related subject dir
 
 1. 使用稳定的学术题名标识，在 `papers/` 下为新成果建立独立目录。
 2. 同一项目的论文、复现材料和 Lean 补充放在该目录内。保留准确的学术引用和验证范围。
-3. 更新论文目录、按学科浏览及 `CATALOG.json` 中的主学科、稿件入口和跨目录引用。目录中的学科 ID 与项目 ID 用于稳定链接。
-4. 实际导出该项目，检查归档条目、相对引用和起始阅读入口。
+3. 从 `CATALOG.json` 的 `last_project_number` 后为新独立成果编号，填写 `number` 和 `first_public_date`，并同步更新最大已分配编号。同批新项目按目录名排序。续研、译稿与补充材料沿用原项目编号。
+4. 更新论文目录、按学科浏览及 `CATALOG.json` 中的主学科、稿件入口和跨目录引用。保留项目路径，使已有链接持续有效。
+5. 实际导出该项目，检查归档条目、相对引用和起始阅读入口。

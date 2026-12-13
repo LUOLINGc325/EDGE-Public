@@ -1,4 +1,4 @@
-# A sharp cell-type coverage boundary for identifying inhibition stabilization
+# \#491 A sharp cell-type coverage boundary for identifying inhibition stabilization
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# Sharp Rare-Erasure Asymptotics for Remote Estimation with Distinguishable Silence
+# \#366 Sharp Rare-Erasure Asymptotics for Remote Estimation with Distinguishable Silence
 
 - [Research manuscript](paper.en.md)
 

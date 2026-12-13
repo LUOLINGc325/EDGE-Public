@@ -1,4 +1,4 @@
-# Exact Capacity and Finite Signaling for Peak-Constrained Uniform-Noise Channels
+# \#561 Exact Capacity and Finite Signaling for Peak-Constrained Uniform-Noise Channels
 
 [论文 PDF](paper.pdf) · [Markdown 论文](paper.md) · [中文导读](guide.zh.md) · [导读 PDF](guide.zh.pdf)
 

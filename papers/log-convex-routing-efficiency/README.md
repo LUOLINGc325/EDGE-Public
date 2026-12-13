@@ -1,4 +1,4 @@
-# Sharp finite-size inefficiency on common-slope exponential parallel links
+# \#393 Sharp finite-size inefficiency on common-slope exponential parallel links
 
 **同斜率指数并行路由的精确有限规模拥塞代价**
 

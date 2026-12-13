@@ -1,4 +1,4 @@
-# One versus two long-time queries for affine Hamiltonian encoding
+# \#343 One versus two long-time queries for affine Hamiltonian encoding
 
 - [Research manuscript](paper.en.md)
 

@@ -1,4 +1,4 @@
-# Exact Affinity Tensorization for Fully Interactive Testing under Local Bit Budgets
+# \#318 Exact Affinity Tensorization for Fully Interactive Testing under Local Bit Budgets
 
 - [Research manuscript](paper.en.md)
 

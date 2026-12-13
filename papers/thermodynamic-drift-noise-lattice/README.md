@@ -1,4 +1,4 @@
-# Thermodynamic completeness and retention limits of one-species chemical memories
+# \#507 Thermodynamic completeness and retention limits of one-species chemical memories
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

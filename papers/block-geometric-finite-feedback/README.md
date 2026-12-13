@@ -1,4 +1,4 @@
-# Exact feedback thresholds and critical scaling in compound-geometric FIFO timing channels
+# \#389 Exact feedback thresholds and critical scaling in compound-geometric FIFO timing channels
 
 **复合几何 FIFO 信道的精确反馈门槛与临界尺度**
 

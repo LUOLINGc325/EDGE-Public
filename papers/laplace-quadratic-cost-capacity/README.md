@@ -1,3 +1,3 @@
-# Exact capacity of the quadratic-cost Laplace channel
+# \#342 Exact capacity of the quadratic-cost Laplace channel
 
 - [Research manuscript](paper.en.md)

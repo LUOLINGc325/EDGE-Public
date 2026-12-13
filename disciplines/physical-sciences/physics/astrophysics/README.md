@@ -4,4 +4,4 @@
 
 [上级学科 / Parent](../)
 
-- [Finite-aperture stellar dynamics: exact moment ambiguity and constructive mass recovery from full velocity laws](../../../../papers/finite-aperture-stellar-dynamics/)
+- [#582 Finite-aperture stellar dynamics: exact moment ambiguity and constructive mass recovery from full velocity laws](../../../../papers/finite-aperture-stellar-dynamics/)

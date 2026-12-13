@@ -1,4 +1,4 @@
-# The strain cost of forgetting a finite cloud in planar linear flows
+# \#488 The strain cost of forgetting a finite cloud in planar linear flows
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

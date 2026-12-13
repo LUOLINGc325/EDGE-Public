@@ -1,4 +1,4 @@
-# Arbitrarily degenerate slow modes admit robust damping enhancement
+# \#514 Arbitrarily degenerate slow modes admit robust damping enhancement
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# 能否从超流刚度反推出相干温度？
+# \#562 能否从超流刚度反推出相干温度？
 
 [论文 PDF](paper.zh.pdf) · [中文论文](paper.zh.md) · [中文导读](guide.zh.md) · [导读 PDF](guide.zh.pdf)
 

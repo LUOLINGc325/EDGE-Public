@@ -1,4 +1,4 @@
-# Sharp Universal Moment Costs for Common-Population Order Constraints
+# \#406 Sharp Universal Moment Costs for Common-Population Order Constraints
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# Extremal visibility of logical Pauli operators under product measurements
+# \#297 Extremal visibility of logical Pauli operators under product measurements
 
 ## Research continuation / 后续研究
 

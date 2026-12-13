@@ -1,4 +1,4 @@
-# Graph topology and log-convex kinetic steady-state spaces
+# \#492 Graph topology and log-convex kinetic steady-state spaces
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

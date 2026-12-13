@@ -1,4 +1,4 @@
-# Self-calibration from heterogeneous convolution times
+# \#386 Self-calibration from heterogeneous convolution times
 
 Minimax rates for deconvolution with heterogeneous convolution times and unknown noise.
 

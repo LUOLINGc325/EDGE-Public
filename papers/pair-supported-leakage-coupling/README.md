@@ -1,4 +1,4 @@
-# Minimum-distinct couplings: a sharp support threshold
+# \#354 Minimum-distinct couplings: a sharp support threshold
 
 - [Research manuscript](paper.en.md)
 - [Offline MathML reading copy](paper.en.html)

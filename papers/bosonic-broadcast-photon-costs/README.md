@@ -1,4 +1,4 @@
-# 热噪声玻色广播的光子成本与压缩光阈值
+# \#576 热噪声玻色广播的光子成本与压缩光阈值
 
 [论文正文](paper.md) · [HTML 阅读版](paper.html) · [中文导读](guide.zh.md) · [核验范围](verification.json)
 

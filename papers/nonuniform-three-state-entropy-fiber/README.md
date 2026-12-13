@@ -1,4 +1,4 @@
-# Observation channels and graph-dependent resource laws for entropy production
+# \#557 Observation channels and graph-dependent resource laws for entropy production
 
 [论文 PDF](paper.pdf) · [Markdown 论文](paper.md) · [中文导读](guide.zh.md) · [导读 PDF](guide.zh.pdf)
 

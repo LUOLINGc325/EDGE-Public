@@ -1,4 +1,4 @@
-# Gradual stability transitions for nonregular median estimation
+# \#350 Gradual stability transitions for nonregular median estimation
 
 - [Research manuscript](paper.en.md)
 - [Offline MathML reading copy](paper.en.html)

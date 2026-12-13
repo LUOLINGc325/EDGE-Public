@@ -1,4 +1,4 @@
-# Equal-Reward Strict Priority with Heterogeneous Exponential Patience
+# \#329 Equal-Reward Strict Priority with Heterogeneous Exponential Patience
 
 - [Research manuscript](paper.en.md)
 

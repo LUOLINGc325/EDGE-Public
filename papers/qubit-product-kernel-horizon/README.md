@@ -1,4 +1,4 @@
-# Product-kernel geometry and finite entanglement horizons in qubit repeater chains
+# \#465 Product-kernel geometry and finite entanglement horizons in qubit repeater chains
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# 固定自适应前缀的精确 Bandit 隐私转换
+# \#180 固定自适应前缀的精确 Bandit 隐私转换
 
 ## Research continuation / 后续研究
 

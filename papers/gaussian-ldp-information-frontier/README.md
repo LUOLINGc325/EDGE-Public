@@ -1,4 +1,4 @@
-# A sharp privacy–communication frontier for Gaussian Fisher information
+# \#334 A sharp privacy–communication frontier for Gaussian Fisher information
 
 - [Research manuscript](paper.en.md)
 

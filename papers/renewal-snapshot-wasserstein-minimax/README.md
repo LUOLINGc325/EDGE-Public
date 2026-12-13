@@ -1,4 +1,4 @@
-# Sharp recovery limits for renewal waiting times from spatial count snapshots
+# \#358 Sharp recovery limits for renewal waiting times from spatial count snapshots
 
 - [Research manuscript](paper.en.md)
 

@@ -1,4 +1,4 @@
-# Sharp Conditional Fidelity Laws for Entanglement Swapping in Qubit Chains
+# \#418 Sharp Conditional Fidelity Laws for Entanglement Swapping in Qubit Chains
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

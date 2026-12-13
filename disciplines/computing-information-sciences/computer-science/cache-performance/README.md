@@ -4,4 +4,4 @@
 
 [上级学科 / Parent](../)
 
-- [The exact majorization radius of stationary LRU caching](../../../../papers/lru-near-uniform-schur-radius/)
+- [#402 The exact majorization radius of stationary LRU caching](../../../../papers/lru-near-uniform-schur-radius/)

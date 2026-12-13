@@ -1,4 +1,4 @@
-# Third-Order Identification and Sharp Statistical Scales for Noisy Hawkes DAGs
+# \#426 Third-Order Identification and Sharp Statistical Scales for Noisy Hawkes DAGs
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# Rare-information guessing: uniform rank laws and optimal message geometry
+# \#408 Rare-information guessing: uniform rank laws and optimal message geometry
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

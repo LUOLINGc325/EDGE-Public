@@ -1,4 +1,4 @@
-# Clock-scale crossover for high-fidelity quantum repeater chains
+# \#463 Clock-scale crossover for high-fidelity quantum repeater chains
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

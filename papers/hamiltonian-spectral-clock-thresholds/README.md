@@ -1,4 +1,4 @@
-# Spectral Clock Thresholds and Critical Minimax Laws for Hamiltonian Recovery
+# \#586 Spectral Clock Thresholds and Critical Minimax Laws for Hamiltonian Recovery
 
 [论文正文](paper.md) · [离线阅读版](paper.html) · [中文导读](guide.zh.md) · [核验范围](verification.json)
 

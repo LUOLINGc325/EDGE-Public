@@ -1,4 +1,4 @@
-# Global completeness and physical ambiguity of polarimetric interferometric invariants
+# \#535 Global completeness and physical ambiguity of polarimetric interferometric invariants
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

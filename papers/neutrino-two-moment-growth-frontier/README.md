@@ -1,4 +1,4 @@
-# Sharp two-moment envelopes for fast neutrino flavor growth
+# \#497 Sharp two-moment envelopes for fast neutrino flavor growth
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

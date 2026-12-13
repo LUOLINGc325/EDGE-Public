@@ -1,4 +1,4 @@
-# Exact strip classification and sharp rectangle bounds in square combinatorial metamaterials
+# \#504 Exact strip classification and sharp rectangle bounds in square combinatorial metamaterials
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# Exact reconstruction and quantum repair of flagged subsystem channels
+# \#512 Exact reconstruction and quantum repair of flagged subsystem channels
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

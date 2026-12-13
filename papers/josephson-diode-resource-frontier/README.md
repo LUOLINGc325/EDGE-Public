@@ -1,4 +1,4 @@
-# Fixed-Resource Limits of Phase-Engineered Josephson Diode Arrays
+# \#447 Fixed-Resource Limits of Phase-Engineered Josephson Diode Arrays
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

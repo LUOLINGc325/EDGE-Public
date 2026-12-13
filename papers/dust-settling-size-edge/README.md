@@ -1,4 +1,4 @@
-# Distribution uncertainty in polydisperse dust settling
+# \#486 Distribution uncertainty in polydisperse dust settling
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

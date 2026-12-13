@@ -1,4 +1,4 @@
-# Exact fixed-clock network composition and lossless convexification of dynamical families
+# \#575 Exact fixed-clock network composition and lossless convexification of dynamical families
 
 A finite test determines whether any admissible connection of a prescribed list of friction materials and clocks is stable in the stated linear model. The paper also characterizes when stability of every pure dynamical mode guarantees stability of its finite mixtures.
 

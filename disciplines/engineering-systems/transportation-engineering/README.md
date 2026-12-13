@@ -4,4 +4,4 @@
 
 [上级学科 / Parent](../)
 
-- [Exact headway and gain limits for positive actuation kernels with bounded mean](../../../papers/mean-bounded-lag-headway/)
+- [#374 Exact headway and gain limits for positive actuation kernels with bounded mean](../../../papers/mean-bounded-lag-headway/)

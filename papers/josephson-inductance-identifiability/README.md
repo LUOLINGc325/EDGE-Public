@@ -1,4 +1,4 @@
-# Calibrated Josephson inverse response: finite-channel recovery and the singular precision cost of endpoint thermometry
+# \#528 Calibrated Josephson inverse response: finite-channel recovery and the singular precision cost of endpoint thermometry
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

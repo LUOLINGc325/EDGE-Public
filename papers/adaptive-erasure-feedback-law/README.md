@@ -1,4 +1,4 @@
-# Exact erasure resilience with adaptively scheduled feedback
+# \#125 Exact erasure resilience with adaptively scheduled feedback
 
 ## 初研 / Original manuscripts
 

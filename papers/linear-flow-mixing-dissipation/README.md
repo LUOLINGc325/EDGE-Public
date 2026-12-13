@@ -1,4 +1,4 @@
-# The sharp dissipation cost of information mixing in arbitrary linear incompressible flows
+# \#494 The sharp dissipation cost of information mixing in arbitrary linear incompressible flows
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

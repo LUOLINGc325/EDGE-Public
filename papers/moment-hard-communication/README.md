@@ -1,4 +1,4 @@
-# Hard Communication Budgets for Heavy-Tailed Mean Estimation
+# \#346 Hard Communication Budgets for Heavy-Tailed Mean Estimation
 
 - [Research manuscript](paper.en.md)
 

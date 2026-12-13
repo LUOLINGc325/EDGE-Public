@@ -1,4 +1,4 @@
-# Exact Geometry of Calibrated Confidence Sets
+# \#333 Exact Geometry of Calibrated Confidence Sets
 
 - [Research manuscript](paper.en.md)
 

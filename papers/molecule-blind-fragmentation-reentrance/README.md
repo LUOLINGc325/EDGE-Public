@@ -1,4 +1,4 @@
-# Finite-feedback stabilizability and optimal allocation in a discrete growth–fragmentation network
+# \#451 Finite-feedback stabilizability and optimal allocation in a discrete growth–fragmentation network
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

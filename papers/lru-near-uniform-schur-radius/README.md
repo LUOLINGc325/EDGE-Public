@@ -1,4 +1,4 @@
-# The exact majorization radius of stationary LRU caching
+# \#402 The exact majorization radius of stationary LRU caching
 
 - [Paper](paper.md)
 - [HTML reading copy](paper.html)

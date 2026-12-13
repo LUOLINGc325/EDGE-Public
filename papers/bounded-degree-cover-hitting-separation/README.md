@@ -1,4 +1,4 @@
-# Hitting and cover-time robustness separate on bounded-degree graphs
+# \#320 Hitting and cover-time robustness separate on bounded-degree graphs
 
 - [Research manuscript](paper.en.md)
 

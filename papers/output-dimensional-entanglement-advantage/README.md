@@ -1,4 +1,4 @@
-# Output-Dimensional Bounds and Quadratic Separations for Entanglement-Assisted Communication
+# \#457 Output-Dimensional Bounds and Quadratic Separations for Entanglement-Assisted Communication
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

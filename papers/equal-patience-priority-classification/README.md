@@ -1,4 +1,4 @@
-# Strict Priority in Nonpreemptive Clearing Systems with Common Exponential Patience
+# \#328 Strict Priority in Nonpreemptive Clearing Systems with Common Exponential Patience
 
 - [Research manuscript](paper.en.md)
 

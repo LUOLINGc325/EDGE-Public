@@ -1,4 +1,4 @@
-# 仿星器专项：精确准对称、旋转刚性与环形磁平衡
+# \#546 仿星器专项：精确准对称、旋转刚性与环形磁平衡
 
 Stellarator Exact Quasisymmetry, Rotational Rigidity, and Toroidal Equilibria
 

@@ -1,4 +1,4 @@
-# Gray 区间内部二元 Markov 源的操作色散
+# \#115 Gray 区间内部二元 Markov 源的操作色散
 
 ## 初研 / Original manuscripts
 

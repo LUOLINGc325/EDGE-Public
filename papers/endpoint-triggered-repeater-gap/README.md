@@ -1,4 +1,4 @@
-# Seed completeness in dephasing-limited repeater control
+# \#487 Seed completeness in dephasing-limited repeater control
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

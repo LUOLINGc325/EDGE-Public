@@ -1,4 +1,4 @@
-# Pointwise minimax rates for sampled birth–death trees under vanishing intervention contrast
+# \#390 Pointwise minimax rates for sampled birth–death trees under vanishing intervention contrast
 
 **两组抽样出生–死亡树的最优估计速度**
 

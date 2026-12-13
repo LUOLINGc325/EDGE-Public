@@ -1,4 +1,4 @@
-# Conservative drag spectra and growth limits in multicomponent self-gravitating discs
+# \#532 Conservative drag spectra and growth limits in multicomponent self-gravitating discs
 
 [Manuscript / 正文](paper.md) · [中文导读](guide.zh.md) · [PDF](paper.pdf)
 

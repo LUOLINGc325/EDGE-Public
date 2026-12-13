@@ -1,4 +1,4 @@
-# Exact minimax one-bit quantization and the cost of shared randomness
+# \#351 Exact minimax one-bit quantization and the cost of shared randomness
 
 - [Research manuscript](paper.en.md)
 

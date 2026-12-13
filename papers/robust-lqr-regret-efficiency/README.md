@@ -1,4 +1,4 @@
-# The statistical price of robust LQR depends on its comparator
+# \#359 The statistical price of robust LQR depends on its comparator
 
 - [Research manuscript](paper.en.md)
 

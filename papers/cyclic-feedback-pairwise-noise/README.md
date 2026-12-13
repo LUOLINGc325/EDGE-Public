@@ -1,4 +1,4 @@
-# Pairwise noise bounds for heterogeneous cyclic biochemical feedback
+# \#484 Pairwise noise bounds for heterogeneous cyclic biochemical feedback
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

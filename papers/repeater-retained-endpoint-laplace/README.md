@@ -1,4 +1,4 @@
-# Coherence ordering in quantum repeater chains with stored endpoints
+# \#469 Coherence ordering in quantum repeater chains with stored endpoints
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

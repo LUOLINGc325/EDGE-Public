@@ -4,7 +4,7 @@
 
 [上级学科 / Parent](../)
 
-- [A square-to-clipped-square transition in high-privacy noise](../../../../papers/additive-privacy-bv-minimax/) · 交叉 / Cross-listed ([信息与通信 / Information and communication](../../../computing-information-sciences/information-science/information-communication/))
-- [Stellarator Exact Quasisymmetry, Rotational Rigidity, and Toroidal Equilibria](../../../../papers/stellarator-exact-quasisymmetry-rigidity/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))
-- [Joint local and cluster statistics do not determine effective conductivity](../../../../papers/microstructure-joint-statistics-transport/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))
-- [任意多障碍势流的 Appellian 环量严格凸性与定量误差界](../../../../papers/appellian-multibody-convexity/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))
+- [#317 A square-to-clipped-square transition in high-privacy noise](../../../../papers/additive-privacy-bv-minimax/) · 交叉 / Cross-listed ([信息与通信 / Information and communication](../../../computing-information-sciences/information-science/information-communication/))
+- [#546 Stellarator Exact Quasisymmetry, Rotational Rigidity, and Toroidal Equilibria](../../../../papers/stellarator-exact-quasisymmetry-rigidity/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))
+- [#529 Joint local and cluster statistics do not determine effective conductivity](../../../../papers/microstructure-joint-statistics-transport/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))
+- [#510 任意多障碍势流的 Appellian 环量严格凸性与定量误差界](../../../../papers/appellian-multibody-convexity/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))

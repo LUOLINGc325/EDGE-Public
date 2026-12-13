@@ -1,4 +1,4 @@
-# Reflection symmetry and sharp entanglement lifetimes in forward-reverse quantum switches
+# \#502 Reflection symmetry and sharp entanglement lifetimes in forward-reverse quantum switches
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 

@@ -1,4 +1,4 @@
-# Truthful reports break the optimal report-independent envy-ratio barrier
+# \#327 Truthful reports break the optimal report-independent envy-ratio barrier
 
 - [Research manuscript](paper.en.md)
 

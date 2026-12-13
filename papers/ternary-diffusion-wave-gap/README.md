@@ -1,4 +1,4 @@
-# Binary diffusion design and an unbounded wave–stationary threshold gap
+# \#506 Binary diffusion design and an unbounded wave–stationary threshold gap
 
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 
