@@ -539,6 +539,7 @@
 - [When pinching makes a Schur channel mixed unitary](ppt-squared-toroidal-mixing/)
 - [三阶 Rényi 约束下的最优通道设计](renyi-three-channel-frontier/)
 - [未知尺度非自适应一比特均值估计的尖锐样本复杂度](unknown-scale-onebit-mean-minimax/)
+- [热噪声玻色广播的光子成本与压缩光阈值](bosonic-broadcast-photon-costs/)
 - [秩二有噪声置换信道的精确固定错误率定律](rank-two-permutation-sharp-constant/) · 交叉 / Cross-listed
 - [近似差分隐私下最优 e-power 的指数预算相图 · The Privacy-Failure Exponent in Optimal Differentially Private E-Power](approximate-dp-epower-exponent/)
 - [链式索引的统一通信下界与强直接积](chained-index-uniform-direct-product/)
@@ -705,6 +706,7 @@
 - [排序 Schmidt 参考态在 $0&lt;\alpha&lt;1$ 的失效与两种最小置换维数](low-order-failure-and-minimal-permutation-dimension/)
 - [排序 Schmidt 参考态最优性的半阶精确反例](schmidt-reference-renyi-half-counterexample/)
 - [条纹序与超导共存](stripe-order-superconductivity/) · 交叉 / Cross-listed
+- [热噪声玻色广播的光子成本与压缩光阈值](bosonic-broadcast-photon-costs/) · 交叉 / Cross-listed
 - [量子 χ² 的异质张量化与精确区域](quantum-chi2-tensorization-regions/)
 - [量子输运代价的精确多边形逼近](quantum-transport-polygon-exactness/)
 

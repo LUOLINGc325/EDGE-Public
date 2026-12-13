@@ -75,3 +75,5 @@ Supplementary mathematical proofs and technical notes associated with the resear
 - [Exact diagnostic costs of unknown-gap adaptation](unknown-gap-adaptation-boundary/supplement.diagnostic-costs.md) · [PDF](unknown-gap-adaptation-boundary/supplement.diagnostic-costs.pdf)
 
 - [能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/PROOFS.md)
+
+- [热噪声玻色广播的光子成本与压缩光阈值 · 证明附录目录](bosonic-broadcast-photon-costs/README.md)

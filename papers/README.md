@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**557 research entries / 成果条目 · 691 manuscript versions / 论文版本**
+**558 research entries / 成果条目 · 692 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json)
 
@@ -512,6 +512,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | 次三次图上双空位多样类型偏好跳跃博弈的度数修正势函数 | [阅读](variety-jump-subcubic-potential/paper.zh.md) | [Read](variety-jump-subcubic-potential/paper.en.md) |
 | 每个有限图都有团对偶共形的诱导扩张 · Every finite graph has a clique dually conformal induced extension | [阅读](clique-dually-conformal-induced-extension/paper.zh.md) | [Read](clique-dually-conformal-induced-extension/paper.en.md) |
 | 泊松阈值噪声稳定性的精确强度边界 · [续研 / Follow-up](poisson-threshold-noise-sharp/) | [阅读](poisson-threshold-noise-sharp/paper.zh.md) | [Read](poisson-threshold-noise-sharp/paper.en.md) |
+| 热噪声玻色广播的光子成本与压缩光阈值 · [正文 / Manuscript](bosonic-broadcast-photon-costs/paper.md) | — | — |
 | 独立侧度数为二的分裂图上最大总传递性为 NP 完全 | [阅读](maximum-total-transitivity-split/paper.zh.md) | — |
 | 独立同分布先知选择中的记录约束 · [续研 / Follow-up](record-constrained-prophet-gap/) | [阅读](record-constrained-prophet-gap/paper.zh.md) | [Read](record-constrained-prophet-gap/paper.en.md) |
 | 独立评分赢家偏差的取等结构 | [阅读](independent-winners-bias-extremizers/paper.zh.md) | [Read](independent-winners-bias-extremizers/paper.en.md) |

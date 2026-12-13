@@ -53,6 +53,7 @@
 - [When pinching makes a Schur channel mixed unitary](../../../../papers/ppt-squared-toroidal-mixing/)
 - [三阶 Rényi 约束下的最优通道设计](../../../../papers/renyi-three-channel-frontier/)
 - [未知尺度非自适应一比特均值估计的尖锐样本复杂度](../../../../papers/unknown-scale-onebit-mean-minimax/)
+- [热噪声玻色广播的光子成本与压缩光阈值](../../../../papers/bosonic-broadcast-photon-costs/)
 - [秩二有噪声置换信道的精确固定错误率定律](../../../../papers/rank-two-permutation-sharp-constant/) · 交叉 / Cross-listed ([数学 / Mathematics](../../../mathematical-statistical-sciences/mathematics/))
 - [近似差分隐私下最优 e-power 的指数预算相图 · The Privacy-Failure Exponent in Optimal Differentially Private E-Power](../../../../papers/approximate-dp-epower-exponent/)
 - [链式索引的统一通信下界与强直接积](../../../../papers/chained-index-uniform-direct-product/)

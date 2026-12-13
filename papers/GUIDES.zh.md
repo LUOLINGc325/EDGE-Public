@@ -190,3 +190,4 @@
 
 - **Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank** · [中文导读](johnson-induced-diameter/guide.zh.md)
 - **Exact fixed-clock network composition and lossless convexification of dynamical families** · [中文导读](rrf-local-budget-composition/guide.zh.md)
+- **热噪声玻色广播的光子成本与压缩光阈值** · [中文导读](bosonic-broadcast-photon-costs/guide.zh.md)

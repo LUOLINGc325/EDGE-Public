@@ -82,5 +82,6 @@
 - [排序 Schmidt 参考态在 $0&lt;\alpha&lt;1$ 的失效与两种最小置换维数](../../../../papers/low-order-failure-and-minimal-permutation-dimension/)
 - [排序 Schmidt 参考态最优性的半阶精确反例](../../../../papers/schmidt-reference-renyi-half-counterexample/)
 - [条纹序与超导共存](../../../../papers/stripe-order-superconductivity/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../theoretical-physics/))
+- [热噪声玻色广播的光子成本与压缩光阈值](../../../../papers/bosonic-broadcast-photon-costs/) · 交叉 / Cross-listed ([信息与通信 / Information and communication](../../../computing-information-sciences/information-science/information-communication/))
 - [量子 χ² 的异质张量化与精确区域](../../../../papers/quantum-chi2-tensorization-regions/)
 - [量子输运代价的精确多边形逼近](../../../../papers/quantum-transport-polygon-exactness/)
