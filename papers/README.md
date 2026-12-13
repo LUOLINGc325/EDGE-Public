@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**580 research entries / 成果条目 · 717 manuscript versions / 论文版本**
+**581 research entries / 成果条目 · 718 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json)
 
@@ -580,6 +580,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | 限速谐势阱的精确最省功控制 | [阅读](speed-limited-harmonic-equilibration/paper.zh.md) | [Read](speed-limited-harmonic-equilibration/paper.en.md) |
 | 随机接受在线选择的秩稀疏化、稀有接受锐极限与异质率信息边界 | [阅读](robust-secretary-acceptance-thinning/paper.zh.md) | — |
 | 隐藏三正则图的相干恢复与指数级预言机分离 | — | [Read](spired-graph-oracle-separation/paper.en.md) |
+| 零边际投影、共享模数与素数间隔 168（候选证明） · [正文 / Manuscript](prime-gaps-168/paper.md) | — | — |
 | 非参数均值检验的留一强对偶与有限网格计算 | [阅读](leave-one-out-mean-strong-duality/paper.zh.md) | [Read](leave-one-out-mean-strong-duality/paper.en.md) |
 | 非自适应 Bernoulli 工厂的有限矩：精确的逼近判据 | [阅读](nonadaptive-bernoulli-moment-characterization/paper.zh.md) | [Read](nonadaptive-bernoulli-moment-characterization/paper.en.md) |
 | 非负次模函数在边际概率上限下的精确相关间隙 | [阅读](sharp-nonmonotone-correlation-gap/paper.zh.md) | [Read](sharp-nonmonotone-correlation-gap/paper.en.md) |

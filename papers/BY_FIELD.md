@@ -192,6 +192,12 @@
 - [Unbounded entropy loss under acceleration on bounded-degree graphs and oscillation on a fixed group](acceleration-entropy-loss/) · 交叉 / Cross-listed
 
 
+#### 数论 / Number theory
+
+[学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/mathematics/number-theory/)
+
+- [零边际投影、共享模数与素数间隔 168（候选证明）](prime-gaps-168/)
+
 ### 概率与统计 / Probability and statistics
 
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/probability-statistics/)

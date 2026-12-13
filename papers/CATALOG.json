@@ -316,6 +316,13 @@
       "en": "Astrophysics",
       "parent": "physics",
       "level": "specialty"
+    },
+    {
+      "id": "number-theory",
+      "zh": "数论",
+      "en": "Number theory",
+      "parent": "mathematics",
+      "level": "specialty"
     }
   ],
   "projects": [
@@ -5016,6 +5023,18 @@
       "dependencies": [],
       "unavailable_links": 0,
       "legacy_paths": {}
+    },
+    {
+      "slug": "prime-gaps-168",
+      "category": "number-theory",
+      "related_categories": [],
+      "manuscripts": [
+        "paper.md"
+      ],
+      "title": "零边际投影、共享模数与素数间隔 168（候选证明）",
+      "dependencies": [],
+      "legacy_paths": {},
+      "unavailable_links": 0
     },
     {
       "dependencies": [],

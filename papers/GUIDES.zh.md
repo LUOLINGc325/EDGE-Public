@@ -216,3 +216,4 @@
 - **Stochastic Kron reduction across complete resource budgets** · [中文导读](stochastic-kron-resource-budgets/guide.zh.md)
 - **Connected visible spectra and critical preparation robustness** · [中文导读](reversible-thermalization-preparation-precision/guide.zh.md)
 - **Exact mode suppression and preparation costs in reversible networks** · [中文导读](reversible-network-mode-suppression/guide.zh.md)
+- **零边际投影、共享模数与素数间隔 168（候选证明）** · [中文导读](prime-gaps-168/guide.zh.md)

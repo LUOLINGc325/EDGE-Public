@@ -712,3 +712,4 @@ The project pages link to the available scientific code, data, or figures.
 - [Stochastic Kron reduction across complete resource budgets](stochastic-kron-resource-budgets/README.md)
 - [Connected visible spectra and critical preparation robustness](reversible-thermalization-preparation-precision/README.md)
 - [Exact mode suppression and preparation costs in reversible networks](reversible-network-mode-suppression/README.md)
+- [零边际投影、共享模数与素数间隔 168（候选证明）](prime-gaps-168/README.md)
