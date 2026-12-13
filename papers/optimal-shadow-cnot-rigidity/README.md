@@ -1,5 +1,12 @@
 # Optimizer rigidity and a sharp tree resource boundary for optimal Clifford shadows
 
+## 续研 / Further results
+
+- [双侧局域随机 Clifford 阴影的近极值刚性与线性链精确门数](continuations/near-extremizers-linear-chains/) · [中文导读](continuations/near-extremizers-linear-chains/guide.zh.md)
+
+## 原论文 / Original manuscript
+
+
 - [Research manuscript](paper.en.md)
 
 ## Supplementary files

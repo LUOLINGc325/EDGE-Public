@@ -43,6 +43,7 @@
 - [Sharp Autonomous-Memory Resource Laws for Quantum-Repeater Waiting](../../../../papers/repeater-cutoff-sharp-frontier/) · 交叉 / Cross-listed ([量子信息与物理 / Quantum information and physics](../../../physical-sciences/physics/quantum-physics/))
 - [Sharp constellation size for stretched-exponential accuracy on the amplitude-constrained Gaussian channel](../../../../papers/awgn-constellation-cardinality-frontier/)
 - [Sharp Rare-Erasure Asymptotics for Remote Estimation with Distinguishable Silence](../../../../papers/visible-erasure-sharp-reliability/)
+- [Sharp two-layer extension and length sequences of Fibonacci growth for q-ary fix-free codes](../../../../papers/fix-free-codes-two-layer-extension/)
 - [Tail-Sensitive and Robust Capacity Laws for Random-Rank Matrix Channels](../../../../papers/gamma-random-rank-capacity-transitions/)
 - [Task-dependent placement of entanglement sources](../../../../papers/isotropic-qubit-source-placement/) · 交叉 / Cross-listed ([量子信息与物理 / Quantum information and physics](../../../physical-sciences/physics/quantum-physics/))
 - [The exact asymptotic privacy gain of the Gaussian-product mechanism](../../../../papers/gaussian-product-sharp-zcdp/)

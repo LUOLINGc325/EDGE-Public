@@ -1,5 +1,12 @@
 # Strong Mpemba design under finite kinetic resources and independent rate errors
 
+## 续研 / Further results
+
+- [热主序 Mpemba 反转的最短时间与可见信号](continuations/thermomajorization-time-signal/) · [中文导读](continuations/thermomajorization-time-signal/guide.zh.md)
+
+## 原论文 / Original manuscript
+
+
 [Manuscript / 正文](paper.md) · [PDF](paper.pdf)
 
 Written mathematical manuscript.

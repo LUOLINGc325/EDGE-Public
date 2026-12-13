@@ -157,6 +157,7 @@
 - [路径漂移与实际切换预算遗憾](path-drift-switch-budget/)
 - [近似差分隐私下最优 e-power 的指数预算相图 · The Privacy-Failure Exponent in Optimal Differentially Private E-Power](approximate-dp-epower-exponent/) · 交叉 / Cross-listed
 - [重算投注目标能带来多少收益](sequential-target-recalculation/)
+- [量子输运成本的精确逼近与最优观测量的刚性](quantum-transport-cost-rigidity/) · 交叉 / Cross-listed
 - [量子通道高阶张量矩的精确谱半径](rb-all-tensor-contractivity/)
 - [量子首次通过核的逆实现与任意维可见例外点](first-passage-kernel-inverse-realization/)
 - [链图等距路径划分与覆盖的更快算法](faster-isometric-paths-chain/)
@@ -165,6 +166,7 @@
 - [降温可使 Glauber 活动度超过二分之一](glauber-activity-counterexample/)
 - [非负次模函数在边际概率上限下的精确相关间隙](sharp-nonmonotone-correlation-gap/)
 - [非重叠唯一支配平方根阈值的复杂度](non-overlapping-unidomination-threshold/)
+
 
 #### 几何分析 / Geometric analysis
 
@@ -185,7 +187,10 @@
 
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/mathematics/graph-theory/)
 
+- [Connected visible spectra and critical preparation robustness](reversible-thermalization-preparation-precision/) · 交叉 / Cross-listed
 - [Optimal induced Johnson and Hamming representations: diameter, rigidity, and rank](johnson-induced-diameter/)
+- [Unbounded entropy loss under acceleration on bounded-degree graphs and oscillation on a fixed group](acceleration-entropy-loss/) · 交叉 / Cross-listed
+
 
 ### 概率与统计 / Probability and statistics
 
@@ -261,6 +266,7 @@
 - [Exact orbital identifiability from multiband stellar photometry and astrometry](multiband-stellar-orbit-identifiability/) · 交叉 / Cross-listed
 - [Feedback cycles determine the statistical cost of identifying inhibitory stabilization](hidden-inhibition-response-equivalence/) · 交叉 / Cross-listed
 - [Finite positive-mass lenses with identical wave-optics magnitudes and different phases](finite-mass-lens-phase-ambiguity/) · 交叉 / Cross-listed
+- [Finite-aperture stellar dynamics: exact moment ambiguity and constructive mass recovery from full velocity laws](finite-aperture-stellar-dynamics/) · 交叉 / Cross-listed
 - [Finite-resolution stability and exact information limits for radiative moment prediction](radiative-rankone-closure-illposedness/) · 交叉 / Cross-listed
 - [Gaussian mixing recovery under response-dependent repeat measurements](gaussian-mixture-finite-design-minimax/)
 - [Gaussian scale calibration with finite affine-sign and offset budgets](gaussian-affine-sign-identifiability/)
@@ -278,6 +284,7 @@
 - [Third-Order Identification and Sharp Statistical Scales for Noisy Hawkes DAGs](dag-hawkes-noise-calibration/)
 - [未知强度噪声探针的精确实验复杂度与线性网络识别](two-probe-network-functional-ranges/)
 
+
 #### 多重检验 / Multiple testing
 
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/probability-statistics/multiple-testing/)
@@ -291,16 +298,24 @@
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/probability-statistics/stochastic-processes/)
 
 - [Clock-tail universality and optimal control of branching restart](branching-restart-high-rate/)
+- [Environmental speed, optimal growth and competitive exclusion under fixed migration](migration-environment-speed-competition/) · 交叉 / Cross-listed
 - [Exact stationary-noise limits with a fixed complete spectrum](feedback-noise-spectral-frontier/) · 交叉 / Cross-listed
 - [Information, Kinetics, and Statistical Cost of Net-Cycle Timing](unicyclic-passage-inverse-geometry/)
+- [Memory and feedback in spatial resetting with a hidden target](spatial-resetting-memory-feedback/)
 - [Observation channels and graph-dependent resource laws for entropy production](nonuniform-three-state-entropy-fiber/)
 - [Original cycle affinities bound finite-lag correlation asymmetry](finite-lag-affinity-correlation-bound/) · 交叉 / Cross-listed
 - [Persistence exponents for ordered families of Brownian and Ornstein–Uhlenbeck walkers](tasep-real-renyi-persistence/)
 - [Sharp Entropy First-Passage Skewness Bounds for Unicyclic Markov Chains](unicyclic-entropy-skewness-envelope/)
+- [Sharp finite-mixture calibration in natural exponential families](finite-mixture-e-calibration/) · 交叉 / Cross-listed
 - [Sharp spectral boundary laws and singular realizability for thermodynamic Markov operators](markov-farey-boundary-rigidity/)
 - [The exact majorization radius of stationary LRU caching](lru-near-uniform-schur-radius/) · 交叉 / Cross-listed
+- [Unbounded entropy loss under acceleration on bounded-degree graphs and oscillation on a fixed group](acceleration-entropy-loss/)
+- [Uniform linear-time exact sampling of confined polygons and interacting strip bridges](confined-polygon-exact-sampling/)
+- [只知最大值分布的最优停时与尖锐矩界](maximum-law-optimal-stopping/) · 交叉 / Cross-listed
+- [有限次更新的随机线性二次调节器：因果采样、必要频率与状态信息的价值](finite-update-stochastic-lqr/) · 交叉 / Cross-listed
 - [能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/) · 交叉 / Cross-listed
 - [驻留时间尾部强制的隐藏耗散](hidden-dwell-curvature-dissipation/) · 交叉 / Cross-listed
+
 
 #### 统计校准 / Statistical calibration
 
@@ -335,6 +350,7 @@
 - [Exact CVaR One-Max Search at a Fixed Announced Horizon](announced-fixed-horizon/)
 - [Exact information costs and resource boundaries in hidden-scale restart](restart-moment-feasibility-frontier/)
 - [Exact Minimax Decisions from Heterogeneous and Censored Demand](heterogeneous-newsvendor-full-policy-minimax/)
+- [Exact mode suppression and preparation costs in reversible networks](reversible-network-mode-suppression/) · 交叉 / Cross-listed
 - [Exact optimal diffusive energy extraction for two energy levels](two-level-diffusive-optimality/) · 交叉 / Cross-listed
 - [Exact phase complexity of discrete CVaR ski rental](polynomial-exact-phase-sweep/)
 - [Exact spectral closure and generic indexability decisions for MAP age-of-incorrect-information control](binary-map-aoii-indexability/)
@@ -363,8 +379,10 @@
 - [一次查询秘书问题的排列层级及有理界](ordinal-query-secretary-upper-bound/)
 - [以缺货概率校准在线阈值](prophet-secretary-stockout/)
 - [单次在线择价的全风险 CVaR 精确最优竞争比](risk-transfer-and-finite-horizon/)
+- [只知最大值分布的最优停时与尖锐矩界](maximum-law-optimal-stopping/)
 - [在线无界背包的指定随机源与公平位](online-unbounded-knapsack-minimax/)
 - [完工反馈队列路由与双临界极小极大](queue-routing-logarithmic-regret/)
+- [宽频带耗散的最优松弛谱与两相材料配方](broadband-dissipation-relaxation-spectra/) · 交叉 / Cross-listed
 - [未知污染预算定价的全前缀保证](unknown-budget-robust-pricing/)
 - [独立同分布先知选择中的记录约束](record-constrained-prophet-gap/)
 - [离散滑雪租赁的 CVaR 最优解与精确相变](risk-sensitive-ski-rental/)
@@ -372,6 +390,7 @@
 - [连续时间 CVaR 滑雪租赁的精确高风险首项](continuous-high-risk-prefactor/)
 - [随机接受在线选择的秩稀疏化、稀有接受锐极限与异质率信息边界](robust-secretary-acceptance-thinning/)
 - [风险敏感一次在线卖出的精确最优值](cvar-one-max-exact-optimality/)
+
 
 #### 排队论 / Queueing theory
 
@@ -411,6 +430,7 @@
 - [Proper hat-guessing saturation of windmills and cone bouquets](all-clique-saturation/)
 - [Robust certification hardness for complete four-XOR with near-quadratic equal-weight candidates](pure-four-xor-spectral-certification/)
 - [The cubic-root consistency–robustness trade-off for randomized non-clairvoyant scheduling](randomized-scheduling-near-consistency/) · 交叉 / Cross-listed
+- [Uniform linear-time exact sampling of confined polygons and interacting strip bridges](confined-polygon-exact-sampling/) · 交叉 / Cross-listed
 - [Upper Clique Transversal on simultaneous interval representations](upper-clique-transversal-simultaneous-xp/)
 - [两参与者的主观 SD-EF1 与共同市场 EF1](two-agent-sd-ef1-market/)
 - [两类拟阵零度家务的最坏近似 EFX 因子](efx-binary-partition-nullity/)
@@ -431,6 +451,7 @@
 - [色类支配着色的显式树宽参数算法](class-domination-coloring-treewidth/)
 - [长路径森林燃烧阈值的构造性近线性上界](graph-burning-long-path-forests/)
 - [隐藏三正则图的相干恢复与指数级预言机分离](spired-graph-oracle-separation/)
+
 
 #### 机器学习与推断 / Machine learning and inference
 
@@ -529,6 +550,7 @@
 - [Sharp Autonomous-Memory Resource Laws for Quantum-Repeater Waiting](repeater-cutoff-sharp-frontier/) · 交叉 / Cross-listed
 - [Sharp constellation size for stretched-exponential accuracy on the amplitude-constrained Gaussian channel](awgn-constellation-cardinality-frontier/)
 - [Sharp Rare-Erasure Asymptotics for Remote Estimation with Distinguishable Silence](visible-erasure-sharp-reliability/)
+- [Sharp two-layer extension and length sequences of Fibonacci growth for q-ary fix-free codes](fix-free-codes-two-layer-extension/)
 - [Tail-Sensitive and Robust Capacity Laws for Random-Rank Matrix Channels](gamma-random-rank-capacity-transitions/)
 - [Task-dependent placement of entanglement sources](isotropic-qubit-source-placement/) · 交叉 / Cross-listed
 - [The exact asymptotic privacy gain of the Gaussian-product mechanism](gaussian-product-sharp-zcdp/)
@@ -546,6 +568,7 @@
 - [顺序局部隐私下的高斯自协方差估计](sequential-ldp-autocovariance-minimax/)
 - [鲁棒 CRT 的固定通道精确设计：有限窗口、容量准多项式与五六通道最优证书](robust-crt-fixed-channel-exact-design/)
 
+
 #### 信号处理理论 / Signal processing theory
 
 [学科目录 / Field directory](../disciplines/computing-information-sciences/information-science/signal-processing/)
@@ -555,7 +578,9 @@
 - [Gaussian scale calibration with finite affine-sign and offset budgets](gaussian-affine-sign-identifiability/) · 交叉 / Cross-listed
 - [Joint time–frequency phase retrieval: a sharp product guarantee, critical ambiguities, and locality costs](fourier-two-gap-uncertainty/)
 - [Physical resource and fabrication-tolerance limits for phase-averaged Josephson rectification](phase-averaged-josephson-spectral-cost/) · 交叉 / Cross-listed
+- [Sharp prediction and identification from a single tunable network port](single-port-prediction-identification/) · 交叉 / Cross-listed
 - [The exact loss of covariance intersection under graph-structured uncertainty](covariance-intersection-sharp-loss/) · 交叉 / Cross-listed
+
 
 ## 物质科学 / Physical sciences
 
@@ -573,13 +598,14 @@
 
 - [Arbitrarily degenerate slow modes admit robust damping enhancement](degenerate-modes-robust-damping/) · 交叉 / Cross-listed
 - [Calibrated Josephson inverse response: finite-channel recovery and the singular precision cost of endpoint thermometry](josephson-inductance-identifiability/)
+- [Connected visible spectra and critical preparation robustness](reversible-thermalization-preparation-precision/)
 - [Conservative drag spectra and growth limits in multicomponent self-gravitating discs](multiphase-drag-gravitational-spectrum/)
 - [Continuous-material magnetohydrostatic ground states: transverse structure, resolution, and diffusion-created available energy](mhd-finite-species-layer-classification/)
 - [Critical center layers and uniform temporal crossover in Carreau pipe dispersion](carreau-critical-dispersion/)
 - [Curvature and noise in nonlinear wave-optics lens certification](wave-lens-finite-track-nonuniqueness/)
 - [Distribution uncertainty in polydisperse dust settling](dust-settling-size-edge/)
 - [Driving rank and self-stress control stability in adaptive flow networks](adaptive-flow-rank-rigidity/) · 交叉 / Cross-listed
-- [Stellarator Exact Quasisymmetry, Rotational Rigidity, and Toroidal Equilibria](stellarator-exact-quasisymmetry-rigidity/)
+- [Exact mode suppression and preparation costs in reversible networks](reversible-network-mode-suppression/)
 - [Exact optimal diffusive energy extraction for two energy levels](two-level-diffusive-optimality/)
 - [Exact orbital identifiability from multiband stellar photometry and astrometry](multiband-stellar-orbit-identifiability/)
 - [Exact pressure-constrained growth frontier for Vlasov–Poisson modes](vlasov-pressure-growth-frontier/)
@@ -594,6 +620,7 @@
 - [Flat photometry and resonant astrometric motion: positive stellar-surface realizations under linear limb darkening](stellar-jitter-positive-realization/)
 - [Global completeness and physical ambiguity of polarimetric interferometric invariants](polarimetric-closure-orbit-completeness/)
 - [Joint local and cluster statistics do not determine effective conductivity](microstructure-joint-statistics-transport/)
+- [Memory and feedback in spatial resetting with a hidden target](spatial-resetting-memory-feedback/) · 交叉 / Cross-listed
 - [Mixed-sign Hall optimality: an exact counterexample and a contrast theorem](mixed-sign-hall-laminate-optimality/)
 - [Observation channels and graph-dependent resource laws for entropy production](nonuniform-three-state-entropy-fiber/) · 交叉 / Cross-listed
 - [Observation noise and startup information in the stimulation cost of hidden dissipation](hidden-dissipation-stimulation-frontier/)
@@ -613,16 +640,20 @@
 - [Sharp tail-budget costs of near-maximal electrostatic Vlasov growth](vlasov-tail-budget-growth/)
 - [Sharp two-moment envelopes for fast neutrino flavor growth](neutrino-two-moment-growth-frontier/)
 - [Snapshot precision, hidden fluctuations and time-average noise in nonreciprocal sensors](nonreciprocal-sensor-resource-region/)
+- [Stellarator Exact Quasisymmetry, Rotational Rigidity, and Toroidal Equilibria](stellarator-exact-quasisymmetry-rigidity/)
 - [Stress-scan tomography of diffusion in complex-fluid tube flow](taylor-dispersion-tensor-identifiability/)
 - [Strong Mpemba design under finite kinetic resources and independent rate errors](mpemba-root-budget-design/)
 - [The least dissipation of linear relaxation: spectral determinacy and exact acceleration frontiers](ou-entropy-spectral-frontier/) · 交叉 / Cross-listed
 - [The sharp dissipation cost of information mixing in arbitrary linear incompressible flows](linear-flow-mixing-dissipation/)
 - [The strain cost of forgetting a finite cloud in planar linear flows](finite-cloud-mixing-cost/)
 - [Unbounded Same-Sign Verdet Enhancement in Three-Phase Ideal Reiterated Laminates](multiphase-verdet-enhancement/)
+- [三相平面导体的霍尔曲线合成与有限观测的精确非唯一性](planar-hall-response-synthesis/)
 - [任意多障碍势流的 Appellian 环量严格凸性与定量误差界](appellian-multibody-convexity/)
+- [宽频带耗散的最优松弛谱与两相材料配方](broadband-dissipation-relaxation-spectra/)
 - [条纹序与超导共存](stripe-order-superconductivity/)
 - [能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/)
 - [驻留时间尾部强制的隐藏耗散](hidden-dwell-curvature-dissipation/)
+
 
 #### 量子信息与物理 / Quantum information and physics
 
@@ -650,6 +681,7 @@
 - [Optimal separable gaps for perfect exclusion with a pure two-qubit probe](sharp-qubit-separable-gap/)
 - [Optimizer rigidity and a sharp tree resource boundary for optimal Clifford shadows](optimal-shadow-cnot-rigidity/)
 - [Parity under anisotropic noise applied after qubit Haar conjugation](post-conjugation-anisotropic-parity/)
+- [Pauli 保真度认证的正性增益：双比特全支撑定理与典型目标的最优测量阶](pauli-fidelity-positivity/)
 - [Pauli–Lindblad 误差缓解的奇偶判据与开销渐近](pauli-lindblad-pec-parity/)
 - [Persistent memory is required to observe schedule-induced indivisibility](renewal-resetting-divisibility-frontier/)
 - [Policy-uniform memory thresholds and raw-quality exponents in unencoded quantum repeater chains](repeater-memory-quality-separation/)
@@ -673,6 +705,7 @@
 - [Sharp witness ranks and exponential certification separations beyond the stabilizer norm](pauli-coordinate-certificates-20261124/)
 - [Sibuya 时钟下量子重置归约的最优收敛速率](sibuya-quantum-reset-rate/)
 - [Singular-value product bounds for quantum channels and the optimal qubit count](quantum-channel-product-bound-universality/)
+- [Spectral Clock Thresholds and Critical Minimax Laws for Hamiltonian Recovery](hamiltonian-spectral-clock-thresholds/)
 - [Spectral control and exact attainment of nonlocal stabilizer entropy in odd Weyl systems](prime-seven-schmidt-attainment/)
 - [Task-dependent placement of entanglement sources](isotropic-qubit-source-placement/)
 - [The sharp peripheral Jordan order of monitored quantum kernels](sharp-peripheral-jordan-order/)
@@ -709,6 +742,32 @@
 - [热噪声玻色广播的光子成本与压缩光阈值](bosonic-broadcast-photon-costs/) · 交叉 / Cross-listed
 - [量子 χ² 的异质张量化与精确区域](quantum-chi2-tensorization-regions/)
 - [量子输运代价的精确多边形逼近](quantum-transport-polygon-exactness/)
+- [量子输运成本的精确逼近与最优观测量的刚性](quantum-transport-cost-rigidity/)
+
+
+#### 等离子体物理 / Plasma physics
+
+[学科目录 / Field directory](../disciplines/physical-sciences/physics/plasma-physics/)
+
+- [Gyrokinetic growth under magnetic shear, kinetic instability thresholds and the cost of moment bounds](gyrokinetic-shear-moment-bounds/)
+- [Maxwellian moment data and the sharp scale of hidden Vlasov–Poisson instability](maxwellian-moment-instability/)
+
+
+#### 凝聚态物理 / Condensed matter physics
+
+[学科目录 / Field directory](../disciplines/physical-sciences/physics/condensed-matter-physics/)
+
+- [Charge fluctuations from the boundary scale to saturation and a joint test of striped pair order](charge-fluctuations-striped-pair-order/)
+- [How much forward current can an equilibrium superconducting diode retain?](superconducting-diode-forward-current/)
+- [Layer balance, the full pair spectrum and zero-source charge stripes in electron bilayers](bilayer-layer-balance-charge-stripes/)
+
+
+#### 天体物理 / Astrophysics
+
+[学科目录 / Field directory](../disciplines/physical-sciences/physics/astrophysics/)
+
+- [Finite-aperture stellar dynamics: exact moment ambiguity and constructive mass recovery from full velocity laws](finite-aperture-stellar-dynamics/)
+
 
 ### 化学 / Chemistry
 
@@ -761,11 +820,13 @@
 
 [学科目录 / Field directory](../disciplines/life-sciences/biology/mathematical-biology/)
 
+- [Environmental speed, optimal growth and competitive exclusion under fixed migration](migration-environment-speed-competition/)
 - [Finite-feedback stabilizability and optimal allocation in a discrete growth–fragmentation network](molecule-blind-fragmentation-reentrance/)
 - [Global and Stable Recovery of Compositional Lotka–Volterra Dynamics](compositional-glv-convex-recovery/) · 交叉 / Cross-listed
 - [Pairwise noise bounds for heterogeneous cyclic biochemical feedback](cyclic-feedback-pairwise-noise/)
 - [Pointwise minimax rates for sampled birth–death trees under vanishing intervention contrast](controlled-birth-death-inverse-design/) · 交叉 / Cross-listed
 - [Universal convex-order bounds for coalescent tree lengths and exact merger-cost criteria](coalescent-convex-order/) · 交叉 / Cross-listed
+
 
 ### 神经科学 / Neuroscience
 
@@ -818,6 +879,7 @@
 - [Spurious Local Minima and Certified Global Optimization in Two-Sensor Switched-Linear Scheduling](switched-linear-scheduling-global-certificate/)
 - [Stability boundaries of divisive-normalization circuits: exact recurrence classifications and norm-one counterexamples](divisive-normalization-stability-boundary/)
 - [Stationary Chemical Design under Finite Kinetic Resources](crn-probe-realizability-gap/) · 交叉 / Cross-listed
+- [Stochastic Kron reduction across complete resource budgets](stochastic-kron-resource-budgets/)
 - [The exact loss of covariance intersection under graph-structured uncertainty](covariance-intersection-sharp-loss/)
 - [The Exact Statistical Price of a Robust-Regret Certificate in LQR](lqr-certificate-efficiency-frontier/)
 - [The statistical price of robust LQR depends on its comparator](robust-lqr-regret-efficiency/)
@@ -828,10 +890,12 @@
 - [对称严格对数凹目标下的最优重置位置](optimal-resetting-logconcave/)
 - [时滞牛顿冷却中的全历史最优制备](delayed-newton-cooling-optimal-preparation/)
 - [有边界重置的布朗搜索：内部不重置的全局最优性](boundary-resetting-global-optimality/)
+- [有限次更新的随机线性二次调节器：因果采样、必要频率与状态信息的价值](finite-update-stochastic-lqr/)
 - [标量 LQ 全局学习与自治离散临界步](scalar-lq-global-learning-bifurcations/)
 - [重抽样最大幂分样本似然比的水平反例](subsampled-max-power-lqrt/)
 - [重球周期轨道的最小维数和开集稳定性](heavy-ball-planar-cycle-domain/)
 - [限速谐势阱的精确最省功控制](speed-limited-harmonic-equilibration/)
+
 
 #### 鲁棒稳定性 / Robust stability
 
@@ -849,7 +913,10 @@
 - [Sharp energy costs for nearly ideal Josephson diodes with arbitrary transparency mixtures](josephson-harmonic-frontier/) · 交叉 / Cross-listed
 - [Sharp heterogeneity thresholds for passive branches after Kron reduction](kron-rl-sharp-passivity-threshold/)
 - [Sharp isotropic Hall bounds from field-defect identities](isotropic-hall-conjectured-bounds/) · 交叉 / Cross-listed
+- [Sharp prediction and identification from a single tunable network port](single-port-prediction-identification/)
+- [Stochastic Kron reduction across complete resource budgets](stochastic-kron-resource-budgets/) · 交叉 / Cross-listed
 - [Topology determines thermal observability in calibrated passive RC networks](rc-thermal-observability/)
+
 
 #### 电力工程 / Electric power engineering
 

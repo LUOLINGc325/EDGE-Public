@@ -152,6 +152,7 @@
 - [路径漂移与实际切换预算遗憾](../../../papers/path-drift-switch-budget/)
 - [近似差分隐私下最优 e-power 的指数预算相图 · The Privacy-Failure Exponent in Optimal Differentially Private E-Power](../../../papers/approximate-dp-epower-exponent/) · 交叉 / Cross-listed ([信息与通信 / Information and communication](../../computing-information-sciences/information-science/information-communication/))
 - [重算投注目标能带来多少收益](../../../papers/sequential-target-recalculation/)
+- [量子输运成本的精确逼近与最优观测量的刚性](../../../papers/quantum-transport-cost-rigidity/) · 交叉 / Cross-listed ([量子信息与物理 / Quantum information and physics](../../../disciplines/physical-sciences/physics/quantum-physics/))
 - [量子通道高阶张量矩的精确谱半径](../../../papers/rb-all-tensor-contractivity/)
 - [量子首次通过核的逆实现与任意维可见例外点](../../../papers/first-passage-kernel-inverse-realization/)
 - [链图等距路径划分与覆盖的更快算法](../../../papers/faster-isometric-paths-chain/)

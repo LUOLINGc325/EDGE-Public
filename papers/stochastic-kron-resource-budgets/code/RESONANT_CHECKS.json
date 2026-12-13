@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "scope": "finite exact algebra and floating-point diagnostics; not universal proof or Lean",
+  "symbolic": {
+    "scalar_symbolic_identities": 4,
+    "rational_lyapunov_and_objective_cases": 60
+  },
+  "general_gap": {
+    "cases": 240,
+    "rank_deficient_damping_cases": 60,
+    "max_loss_identity_relative_residual": 4.1473601426305336e-15,
+    "max_general_gap_violation": 0
+  },
+  "two_mode": {
+    "optimizer_cases": 160,
+    "finite_competitor_cases": 4800,
+    "max_formula_relative_error": 1.2069777203424423e-15
+  },
+  "physical_graph": {
+    "phase_cases": 33,
+    "edge_competitor_cases": 3333,
+    "asymmetric_shunt_competitor_cases": 3300,
+    "max_graph_formula_relative_error": 5.56405868574151e-14
+  },
+  "script_sha256": "0d267721caaf802490a0d64c550a75498bdd1ae49b1122a28a477e1dd108c2e7"
+}

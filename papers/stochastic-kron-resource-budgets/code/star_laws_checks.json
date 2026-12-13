@@ -1,0 +1,155 @@
+{
+  "symbolic_identities": 3,
+  "exact_heterogeneous_threshold_optimizers": [
+    {
+      "G": "1033/84",
+      "lambda": "1/3",
+      "q": [
+        "169/144",
+        "25/12",
+        "1682/567",
+        "1/4",
+        "2/3"
+      ],
+      "r": [
+        "3/2",
+        "2",
+        "7/3",
+        "0",
+        "0"
+      ],
+      "D": "181/28"
+    },
+    {
+      "G": "1033/84",
+      "lambda": "1/3",
+      "q": [
+        "169/144",
+        "25/12",
+        "1682/567",
+        "1/4",
+        "2/3"
+      ],
+      "r": [
+        "3/2",
+        "2",
+        "7/3",
+        "0",
+        "1"
+      ],
+      "D": "153/28"
+    }
+  ],
+  "exact_nonnegative_deficit_competitors": 100,
+  "physical_covariance_diagnostics": [
+    {
+      "n": 1,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.08,
+      "normalized_to_weak_coefficient": 0.998977571055996,
+      "relative_disagreement": 0.0010224289440039502,
+      "lyapunov_relative_residual": 1.0969543813169909e-15
+    },
+    {
+      "n": 1,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.04,
+      "normalized_to_weak_coefficient": 0.9997441966290436,
+      "relative_disagreement": 0.00025580337095643113,
+      "lyapunov_relative_residual": 1.8436338358503995e-16
+    },
+    {
+      "n": 1,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.02,
+      "normalized_to_weak_coefficient": 0.9999360368998956,
+      "relative_disagreement": 6.396310010436945e-05,
+      "lyapunov_relative_residual": 1.7070181252274982e-15
+    },
+    {
+      "n": 1,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.01,
+      "normalized_to_weak_coefficient": 0.9999840084692185,
+      "relative_disagreement": 1.599153078146731e-05,
+      "lyapunov_relative_residual": 1.1911660765044823e-15
+    },
+    {
+      "n": 2,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.08,
+      "normalized_to_weak_coefficient": 0.998807920230029,
+      "relative_disagreement": 0.001192079769971044,
+      "lyapunov_relative_residual": 1.9197184661963752e-15
+    },
+    {
+      "n": 2,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.04,
+      "normalized_to_weak_coefficient": 0.9997017167220371,
+      "relative_disagreement": 0.00029828327796288523,
+      "lyapunov_relative_residual": 1.2033435664075329e-15
+    },
+    {
+      "n": 2,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.02,
+      "normalized_to_weak_coefficient": 0.999925412704921,
+      "relative_disagreement": 7.458729507903161e-05,
+      "lyapunov_relative_residual": 2.375474575277701e-15
+    },
+    {
+      "n": 2,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.01,
+      "normalized_to_weak_coefficient": 0.999981352147887,
+      "relative_disagreement": 1.864785211302955e-05,
+      "lyapunov_relative_residual": 2.4994932534768024e-15
+    },
+    {
+      "n": 4,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.08,
+      "normalized_to_weak_coefficient": 0.9988565012483233,
+      "relative_disagreement": 0.0011434987516767414,
+      "lyapunov_relative_residual": 1.2408862264386821e-15
+    },
+    {
+      "n": 4,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.04,
+      "normalized_to_weak_coefficient": 0.9997138811774042,
+      "relative_disagreement": 0.00028611882259577115,
+      "lyapunov_relative_residual": 3.8761059510755816e-15
+    },
+    {
+      "n": 4,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.02,
+      "normalized_to_weak_coefficient": 0.9999284550211636,
+      "relative_disagreement": 7.154497883643529e-05,
+      "lyapunov_relative_residual": 2.626447894422145e-15
+    },
+    {
+      "n": 4,
+      "H": 10.0,
+      "t": 0.01,
+      "kappa": 0.01,
+      "normalized_to_weak_coefficient": 0.9999821127987841,
+      "relative_disagreement": 1.7887201215871507e-05,
+      "lyapunov_relative_residual": 1.9943155327574006e-15
+    }
+  ],
+  "scope": "Exact polynomial identities and rational examples; numerical convergence diagnostics. Universal results rely on the written proofs; no Lean or finite-kappa error certificate."
+}

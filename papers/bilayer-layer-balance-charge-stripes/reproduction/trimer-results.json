@@ -1,0 +1,598 @@
+{
+  "convention": {
+    "Hamiltonian": "Projected spin-1/2 bilayer, three open rungs, t=1 within each leg, t_perp=0, J_leg=1/3, J_rung=1. Each exchange is J*(S_i.S_j-n_i*n_j/4).",
+    "potentials": "Electron potentials [0,-1,0] in each layer, common mu=-1/4. Bias contributes -b*(N1-N2).",
+    "pair": "Delta_i^dagger=(c_1i,up^dagger c_2i,down^dagger-c_1i,down^dagger c_2i,up^dagger)/sqrt(2). X_i=Delta_i+Delta_i^dagger.",
+    "sources": "H_source=-h_L X_L-h_R X_R. Same/oppose use (h,h)/(h,-h), h=sqrt(2)/16. Spectral chi=-d_L d_R E at zero source and equalTime=<Delta_L^dagger Delta_R>.",
+    "density": "O=(n_1C+n_2C)/2-(n_1L+n_2L+n_1R+n_2R)/4. The density probe adds +(1/32)*O at h=0.",
+    "ensemble": "Grand energy at specified b and common mu. Pair probes conserve D=N1-N2 and change total N by two. At zero source the two selected biases have total N equal to 4 and 3.",
+    "basis": "All 3^6 projected configurations. For each D one minimal |S_z| representative of every SU(2) multiplet. Signed layer swap separately checked for all reported Hamiltonians.",
+    "energyTicksDenominator": "1000000000000",
+    "sectorColumnsD": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "minimalSpinDimensionsByAbsD": [
+      93,
+      60,
+      24,
+      3
+    ]
+  },
+  "approximateLehmannResponse": [
+    {
+      "particles": [
+        2,
+        2
+      ],
+      "totalParticles": 4,
+      "energy": -4.4789271661,
+      "density": {
+        "layers": [
+          [
+            0.64831027308,
+            0.70337945384,
+            0.64831027308
+          ],
+          [
+            0.64831027308,
+            0.70337945384,
+            0.64831027308
+          ]
+        ],
+        "average": [
+          0.64831027308,
+          0.70337945384,
+          0.64831027308
+        ],
+        "layerParticleNumbers": [
+          2,
+          2
+        ],
+        "centerMinusEndAverage": 0.055069180759
+      },
+      "equalTime": 0.21920298614,
+      "removal": 1.5279841692,
+      "addition": 0.79514426767,
+      "chi": 2.3231284369
+    },
+    {
+      "particles": [
+        2,
+        1
+      ],
+      "totalParticles": 3,
+      "energy": -3.8445032014,
+      "density": {
+        "layers": [
+          [
+            0.63270780885,
+            0.7345843823,
+            0.63270780885
+          ],
+          [
+            0.15964021413,
+            0.68071957174,
+            0.15964021413
+          ]
+        ],
+        "average": [
+          0.39617401149,
+          0.70765197702,
+          0.39617401149
+        ],
+        "layerParticleNumbers": [
+          2,
+          1
+        ],
+        "centerMinusEndAverage": 0.31147796553
+      },
+      "equalTime": -0.049610102771,
+      "removal": -0.058008508371,
+      "addition": -0.95245234303,
+      "chi": -1.0104608514
+    }
+  ],
+  "zeroSourceBiasCrossings": [
+    {
+      "fromD": 0,
+      "toD": 1,
+      "bias": 0.63442396472,
+      "ticks": {
+        "lo": "634423964704",
+        "hi": "634423964736"
+      }
+    },
+    {
+      "fromD": 1,
+      "toD": 2,
+      "bias": 0.84718677949,
+      "ticks": {
+        "lo": "847186779472",
+        "hi": "847186779504"
+      }
+    },
+    {
+      "fromD": 2,
+      "toD": 3,
+      "bias": 2.2473164219,
+      "ticks": {
+        "lo": "2247316421888",
+        "hi": "2247316421920"
+      }
+    }
+  ],
+  "globalGroundsAndDensities": [
+    {
+      "b": 0,
+      "noSource": {
+        "b": 0,
+        "D": 0,
+        "energy": -4.4789271661,
+        "ticks": {
+          "lo": "-4478927166120",
+          "hi": "-4478927166104"
+        },
+        "distinctMultipletGap": 0.4173743533,
+        "certifiedGapLowerBound": 0.416,
+        "sectorEnergiesByD": [
+          -0.75,
+          -2.9973164219,
+          -3.8445032014,
+          -4.4789271661,
+          -3.8445032014,
+          -2.9973164219,
+          -0.75
+        ],
+        "density": {
+          "layers": [
+            [
+              0.64831027308,
+              0.70337945384,
+              0.64831027308
+            ],
+            [
+              0.64831027308,
+              0.70337945384,
+              0.64831027308
+            ]
+          ],
+          "average": [
+            0.64831027308,
+            0.70337945384,
+            0.64831027308
+          ],
+          "layerParticleNumbers": [
+            2,
+            2
+          ],
+          "centerMinusEndAverage": 0.055069180759
+        }
+      },
+      "inPhase": {
+        "b": 0,
+        "D": 0,
+        "energy": -4.5145099883,
+        "ticks": {
+          "lo": "-4514509988312",
+          "hi": "-4514509988296"
+        },
+        "distinctMultipletGap": 0.47334699608,
+        "certifiedGapLowerBound": 0.472,
+        "sectorEnergiesByD": [
+          -0.75,
+          -2.9974341524,
+          -3.855971944,
+          -4.5145099883,
+          -3.855971944,
+          -2.9974341524,
+          -0.75
+        ],
+        "density": {
+          "layers": [
+            [
+              0.62740200344,
+              0.71541990044,
+              0.62740200344
+            ],
+            [
+              0.62740200344,
+              0.71541990044,
+              0.62740200344
+            ]
+          ],
+          "average": [
+            0.62740200344,
+            0.71541990044,
+            0.62740200344
+          ],
+          "layerParticleNumbers": [
+            1.9702239073,
+            1.9702239073
+          ],
+          "centerMinusEndAverage": 0.088017897
+        }
+      },
+      "antiphase": {
+        "b": 0,
+        "D": 0,
+        "energy": -4.4807371596,
+        "ticks": {
+          "lo": "-4480737159648",
+          "hi": "-4480737159632"
+        },
+        "distinctMultipletGap": 0.34472469157,
+        "certifiedGapLowerBound": 0.343,
+        "sectorEnergiesByD": [
+          -0.75,
+          -2.9974071129,
+          -3.8695197755,
+          -4.4807371596,
+          -3.8695197755,
+          -2.9974071129,
+          -0.75
+        ],
+        "density": {
+          "layers": [
+            [
+              0.64842458189,
+              0.70247471194,
+              0.64842458189
+            ],
+            [
+              0.64842458189,
+              0.70247471194,
+              0.64842458189
+            ]
+          ],
+          "average": [
+            0.64842458189,
+            0.70247471194,
+            0.64842458189
+          ],
+          "layerParticleNumbers": [
+            1.9993238757,
+            1.9993238757
+          ],
+          "centerMinusEndAverage": 0.054050130052
+        }
+      },
+      "densityProbe": {
+        "b": 0,
+        "D": 0,
+        "energy": -4.4773169566,
+        "ticks": {
+          "lo": "-4477316956632",
+          "hi": "-4477316956616"
+        },
+        "distinctMultipletGap": 0.43472389611,
+        "certifiedGapLowerBound": 0.433,
+        "sectorEnergiesByD": [
+          -0.75,
+          -2.9870834506,
+          -3.8348685644,
+          -4.4773169566,
+          -3.8348685644,
+          -2.9870834506,
+          -0.75
+        ],
+        "density": {
+          "layers": [
+            [
+              0.6506771378,
+              0.6986457244,
+              0.6506771378
+            ],
+            [
+              0.6506771378,
+              0.6986457244,
+              0.6506771378
+            ]
+          ],
+          "average": [
+            0.6506771378,
+            0.6986457244,
+            0.6506771378
+          ],
+          "layerParticleNumbers": [
+            2,
+            2
+          ],
+          "centerMinusEndAverage": 0.047968586603
+        }
+      },
+      "finiteSourceDifference": 0.033772828665,
+      "finiteSourceDifferenceTicks": {
+        "lo": "33772828648",
+        "hi": "33772828680"
+      },
+      "densityEnergyRiseTicks": {
+        "lo": "1610209472",
+        "hi": "1610209504"
+      },
+      "isolatedCellDensitySlope": 0.051526703538
+    },
+    {
+      "b": 0.75,
+      "noSource": {
+        "b": 0.75,
+        "D": 1,
+        "energy": -4.5945032014,
+        "ticks": {
+          "lo": "-4594503201400",
+          "hi": "-4594503201384"
+        },
+        "distinctMultipletGap": 0.097186779492,
+        "certifiedGapLowerBound": 0.096,
+        "sectorEnergiesByD": [
+          1.5,
+          -1.4973164219,
+          -3.0945032014,
+          -4.4789271661,
+          -4.5945032014,
+          -4.4973164219,
+          -3
+        ],
+        "density": {
+          "layers": [
+            [
+              0.63270780885,
+              0.7345843823,
+              0.63270780885
+            ],
+            [
+              0.15964021413,
+              0.68071957174,
+              0.15964021413
+            ]
+          ],
+          "average": [
+            0.39617401149,
+            0.70765197702,
+            0.39617401149
+          ],
+          "layerParticleNumbers": [
+            2,
+            1
+          ],
+          "centerMinusEndAverage": 0.31147796553
+        }
+      },
+      "inPhase": {
+        "b": 0.75,
+        "D": 1,
+        "energy": -4.605971944,
+        "ticks": {
+          "lo": "-4605971943976",
+          "hi": "-4605971943960"
+        },
+        "distinctMultipletGap": 0.09146195567,
+        "certifiedGapLowerBound": 0.09,
+        "sectorEnergiesByD": [
+          1.5,
+          -1.4974341524,
+          -3.105971944,
+          -4.5145099883,
+          -4.605971944,
+          -4.4974341524,
+          -3
+        ],
+        "density": {
+          "layers": [
+            [
+              0.6451134321,
+              0.74728835205,
+              0.6451134321
+            ],
+            [
+              0.17412381409,
+              0.68926758807,
+              0.17412381409
+            ]
+          ],
+          "average": [
+            0.40961862309,
+            0.71827797006,
+            0.40961862309
+          ],
+          "layerParticleNumbers": [
+            2.0375152162,
+            1.0375152162
+          ],
+          "centerMinusEndAverage": 0.30865934697
+        }
+      },
+      "antiphase": {
+        "b": 0.75,
+        "D": 1,
+        "energy": -4.6195197755,
+        "ticks": {
+          "lo": "-4619519775496",
+          "hi": "-4619519775480"
+        },
+        "distinctMultipletGap": 0.11494425754,
+        "certifiedGapLowerBound": 0.113,
+        "sectorEnergiesByD": [
+          1.5,
+          -1.4974071129,
+          -3.1195197755,
+          -4.4807371596,
+          -4.6195197755,
+          -4.4974071129,
+          -3
+        ],
+        "density": {
+          "layers": [
+            [
+              0.66384778926,
+              0.76189691016,
+              0.66384778926
+            ],
+            [
+              0.20356803297,
+              0.68245642274,
+              0.20356803297
+            ]
+          ],
+          "average": [
+            0.43370791111,
+            0.72217666645,
+            0.43370791111
+          ],
+          "layerParticleNumbers": [
+            2.0895924887,
+            1.0895924887
+          ],
+          "centerMinusEndAverage": 0.28846875534
+        }
+      },
+      "densityProbe": {
+        "b": 0.75,
+        "D": 1,
+        "energy": -4.5848685644,
+        "ticks": {
+          "lo": "-4584868564424",
+          "hi": "-4584868564408"
+        },
+        "distinctMultipletGap": 0.097785113848,
+        "certifiedGapLowerBound": 0.096,
+        "sectorEnergiesByD": [
+          1.5,
+          -1.4870834506,
+          -3.0848685644,
+          -4.4773169566,
+          -4.5848685644,
+          -4.4870834506,
+          -3
+        ],
+        "density": {
+          "layers": [
+            [
+              0.63465533216,
+              0.73068933569,
+              0.63465533216
+            ],
+            [
+              0.16192772599,
+              0.67614454802,
+              0.16192772599
+            ]
+          ],
+          "average": [
+            0.39829152907,
+            0.70341694185,
+            0.39829152907
+          ],
+          "layerParticleNumbers": [
+            2,
+            1
+          ],
+          "centerMinusEndAverage": 0.30512541278
+        }
+      },
+      "finiteSourceDifference": -0.013547831517,
+      "finiteSourceDifferenceTicks": {
+        "lo": "-13547831536",
+        "hi": "-13547831504"
+      },
+      "densityEnergyRiseTicks": {
+        "lo": "9634636960",
+        "hi": "9634636992"
+      },
+      "isolatedCellDensitySlope": 0.30830838331
+    }
+  ],
+  "independentSusceptibilitySignCertificates": [
+    {
+      "D": 0,
+      "smallSourceCoefficient": "1/16384",
+      "sameTicks": {
+        "lo": "-4478927202456",
+        "hi": "-4478927202440"
+      },
+      "oppositeTicks": {
+        "lo": "-4478927167840",
+        "hi": "-4478927167824"
+      },
+      "energyDifferenceTicks": {
+        "lo": "34600",
+        "hi": "34632"
+      },
+      "analyticRemainderCeilingTicks": "163",
+      "chiLoNumerator": "9244111798272",
+      "chiHiNumerator": "9340211691520",
+      "chiDenominator": "4000000000000",
+      "approximateChiBounds": [
+        2.3110279496,
+        2.3350529229
+      ]
+    },
+    {
+      "D": 1,
+      "smallSourceCoefficient": "1/16384",
+      "sameTicks": {
+        "lo": "-3844503212672",
+        "hi": "-3844503212656"
+      },
+      "oppositeTicks": {
+        "lo": "-3844503227728",
+        "hi": "-3844503227712"
+      },
+      "energyDifferenceTicks": {
+        "lo": "-15072",
+        "hi": "-15040"
+      },
+      "analyticRemainderCeilingTicks": "163",
+      "chiLoNumerator": "-4089614172160",
+      "chiHiNumerator": "-3993514278912",
+      "chiDenominator": "4000000000000",
+      "approximateChiBounds": [
+        -1.022403543,
+        -0.99837856973
+      ]
+    }
+  ],
+  "spectrumCertificates": {
+    "integerMatrixEnergyDenominator": 49152,
+    "method": "Bareiss leading-minor inertia. Every reported ground-energy interval has counts 0,1 at its integer endpoints. Global gap lower bounds also check the next multiplet in the winning D sector and every competing D.",
+    "spectralResidualMax": 1.3262768386e-14,
+    "orthogonalityErrorMax": 3.4861002973e-14
+  },
+  "connectedArray": {
+    "cell": "Repeat the three-rung cells along x and y with even horizontal period. Add real intralayer nearest-neighbor hopping tau on each of the eight intercell bonds per cell.",
+    "phases": "In the alternating test L_n=(-1)^n h and R_n=(-1)^(n+1) h. Adjacent edge rungs R_n and L_(n+1) have the same stripe phase. A sign reversal of both contacts in an isolated cell is a global charge rotation.",
+    "simultaneousRange": "0 < tau <= 1/65536, 0 <= T <= 1/131072; the zero-source density and finite-source phase bounds apply uniformly in volume.",
+    "estimates": [
+      {
+        "b": 0,
+        "denominator": "131072000000000000",
+        "finiteSourceLoNumerator": "4387672196550656",
+        "finiteSourceHiNumerator": "4465672200744960",
+        "zeroSourceDensityLoNumerator": "5505708029247488",
+        "approximateFiniteSourceBounds": [
+          0.033475282261,
+          0.034070375067
+        ],
+        "approximateDensityLowerBound": 0.042005218729
+      },
+      {
+        "b": 0.75,
+        "denominator": "131072000000000000",
+        "finiteSourceLoNumerator": "-1814741375086592",
+        "finiteSourceHiNumerator": "-1736741370892288",
+        "zeroSourceDensityLoNumerator": "39162596339875840",
+        "approximateFiniteSourceBounds": [
+          -0.013845377923,
+          -0.013250285117
+        ],
+        "approximateDensityLowerBound": 0.29878689834
+      }
+    ],
+    "scope": "Ranks the equilibrium energy/free-energy response to the specified finite pair probes. The static susceptibility signs certified above concern one cell. Spontaneous two-dimensional superconductivity, a zero-source two-dimensional phase sign, and fixed-total-density causality require separate evidence."
+  }
+}
