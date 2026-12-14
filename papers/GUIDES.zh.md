@@ -217,3 +217,4 @@
 - **#594 Connected visible spectra and critical preparation robustness** · [中文导读](reversible-thermalization-preparation-precision/guide.zh.md)
 - **#593 Exact mode suppression and preparation costs in reversible networks** · [中文导读](reversible-network-mode-suppression/guide.zh.md)
 - **#599 零边际投影、共享模数与素数间隔 168（候选证明）** · [中文导读](prime-gaps-168/guide.zh.md)
+- **#600 全维轨道长度与正典范高度的统一界（有条件研究稿）** · [中文导读](effective-orbit-height-gap/guide.zh.md)

@@ -197,6 +197,7 @@
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/mathematics/number-theory/)
 
 - [#599 零边际投影、共享模数与素数间隔 168（候选证明）](prime-gaps-168/)
+- [#600 Effective orbit bounds and a uniform canonical height gap in every dimension (conditional argument)](effective-orbit-height-gap/)
 
 ### 概率与统计 / Probability and statistics
 
