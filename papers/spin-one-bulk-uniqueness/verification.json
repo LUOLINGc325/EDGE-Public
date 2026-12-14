@@ -1,0 +1,20 @@
+{
+  "manuscript_sha256": "a368b4f475ab9258967f99dfefcfbe737d315281b1b13fff56b98e79646a1cef",
+  "file_sha256": {
+    "guide.zh.md": "098d687444878ae43b24b6a1b7db162a031c73cde887949a36ad6b449d14681b",
+    "paper.html": "ca04c05d5085ac4370dbe2f49e92dc3094f0f9f8d211dc87eb0bb7ca0969f529",
+    "README.md": "2dd69bd8a54eaf50b5e8a31e23143da4e5a926f078af20c6704e8976792d9ebd",
+    "reproduction/README.md": "ebbc9eec281eb2359ab95153a120114d98cd2647a025101661975ad44afdd4ba",
+    "reproduction/thermal.cpp": "90242178b4da8c4ef14fd3da6cb175c427ac5ee0830083b648589c48a91ae9ae",
+    "reproduction/thermal.txt": "f098262b753448c2e48ea9dd3f97c3c64cf2a31dd17d56e93f1afccd6822e927",
+    "reproduction/trial.py": "1f4f1d0cbe20d5dcfe1a80a4e8ddac3253825ceafad7731ebac043c723afce5f",
+    "reproduction/trial.txt": "4209d481fd7d025e986d52679b5eaac524d3db3b0eba4122eda51b641ed7256f",
+    "reproduction/verify.py": "d6f3fad19b929e56c5960f56074dd6601907fa0f93b3760439e5eb5cb53dbeb8",
+    "reproduction/weights.py": "898371e3ed20fa811711f8ff1608a255b857642b26cb11514bc46ec2a647c958"
+  },
+  "scope": "Finite-range translation-invariant quantum spin chains. Includes a computer-assisted spin-one application, a periodic and bulk equivalence, and estimates of boundary effects.",
+  "verification_status": "Written arguments with reproducible finite calculations. The thermal and variational integer outputs were independently recomputed. Theorem D assumes the preparation and energy bounds in Hypothesis P.",
+  "limitations": "No verification for every integer spin. No priority claim. The comparison with Matsui (1997) is limited to the abstract and later accounts by the author.",
+  "external_peer_review": "not_asserted",
+  "formalization_status": "No proof-assistant verification is claimed."
+}

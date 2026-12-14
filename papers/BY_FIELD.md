@@ -766,6 +766,7 @@
 
 - [#580 Charge fluctuations from the boundary scale to saturation and a joint test of striped pair order](charge-fluctuations-striped-pair-order/)
 - [#598 How much forward current can an equilibrium superconducting diode retain?](superconducting-diode-forward-current/)
+- [#601 Periodic gaps, bulk uniqueness and boundary stability in quantum spin chains](spin-one-bulk-uniqueness/)
 - [#578 Layer balance, the full pair spectrum and zero-source charge stripes in electron bilayers](bilayer-layer-balance-charge-stripes/)
 
 

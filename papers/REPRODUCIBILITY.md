@@ -713,3 +713,7 @@ The project pages link to the available scientific code, data, or figures.
 - [#594 Connected visible spectra and critical preparation robustness](reversible-thermalization-preparation-precision/README.md)
 - [#593 Exact mode suppression and preparation costs in reversible networks](reversible-network-mode-suppression/README.md)
 - [#599 零边际投影、共享模数与素数间隔 168（候选证明）](prime-gaps-168/README.md)
+
+## Spin-chain calculations / 自旋链计算
+
+- [#601 Thermal traces and the 120-site variational bound](spin-one-bulk-uniqueness/reproduction/README.md) · C++20, OpenMP, Python 3 and python-flint
