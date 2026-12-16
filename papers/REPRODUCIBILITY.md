@@ -717,3 +717,7 @@ The project pages link to the available scientific code, data, or figures.
 ## Spin-chain calculations / 自旋链计算
 
 - [#601 Thermal traces and the 120-site variational bound](spin-one-bulk-uniqueness/reproduction/README.md) · C++20, OpenMP, Python 3 and python-flint
+
+## Cubic Hubbard arithmetic / 立方 Hubbard 模型算术复算
+
+- [#602 Four finite rational-arithmetic checks](neel-temperature-cubic-hubbard/reproduction/README.md) · Python 3 standard library

@@ -1,0 +1,28 @@
+{
+  "manuscript_sha256": "67035c8e4e248a97b883443f5db7243d84edee85672c7d0a109dc3b8da49c3cd",
+  "file_sha256": {
+    "README.md": "14cce2084b18bced0219ab10ea6f7652736049f93b286b6035c24f4458dd1765",
+    "guide.zh.md": "c403e78ddbdc3be78fc52c1f7b3d77dac1269dd361177f3d4aaa5bf47a375237",
+    "paper.html": "1f3bca58f10d5e954c41f73070b35e2f91879e72d82e004b439de38844c32709",
+    "paper.md": "67035c8e4e248a97b883443f5db7243d84edee85672c7d0a109dc3b8da49c3cd",
+    "reproduction/README.md": "4c495d9aa5e6990a912c76fd63840572722db42adef0fd226d77feb25c82851b",
+    "reproduction/check_arithmetic.py": "a98c7a9ed32cd6221f128894f2900cef13203d0e2bf3b2c774c3a38e4df0bdf5"
+  },
+  "scope": "Conditional positive-temperature Néel long-range order in the three-dimensional half-filled cubic Hubbard model at fixed strong finite repulsion, and the stated nonuniform quantum magnet extensions.",
+  "external_inputs": [
+    "https://arxiv.org/abs/2612.23527v1"
+  ],
+  "finite_replay": {
+    "command": "python3 -B check_arithmetic.py",
+    "directory": "reproduction",
+    "checks": [
+      "S11",
+      "P",
+      "H",
+      "HS5"
+    ],
+    "scope": "Exact rational numerical inequalities only."
+  },
+  "external_peer_review": false,
+  "end_to_end_formalization": false
+}

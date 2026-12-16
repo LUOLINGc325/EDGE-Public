@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**583 research entries / 成果条目 · 720 manuscript versions / 论文版本**
+**584 research entries / 成果条目 · 721 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json) · [编号规则](NUMBERING.md)
 
@@ -593,6 +593,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | [#599](prime-gaps-168/) 零边际投影、共享模数与素数间隔 168（候选证明） · [正文 / Manuscript](prime-gaps-168/paper.md) | — | — |
 | [#600](effective-orbit-height-gap/) Effective orbit bounds and a uniform canonical height gap in every dimension (conditional argument) · [正文 / Manuscript](effective-orbit-height-gap/paper.md) | — | — |
 | [#601](spin-one-bulk-uniqueness/) Periodic gaps, bulk uniqueness and boundary stability in quantum spin chains · [正文 / Manuscript](spin-one-bulk-uniqueness/paper.md) | — | — |
+| [#602](neel-temperature-cubic-hubbard/) 三维半填充 Hubbard 模型的正温 Néel 长程序与无序量子磁体的有序性 · [正文 / Manuscript](neel-temperature-cubic-hubbard/paper.md) | — | — |
 
 [Reproducibility materials / 复现材料](REPRODUCIBILITY.md)
 

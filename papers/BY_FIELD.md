@@ -767,6 +767,7 @@
 - [#580 Charge fluctuations from the boundary scale to saturation and a joint test of striped pair order](charge-fluctuations-striped-pair-order/)
 - [#598 How much forward current can an equilibrium superconducting diode retain?](superconducting-diode-forward-current/)
 - [#601 Periodic gaps, bulk uniqueness and boundary stability in quantum spin chains](spin-one-bulk-uniqueness/)
+- [#602 三维半填充 Hubbard 模型的正温 Néel 长程序与无序量子磁体的有序性](neel-temperature-cubic-hubbard/)
 - [#578 Layer balance, the full pair spectrum and zero-source charge stripes in electron bilayers](bilayer-layer-balance-charge-stripes/)
 
 
