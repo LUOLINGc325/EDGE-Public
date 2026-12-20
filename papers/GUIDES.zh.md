@@ -220,3 +220,4 @@
 - **#600 全维轨道长度与正典范高度的统一界（有条件研究稿）** · [中文导读](effective-orbit-height-gap/guide.zh.md)
 - **#601 量子自旋链的周期谱隙、无限体积唯一性与边界稳定性** · [中文导读](spin-one-bulk-uniqueness/guide.zh.md)
 - **#602 三维半填充 Hubbard 模型的正温 Néel 长程序与无序量子磁体的有序性** · [中文导读](neel-temperature-cubic-hubbard/guide.zh.md)
+- **#603 格点随机交换的无限圈、Poisson–Dirichlet 极限与分裂合并速率** · [中文导读](toth-cycles-periodic-lattices/guide.zh.md)

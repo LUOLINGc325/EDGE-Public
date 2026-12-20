@@ -4,7 +4,7 @@
 
 编号以独立项目首次进入公开主分支的顺序为准。同一提交首次公开多个项目时，按项目目录名排序。日期采用 UTC。Kadison–Singer 相关矩阵偏差项目的编号为 [#405](kadison-singer-sharp-constant/)。
 
-同一项目的译稿、续研、分卷、复算和形式化补充共用项目编号。合并后的项目沿用最早公开项目的编号。新增独立项目从最大已分配编号之后连续编号。本次最大编号为 #602。
+同一项目的译稿、续研、分卷、复算和形式化补充共用项目编号。合并后的项目沿用最早公开项目的编号。新增独立项目从最大已分配编号之后连续编号。本次最大编号为 #603。
 
 Project numbers follow the order of first appearance on public main. Projects first appearing in the same commit are ordered by directory name. Translations, follow-ups, volumes, reproduction materials, and formal proofs share the project number. New projects receive the next available numbers after the highest assigned number.
 

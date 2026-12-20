@@ -320,6 +320,7 @@
 - [#581 Uniform linear-time exact sampling of confined polygons and interacting strip bridges](confined-polygon-exact-sampling/)
 - [#587 只知最大值分布的最优停时与尖锐矩界](maximum-law-optimal-stopping/) · 交叉 / Cross-listed
 - [#583 有限次更新的随机线性二次调节器：因果采样、必要频率与状态信息的价值](finite-update-stochastic-lqr/) · 交叉 / Cross-listed
+- [#603 格点随机交换的无限圈、Poisson–Dirichlet 极限与分裂合并速率](toth-cycles-periodic-lattices/)
 - [#562 能否从超流刚度反推出相干温度？](superfluid-stiffness-coherence-rank/) · 交叉 / Cross-listed
 - [#522 驻留时间尾部强制的隐藏耗散](hidden-dwell-curvature-dissipation/) · 交叉 / Cross-listed
 
