@@ -2,7 +2,7 @@
 
 ## 定理
 
-沿用 Gui、Barber、Ma [1] 的未知分布在线共形和最近精确预言机损失。固定 $0<\alpha<1$，$\sigma^2=\alpha(1-\alpha)$，边界 $L_t=c_-t^{1-\beta_-},U_t=c_+t^{1-\beta_+}$，其中 $c_\pm>0,c_-+c_+\ge1$，$\min(\beta_-,\beta_+)=1/2$。记
+沿用 Gui、Barber、Ma [1] 的未知分布在线共形和最近精确预言机损失。固定 $0<\alpha<1$，$\sigma^2=\alpha(1-\alpha)$，边界 $L_t=c_-t^{1-\beta_-},U_t=c_+t^{1-\beta_+}$，其中 $c_\pm>0,c_-+c_+\ge1$，$\beta_-,\beta_+\in[1/2,1]$ 且 $\min(\beta_-,\beta_+)=1/2$。记
 
 $$
 a=-\lim_{t\to\infty} L_t/\sqrt t,\quad b=\lim_{t\to\infty} U_t/\sqrt t,\quad
@@ -44,7 +44,7 @@ $$
 \psi_t(k)=t^{-1}\mathbb E|\operatorname{Bin}(t,\alpha)-k|.
 $$
 
-第 $t$ 轮的合法计数区间端点是 $\lceil\alpha t-L_t\rceil$ 和 $\lfloor\alpha t+U_t\rfloor$，截断恰等于把“上一次计数加上新原始漏报位”投影到该区间。理由是原计数可行、两边非减且宽度至少一，至多一个二进制增量被排除。共享独立的 $V_t\sim U(0,1)$，可把原始漏报位写为 $B^0_t=\mathbf1\{V_t\le p_t\}$，其中 $p_t=k_t/t$。截断后的位记为 $A_t$。
+第 $t$ 轮的合法计数区间端点是 $\lceil\alpha t-L_t\rceil$ 和 $\lfloor\alpha t+U_t\rfloor$，截断恰等于把“上一次计数加上新原始漏报位”投影到该区间。由 $\beta_\pm\le1$，$L_t,U_t$ 均非减，且 $L_t+U_t\ge c_-+c_+\ge1$。设上一轮的合法累计计数为 $j$（首轮取 $j=0$），则 $j+\alpha\in[\alpha t-L_t,\alpha t+U_t]$。因 $j<j+\alpha<j+1$，若 $j$ 和 $j+1$ 都不可行，该区间就会严格落在 $(j,j+1)$ 内，与其长度至少为一矛盾。共享独立的 $V_t\sim U(0,1)$，可把原始漏报位写为 $B^0_t=\mathbf1\{V_t\le p_t\}$，其中 $p_t=k_t/t$。截断后的位记为 $A_t$。
 
 固定 $t$，$p_t$ 随上一轮计数非增，因为 $u_\theta$ 非增且约定单调舍入。两个从不同合法计数出发的路径使用同一 $V_t$ 时，原始提议位按相反顺序排列。若两计数不同，它们至少相差 1，因此提议的两个计数仍保序且差不增加。共同投影进一步不扩张。若从同一计数出发，之后相同。从 $r=\lfloor\varepsilon T\rfloor$ 重启于最接近 $\alpha r$ 的合法整数，末轮原过程与重启过程的计数差因而是 $O(\sqrt{\varepsilon T}+1)$。
 
