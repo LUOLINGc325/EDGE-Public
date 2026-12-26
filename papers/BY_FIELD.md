@@ -198,6 +198,7 @@
 
 - [#599 零边际投影、共享模数与素数间隔 168（候选证明）](prime-gaps-168/)
 - [#600 Effective orbit bounds and a uniform canonical height gap in every dimension (conditional argument)](effective-orbit-height-gap/)
+- [#604 函数域上泛型尖点表示的实现与传递](function-field-ramanujan-and-reciprocity/)
 
 ### 概率与统计 / Probability and statistics
 

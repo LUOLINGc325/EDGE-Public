@@ -721,3 +721,7 @@ The project pages link to the available scientific code, data, or figures.
 ## Cubic Hubbard arithmetic / 立方 Hubbard 模型算术复算
 
 - [#602 Four finite rational-arithmetic checks](neel-temperature-cubic-hubbard/reproduction/README.md) · Python 3 standard library
+
+## Local factors / 局部因子的有限复算
+
+- [#604 第二册附录戊](function-field-ramanujan-and-reciprocity/02-local-parameters/paper.md) · [graded_factors.py](function-field-ramanujan-and-reciprocity/02-local-parameters/reproduction/graded_factors.py) · Python 3.11+ standard library

@@ -1,0 +1,11 @@
+{
+  "manuscript_sha256": "a9f44e5e763a3469ff73caed750712755826fc5c0a1a998890f2f3cc9dedf419",
+  "paper_path": "paper.md",
+  "scope": "第四篇与附录甲、戊",
+  "verification_status": "研究预印稿。文件身份和排版已核对，完整数学证明尚待独立核验。",
+  "formalization_status": "未提供全文形式化证明",
+  "external_peer_review": "未获外部同行评议确认",
+  "limitations": "这里没有确定每个包的全部增强或重数。附录戊 Γ1–4 提供《缓增性》C1 所需的粗比较。Γ5–6 的逐级识别有额外假设，不能从总乘积相等直接推出。",
+  "reproduction_command": "python3 reproduction/graded_factors.py",
+  "reproduction_result": "611 组级数，32,478 项逐根检查，50 组降秩，21 组符号反转。仅为有限检验。"
+}

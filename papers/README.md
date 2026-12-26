@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**585 research entries / 成果条目 · 722 manuscript versions / 论文版本**
+**586 research entries / 成果条目 · 730 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json) · [编号规则](NUMBERING.md)
 
@@ -595,6 +595,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | [#601](spin-one-bulk-uniqueness/) Periodic gaps, bulk uniqueness and boundary stability in quantum spin chains · [正文 / Manuscript](spin-one-bulk-uniqueness/paper.md) | — | — |
 | [#602](neel-temperature-cubic-hubbard/) 三维半填充 Hubbard 模型的正温 Néel 长程序与无序量子磁体的有序性 · [正文 / Manuscript](neel-temperature-cubic-hubbard/paper.md) | — | — |
 | [#603](toth-cycles-periodic-lattices/) 格点随机交换的无限圈、Poisson–Dirichlet 极限与分裂合并速率 · [正文 / Manuscript](toth-cycles-periodic-lattices/paper.md) | — | — |
+| [#604](function-field-ramanujan-and-reciprocity/) 函数域上泛型尖点表示的实现与传递 · [八册目录 / Manuscripts](function-field-ramanujan-and-reciprocity/README.md) · [广义 Ramanujan 命题](function-field-ramanujan-and-reciprocity/04-temperedness/paper.md) | [证明链导读](function-field-ramanujan-and-reciprocity/reading.md) | — |
 
 [Reproducibility materials / 复现材料](REPRODUCIBILITY.md)
 
