@@ -725,3 +725,8 @@ The project pages link to the available scientific code, data, or figures.
 ## Local factors / 局部因子的有限复算
 
 - [#604 第二册附录戊](function-field-ramanujan-and-reciprocity/02-local-parameters/paper.md) · [graded_factors.py](function-field-ramanujan-and-reciprocity/02-local-parameters/reproduction/graded_factors.py) · Python 3.11+ standard library
+
+## Exceptional root systems / 例外根系的有限复算
+
+- [#605 第二册](harish-chandra-characters/02-local-expansions/paper.md) · [root_pairings.py](harish-chandra-characters/02-local-expansions/reproduction/root_pairings.py) · Python 3.11+ standard library
+- [#605 第三册](harish-chandra-characters/03-discriminants/paper.md) · [weylHC.py](harish-chandra-characters/03-discriminants/reproduction/weylHC.py) · Python 3.11+ standard library

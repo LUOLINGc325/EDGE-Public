@@ -200,6 +200,10 @@
 - [#600 Effective orbit bounds and a uniform canonical height gap in every dimension (conditional argument)](effective-orbit-height-gap/)
 - [#604 函数域上泛型尖点表示的实现与传递](function-field-ramanujan-and-reciprocity/)
 
+#### 表示论 / Representation theory
+
+- [#605 非阿基米德局部域上的 Harish-Chandra 特征标与局部展开](harish-chandra-characters/)
+
 ### 概率与统计 / Probability and statistics
 
 [学科目录 / Field directory](../disciplines/mathematical-statistical-sciences/probability-statistics/)

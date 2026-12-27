@@ -8,6 +8,7 @@
 - [矩阵差异理论 / Matrix discrepancy](matrix-discrepancy/)
 - [图论 / Graph theory](graph-theory/)
 - [数论 / Number theory](number-theory/)
+- [表示论 / Representation theory](representation-theory/)
 
 - [#259 A linear threshold for optimal burning of long path forests](../../../papers/linear-threshold-path-forest-burning/)
 - [#360 A Sharp Tail Criterion and Starting-Point Cutoff for Radial Stereographic Bouncy Particle Sampling](../../../papers/sbps-radial-tail-cutoff/)

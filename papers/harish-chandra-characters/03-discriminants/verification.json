@@ -1,0 +1,16 @@
+{
+  "manuscript_sha256": "f5f02bec3993ecf55dd97cf146634e28fa3e2369e54e16b8def8a34ef66ea6c9",
+  "paper_path": "paper.md",
+  "scope": "第八至十一章及谱应用附录",
+  "verification_status": "研究预印稿。文件与公式已核对，数学论证仍待独立核验。",
+  "formalization_status": "未提供全文形式化证明",
+  "external_peer_review": "未获外部同行评议确认",
+  "limitations": "第八章保留非退化迹型和绝对 Weyl 群阶条件。若有多个分量达到最大 Coxeter 数，尾界可能含对数因子。重数定理针对有限长表示，不断言所有较小轨道的系数都是整数。第十章展示对偶侧的额外障碍，特殊线性群上的反例涉及一般余伴随不变分布，不影响第一册的群特征标。",
+  "reproduction": {
+    "scope": "五个例外型的 Weyl 群阶",
+    "command": "python3 -I reproduction/weylHC.py",
+    "requires": "Python 3.11+ standard library",
+    "stdout": "Weyl orders verified",
+    "sha256": "a448ca5625f018a1075c758ee19bdb85f336890c6ca3c215838036640ebbadd5"
+  }
+}

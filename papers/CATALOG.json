@@ -323,6 +323,13 @@
       "en": "Number theory",
       "parent": "mathematics",
       "level": "specialty"
+    },
+    {
+      "id": "representation-theory",
+      "zh": "表示论",
+      "en": "Representation theory",
+      "parent": "mathematics",
+      "level": "specialty"
     }
   ],
   "projects": [
@@ -3465,6 +3472,23 @@
       "legacy_paths": {},
       "number": 337,
       "first_public_date": "2026-11-26"
+    },
+    {
+      "dependencies": [],
+      "unavailable_links": 0,
+      "legacy_paths": {},
+      "slug": "harish-chandra-characters",
+      "title": "非阿基米德局部域上的 Harish-Chandra 特征标与局部展开",
+      "category": "representation-theory",
+      "related_categories": [],
+      "manuscripts": [
+        "01-characters/paper.md",
+        "02-local-expansions/paper.md",
+        "03-discriminants/paper.md",
+        "04-critical-exponents/paper.md"
+      ],
+      "number": 605,
+      "first_public_date": "2026-12-27"
     },
     {
       "slug": "hawkes-missed-spurious-recovery",
@@ -8650,5 +8674,5 @@
       "first_public_date": "2026-11-28"
     }
   ],
-  "last_project_number": 604
+  "last_project_number": 605
 }

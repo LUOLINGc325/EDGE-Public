@@ -229,3 +229,7 @@
 - **#604 · 06 分裂偶正交群向辛群的两层提升** · [中文导读](function-field-ramanujan-and-reciprocity/06-symplectic-tower/guide.zh.md)
 - **#604 · 07 奇特征函数域上的正交与辛型下降** · [中文导读](function-field-ramanujan-and-reciprocity/07-classical-descent/guide.zh.md)
 - **#604 · 08 奇特征函数域上的酉群下降** · [中文导读](function-field-ramanujan-and-reciprocity/08-unitary-descent/guide.zh.md)
+- **#605 · 01 特征标的局部可积性与公寓上的层投影** · [中文导读](harish-chandra-characters/01-characters/guide.zh.md)
+- **#605 · 02 不变分布的 Fourier 变换与有理半单点展开** · [中文导读](harish-chandra-characters/02-local-expansions/guide.zh.md)
+- **#605 · 03 判别式界、波前重数与 Whittaker 模型** · [中文导读](harish-chandra-characters/03-discriminants/guide.zh.md)
+- **#605 · 04 特征标乘积、分裂环面的临界指数与纯不可分下降** · [中文导读](harish-chandra-characters/04-critical-exponents/guide.zh.md)

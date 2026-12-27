@@ -1,0 +1,16 @@
+{
+  "manuscript_sha256": "f4d527191b87d00550098d277030125c4ae11172397386f7ae2f449d05a5f6c0",
+  "paper_path": "paper.md",
+  "scope": "第五至七章",
+  "verification_status": "研究预印稿。文件与公式已核对，数学论证仍待独立核验。",
+  "formalization_status": "未提供全文形式化证明",
+  "external_peer_review": "未获外部同行评议确认",
+  "limitations": "一般线性群上的矩阵版允许任意域特征。推广要分别检查根微分、配对与中央化子光滑性。第六、七章采用代数表示给出的非退化迹型。此处零锥以底域余特征能否收缩来定义。统一邻域要固定群侧的层或 Lie 侧的频率尺度。有限维分离本身没有给出任意输入的统一枚举算法。",
+  "reproduction": {
+    "scope": "五个例外型的根数、Cartan 行列式与配对的素因子",
+    "command": "python3 -I reproduction/root_pairings.py",
+    "requires": "Python 3.11+ standard library",
+    "stdout": "Killing pairings checked in the five exceptional types",
+    "sha256": "add0df59834f8ecd3ee84458566f0607b6106f747fec76946dadbdd5ae5ee3a6"
+  }
+}

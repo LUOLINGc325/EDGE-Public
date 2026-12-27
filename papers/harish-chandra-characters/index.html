@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>非阿基米德局部域上的 Harish-Chandra 特征标与局部展开</title><style>
+:root{--ink:#182d3f;--sea:#07665e;--line:#cbdad7;--fill:#f1f6f5;--warm:#943e22;}
+html{color:var(--ink);background:#fcfcf9;scroll-padding-top:1.2rem}
+body{font:1rem/1.85 "Noto Serif CJK SC","Songti SC",Georgia,serif;max-width:48rem;margin:2rem auto;padding:0 1.25rem;overflow-wrap:anywhere}
+article{margin:2rem 0 4rem} article+article{border-top:3px solid var(--sea);padding-top:2rem}
+h1,h2,h3,h4,h5,h6{font-weight:650;line-height:1.46;break-after:avoid;color:var(--ink)}
+h1{font-size:clamp(1.6rem,4.8vw,2.22rem);margin:.7rem 0 1.2rem;letter-spacing:-.02em}
+h2{font-size:1.55rem;border-bottom:1px solid var(--line);padding-bottom:.42rem;margin:2.3rem 0 1rem}
+h3{font-size:1.24rem;margin-top:1.9rem;color:var(--sea)}
+h4{font-size:1.13rem;margin-top:1.6rem}p{margin:.95rem 0}ol,ul{padding-left:1.65rem}li+li{margin-top:.58rem}
+a{color:var(--sea);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:var(--warm)}.kicker,.nav,.jump,summary,.number,.foot{font-family:"Noto Sans CJK SC",Arial,sans-serif}
+.kicker{font-size:.83rem;letter-spacing:.13em;color:var(--warm);font-weight:650;border-top:3px solid var(--ink);padding-top:1.1rem}
+.nav{font-size:.88rem;padding:.8rem 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.4em 1.35em}
+.foot{font-size:.86rem;color:#4e656a;border-top:1px solid var(--line);margin:1.8rem 0;padding:.8rem 0}
+.jump{display:inline-block;text-decoration:none;opacity:.72;font-size:.74em;margin-left:.75em;vertical-align:.15em}
+.wrap{max-width:100%;overflow-x:auto}table{border-collapse:collapse;font-size:.92rem;min-width:min(100%,35rem)}td,th{padding:.55em .65em;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--fill)}
+blockquote{padding:.35rem 1.3rem;margin:1em 0;border-left:.22rem solid var(--sea);background:var(--fill)}
+code{font: .9em/1.5 ui-monospace,monospace;word-break:break-word}pre{white-space:pre-wrap;padding:1.1rem;background:var(--fill)}
+summary{color:var(--sea);font-weight:550;cursor:pointer}
+details{border-left:.15rem solid var(--line);margin:1.2rem 0;padding-left:.9rem}
+details p{margin:.45rem 0}details a{text-decoration:none}details ul{margin:.4rem}
+.tocrow{display:grid;grid-template-columns:2.2rem 1fr;column-gap:.65rem;border-bottom:1px solid var(--line);padding:.8rem 0;align-items:baseline}
+.number{font-size:.92rem;letter-spacing:.07em;color:var(--warm);font-variant-numeric:tabular-nums}
+.name{font-size:1.08rem;font-weight:600;text-decoration:none}.subrow{font-size:.85rem;line-height:1.5;margin-top:.38rem}
+.mathline{display:block;margin:1.05rem 0;overflow-x:auto;max-width:100%;padding:.48em 0;}
+.mathline math{margin-inline:auto;width:max-content;min-width:0}
+math{font-family:"Latin Modern Math","STIX Two Math","Cambria Math",math;font-size:1.055em}
+.inline{display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle;line-height:1.2;padding:.15em .025em;}
+hr{border:none;border-bottom:1px solid var(--line)}
+@media(max-width:600px){body{padding:0 1rem;margin:1rem auto;font-size:.98rem}h2{font-size:1.3rem}h3{font-size:1.14rem}td,th{min-width:8rem}.tocrow{grid-template-columns:1.7rem 1fr}.inline{padding:.2em 0}}
+@page{size:A4;margin:22mm}
+@media print{html{background:white}body{max-width:none;margin:0;padding:0;font-size:10.5pt}a{color:inherit;text-decoration:none}.nav,.jump,details,.foot{display:none}thead{display:table-header-group}tr,figure,.mathline{break-inside:avoid}article{break-before:page}.wrap,.mathline{overflow:visible}.inline{overflow:visible}}
+.mathline>.katex{display:block;width:max-content;min-width:100%}.mathline math{min-width:100%} pre{overflow:auto;white-space:pre}pre code{word-break:normal} </style></head><body><main id="start"><div class="kicker">非阿基米德调和分析　／　研究预印稿</div><h1>非阿基米德局部域上的 Harish-Chandra 特征标与局部展开</h1><p>全四册　·　<a href="reading.md">证明链导读</a></p><div class="tocrow"><span class="number">01</span><div><a class="name" href="01-characters/paper.html#paper">特征标的局部可积性与公寓上的层投影</a><div class="subrow"><a href="01-characters/paper.html#guide">中文导读</a> · <a href="01-characters/paper.md">正文原文</a> · <a href="01-characters/verification.json">核验范围</a></div><p>域可以是混合特征或等正特征。群须连通约化。主定理使用由某一紧开子群不变量生成的光滑容许复表示，包括有限长情形。去掉统一生成层条件须另行判断。根系给出的指数是充分界。李代数的相关轨道估计保留根微分条件，自同构分量另需相容的公寓数据。</p></div></div><div class="tocrow"><span class="number">02</span><div><a class="name" href="02-local-expansions/paper.html#paper">不变分布的 Fourier 变换与有理半单点展开</a><div class="subrow"><a href="02-local-expansions/paper.html#guide">中文导读</a> · <a href="02-local-expansions/paper.md">正文原文</a> · <a href="02-local-expansions/verification.json">核验范围</a></div><p>一般线性群上的矩阵版允许任意域特征。推广要分别检查根微分、配对与中央化子光滑性。第六、七章采用代数表示给出的非退化迹型。此处零锥以底域余特征能否收缩来定义。统一邻域要固定群侧的层或 Lie 侧的频率尺度。有限维分离本身没有给出任意输入的统一枚举算法。</p></div></div><div class="tocrow"><span class="number">03</span><div><a class="name" href="03-discriminants/paper.html#paper">判别式界、波前重数与 Whittaker 模型</a><div class="subrow"><a href="03-discriminants/paper.html#guide">中文导读</a> · <a href="03-discriminants/paper.md">正文原文</a> · <a href="03-discriminants/verification.json">核验范围</a></div><p>第八章保留非退化迹型和绝对 Weyl 群阶条件。若有多个分量达到最大 Coxeter 数，尾界可能含对数因子。重数定理针对有限长表示，不断言所有较小轨道的系数都是整数。第十章展示对偶侧的额外障碍，特殊线性群上的反例涉及一般余伴随不变分布，不影响第一册的群特征标。</p></div></div><div class="tocrow"><span class="number">04</span><div><a class="name" href="04-critical-exponents/paper.html#paper">特征标乘积、分裂环面的临界指数与纯不可分下降</a><div class="subrow"><a href="04-critical-exponents/paper.html#guide">中文导读</a> · <a href="04-critical-exponents/paper.md">正文原文</a> · <a href="04-critical-exponents/verification.json">核验范围</a></div><p>公分母给的是可用上界，不要求每个候选因子都产生极点。分裂环面计算在有限域上的 Laurent 级数域中进行，精确端点阶还须看所列根系和权的条件。最后一章依赖非退化迹型，域特征至少为五，绝对半单秩至多为该特征的两倍减三。它没有处理任意多次纯不可分下降。</p></div></div><footer class="foot">这组研究预印稿使用生成式人工智能辅助推导、复核与编排，未经外部同行评议，未完成全文形式化验证。结论和新颖性仍待独立核验。　<a href="#start">返回顶部</a></footer></main></body></html>
