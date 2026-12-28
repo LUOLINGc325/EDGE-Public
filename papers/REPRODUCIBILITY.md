@@ -730,3 +730,4 @@ The project pages link to the available scientific code, data, or figures.
 
 - [#605 第二册](harish-chandra-characters/02-local-expansions/paper.md) · [root_pairings.py](harish-chandra-characters/02-local-expansions/reproduction/root_pairings.py) · Python 3.11+ standard library
 - [#605 第三册](harish-chandra-characters/03-discriminants/paper.md) · [weylHC.py](harish-chandra-characters/03-discriminants/reproduction/weylHC.py) · Python 3.11+ standard library
+- [#606 第十二卷](spherical-energy-and-magnetic-vortices/V12/paper.md) · [涡旋排与壁层常数的有限计算](spherical-energy-and-magnetic-vortices/V12/reproduction/README.md)

@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**587 research entries / 成果条目 · 734 manuscript versions / 论文版本**
+**588 research entries / 成果条目 · 762 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json) · [编号规则](NUMBERING.md)
 
@@ -597,6 +597,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | [#603](toth-cycles-periodic-lattices/) 格点随机交换的无限圈、Poisson–Dirichlet 极限与分裂合并速率 · [正文 / Manuscript](toth-cycles-periodic-lattices/paper.md) | — | — |
 | [#604](function-field-ramanujan-and-reciprocity/) 函数域上泛型尖点表示的实现与传递 · [八册目录 / Manuscripts](function-field-ramanujan-and-reciprocity/README.md) · [广义 Ramanujan 命题](function-field-ramanujan-and-reciprocity/04-temperedness/paper.md) | [证明链导读](function-field-ramanujan-and-reciprocity/reading.md) | — |
 | [#605](harish-chandra-characters/) 非阿基米德局部域上的 Harish-Chandra 特征标与局部展开 · [四册目录 / Manuscripts](harish-chandra-characters/README.md) · [群特征标定理](harish-chandra-characters/01-characters/paper.md) | [证明链导读](harish-chandra-characters/reading.md) | — |
+| [#606](spherical-energy-and-magnetic-vortices/) 球面极值点、晶界与涡旋的全局选择 · [分卷目录 / Manuscripts](spherical-energy-and-magnetic-vortices/README.md) · [低场结晶](spherical-energy-and-magnetic-vortices/V03/paper.md) · [球面几何](spherical-energy-and-magnetic-vortices/C1/paper.md) | [证明链导读](spherical-energy-and-magnetic-vortices/reading.md) | — |
 
 [Reproducibility materials / 复现材料](REPRODUCIBILITY.md)
 
