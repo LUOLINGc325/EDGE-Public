@@ -261,3 +261,4 @@
 - **#606 · E2 球面能量的有理构造与位复杂度** · [中文导读](spherical-energy-and-magnetic-vortices/E2/guide.zh.md)
 - **#606 · E3 球面最低朗道能级、真实涡旋与自旋熵** · [中文导读](spherical-energy-and-magnetic-vortices/E3/guide.zh.md)
 - **#606 · E4 零点堆积的幂次边界与紧曲面极限** · [中文导读](spherical-energy-and-magnetic-vortices/E4/guide.zh.md)
+- **#607 · 量子铁磁体的交换圈、空间扩散与自旋涨落** · [中文导读](quantum-ferromagnets-cycles-diffusion/guide.zh.md) · [分卷目录](quantum-ferromagnets-cycles-diffusion/README.md)

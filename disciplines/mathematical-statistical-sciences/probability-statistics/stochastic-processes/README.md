@@ -22,4 +22,5 @@
 - [#583 有限次更新的随机线性二次调节器：因果采样、必要频率与状态信息的价值](../../../../papers/finite-update-stochastic-lqr/) · 交叉 / Cross-listed ([控制与动力系统 / Control and dynamical systems](../../../../disciplines/engineering-systems/control-dynamics/))
 - [#603 格点随机交换的无限圈、Poisson–Dirichlet 极限与分裂合并速率](../../../../papers/toth-cycles-periodic-lattices/)
 - [#562 能否从超流刚度反推出相干温度？](../../../../papers/superfluid-stiffness-coherence-rank/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))
+- [#607 量子铁磁体的交换圈、空间扩散与自旋涨落](../../../../papers/quantum-ferromagnets-cycles-diffusion/) · 交叉 / Cross-listed ([凝聚态物理 / Condensed matter physics](../../../physical-sciences/physics/condensed-matter-physics/))
 - [#522 驻留时间尾部强制的隐藏耗散](../../../../papers/hidden-dwell-curvature-dissipation/) · 交叉 / Cross-listed ([理论物理 / Theoretical physics](../../../physical-sciences/physics/theoretical-physics/))

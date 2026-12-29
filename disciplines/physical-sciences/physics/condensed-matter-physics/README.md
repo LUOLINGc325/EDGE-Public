@@ -10,3 +10,4 @@
 - [#602 三维半填充 Hubbard 模型的正温 Néel 长程序与无序量子磁体的有序性](../../../../papers/neel-temperature-cubic-hubbard/)
 - [#578 Layer balance, the full pair spectrum and zero-source charge stripes in electron bilayers](../../../../papers/bilayer-layer-balance-charge-stripes/)
 - [#606 球面极值点、晶界与涡旋的全局选择](../../../../papers/spherical-energy-and-magnetic-vortices/)
+- [#607 量子铁磁体的交换圈、空间扩散与自旋涨落](../../../../papers/quantum-ferromagnets-cycles-diffusion/)
