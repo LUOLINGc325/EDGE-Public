@@ -4,7 +4,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 
 多模型协作科研系统的研究稿。各成果的假设、证明、适用范围和局限见正文；公开不等于外部同行评议、期刊录用、原创优先权确认或完整形式化验证。
 
-**589 research entries / 成果条目 · 770 manuscript versions / 论文版本**
+**590 research entries / 成果条目 · 775 manuscript versions / 论文版本**
 
 [按学科浏览](BY_FIELD.md) · [导出单项成果](EXPORT.md) · [项目清单](CATALOG.json) · [编号规则](NUMBERING.md)
 
@@ -599,6 +599,7 @@ Research drafts from a collaborative multi-model research system. Read the assum
 | [#605](harish-chandra-characters/) 非阿基米德局部域上的 Harish-Chandra 特征标与局部展开 · [四册目录 / Manuscripts](harish-chandra-characters/README.md) · [群特征标定理](harish-chandra-characters/01-characters/paper.md) | [证明链导读](harish-chandra-characters/reading.md) | — |
 | [#606](spherical-energy-and-magnetic-vortices/) 球面极值点、晶界与涡旋的全局选择 · [分卷目录 / Manuscripts](spherical-energy-and-magnetic-vortices/README.md) · [低场结晶](spherical-energy-and-magnetic-vortices/V03/paper.md) · [球面几何](spherical-energy-and-magnetic-vortices/C1/paper.md) | [证明链导读](spherical-energy-and-magnetic-vortices/reading.md) | — |
 | [#607](quantum-ferromagnets-cycles-diffusion/) 量子铁磁体的交换圈、空间扩散与自旋涨落 · [八卷目录 / Manuscripts](quantum-ferromagnets-cycles-diffusion/README.md) · [第一卷](quantum-ferromagnets-cycles-diffusion/V01/paper.md) | [中文导读](quantum-ferromagnets-cycles-diffusion/guide.zh.md) | — |
+| [#608](type-ii-magnetic-vortices/) 二型平面磁涡旋的尖锐度数界与下临界场结晶 · [五册目录 / Manuscripts](type-ii-magnetic-vortices/README.md) · [第一册](type-ii-magnetic-vortices/V01/paper.md) | [中文导读](type-ii-magnetic-vortices/guide.zh.md) | — |
 
 [Reproducibility materials / 复现材料](REPRODUCIBILITY.md)
 

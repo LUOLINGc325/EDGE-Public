@@ -177,6 +177,7 @@
 - [#529 Joint local and cluster statistics do not determine effective conductivity](microstructure-joint-statistics-transport/) · 交叉 / Cross-listed
 - [#510 任意多障碍势流的 Appellian 环量严格凸性与定量误差界](appellian-multibody-convexity/) · 交叉 / Cross-listed
 - [#606 球面极值点、晶界与涡旋的全局选择](spherical-energy-and-magnetic-vortices/) · 交叉 / Cross-listed
+- [#608 二型平面磁涡旋的尖锐度数界与下临界场结晶](type-ii-magnetic-vortices/) · 交叉 / Cross-listed
 
 #### 矩阵差异理论 / Matrix discrepancy
 
@@ -779,6 +780,7 @@
 - [#578 Layer balance, the full pair spectrum and zero-source charge stripes in electron bilayers](bilayer-layer-balance-charge-stripes/)
 - [#606 球面极值点、晶界与涡旋的全局选择](spherical-energy-and-magnetic-vortices/)
 - [#607 量子铁磁体的交换圈、空间扩散与自旋涨落](quantum-ferromagnets-cycles-diffusion/)
+- [#608 二型平面磁涡旋的尖锐度数界与下临界场结晶](type-ii-magnetic-vortices/)
 
 
 #### 天体物理 / Astrophysics

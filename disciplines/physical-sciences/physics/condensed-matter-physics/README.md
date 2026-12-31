@@ -11,3 +11,4 @@
 - [#578 Layer balance, the full pair spectrum and zero-source charge stripes in electron bilayers](../../../../papers/bilayer-layer-balance-charge-stripes/)
 - [#606 球面极值点、晶界与涡旋的全局选择](../../../../papers/spherical-energy-and-magnetic-vortices/)
 - [#607 量子铁磁体的交换圈、空间扩散与自旋涨落](../../../../papers/quantum-ferromagnets-cycles-diffusion/)
+- [#608 二型平面磁涡旋的尖锐度数界与下临界场结晶](../../../../papers/type-ii-magnetic-vortices/)
